@@ -353,8 +353,10 @@ ORG = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": 
        "areaServed": [{"@type": "Place", "name": "European Union"}, {"@type": "Country", "name": "Spain"}, {"@type": "Country", "name": "Belgium"}],
        "knowsLanguage": ["en", "es"],
        "knowsAbout": ["EU funding", "Horizon Europe", "European Innovation Council (EIC)", "Digital Europe Programme", "European Defence Fund", "InvestEU", "European Investment Bank (EIB) loans",
-                      "European Investment Fund (EIF)", "CDTI", "ENISA", "Red.es", "ITEA / Eureka", "EU grant proposal writing", "Consortium building", "Data spaces", "Gaia-X", "Artificial intelligence"],
-       "sameAs": ["https://www.wikidata.org/wiki/Q142106306", LINKEDIN, YOUTUBE, C.CALLS + "/", C.NEWS + "/", C.EVENTS + "/"]}
+                      "European Investment Fund (EIF)", "CDTI", "ENISA", "Red.es", "ITEA / Eureka", "EU grant proposal writing", "Consortium building", "Data spaces", "Gaia-X", "Artificial intelligence",
+                      "Public procurement", "Public tenders in Spain and the EU", "Contratación pública", "Licitaciones públicas", "Ley 9/2017 de Contratos del Sector Público (LCSP)",
+                      "Plataforma de Contratación del Sector Público", "TED (Tenders Electronic Daily)", "European Single Procurement Document (ESPD / DEUC)", "Bid / no-bid analysis", "Tender writing"],
+       "sameAs": ["https://www.wikidata.org/wiki/Q142106306", LINKEDIN, YOUTUBE, C.CALLS + "/", C.TENDERS + "/", C.NEWS + "/", C.EVENTS + "/"]}
 WEBSITE = {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Ullswater Investments · EU Funding Advisors",
            "inLanguage": ["en", "es"], "publisher": {"@id": BASE + "/#org"}}
 
@@ -703,7 +705,8 @@ def spain_tenders_band(ts):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Spain</p>
 <h2>Every open public tender in Spain, from the State to your town council</h2>
 <p class="sub">Every day we read the Public Sector Procurement Platform, with the regional platforms of Catalonia, the Basque Country, Madrid, Galicia, Andalusia and Navarre, and publish every tender open for bids by level of government: State, regional governments, provincial councils, county councils and town councils.</p>
-<div class="actions"><a class="btn" href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/">See the {ts["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/spain/municipal/" data-es-href="{C.TENDERS}/es/espana/ayuntamientos/">Town council tenders</a></div></div>
+<div class="actions"><a class="btn" href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/">See the {ts["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/spain/municipal/" data-es-href="{C.TENDERS}/es/espana/ayuntamientos/">Town council tenders</a></div>
+<p style="margin:16px 0 0;font-size:16px"><a href="{C.TENDERS}/es/espana/fichas/" style="color:var(--navy);font-weight:600;text-decoration:underline">Tenders read in full by Ullswater: factsheet, PDF and free «can you win it?» diagnosis →</a></p></div>
 <ul class="ayp-stats"><li><strong>{ts["total"]}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0)}</strong>of the State</li><li><strong>{lv.get("autonomico", 0) + local}</strong>regional and local</li><li class="hl"><strong>{ts.get("closingIn7Days", 0)}</strong>closing in the next 7 days</li></ul></div>
 <nav class="ayp-regions" aria-label="Tenders by region">{pills}</nav>
 <p class="ayp-src">Source: Plataforma de Contratación del Sector Público (Ministry of Finance){upd_s}</p></div></section>"""
@@ -888,12 +891,21 @@ def tender_readiness(themes, live=None):
 <section class="band"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Public procurement</p><h2>Why tenders deserve a place in your strategy</h2>{live_line}<div class="grid g3">{cards(C.TR_WHY, 'top')}</div></div></section>
 <section class="band alt"><div class="wrap"><h2>How we work</h2><p class="sub">From the right tender to a submitted offer, with you at every step.</p><div class="flow f4">{steps}</div></div></section>
 <section class="band"><div class="wrap"><h2>Which tenders</h2><p class="sub">We work on the three families of European public contracts.</p><div class="grid g3">{cards(C.TR_WHAT)}</div>
-<div class="actions" style="margin-top:22px;align-items:center;gap:18px"><a class="btn" href="{C.TENDERS}/">Open tenders in Europe</a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions →</a><a href="{C.TENDERS}/es/pais/es/">Tenders in Spain →</a></div></div></section>
+<div class="actions" style="margin-top:22px;align-items:center;gap:18px"><a class="btn" href="{C.TENDERS}/">Open tenders in Europe</a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions →</a><a href="{C.TENDERS}/es/espana/">Tenders in Spain →</a></div></div></section>
+<section class="band alt" id="factsheets"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Spain · free</p><h2>Tenders read in full, with a free «can you win it?» diagnosis</h2>
+<p class="sub">For public tenders in Spain we read every official document (administrative and technical specifications and their annexes) and publish our own factsheet: what is being bought, the value, the solvency required, how the 100 points are awarded, the deadlines, the risks and the inconsistencies between documents, citing document and page. Each factsheet comes with a PDF, an assistant that answers your questions about that tender and a free diagnosis that tells you whether you qualify and what score and price you need to win.</p>
+<div class="actions" style="margin-top:18px"><a class="btn" href="{C.TENDERS}/es/espana/fichas/">See the tenders we have analysed</a><a class="btn line" href="{C.TENDERS}/es/espana/">Every open tender in Spain</a></div></div></section>
+<section class="band"><div class="wrap"><h2>Questions about public tenders</h2><div class="grid g2">{cards(C.TR_FAQ)}</div></div></section>
 {cta("Is there a tender you want to win?", "Send us the link: we will tell you within 48 hours whether it is worth bidding and what it takes.", "Book a meeting")}"""
     return page("/tender-readiness/", "Tender Readiness: win EU and national public tenders | Ullswater Investments",
                 "Bid/no-bid analysis, offer writing and consortium building for tenders of the EU institutions and for national public tenders published in TED.", body, themes, "services",
-                {"@context": "https://schema.org", "@type": "Service", "name": "Tender Readiness", "provider": {"@id": BASE + "/#org"}, "areaServed": "Europe",
-                 "serviceType": "Public procurement bid support"})
+                {"@context": "https://schema.org", "@type": "Service", "@id": BASE + "/tender-readiness/#service", "name": "Tender Readiness", "alternateName": "Asesoramiento en licitaciones públicas",
+                 "provider": {"@id": BASE + "/#org"}, "url": BASE + "/tender-readiness/", "description": C.TR_INTRO,
+                 "areaServed": [{"@type": "Country", "name": "Spain"}, {"@type": "Place", "name": "European Union"}],
+                 "serviceType": "Public procurement bid support", "audience": {"@type": "BusinessAudience", "name": "Companies and SMEs bidding for public contracts"},
+                 "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Tender Readiness", "itemListElement": [
+                     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": n}} for _, n, _ in C.TR_STEPS] + [
+                     {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Free tender factsheets and «can you win it?» diagnosis", "url": C.TENDERS + "/es/espana/fichas/"}}]}})
 
 
 def strategic_positioning(themes):
@@ -1173,7 +1185,8 @@ def main():
 - [Investment Readiness]({BASE}/investment-readiness/)
 - [EU Fund Matching]({BASE}/eu-fund-matching/)
 - [Strategic Positioning]({BASE}/strategic-positioning/)
-- [Tender Readiness]({BASE}/tender-readiness/): bid support for EU and national public tenders · [Open tenders]({C.TENDERS}/)
+- [Tender Readiness]({BASE}/tender-readiness/): bid support for EU and national public tenders · [Open tenders]({C.TENDERS}/) · [Public tenders in Spain]({C.TENDERS}/es/espana/)
+- [Tenders read in full by Ullswater (Spanish)]({C.TENDERS}/es/espana/fichas/): factsheet of every document of the tender (citing document and page), PDF and a free «can you win it?» diagnosis · [Text of every factsheet]({C.TENDERS}/llms-full.txt)
 - [Executive Programme in EU Funding for Defence and Dual-Use]({BASE}/courses/)
 - [About and company facts]({BASE}/about/)
 

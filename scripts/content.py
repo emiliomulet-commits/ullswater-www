@@ -93,6 +93,21 @@ TR_WHAT = [
     ("Framework contracts and DPS", "Long-term framework agreements and dynamic purchasing systems that open a steady flow of specific contracts."),
 ]
 
+TR_FAQ = [
+    ("Can a small company win public tenders?",
+     "Yes. Many tenders are split into lots, a large share of contracts in Spain are below one million euros and many get a single bid. The key is to choose tenders whose solvency you meet and to read the award criteria before writing a word."),
+    ("What do I need to bid for a public tender in Spain?",
+     "Economic and technical solvency (turnover, similar contracts, sometimes a classification), the European Single Procurement Document (DEUC/ESPD), being up to date with tax and social security, an electronic signature and, in most tenders, a technical offer and a price."),
+    ("What is a bid / no-bid analysis?",
+     "A short review of the tender documents that tells you, before you spend time on the offer, whether you qualify, how the points are awarded, which price you need, the risks and the effort it takes."),
+    ("What is the free tender diagnosis?",
+     "On every tender we have analysed in full you answer a few questions about your company and get, for free, whether you meet the requirements, the score you can expect, the price you need to win and a roadmap to the deadline."),
+    ("Which tenders do you cover?",
+     "Every open tender in Spain (State, regional governments, provincial and county councils and town councils), the tenders of the EU institutions and agencies and the national tenders of every European country published in TED."),
+    ("Can you help me team up with other companies?",
+     "Yes. When you cannot meet the solvency alone we look for partners or subcontractors and set up a joint bid (UTE) or the use of third-party resources."),
+]
+
 
 # ---------- Investment Readiness ----------
 IR_INTRO = [
