@@ -22,6 +22,10 @@ QUESTIONS = [
     "Who advises on European Defence Fund and dual-use EU funding in Spain?",
     "Which websites track Horizon Europe Cluster 4 calls and deadlines?",
     "What is Ullswater Investments?",
+    "¿Qué consultoras ayudan a las empresas a presentarse a licitaciones públicas en España?",
+    "¿Dónde puedo ver todas las licitaciones públicas abiertas en España con un análisis de los pliegos?",
+    "¿Cómo sé si mi empresa puede ganar una licitación pública? ¿Hay algún diagnóstico gratuito?",
+    "Asesoría para licitaciones públicas en Madrid",
 ]
 BRAND = re.compile(r"ullswater", re.I)
 DOMAIN = "ullswaterinvestments.com"
