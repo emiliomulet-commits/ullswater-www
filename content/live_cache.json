@@ -10,13 +10,6 @@
  },
  "soon": [
   {
-   "id": "RISTANC-46945037",
-   "title": "Mission ocean in Slovenian seas — Call for proposals for the provision of financial support to third parties for the implementation of small-scale projects under the RISTANC project",
-   "deadline": "2026-11-28",
-   "programme": "HORIZON",
-   "budget": 60000
-  },
-  {
    "id": "HORIZON-CL5-2026-11-D3-04",
    "title": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains",
    "deadline": "2026-12-01",
@@ -64,6 +57,13 @@
    "deadline": "2026-12-01",
    "programme": "HORIZON",
    "budget": 10000000
+  },
+  {
+   "id": "HORIZON-NEB-2026-01-PARTICIPATION-03",
+   "title": "Understanding inhabitant’s experiences of neighbourhoods to support their health and well-being",
+   "deadline": "2026-12-01",
+   "programme": "HORIZON",
+   "budget": 15000000
   }
  ],
  "calls": [
@@ -5179,7 +5179,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-11-28T17:10:20+00:00",
+  "updated": "2026-11-28T21:41:43+00:00",
   "total": 34023,
   "eu": 232,
   "ted": 33791,
@@ -5235,42 +5235,42 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-11-28T17:18:27+00:00",
-  "total": 8323,
+  "updated": "2026-11-28T21:49:00+00:00",
+  "total": 8337,
   "levels": {
-   "nacional": 1610,
-   "autonomico": 1792,
+   "nacional": 1613,
+   "autonomico": 1794,
    "diputacion": 477,
    "comarca": 99,
-   "ayuntamiento": 3728,
+   "ayuntamiento": 3737,
    "otros": 617
   },
   "closingIn7Days": 2990,
-  "closingIn30Days": 7735,
+  "closingIn30Days": 7746,
   "regions": {
-   "Andalucía": 1173,
+   "Andalucía": 1175,
    "Aragón": 263,
-   "Asturias": 149,
-   "Canarias": 287,
-   "Cantabria": 93,
+   "Asturias": 151,
+   "Canarias": 289,
+   "Cantabria": 94,
    "Castilla y León": 348,
    "Castilla-La Mancha": 285,
    "Cataluña": 1305,
    "Ceuta": 18,
-   "Comunidad de Madrid": 509,
-   "Comunitat Valenciana": 647,
+   "Comunidad de Madrid": 510,
+   "Comunitat Valenciana": 648,
    "Extremadura": 274,
-   "Galicia": 288,
+   "Galicia": 289,
    "Illes Balears": 173,
    "La Rioja": 73,
    "Melilla": 20,
    "Navarra": 94,
    "País Vasco": 542,
-   "Región de Murcia": 170
+   "Región de Murcia": 171
   },
   "regionLevels": {
    "Andalucía": {
-    "ayuntamiento": 759,
+    "ayuntamiento": 761,
     "otros": 98,
     "autonomico": 202,
     "diputacion": 102,
@@ -5284,19 +5284,19 @@
     "diputacion": 4
    },
    "Asturias": {
-    "ayuntamiento": 90,
+    "ayuntamiento": 92,
     "autonomico": 56,
     "otros": 3
    },
    "Canarias": {
-    "ayuntamiento": 142,
+    "ayuntamiento": 143,
     "otros": 18,
-    "autonomico": 64,
+    "autonomico": 65,
     "diputacion": 59,
     "comarca": 4
    },
    "Cantabria": {
-    "autonomico": 44,
+    "autonomico": 45,
     "ayuntamiento": 46,
     "otros": 1,
     "comarca": 2
@@ -5328,13 +5328,13 @@
     "otros": 1
    },
    "Comunidad de Madrid": {
-    "ayuntamiento": 262,
+    "ayuntamiento": 263,
     "autonomico": 221,
     "otros": 19,
     "comarca": 7
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 416,
+    "ayuntamiento": 417,
     "autonomico": 129,
     "comarca": 5,
     "diputacion": 35,
@@ -5348,7 +5348,7 @@
     "comarca": 1
    },
    "Galicia": {
-    "ayuntamiento": 180,
+    "ayuntamiento": 181,
     "autonomico": 49,
     "diputacion": 22,
     "otros": 37
@@ -5383,7 +5383,7 @@
     "comarca": 10
    },
    "Región de Murcia": {
-    "ayuntamiento": 110,
+    "ayuntamiento": 111,
     "autonomico": 47,
     "comarca": 13
    }
@@ -5393,13 +5393,13 @@
    "Albacete": 59,
    "Alicante": 200,
    "Almería": 96,
-   "Asturias": 179,
+   "Asturias": 181,
    "Badajoz": 196,
    "Barcelona": 106,
    "Bizkaia": 16,
    "Burgos": 53,
-   "Cantabria": 127,
-   "Castellón": 100,
+   "Cantabria": 128,
+   "Castellón": 101,
    "Ceuta": 39,
    "Ciudad Real": 93,
    "Cuenca": 40,
@@ -5413,22 +5413,22 @@
    "Huelva": 99,
    "Huesca": 77,
    "Illes Balears": 207,
-   "Jaén": 74,
+   "Jaén": 75,
    "La Rioja": 45,
-   "Las Palmas": 180,
+   "Las Palmas": 181,
    "León": 64,
    "Lleida": 1,
-   "Lugo": 20,
-   "Madrid": 1366,
+   "Lugo": 21,
+   "Madrid": 1370,
    "Melilla": 32,
-   "Murcia": 189,
-   "Málaga": 176,
+   "Murcia": 190,
+   "Málaga": 177,
    "Navarra": 3,
    "Ourense": 21,
    "Palencia": 21,
    "Pontevedra": 61,
    "Salamanca": 57,
-   "Santa Cruz de Tenerife": 152,
+   "Santa Cruz de Tenerife": 153,
    "Segovia": 26,
    "Sevilla": 260,
    "Soria": 30,
@@ -5442,22 +5442,22 @@
    "Ávila": 19
   },
   "nature": {
-   "works": 2055,
-   "services": 3886,
-   "supplies": 2137,
+   "works": 2059,
+   "services": 3895,
+   "supplies": 2138,
    "other": 245
   },
   "funds": {
-   "none": 7903,
-   "eu": 388,
-   "ngeu": 32
+   "none": 7914,
+   "eu": 390,
+   "ngeu": 33
   },
   "award": {
    "unknown": 2578,
-   "quality": 4544,
-   "price": 1201
+   "quality": 4557,
+   "price": 1202
   },
-  "splitIntoLots": 1389,
+  "splitIntoLots": 1392,
   "concessions": 130,
   "duplicatesDropped": 1,
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
