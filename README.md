@@ -24,6 +24,15 @@ Local build: `pip install beautifulsoup4 && python3 scripts/build.py` → `site/
   when the `ANTHROPIC_API_KEY` secret is set, and saved back to the dictionary. Without the key they stay in English;
   the list is written to `content/i18n_es_missing.json` (not committed).
 
+## Portuguese version (/pt/)
+- Same pages as English, translated into European Portuguese under `/pt/` by `build_intl(pages, "pt")` in `scripts/build.py`
+  (dictionary `content/i18n_pt.json`; missing texts listed in `content/i18n_pt_missing.json` and translated in CI when `ANTHROPIC_API_KEY` is set).
+- The `PT_LIVE` file makes `/pt/` public (hreflang, PT in the language switcher, sitemap). Delete it to put `/pt/` back in review mode (noindex + banner).
+- Spain-only blocks (`data-no-it`) are also removed from `/pt/`; `data-only-pt` blocks appear only there:
+  the Interreg Spain-Portugal (POCTEP) band on the home page, menu links to Portugal 2030 notices and to tenders in Portugal.
+- Visitors from Portugal, or with a pt-PT browser, get `/pt/` by default (`scripts/ulang.js`).
+- Next phases: Ayudas Portugal (Portugal 2030 notices) and Licitaciones Portugal (portal BASE).
+
 ## Default language (all Ullswater sites)
 - `scripts/ulang.js` is inlined in the `<head>` of every page of www, news, events and the project landings (same file, copied there).
 - Order: `?lang=en|es` → the visitor's own EN/ES click (cookie `ulang` on `.ullswaterinvestments.com`, shared by all subdomains, 1 year)

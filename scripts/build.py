@@ -33,6 +33,9 @@ STAGING = os.environ.get("STAGING") == "1" or (ROOT / "STAGING").exists()
 # Italian site (/it/): built always, but until the native reviewer approves it stays in review mode (noindex, no hreflang,
 # not in the switcher of the EN/ES pages nor in the sitemap). Create the file IT_LIVE (or set IT_LIVE=1) to publish it.
 IT_LIVE = os.environ.get("IT_LIVE") == "1" or (ROOT / "IT_LIVE").exists()
+# Portuguese site (/pt/, Portugal): same logic as /it/ (EU content only, Spain-only blocks removed); the PT_LIVE file publishes it.
+PT_LIVE = os.environ.get("PT_LIVE") == "1" or (ROOT / "PT_LIVE").exists()
+INTL_LIVE = {"it": IT_LIVE, "pt": PT_LIVE}
 # Elements marked data-only-it are hidden on the EN and ES pages (CSS) and only kept in /it/ (scripts/i18n.py).
 # IT_TENDERS: tenders. publishes the Italian tenders section (set in main from /data/it/stats.json).
 IT_TENDERS = False
@@ -43,6 +46,18 @@ def it_tenders_links(cls=""):
         return ""
     return (f'<a href="{C.TENDERS}/italy/" data-only-it{cls}><b>Italy: public tenders by level (State, regions, local)</b></a>'
             f'<a href="{C.TENDERS}/italy/it/" data-only-it>Italy: IT, software and digital tenders</a>')
+
+
+# Portuguese site only (data-only-pt): Interreg Spain-Portugal (POCTEP) and tenders in Portugal (TED country page of tenders.).
+POCTEP = "https://www.poctep.eu"
+PT2030_AVISOS = "https://portugal2030.pt/avisos/"
+
+
+def pt_menu_links():
+    return (f'<a href="/#interreg-es-pt" data-only-pt><b>Interreg Spain-Portugal (POCTEP)</b></a>'
+            f'<a href="{PT2030_AVISOS}" data-only-pt target="_blank" rel="noopener">Portugal 2030: open calls ↗</a>')
+
+
 VER = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -341,7 +356,7 @@ header.site .wrap{max-width:1280px;gap:12px}header.site .brand{flex:0 1 auto;min
 @media (max-width:860px){.bmp{grid-template-columns:1fr;gap:26px}}
 """
 
-CSS += "[data-only-it]{display:none!important}"  # Italian-only blocks: hidden on EN/ES, the attribute is removed in /it/
+CSS += "[data-only-it],[data-only-pt]{display:none!important}"  # Italian-/Portuguese-only blocks: hidden on EN/ES, the attribute is removed in /it/ or /pt/
 
 JS = """(function(){var b=document.querySelector('.burger'),n=document.querySelector('nav.main');if(b)b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 document.querySelectorAll('.dd>button').forEach(function(x){x.addEventListener('click',function(){var d=x.parentNode,o=d.classList.toggle('open');x.setAttribute('aria-expanded',o)})});
@@ -407,8 +422,8 @@ def header(themes, current):
 <a class="brand" href="/" aria-label="Ullswater Investments, home"><img src="/assets/logo.svg" alt="Ullswater Investments" width="200" height="26"></a>
 <nav class="main" aria-label="Main">
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('calls')}>EU opportunities</button><div class="menu wide"><div>
-<div class="lbl">Grants · live EU calls</div><a href="{C.CALLS}/"><b>All open EU calls</b></a><a href="{C.CALLS}/closing-soon/">Closing soon</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check of your idea</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.CALLS}/spain/" data-no-it>Spain: national and regional calls</a><a href="/es/ayudas/" data-no-it><b>Grants for companies in Spain (Spanish)</b></a><a href="/guides/"><b>EU funding guides</b></a>
-</div><div><div class="lbl">Public contracts · tenders</div><a href="{C.TENDERS}/"><b>All open public tenders</b></a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it><b>Spain: tenders by level (State, regions, local)</b></a>{it_tenders_links()}<a href="{C.TENDERS}/closing-soon/">Tenders closing soon</a><a href="/tender-readiness/"{cur('tenders')}><b>Tender Readiness: bid with us</b></a>
+<div class="lbl">Grants · live EU calls</div><a href="{C.CALLS}/"><b>All open EU calls</b></a><a href="{C.CALLS}/closing-soon/">Closing soon</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check of your idea</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.CALLS}/spain/" data-no-it>Spain: national and regional calls</a><a href="/es/ayudas/" data-no-it><b>Grants for companies in Spain (Spanish)</b></a>{pt_menu_links()}<a href="/guides/"><b>EU funding guides</b></a>
+</div><div><div class="lbl">Public contracts · tenders</div><a href="{C.TENDERS}/"><b>All open public tenders</b></a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it><b>Spain: tenders by level (State, regions, local)</b></a>{it_tenders_links()}<a href="{C.TENDERS}/country/pt/" data-only-pt><b>Portugal: public tenders</b></a><a href="{C.TENDERS}/closing-soon/">Tenders closing soon</a><a href="/tender-readiness/"{cur('tenders')}><b>Tender Readiness: bid with us</b></a>
 <hr><div class="lbl">Grants by theme</div>{tl}<a href="{C.CALLS}/theme/"><b>All themes →</b></a></div></div></div>
 <a href="{C.NEWS}/">News</a><a href="{C.EVENTS}/">Events</a><a class="nav-hl" href="/es/ayudas/" data-no-it>Grants in Spain</a><a href="/projects/"{cur('projects')}>Projects</a>
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('services')}>Services</button><div class="menu">
@@ -613,10 +628,10 @@ CHAT_WIDGET = '<script src="https://ullswater-ai.emilio-mulet-b52.workers.dev/wi
 
 def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=True):
     canon = BASE + path
-    it_alt = f'<link rel="alternate" hreflang="it" href="{BASE}/it{path}">' if IT_LIVE else ""
+    it_alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}/{l}{path}">' for l, on in INTL_LIVE.items() if on)
     alt = (f'<link rel="alternate" hreflang="en" href="{BASE}{path}"><link rel="alternate" hreflang="es" href="{BASE}/es{path}">{it_alt}<link rel="alternate" hreflang="x-default" href="{BASE}{path}">'
            if bilingual else "")
-    it_link = f'<a href="/it{path}" hreflang="it" lang="it" data-lang="it">IT</a>' if IT_LIVE else ""
+    it_link = "".join(f'<a href="/{l}{path}" hreflang="{l}" lang="{l}" data-lang="{l}">{l.upper()}</a>' for l, on in INTL_LIVE.items() if on)
     switch = (f'<nav class="lang" aria-label="Language"><a href="{path}" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a>'
               f'<a href="/es{path}" hreflang="es" lang="es" data-lang="es">ES</a>{it_link}</nav>' if bilingual else "")
     lds = [ORG] + ([WEBSITE] if path == "/" else []) + (jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else [])
@@ -631,7 +646,7 @@ def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=Tru
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="EU Funding News" href="{C.NEWS}/feed.xml">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v={VER}"><script type="application/ld+json">{json.dumps(lds if len(lds) > 1 else ORG, ensure_ascii=False)}</script></head><body>
-<a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", f'<a href="{C.TENDERS}/italy/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "")}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
+<a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", (f'<a href="{C.TENDERS}/italy/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "") + f'<a href="{C.TENDERS}/country/pt/" data-only-pt>Public tenders in Portugal</a><a href="/#interreg-es-pt" data-only-pt>Interreg Spain-Portugal</a>')}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
 
 
 def hero(kicker, h1, lead, crumbs="", small=True, actions="", extra=""):
@@ -700,7 +715,7 @@ def tenders_band(tn):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Europe</p>
 <h2>Every open public tender in Europe, in one place</h2>
 <p class="sub">Every day we collect the calls for tenders of the EU institutions and agencies and the national, regional and local tenders of every European country published in TED, with deadline, buyer, sector (CPV), estimated value and the official notice. Ask our AI assistant or search by country and sector.</p>
-<div class="actions"><a class="btn" href="{C.TENDERS}/" data-es-href="{C.TENDERS}/es/">See the {tn["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/country/es/" data-es-href="{C.TENDERS}/es/pais/es/" data-it-href="{C.TENDERS}/country/it/" data-it-text="Gare d'appalto in Italia">Tenders in Spain</a></div></div>
+<div class="actions"><a class="btn" href="{C.TENDERS}/" data-es-href="{C.TENDERS}/es/">See the {tn["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/country/es/" data-es-href="{C.TENDERS}/es/pais/es/" data-it-href="{C.TENDERS}/country/it/" data-it-text="Gare d'appalto in Italia" data-pt-href="{C.TENDERS}/country/pt/" data-pt-text="Concursos públicos em Portugal">Tenders in Spain</a></div></div>
 <ul class="ayp-stats"><li><strong>{tn["total"]}</strong>tenders open today</li><li><strong>{tn.get("eu", 0)}</strong>of the EU institutions</li><li data-no-it><strong>{cc.get("ESP", 0)}</strong>in Spain</li>{soon_li}</ul></div>
 <nav class="ayp-regions" aria-label="Tenders by country">{pills}</nav>
 <p class="ayp-src">Source: EU Funding &amp; Tenders Portal and TED (Publications Office of the EU){upd_s}</p></div></section>"""
@@ -726,6 +741,20 @@ def italy_tenders_band(ti):
 <div class="actions"><a class="btn" href="{C.TENDERS}/italy/">See the {ti["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/italy/it/">IT and digital tenders</a></div></div>
 <ul class="ayp-stats"><li><strong>{ti["total"]}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0)}</strong>of the State</li><li><strong>{lv.get("autonomico", 0)}</strong>of the regions</li><li><strong>{local}</strong>of local authorities</li><li class="hl"><strong>{ti.get("ti", 0)}</strong>IT, software and digital</li></ul></div>
 <p class="ayp-src">Source: ANAC, Banca dati nazionale dei contratti pubblici (Pubblicità Legale){upd_s}</p></div></section>"""
+
+
+def interreg_pt_band(tn=None):
+    """Portuguese site only (data-only-pt): Interreg Spain-Portugal (POCTEP), the most useful EU programme for Spanish-Portuguese
+    projects (Emilio, 29 Nov 2026), plus the open tenders in Portugal from tenders. (TED)."""
+    pt = ((tn or {}).get("countries") or {}).get("PRT", 0)
+    pt_li = f'<li><strong>{pt}</strong>open tenders in Portugal (EU threshold)</li>' if pt else ""
+    return f"""<section class="band ay-promo" id="interreg-es-pt" data-only-pt><div class="wrap"><div class="ayp"><div>
+<p class="kicker" style="color:var(--gold2)"><span class="ayp-new">Highlighted</span>Interreg Spain-Portugal (POCTEP) 2021-2027</p>
+<h2>Cross-border projects between Portugal and Spain, funded by the EU</h2>
+<p class="sub">Interreg Spain-Portugal (POCTEP) co-finances projects carried out jointly by Portuguese and Spanish companies, universities, technology centres and public bodies: innovation, competitiveness of SMEs, digitalisation, climate and environment, tourism and services in the border regions. We find the right call, build the consortium with partners on both sides of the border and write the proposal.</p>
+<div class="actions"><a class="btn" href="{POCTEP}" target="_blank" rel="noopener">Calls and rules of POCTEP ↗</a><a class="btn line" href="{C.BOOK}" target="_blank" rel="noopener">Find partners with us</a></div></div>
+<ul class="ayp-stats"><li><strong>2</strong>countries, one consortium</li><li><strong>1</strong>application for both sides of the border</li>{pt_li}<li class="hl"><strong>48 h</strong>for our first assessment of your idea</li></ul></div>
+<p class="ayp-src">Also in Portugal: <a href="{PT2030_AVISOS}" target="_blank" rel="noopener">open calls of Portugal 2030</a> · <a href="{C.TENDERS}/country/pt/">open public tenders in Portugal</a></p></div></section>"""
 
 
 def spain_tenders_band(ts):
@@ -787,7 +816,7 @@ def ai_hero(st, ay=None, soon30=None, tn=None):
     groups = ""
     for gid, gen, ges in C.TOPIC_GROUPS:
         chips = "".join(topic_chip(t) for t in C.TOPICS if t[0] == gid)
-        groups += f'<div class="tgroup"><h2{" data-it-text=\"Trova il tuo finanziamento\"" if gid == "es" else ""}>{gen}</h2><div class="tlist">{chips}</div></div>'
+        groups += f'<div class="tgroup"><h2{" data-it-text=\"Trova il tuo finanziamento\" data-pt-text=\"Encontre o seu financiamento\"" if gid == "es" else ""}>{gen}</h2><div class="tlist">{chips}</div></div>'
     kpis = ""
     if st:
         # Each figure links to its own page on calls. (one URL per figure, so Cloudflare Web Analytics counts the clicks of each)
@@ -805,7 +834,7 @@ def ai_hero(st, ay=None, soon30=None, tn=None):
     return f"""<section class="hero ai" id="top" aria-labelledby="hero-title"><div class="wrap">
 <p class="pre">European funding advisors · Madrid · Brussels · <span>Funding Assistant · AI</span></p>
 <h1 id="hero-title" class="long">Unlock EU funding for your company and bid for public tenders across Europe.</h1>
-<p class="lead" data-it-text="Chiedi al nostro assistente IA per i finanziamenti informazioni su bandi UE, gare d'appalto in tutta Europa, i nostri progetti europei o i nostri servizi, oppure parti da uno dei temi principali.">Ask our AI Funding Assistant about EU calls, public tenders across Europe, grants in Spain, our European projects or our services, or start from one of the {len(C.TOPICS)} key topics.</p>
+<p class="lead" data-it-text="Chiedi al nostro assistente IA per i finanziamenti informazioni su bandi UE, gare d'appalto in tutta Europa, i nostri progetti europei o i nostri servizi, oppure parti da uno dei temi principali." data-pt-text="Pergunte ao nosso assistente de IA para financiamento sobre concursos da UE, concursos públicos em toda a Europa, o Interreg Espanha-Portugal, os nossos projetos europeus ou os nossos serviços, ou comece por um dos temas principais.">Ask our AI Funding Assistant about EU calls, public tenders across Europe, grants in Spain, our European projects or our services, or start from one of the {len(C.TOPICS)} key topics.</p>
 <form class="ask" id="ai-ask" role="search" action="{C.CALLS}/" method="get">
 <span class="ic" aria-hidden="true">{SPARK_SVG}</span>
 <label for="ai-q" class="vh">Your question</label><input id="ai-q" name="q" type="text" autocomplete="off" maxlength="1000" placeholder="Ask about EU funding, public tenders, grants or our services…">
@@ -859,7 +888,7 @@ def home(live, themes, ay=None):
 <div class="panel"><h3><a href="{C.NEWS}/">Latest news</a></h3><ul class="list">{news}</ul><a class="more" href="{C.NEWS}/">EU Funding News →</a></div>
 <div class="panel"><h3><a href="{C.EVENTS}/">Upcoming events</a></h3><ul class="list">{evs}</ul><a class="more" href="{C.EVENTS}/">All events →</a></div></div></div></section>"""
     vc = "".join(f'<div class="card"><div class="ic" aria-hidden="true">{i}</div><h3>{escape(t)}</h3><p>{escape(d)}</p></div>' for i, t, d in C.VC_DOMAINS)
-    body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_tenders_band(live.get("tenders_it")) + tenders_band(live.get("tenders")) + projects_band() + f"""
+    body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_tenders_band(live.get("tenders_it")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + projects_band() + f"""
 <section class="band"><div class="wrap split"><div><p class="kicker" style="color:var(--gold2)">Who we are</p><h2>Senior advisors for EU grants, loans and equity</h2>
 <p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote">{escape(C.PARTNER_QUOTE)}<cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>
 <section class="band alt"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Our services</p><h2>From the right call to a funded project</h2><p class="sub">Three complementary services that take you from strategy to signed grant agreement or investment.</p><div class="grid g3">{svc}</div></div></section>
@@ -1043,7 +1072,8 @@ def redirect_stub(target):
 
 
 BC_NAMES = {"es": {"Home": "Inicio", "EU funding guides": "Guías de financiación UE", "News archive": "Archivo de noticias"},
-            "it": {"Home": "Home", "EU funding guides": "Guide ai finanziamenti UE", "News archive": "Archivio notizie"}}
+            "it": {"Home": "Home", "EU funding guides": "Guide ai finanziamenti UE", "News archive": "Archivio notizie"},
+            "pt": {"Home": "Início", "EU funding guides": "Guias de financiamento da UE", "News archive": "Arquivo de notícias"}}
 
 
 def es_breadcrumbs(h, lang="es"):
@@ -1094,35 +1124,47 @@ def build_es(pages, live=None):
     return len(out), len(t.missing)
 
 
-def it_page(h, path):
-    """Italian-only adjustments before translation: the IT entry of the language switcher and, in review mode,
+REVIEW_BANNER = {"it": "Versione italiana in revisione, non ancora pubblicata.", "pt": "Versão portuguesa em revisão, ainda não publicada."}
+
+
+def intl_page(h, path, lang="it"):
+    """Italian/Portuguese-only adjustments before translation: the IT/PT entries of the language switcher and, in review mode,
     noindex, no hreflang (so the language redirect never takes the reviewer away) and a review banner."""
-    if 'data-lang="it"' not in h:
-        h = h.replace('data-lang="es">ES</a></nav>', f'data-lang="es">ES</a><a href="/it{path}" hreflang="it" lang="it" data-lang="it">IT</a></nav>', 1)
-    if not IT_LIVE:
+    if f'data-lang="{lang}"' not in h:
+        h = h.replace('</nav><button class="burger"', f'<a href="/{lang}{path}" hreflang="{lang}" lang="{lang}" data-lang="{lang}">{lang.upper()}</a></nav><button class="burger"', 1)
+    if not INTL_LIVE[lang]:
         h = re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]*">', "", h)
         h = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex,nofollow">', h, count=1)
         h = h.replace('<a class="skip" href="#main">Skip to content</a>', '<a class="skip" href="#main">Skip to content</a>'
-                      '<div class="staging" data-no-es>Versione italiana in revisione, non ancora pubblicata.</div>', 1)
+                      f'<div class="staging" data-no-es>{REVIEW_BANNER[lang]}</div>', 1)
     return h
 
 
-def build_it(pages):
-    """Write the Italian twin of every page under /it/ (EU content only: the Spain-only blocks carry data-no-it)."""
-    t = i18n.Translator("it")
-    src = {p: it_page(h, p) for p, h in pages.items()}
-    it_paths = set(pages)
-    out = {p: i18n.to_lang(h, p, it_paths, t, "it") for p, h in src.items()}
+def it_page(h, path):
+    return intl_page(h, path, "it")
+
+
+def build_intl(pages, lang="it"):
+    """Write the Italian (/it/) or Portuguese (/pt/) twin of every page (EU content only: the Spain-only blocks carry data-no-it,
+    which the Portuguese site drops too; data-only-<lang> blocks are kept only in their own site)."""
+    t = i18n.Translator(lang)
+    src = {p: intl_page(h, p, lang) for p, h in pages.items()}
+    paths = set(pages)
+    out = {p: i18n.to_lang(h, p, paths, t, lang) for p, h in src.items()}
     if t.missing and i18n.translate_missing(t):
         t.missing = {}
-        out = {p: i18n.to_lang(h, p, it_paths, t, "it") for p, h in src.items()}
-    out = {p: es_breadcrumbs(h, "it") for p, h in out.items()}
+        out = {p: i18n.to_lang(h, p, paths, t, lang) for p, h in src.items()}
+    out = {p: es_breadcrumbs(h, lang) for p, h in out.items()}
     for p, h in out.items():
-        d = SITE / "it" / p.strip("/")
+        d = SITE / lang / p.strip("/")
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(h, encoding="utf-8")
-    (ROOT / "content" / "i18n_it_missing.json").write_text(json.dumps(sorted(t.missing), ensure_ascii=False, indent=0), encoding="utf-8")
+    (ROOT / "content" / f"i18n_{lang}_missing.json").write_text(json.dumps(sorted(t.missing), ensure_ascii=False, indent=0), encoding="utf-8")
     return len(out), len(t.missing)
+
+
+def build_it(pages):
+    return build_intl(pages, "it")
 
 
 def build_ayudas(cache=None):
@@ -1231,16 +1273,17 @@ def main():
         hero("404", "Page not found", "The page you are looking for has moved or no longer exists.", actions=f'<a class="btn" href="/">Home</a><a class="btn ghost" href="{C.CALLS}/">Open EU calls</a>'), themes, bilingual=False), encoding="utf-8")
     es_count, missing = build_es(pages, live)
     it_count, it_missing = build_it(pages)
+    pt_count, pt_missing = build_intl(pages, "pt")
     print("shell.json for the subdomains:", shell.write_shell(SITE, BASE, CSS, JS), "bytes")
     today = date.today().isoformat()
     ayudas_paths = build_ayudas(ay_cache)
 
     def alts(u):
         return (f'<xhtml:link rel="alternate" hreflang="en" href="{BASE}{u}"/><xhtml:link rel="alternate" hreflang="es" href="{BASE}/es{u}"/>'
-                + (f'<xhtml:link rel="alternate" hreflang="it" href="{BASE}/it{u}"/>' if IT_LIVE else "")
+                + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}/{l}{u}"/>' for l, on in INTL_LIVE.items() if on)
                 + f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{u}"/>')
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
-        + "".join(f"<url><loc>{BASE}{p}{u}</loc><lastmod>{today}</lastmod>{alts(u)}</url>" for u in pages for p in ("", "/es") + (("/it",) if IT_LIVE else ()))
+        + "".join(f"<url><loc>{BASE}{p}{u}</loc><lastmod>{today}</lastmod>{alts(u)}</url>" for u in pages for p in ("", "/es") + tuple(f"/{l}" for l, on in INTL_LIVE.items() if on))
         + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>" for u in ayudas_paths) + "</urlset>\n", encoding="utf-8")
     # Sitemap index for the whole Ullswater network (www, project landings, calls, news, events).
     # Cross-subdomain entries are valid because the domain property ullswaterinvestments.com is verified in Search Console.
@@ -1279,7 +1322,7 @@ def main():
 
 ## Spanish version
 - Every page is also available in Spanish under {BASE}/es/ (e.g. [Proyectos europeos]({BASE}/es/projects/)), linked with hreflang.
-{f"- Every page is also available in Italian under {BASE}/it/ (EU funding and tenders), linked with hreflang." + chr(10) if IT_LIVE else ""}
+{f"- Every page is also available in Italian under {BASE}/it/ (EU funding and tenders), linked with hreflang." + chr(10) if IT_LIVE else ""}{f"- Every page is also available in Portuguese (Portugal) under {BASE}/pt/ (EU funding, tenders and Interreg Spain-Portugal), linked with hreflang." + chr(10) if PT_LIVE else ""}
 ## Grants in Spain (Spanish only, updated daily)
 - [Ayudas y subvenciones para empresas en España]({BASE}/es/ayudas/): open State and regional calls for companies from the Base de Datos Nacional de Subvenciones, with one page per region and per call · [JSON]({BASE}/es/ayudas/ayudas.json)
 
@@ -1298,6 +1341,7 @@ def main():
         for old, new in sorted(redirects.items()):
             f.write(f"www.ullswaterinvestments.com{old},{new if new.startswith('http') else BASE + new},301\n")
     print(f"Italian site: {it_count} pages, {it_missing} texts still in English, live={IT_LIVE}")
+    print(f"Portuguese site: {pt_count} pages, {pt_missing} texts still in English, live={PT_LIVE}")
     print(f"Built {len(pages)} pages + {es_count} Spanish pages ({missing} texts still in English) and {len(redirects)} redirects (staging={STAGING})")
 
 

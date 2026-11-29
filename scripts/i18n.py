@@ -22,8 +22,10 @@ INLINE = {"a", "b", "strong", "em", "i", "small", "span", "br", "code", "sup", "
 SKIP = {"script", "style", "noscript", "svg", "code", "pre"}
 ATTRS = ("alt", "aria-label", "title", "placeholder")
 NUM = re.compile(r"\d+(?:[.,:]\d+)*")
-NOT_LINKED = ("/assets/", "/data/", "/favicon", "/sitemap", "/llms", "/robots", "/es/", "/it/")
-LOCALE = {"es": "es_ES", "it": "it_IT"}
+NOT_LINKED = ("/assets/", "/data/", "/favicon", "/sitemap", "/llms", "/robots", "/es/", "/it/", "/pt/")
+LOCALE = {"es": "es_ES", "it": "it_IT", "pt": "pt_PT"}
+# data-no-it marks the Spain-only blocks (grants and tenders in Spain); the Portuguese site drops them as well.
+NO_ALSO = {"pt": ("it",)}
 
 
 def dict_path(lang="es"):
@@ -116,7 +118,7 @@ def to_lang(html, path, lang_paths, t, lang="es"):
     Spain-only grants and tenders blocks in the Italian site); data-<lang>-* attributes override media/texts."""
     soup = BeautifulSoup(html, "html.parser")
     soup.html["lang"] = lang
-    for x in soup.select(f"[data-no-{lang}]"):
+    for x in soup.select(",".join(f"[data-no-{l}]" for l in (lang,) + NO_ALSO.get(lang, ()))):
         x.decompose()
     for x in soup.find_all(lambda tg: any(k.startswith("data-only-") and k != f"data-only-{lang}" for k in tg.attrs)):
         x.decompose()
@@ -172,7 +174,7 @@ def to_lang(html, path, lang_paths, t, lang="es"):
     # Language-specific media: data-es-<attr>="…" replaces <attr> in the Spanish twin (e.g. the Spanish animated
     # presentation instead of the English YouTube video); data-es-text replaces the element's text.
     for tag in body.find_all(True):
-        for k in [k for k in tag.attrs if k.startswith(("data-es-", "data-it-", "data-no-")) and not k.startswith(f"data-{lang}-")]:
+        for k in [k for k in tag.attrs if k.startswith(("data-es-", "data-it-", "data-pt-", "data-no-")) and not k.startswith(f"data-{lang}-")]:
             del tag[k]
         pre = f"data-{lang}-"
         for k in sorted([k for k in tag.attrs if k.startswith(pre)], key=lambda k: k != pre + "drop"):
@@ -229,7 +231,19 @@ if _GI.exists():
     PROMPT_IT += ("\nAlways use this official EU terminology (English -> Italian):\n"
                   + "\n".join(f"- {x['en']} -> {x['it']}" for x in _g.get("terminos", []))
                   + "\nStyle rules:\n" + "\n".join(f"- {r}" for r in _g.get("reglas", [])) + "\n")
-PROMPTS = {"es": PROMPT, "it": PROMPT_IT}
+
+PROMPT_PT = """You translate the English website of Ullswater Investments (EU funding advisors, Madrid and Brussels) into European Portuguese (Portugal, not Brazil).
+Return ONLY a JSON object mapping each input key to its Portuguese translation.
+Rules:
+- Keep every HTML tag and attribute exactly as it is; translate only visible text (and keep href/mailto values untouched).
+- Keep placeholders such as {0} {1} exactly.
+- Keep acronyms, call identifiers, programme codes and proper names (Ullswater Investments, Software in a Box, ITEA, EIC, EIF, EIB, ERC, MSCA, LIFE).
+- Portuguese of Portugal (AO1990 spelling): "projeto", "equipa", "contacto", "registo", "candidatura", "gerir", "telemóvel"; never Brazilian forms ("time", "contato", "registro", "você" for the reader).
+- Official Portuguese EU names: Horizon Europe -> Horizonte Europa; Digital Europe Programme -> Programa Europa Digital; European Innovation Council -> Conselho Europeu da Inovação (EIC); European Investment Fund -> Fundo Europeu de Investimento (FEI); European Investment Bank -> Banco Europeu de Investimento (BEI); European Defence Fund -> Fundo Europeu de Defesa; European Commission -> Comissão Europeia; call (for proposals) -> concurso / convite à apresentação de propostas; grant -> subvenção; public tender -> concurso público; SME -> PME; consortium -> consórcio.
+- Professional, concise, natural Portuguese for business owners and managers; impersonal style or "a sua empresa"; imperatives for buttons ("Marque uma reunião").
+- Text about Spain-specific services stays about Spain (do not localise facts); prices and euro amounts stay as they are.
+"""
+PROMPTS = {"es": PROMPT, "it": PROMPT_IT, "pt": PROMPT_PT}
 
 
 def translate_missing(t, limit=1500):
