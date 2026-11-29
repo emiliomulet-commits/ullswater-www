@@ -83,7 +83,11 @@ def write_shell(site_dir, base, css, js):
     if it_f.exists():  # Italian site /it/ (www): lets tenders. build Italian pages with the same header and footer
         it = it_f.read_text(encoding="utf-8")
         shell["it"] = {"header": _absolute(_part(it, "header"), base), "footer": _absolute(_part(it, "footer"), base)}
-    for lang in [k for k in ("en", "es", "it") if k in shell]:
+    pt_f = site_dir / "pt" / "index.html"
+    if pt_f.exists():  # Portuguese site /pt/ (www)
+        pt = pt_f.read_text(encoding="utf-8")
+        shell["pt"] = {"header": _absolute(_part(pt, "header"), base), "footer": _absolute(_part(pt, "footer"), base)}
+    for lang in [k for k in ("en", "es", "it", "pt") if k in shell]:
         assert "<!--LANG-->" in shell[lang]["header"] and shell[lang]["footer"], f"shell: header or footer missing ({lang})"
     (site_dir / "assets" / "shell.json").write_text(json.dumps(shell, ensure_ascii=False), encoding="utf-8")
     return len(json.dumps(shell))
