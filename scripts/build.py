@@ -45,8 +45,8 @@ IT_TENDERS = False
 def it_tenders_links(cls=""):
     if not IT_TENDERS:
         return ""
-    return (f'<a href="{C.TENDERS}/italy/" data-only-it{cls}><b>Italy: public tenders by level (State, regions, local)</b></a>'
-            f'<a href="{C.TENDERS}/italy/it/" data-only-it>Italy: IT, software and digital tenders</a>')
+    return (f'<a href="{C.TENDERS}/it/italia/" data-only-it{cls}><b>Italy: public tenders by level (State, regions, local)</b></a>'
+            f'<a href="{C.TENDERS}/it/italia/informatica/" data-only-it>Italy: IT, software and digital tenders</a>')
 
 
 # Portuguese site only (data-only-pt): Interreg Spain-Portugal (POCTEP) and tenders in Portugal (TED country page of tenders.).
@@ -647,7 +647,7 @@ def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=Tru
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="EU Funding News" href="{C.NEWS}/feed.xml">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v={VER}"><script type="application/ld+json">{json.dumps(lds if len(lds) > 1 else ORG, ensure_ascii=False)}</script></head><body>
-<a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", (f'<a href="{C.TENDERS}/italy/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "") + f'<a href="{C.TENDERS}/country/pt/" data-only-pt>Public tenders in Portugal</a><a href="/#interreg-es-pt" data-only-pt>Interreg Spain-Portugal</a>')}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
+<a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", (f'<a href="{C.TENDERS}/it/italia/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "") + f'<a href="{C.TENDERS}/country/pt/" data-only-pt>Public tenders in Portugal</a><a href="/#interreg-es-pt" data-only-pt>Interreg Spain-Portugal</a>')}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
 
 
 def hero(kicker, h1, lead, crumbs="", small=True, actions="", extra=""):
@@ -739,7 +739,7 @@ def italy_tenders_band(ti):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Italy</p>
 <h2>Every open public tender in Italy, from the State to your municipality</h2>
 <p class="sub">Every day we read the national database of public contracts of ANAC (Pubblicità Legale) and publish every tender open for bids by level of government: State, regions and regional health authorities, provinces, unions of municipalities and municipalities, with a dedicated page for IT, software and digital tenders.</p>
-<div class="actions"><a class="btn" href="{C.TENDERS}/italy/">See the {ti["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/italy/it/">IT and digital tenders</a></div></div>
+<div class="actions"><a class="btn" href="{C.TENDERS}/it/italia/">See the {ti["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/it/italia/informatica/">IT and digital tenders</a></div></div>
 <ul class="ayp-stats"><li><strong>{ti["total"]}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0)}</strong>of the State</li><li><strong>{lv.get("autonomico", 0)}</strong>of the regions</li><li><strong>{local}</strong>of local authorities</li><li class="hl"><strong>{ti.get("ti", 0)}</strong>IT, software and digital</li></ul></div>
 <p class="ayp-src">Source: ANAC, Banca dati nazionale dei contratti pubblici (Pubblicità Legale){upd_s}</p></div></section>"""
 
