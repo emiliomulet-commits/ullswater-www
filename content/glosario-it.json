@@ -1,0 +1,305 @@
+{
+ "descripcion": "Glossario UE inglese → italiano per la versione italiana di www.ullswaterinvestments.com (prima versione, 29-11-2026, da rivedere con il revisore madrelingua).",
+ "reglas": [
+  "Scrivi in italiano standard d'Italia, con registro professionale e chiaro. Traduci il senso in modo naturale e fedele, non parola per parola. Non aggiungere, togliere né spiegare nulla.",
+  "Maiuscola solo nella prima parola e nei nomi propri (organismi, programmi, strumenti, fondi). I concetti generici che l'inglese scrive con la maiuscola vanno in minuscola.",
+  "I titoli scritti tutti in MAIUSCOLO passano a maiuscola iniziale; restano in maiuscolo solo sigle e nomi propri.",
+  "Si copiano tali e quali numeri, anni, codici di bando (HORIZON-CL4-2026-..., I3-2026-INV1) e nomi di progetto o di marchio.",
+  "Sigle: si usa la forma italiana consolidata quando esiste (UE, PMI, IA, TIC, R&S, BEI, FEI, FESR); altrimenti si mantiene la sigla inglese (EIC, ERC, MSCA, EIT, TRL).",
+  "Gerundio inglese all'inizio di un titolo → infinito o sostantivo: Strengthening → Rafforzare, Developing → Sviluppare, Support to → Sostegno a.",
+  "Virgolette basse «» per le citazioni. Il genitivo sassone si scioglie con «di» (Europe's → dell'Europa).",
+  "Si evitano anglicismi quando esiste il termine italiano: online → online (accettato), stakeholders → portatori di interesse, hub → polo, monitoring → monitoraggio. Restano in inglese i nomi propri fissati nel glossario.",
+  "Pulsanti e inviti all'azione all'imperativo, seconda persona: «Prenota una riunione», «Vedi i bandi», «Chiedi all'assistente».",
+  "Importi in euro e prezzi non si toccano; le date restano nel formato dato.",
+  "Se compare un termine non presente nel glossario, scegli la forma italiana più fedele e naturale (preferibilmente quella dei testi ufficiali UE in italiano) e usala in modo coerente."
+ ],
+ "terminos": [
+  {
+   "en": "Horizon Europe",
+   "it": "Orizzonte Europa (Horizon Europe)",
+   "nota": "Prima occorrenza «Orizzonte Europa (Horizon Europe)», poi «Orizzonte Europa»"
+  },
+  {
+   "en": "Pillar I / II / III",
+   "it": "pilastro I / II / III"
+  },
+  {
+   "en": "cluster (Horizon Europe)",
+   "it": "polo tematico (cluster)"
+  },
+  {
+   "en": "call for proposals / call",
+   "it": "invito a presentare proposte / bando"
+  },
+  {
+   "en": "topic / open topic",
+   "it": "tema / tema aperto"
+  },
+  {
+   "en": "work programme",
+   "it": "programma di lavoro"
+  },
+  {
+   "en": "grant",
+   "it": "sovvenzione"
+  },
+  {
+   "en": "grant agreement",
+   "it": "convenzione di sovvenzione"
+  },
+  {
+   "en": "lump sum",
+   "it": "somma forfettaria"
+  },
+  {
+   "en": "cascade funding / financial support to third parties",
+   "it": "sostegno finanziario a terzi (finanziamento a cascata)"
+  },
+  {
+   "en": "consortium / partner / coordinator",
+   "it": "consorzio / partner / coordinatore"
+  },
+  {
+   "en": "beneficiary",
+   "it": "beneficiario"
+  },
+  {
+   "en": "deadline",
+   "it": "scadenza"
+  },
+  {
+   "en": "forthcoming calls",
+   "it": "bandi di prossima apertura"
+  },
+  {
+   "en": "closing soon",
+   "it": "in scadenza"
+  },
+  {
+   "en": "Research and Innovation Action (RIA)",
+   "it": "azione di ricerca e innovazione (RIA)"
+  },
+  {
+   "en": "Innovation Action (IA)",
+   "it": "azione di innovazione (IA)",
+   "nota": "Mai lasciare «IA» da sola: in italiano si confonde con intelligenza artificiale"
+  },
+  {
+   "en": "Coordination and Support Action (CSA)",
+   "it": "azione di coordinamento e sostegno (CSA)"
+  },
+  {
+   "en": "European Commission",
+   "it": "Commissione europea"
+  },
+  {
+   "en": "European Union / EU",
+   "it": "Unione europea / UE"
+  },
+  {
+   "en": "Member States",
+   "it": "Stati membri"
+  },
+  {
+   "en": "European Innovation Council (EIC)",
+   "it": "Consiglio europeo per l'innovazione (EIC)"
+  },
+  {
+   "en": "EIC Accelerator / Pathfinder / Transition",
+   "it": "EIC Accelerator / Pathfinder / Transition",
+   "nota": "Nomi propri, non tradurre"
+  },
+  {
+   "en": "European Research Council (ERC)",
+   "it": "Consiglio europeo della ricerca (CER/ERC)",
+   "nota": "Usare ERC"
+  },
+  {
+   "en": "Marie Skłodowska-Curie Actions (MSCA)",
+   "it": "azioni Marie Skłodowska-Curie (MSCA)"
+  },
+  {
+   "en": "European Institute of Innovation and Technology (EIT)",
+   "it": "Istituto europeo di innovazione e tecnologia (EIT)"
+  },
+  {
+   "en": "Digital Europe Programme",
+   "it": "programma Europa digitale"
+  },
+  {
+   "en": "Connecting Europe Facility (CEF)",
+   "it": "meccanismo per collegare l'Europa (CEF)"
+  },
+  {
+   "en": "European Defence Fund (EDF)",
+   "it": "Fondo europeo per la difesa (FED)"
+  },
+  {
+   "en": "LIFE Programme",
+   "it": "programma LIFE"
+  },
+  {
+   "en": "Single Market Programme",
+   "it": "programma per il mercato unico"
+  },
+  {
+   "en": "Creative Europe",
+   "it": "Europa creativa"
+  },
+  {
+   "en": "Erasmus+",
+   "it": "Erasmus+"
+  },
+  {
+   "en": "Innovation Fund",
+   "it": "Fondo per l'innovazione"
+  },
+  {
+   "en": "European Regional Development Fund (ERDF)",
+   "it": "Fondo europeo di sviluppo regionale (FESR)"
+  },
+  {
+   "en": "European Social Fund Plus (ESF+)",
+   "it": "Fondo sociale europeo Plus (FSE+)"
+  },
+  {
+   "en": "cohesion policy",
+   "it": "politica di coesione"
+  },
+  {
+   "en": "Recovery and Resilience Facility",
+   "it": "dispositivo per la ripresa e la resilienza"
+  },
+  {
+   "en": "European Investment Bank (EIB)",
+   "it": "Banca europea per gli investimenti (BEI)"
+  },
+  {
+   "en": "European Investment Fund (EIF)",
+   "it": "Fondo europeo per gli investimenti (FEI)"
+  },
+  {
+   "en": "InvestEU",
+   "it": "InvestEU"
+  },
+  {
+   "en": "venture capital",
+   "it": "capitale di rischio (venture capital)"
+  },
+  {
+   "en": "equity / loan / guarantee",
+   "it": "capitale proprio / prestito / garanzia"
+  },
+  {
+   "en": "public tender / call for tenders",
+   "it": "gara d'appalto / bando di gara"
+  },
+  {
+   "en": "public procurement",
+   "it": "appalti pubblici"
+  },
+  {
+   "en": "contracting authority",
+   "it": "stazione appaltante / amministrazione aggiudicatrice"
+  },
+  {
+   "en": "tenderer / bid",
+   "it": "offerente / offerta"
+  },
+  {
+   "en": "lot",
+   "it": "lotto"
+  },
+  {
+   "en": "award criteria",
+   "it": "criteri di aggiudicazione"
+  },
+  {
+   "en": "selection criteria / economic and financial standing",
+   "it": "criteri di selezione / capacità economica e finanziaria"
+  },
+  {
+   "en": "framework contract",
+   "it": "accordo quadro"
+  },
+  {
+   "en": "TED (Tenders Electronic Daily)",
+   "it": "TED (Tenders Electronic Daily)"
+  },
+  {
+   "en": "Funding & Tenders Portal",
+   "it": "portale Funding & Tenders"
+  },
+  {
+   "en": "National Contact Point (NCP)",
+   "it": "punto di contatto nazionale (PCN/NCP)"
+  },
+  {
+   "en": "SME(s)",
+   "it": "PMI",
+   "nota": "Invariabile al plurale"
+  },
+  {
+   "en": "start-up / scale-up",
+   "it": "startup / scaleup"
+  },
+  {
+   "en": "Technology Readiness Level (TRL)",
+   "it": "livello di maturità tecnologica (TRL)"
+  },
+  {
+   "en": "artificial intelligence (AI)",
+   "it": "intelligenza artificiale (IA)"
+  },
+  {
+   "en": "data space(s)",
+   "it": "spazio/i di dati"
+  },
+  {
+   "en": "AI Act",
+   "it": "regolamento sull'IA (AI Act)"
+  },
+  {
+   "en": "GDPR",
+   "it": "GDPR (regolamento generale sulla protezione dei dati)"
+  },
+  {
+   "en": "R&D / R&I",
+   "it": "R&S / R&I"
+  },
+  {
+   "en": "ICT",
+   "it": "TIC"
+  },
+  {
+   "en": "European Partnership",
+   "it": "partenariato europeo"
+  },
+  {
+   "en": "Fund Finder",
+   "it": "Fund Finder",
+   "nota": "Nome dello strumento, non tradurre"
+  },
+  {
+   "en": "Partner board",
+   "it": "bacheca dei partner"
+  },
+  {
+   "en": "AI pre-check",
+   "it": "verifica preliminare con IA"
+  },
+  {
+   "en": "Book a meeting",
+   "it": "Prenota una riunione"
+  },
+  {
+   "en": "Investment Readiness / EU Fund Matching / Strategic Positioning / Tender Readiness",
+   "it": "Investment Readiness / EU Fund Matching / Strategic Positioning / Tender Readiness",
+   "nota": "Nomi dei servizi, non tradurre"
+  },
+  {
+   "en": "Funding Assistant",
+   "it": "assistente per i finanziamenti"
+  }
+ ]
+}
