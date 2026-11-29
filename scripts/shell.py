@@ -72,6 +72,7 @@ def _part(page_html, tag):
 def write_shell(site_dir, base, css, js):
     en = (site_dir / "index.html").read_text(encoding="utf-8")
     es = (site_dir / "es" / "index.html").read_text(encoding="utf-8")
+    it_f = site_dir / "it" / "index.html"
     menu_js = js.split("\n(function(){var es=")[0]  # burger, dropdowns, Escape and click-outside; not the home-page AI hero code
     shell = {
         "css": scope_css(css),
@@ -79,7 +80,10 @@ def write_shell(site_dir, base, css, js):
         "en": {"header": _absolute(_part(en, "header"), base), "footer": _absolute(_part(en, "footer"), base)},
         "es": {"header": _absolute(_part(es, "header"), base), "footer": _absolute(_part(es, "footer"), base)},
     }
-    for lang in ("en", "es"):
+    if it_f.exists():  # Italian site /it/ (www): lets tenders. build Italian pages with the same header and footer
+        it = it_f.read_text(encoding="utf-8")
+        shell["it"] = {"header": _absolute(_part(it, "header"), base), "footer": _absolute(_part(it, "footer"), base)}
+    for lang in [k for k in ("en", "es", "it") if k in shell]:
         assert "<!--LANG-->" in shell[lang]["header"] and shell[lang]["footer"], f"shell: header or footer missing ({lang})"
     (site_dir / "assets" / "shell.json").write_text(json.dumps(shell, ensure_ascii=False), encoding="utf-8")
     return len(json.dumps(shell))

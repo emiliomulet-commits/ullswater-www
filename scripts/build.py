@@ -33,6 +33,16 @@ STAGING = os.environ.get("STAGING") == "1" or (ROOT / "STAGING").exists()
 # Italian site (/it/): built always, but until the native reviewer approves it stays in review mode (noindex, no hreflang,
 # not in the switcher of the EN/ES pages nor in the sitemap). Create the file IT_LIVE (or set IT_LIVE=1) to publish it.
 IT_LIVE = os.environ.get("IT_LIVE") == "1" or (ROOT / "IT_LIVE").exists()
+# Elements marked data-only-it are hidden on the EN and ES pages (CSS) and only kept in /it/ (scripts/i18n.py).
+# IT_TENDERS: tenders. publishes the Italian tenders section (set in main from /data/it/stats.json).
+IT_TENDERS = False
+
+
+def it_tenders_links(cls=""):
+    if not IT_TENDERS:
+        return ""
+    return (f'<a href="{C.TENDERS}/italy/" data-only-it{cls}><b>Italy: public tenders by level (State, regions, local)</b></a>'
+            f'<a href="{C.TENDERS}/italy/it/" data-only-it>Italy: IT, software and digital tenders</a>')
 VER = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -92,6 +102,10 @@ def load_live():
         live["tenders_es"] = json.loads(fetch(C.TENDERS + "/data/es/stats.json"))
     except Exception as e:
         print("Spanish tenders fetch failed:", e)
+    try:  # Italian public tenders by level of government (tenders./italy/, from ANAC): band and menu of the Italian site /it/
+        live["tenders_it"] = json.loads(fetch(C.TENDERS + "/data/it/stats.json"))
+    except Exception as e:
+        print("Italian tenders fetch failed:", e)
     try:
         live["themes"] = json.loads(fetch(CALLS + "/data/themes.json"))
     except Exception as e:
@@ -327,6 +341,8 @@ header.site .wrap{max-width:1280px;gap:12px}header.site .brand{flex:0 1 auto;min
 @media (max-width:860px){.bmp{grid-template-columns:1fr;gap:26px}}
 """
 
+CSS += "[data-only-it]{display:none!important}"  # Italian-only blocks: hidden on EN/ES, the attribute is removed in /it/
+
 JS = """(function(){var b=document.querySelector('.burger'),n=document.querySelector('nav.main');if(b)b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 document.querySelectorAll('.dd>button').forEach(function(x){x.addEventListener('click',function(){var d=x.parentNode,o=d.classList.toggle('open');x.setAttribute('aria-expanded',o)})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.dd.open').forEach(function(d){d.classList.remove('open')});if(document.activeElement)document.activeElement.blur()}});
@@ -392,7 +408,7 @@ def header(themes, current):
 <nav class="main" aria-label="Main">
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('calls')}>EU opportunities</button><div class="menu wide"><div>
 <div class="lbl">Grants · live EU calls</div><a href="{C.CALLS}/"><b>All open EU calls</b></a><a href="{C.CALLS}/closing-soon/">Closing soon</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check of your idea</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.CALLS}/spain/" data-no-it>Spain: national and regional calls</a><a href="/es/ayudas/" data-no-it><b>Grants for companies in Spain (Spanish)</b></a><a href="/guides/"><b>EU funding guides</b></a>
-</div><div><div class="lbl">Public contracts · tenders</div><a href="{C.TENDERS}/"><b>All open public tenders</b></a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it><b>Spain: tenders by level (State, regions, local)</b></a><a href="{C.TENDERS}/closing-soon/">Tenders closing soon</a><a href="/tender-readiness/"{cur('tenders')}><b>Tender Readiness: bid with us</b></a>
+</div><div><div class="lbl">Public contracts · tenders</div><a href="{C.TENDERS}/"><b>All open public tenders</b></a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it><b>Spain: tenders by level (State, regions, local)</b></a>{it_tenders_links()}<a href="{C.TENDERS}/closing-soon/">Tenders closing soon</a><a href="/tender-readiness/"{cur('tenders')}><b>Tender Readiness: bid with us</b></a>
 <hr><div class="lbl">Grants by theme</div>{tl}<a href="{C.CALLS}/theme/"><b>All themes →</b></a></div></div></div>
 <a href="{C.NEWS}/">News</a><a href="{C.EVENTS}/">Events</a><a class="nav-hl" href="/es/ayudas/" data-no-it>Grants in Spain</a><a href="/projects/"{cur('projects')}>Projects</a>
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('services')}>Services</button><div class="menu">
@@ -576,7 +592,7 @@ FOOTER = f"""<footer class="site"><div class="wrap"><div class="cols">
 <p style="margin:0 0 8px"><b style="color:#fff">Madrid</b> · Calle Ramírez de Arellano 17, 28043 Madrid, Spain</p><p style="margin:0 0 8px"><b style="color:#fff">Brussels</b> · Square de Meeûs 37, 1000 Brussels, Belgium</p><p style="margin:0"><a href="mailto:{C.EMAIL}" style="display:inline">{C.EMAIL}</a></p></div>
 <div><h4>Services</h4><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/">Executive courses</a></div>
 <div><h4>Projects</h4>{"".join(f'<a href="{project_url(p)}"' + (' target="_blank" rel="noopener"' if p.get("url") else "") + f'>{escape(p["acronym"])}</a>' for p in C.PROJECTS)}<a href="/projects/"><b>All projects →</b></a></div>
-<div><h4>Free tools</h4><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it>Public tenders in Spain</a><a href="/es/ayudas/" data-no-it>Grants in Spain (ES)</a></div>
+<div><h4>Free tools</h4><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it>Public tenders in Spain</a><a href="/es/ayudas/" data-no-it>Grants in Spain (ES)</a><!--IT-FOOT--></div>
 <div><h4>Insights</h4><a href="{C.NEWS}/">EU Funding News</a><a href="{C.EVENTS}/">EU Funding Events</a><a href="/guides/">EU funding guides</a><a href="/news/archive/">News archive</a><a href="/about/">About us</a><a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn ↗</a><a href="{YOUTUBE}" target="_blank" rel="noopener me">YouTube ↗</a></div>
 </div><div class="legal"><span>© {date.today().year} Ullswater Investments S.L. · CIF B10740942</span><span><a href="/privacy/">Privacy</a><a href="/legal/">Legal notice</a><a href="/sitemap.xml">Sitemap</a></span></div></div></footer>"""
 
@@ -615,7 +631,7 @@ def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=Tru
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="EU Funding News" href="{C.NEWS}/feed.xml">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v={VER}"><script type="application/ld+json">{json.dumps(lds if len(lds) > 1 else ORG, ensure_ascii=False)}</script></head><body>
-<a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
+<a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", f'<a href="{C.TENDERS}/italy/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "")}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
 
 
 def hero(kicker, h1, lead, crumbs="", small=True, actions="", extra=""):
@@ -693,6 +709,23 @@ def tenders_band(tn):
 TN_REGION_EN = {"Andalucía": "Andalusia", "Aragón": "Aragon", "Canarias": "Canary Islands", "Castilla y León": "Castile and León",
                 "Castilla-La Mancha": "Castile-La Mancha", "Cataluña": "Catalonia", "Comunidad de Madrid": "Madrid", "Comunitat Valenciana": "Valencian Community",
                 "Illes Balears": "Balearic Islands", "Navarra": "Navarre", "País Vasco": "Basque Country", "Región de Murcia": "Murcia"}
+
+
+def italy_tenders_band(ti):
+    """Italian site only (data-only-it): promotion of tenders./italy/ (public tenders in Italy from ANAC), same layout as the Spanish band."""
+    if not ti or not ti.get("total"):
+        return ""
+    lv = ti.get("levels") or {}
+    local = sum(lv.get(k, 0) for k in ("diputacion", "comarca", "ayuntamiento"))
+    upd = str(ti.get("updated") or "")[:10]
+    upd_s = f" · updated {date.fromisoformat(upd):%d/%m/%Y}" if upd else ""
+    return f"""<section class="band ay-promo" id="tenders-italy" data-only-it><div class="wrap"><div class="ayp"><div>
+<p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Italy</p>
+<h2>Every open public tender in Italy, from the State to your municipality</h2>
+<p class="sub">Every day we read the national database of public contracts of ANAC (Pubblicità Legale) and publish every tender open for bids by level of government: State, regions and regional health authorities, provinces, unions of municipalities and municipalities, with a dedicated page for IT, software and digital tenders.</p>
+<div class="actions"><a class="btn" href="{C.TENDERS}/italy/">See the {ti["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/italy/it/">IT and digital tenders</a></div></div>
+<ul class="ayp-stats"><li><strong>{ti["total"]}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0)}</strong>of the State</li><li><strong>{lv.get("autonomico", 0)}</strong>of the regions</li><li><strong>{local}</strong>of local authorities</li><li class="hl"><strong>{ti.get("ti", 0)}</strong>IT, software and digital</li></ul></div>
+<p class="ayp-src">Source: ANAC, Banca dati nazionale dei contratti pubblici (Pubblicità Legale){upd_s}</p></div></section>"""
 
 
 def spain_tenders_band(ts):
@@ -826,7 +859,7 @@ def home(live, themes, ay=None):
 <div class="panel"><h3><a href="{C.NEWS}/">Latest news</a></h3><ul class="list">{news}</ul><a class="more" href="{C.NEWS}/">EU Funding News →</a></div>
 <div class="panel"><h3><a href="{C.EVENTS}/">Upcoming events</a></h3><ul class="list">{evs}</ul><a class="more" href="{C.EVENTS}/">All events →</a></div></div></div></section>"""
     vc = "".join(f'<div class="card"><div class="ic" aria-hidden="true">{i}</div><h3>{escape(t)}</h3><p>{escape(d)}</p></div>' for i, t, d in C.VC_DOMAINS)
-    body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + tenders_band(live.get("tenders")) + projects_band() + f"""
+    body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_tenders_band(live.get("tenders_it")) + tenders_band(live.get("tenders")) + projects_band() + f"""
 <section class="band"><div class="wrap split"><div><p class="kicker" style="color:var(--gold2)">Who we are</p><h2>Senior advisors for EU grants, loans and equity</h2>
 <p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote">{escape(C.PARTNER_QUOTE)}<cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>
 <section class="band alt"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Our services</p><h2>From the right call to a funded project</h2><p class="sub">Three complementary services that take you from strategy to signed grant agreement or investment.</p><div class="grid g3">{svc}</div></div></section>
@@ -1143,7 +1176,9 @@ def write_llms_full(pages):
 
 
 def main():
+    global IT_TENDERS
     live = load_live()
+    IT_TENDERS = bool((live.get("tenders_it") or {}).get("total"))
     themes = live.get("themes", [])
     redirects = dict(REDIRECTS)
     for t in themes:
