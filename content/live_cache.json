@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated": "2026-11-29T16:33:33+00:00",
+  "updated": "2026-11-29T16:57:21+00:00",
   "open": 242,
   "forthcoming": 268,
   "total": 510,
@@ -5169,12 +5169,12 @@
   }
  ],
  "tenders": {
-  "updated": "2026-11-29T16:28:14+00:00",
+  "updated": "2026-11-29T16:58:40+00:00",
   "total": 33946,
   "eu": 202,
   "ted": 33744,
-  "closingIn30Days": 25999,
-  "closingIn7Days": 8255,
+  "closingIn30Days": 25996,
+  "closingIn7Days": 8256,
   "countries": {
    "DEU": 7852,
    "POL": 4068,
@@ -5225,7 +5225,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-11-29T16:35:26+00:00",
+  "updated": "2026-11-29T17:06:01+00:00",
   "total": 8306,
   "levels": {
    "nacional": 1612,
@@ -5453,7 +5453,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-11-29T16:35:29+00:00",
+  "updated": "2026-11-29T17:06:09+00:00",
   "total": 2550,
   "levels": {
    "nacional": 203,
