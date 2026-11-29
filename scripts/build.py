@@ -30,6 +30,9 @@ CACHE = ROOT / "content" / "live_cache.json"
 DATASPACES = "https://dataspaces.ullswaterinvestments.com/"
 BASE = "https://www.ullswaterinvestments.com"
 STAGING = os.environ.get("STAGING") == "1" or (ROOT / "STAGING").exists()
+# Italian site (/it/): built always, but until the native reviewer approves it stays in review mode (noindex, no hreflang,
+# not in the switcher of the EN/ES pages nor in the sitemap). Create the file IT_LIVE (or set IT_LIVE=1) to publish it.
+IT_LIVE = os.environ.get("IT_LIVE") == "1" or (ROOT / "IT_LIVE").exists()
 VER = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -388,10 +391,10 @@ def header(themes, current):
 <a class="brand" href="/" aria-label="Ullswater Investments, home"><img src="/assets/logo.svg" alt="Ullswater Investments" width="200" height="26"></a>
 <nav class="main" aria-label="Main">
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('calls')}>EU opportunities</button><div class="menu wide"><div>
-<div class="lbl">Grants · live EU calls</div><a href="{C.CALLS}/"><b>All open EU calls</b></a><a href="{C.CALLS}/closing-soon/">Closing soon</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check of your idea</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.CALLS}/spain/">Spain: national and regional calls</a><a href="/es/ayudas/"><b>Grants for companies in Spain (Spanish)</b></a><a href="/guides/"><b>EU funding guides</b></a>
-</div><div><div class="lbl">Public contracts · tenders</div><a href="{C.TENDERS}/"><b>All open public tenders</b></a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/"><b>Spain: tenders by level (State, regions, local)</b></a><a href="{C.TENDERS}/closing-soon/">Tenders closing soon</a><a href="/tender-readiness/"{cur('tenders')}><b>Tender Readiness: bid with us</b></a>
+<div class="lbl">Grants · live EU calls</div><a href="{C.CALLS}/"><b>All open EU calls</b></a><a href="{C.CALLS}/closing-soon/">Closing soon</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check of your idea</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.CALLS}/spain/" data-no-it>Spain: national and regional calls</a><a href="/es/ayudas/" data-no-it><b>Grants for companies in Spain (Spanish)</b></a><a href="/guides/"><b>EU funding guides</b></a>
+</div><div><div class="lbl">Public contracts · tenders</div><a href="{C.TENDERS}/"><b>All open public tenders</b></a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it><b>Spain: tenders by level (State, regions, local)</b></a><a href="{C.TENDERS}/closing-soon/">Tenders closing soon</a><a href="/tender-readiness/"{cur('tenders')}><b>Tender Readiness: bid with us</b></a>
 <hr><div class="lbl">Grants by theme</div>{tl}<a href="{C.CALLS}/theme/"><b>All themes →</b></a></div></div></div>
-<a href="{C.NEWS}/">News</a><a href="{C.EVENTS}/">Events</a><a class="nav-hl" href="/es/ayudas/">Grants in Spain</a><a href="/projects/"{cur('projects')}>Projects</a>
+<a href="{C.NEWS}/">News</a><a href="{C.EVENTS}/">Events</a><a class="nav-hl" href="/es/ayudas/" data-no-it>Grants in Spain</a><a href="/projects/"{cur('projects')}>Projects</a>
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('services')}>Services</button><div class="menu">
 <a href="{DATASPACES}"><b>Data Spaces: EU data rules &amp; AI agents</b></a><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/"{cur('courses')}>Executive courses</a></div></div><a href="/about/"{cur('about')}>About</a>
 </nav><a class="btn hide-m" href="{C.BOOK}" target="_blank" rel="noopener">Book a meeting</a>
@@ -573,7 +576,7 @@ FOOTER = f"""<footer class="site"><div class="wrap"><div class="cols">
 <p style="margin:0 0 8px"><b style="color:#fff">Madrid</b> · Calle Ramírez de Arellano 17, 28043 Madrid, Spain</p><p style="margin:0 0 8px"><b style="color:#fff">Brussels</b> · Square de Meeûs 37, 1000 Brussels, Belgium</p><p style="margin:0"><a href="mailto:{C.EMAIL}" style="display:inline">{C.EMAIL}</a></p></div>
 <div><h4>Services</h4><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/">Executive courses</a></div>
 <div><h4>Projects</h4>{"".join(f'<a href="{project_url(p)}"' + (' target="_blank" rel="noopener"' if p.get("url") else "") + f'>{escape(p["acronym"])}</a>' for p in C.PROJECTS)}<a href="/projects/"><b>All projects →</b></a></div>
-<div><h4>Free tools</h4><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/">Public tenders in Spain</a><a href="/es/ayudas/">Grants in Spain (ES)</a></div>
+<div><h4>Free tools</h4><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it>Public tenders in Spain</a><a href="/es/ayudas/" data-no-it>Grants in Spain (ES)</a></div>
 <div><h4>Insights</h4><a href="{C.NEWS}/">EU Funding News</a><a href="{C.EVENTS}/">EU Funding Events</a><a href="/guides/">EU funding guides</a><a href="/news/archive/">News archive</a><a href="/about/">About us</a><a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn ↗</a><a href="{YOUTUBE}" target="_blank" rel="noopener me">YouTube ↗</a></div>
 </div><div class="legal"><span>© {date.today().year} Ullswater Investments S.L. · CIF B10740942</span><span><a href="/privacy/">Privacy</a><a href="/legal/">Legal notice</a><a href="/sitemap.xml">Sitemap</a></span></div></div></footer>"""
 
@@ -594,10 +597,12 @@ CHAT_WIDGET = '<script src="https://ullswater-ai.emilio-mulet-b52.workers.dev/wi
 
 def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=True):
     canon = BASE + path
-    alt = (f'<link rel="alternate" hreflang="en" href="{BASE}{path}"><link rel="alternate" hreflang="es" href="{BASE}/es{path}"><link rel="alternate" hreflang="x-default" href="{BASE}{path}">'
+    it_alt = f'<link rel="alternate" hreflang="it" href="{BASE}/it{path}">' if IT_LIVE else ""
+    alt = (f'<link rel="alternate" hreflang="en" href="{BASE}{path}"><link rel="alternate" hreflang="es" href="{BASE}/es{path}">{it_alt}<link rel="alternate" hreflang="x-default" href="{BASE}{path}">'
            if bilingual else "")
+    it_link = f'<a href="/it{path}" hreflang="it" lang="it" data-lang="it">IT</a>' if IT_LIVE else ""
     switch = (f'<nav class="lang" aria-label="Language"><a href="{path}" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a>'
-              f'<a href="/es{path}" hreflang="es" lang="es" data-lang="es">ES</a></nav>' if bilingual else "")
+              f'<a href="/es{path}" hreflang="es" lang="es" data-lang="es">ES</a>{it_link}</nav>' if bilingual else "")
     lds = [ORG] + ([WEBSITE] if path == "/" else []) + (jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else [])
     bc = breadcrumb_ld(path, title)
     if bc and not any(isinstance(x, dict) and x.get("@type") == "BreadcrumbList" for x in lds):
@@ -649,7 +654,7 @@ def ayudas_band(ay):
     if not ay or not ay.get("open"):
         return ""
     pills = "".join(f'<a href="/es/ayudas/{ayudas.slug(r)}/">{escape(r)}<span>{n}</span></a>' for r, n in ay["regions"])
-    return f"""<section class="band ay-promo" id="grants-spain"><div class="wrap"><div class="ayp"><div>
+    return f"""<section class="band ay-promo" id="grants-spain" data-no-it><div class="wrap"><div class="ayp"><div>
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Grants for companies in Spain</p>
 <h2>Every open State and regional grant for companies in Spain, in one place</h2>
 <p class="sub">Every morning we check the Base de Datos Nacional de Subvenciones (BDNS) and publish the grants open to SMEs and large companies, with deadline, budget, beneficiaries and a direct link to apply. Free and in Spanish.</p>
@@ -679,8 +684,8 @@ def tenders_band(tn):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Europe</p>
 <h2>Every open public tender in Europe, in one place</h2>
 <p class="sub">Every day we collect the calls for tenders of the EU institutions and agencies and the national, regional and local tenders of every European country published in TED, with deadline, buyer, sector (CPV), estimated value and the official notice. Ask our AI assistant or search by country and sector.</p>
-<div class="actions"><a class="btn" href="{C.TENDERS}/" data-es-href="{C.TENDERS}/es/">See the {tn["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/country/es/" data-es-href="{C.TENDERS}/es/pais/es/">Tenders in Spain</a></div></div>
-<ul class="ayp-stats"><li><strong>{tn["total"]}</strong>tenders open today</li><li><strong>{tn.get("eu", 0)}</strong>of the EU institutions</li><li><strong>{cc.get("ESP", 0)}</strong>in Spain</li>{soon_li}</ul></div>
+<div class="actions"><a class="btn" href="{C.TENDERS}/" data-es-href="{C.TENDERS}/es/">See the {tn["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/country/es/" data-es-href="{C.TENDERS}/es/pais/es/" data-it-href="{C.TENDERS}/country/it/" data-it-text="Gare d'appalto in Italia">Tenders in Spain</a></div></div>
+<ul class="ayp-stats"><li><strong>{tn["total"]}</strong>tenders open today</li><li><strong>{tn.get("eu", 0)}</strong>of the EU institutions</li><li data-no-it><strong>{cc.get("ESP", 0)}</strong>in Spain</li>{soon_li}</ul></div>
 <nav class="ayp-regions" aria-label="Tenders by country">{pills}</nav>
 <p class="ayp-src">Source: EU Funding &amp; Tenders Portal and TED (Publications Office of the EU){upd_s}</p></div></section>"""
 
@@ -701,7 +706,7 @@ def spain_tenders_band(ts):
         for r, n in sorted((ts.get("regions") or {}).items(), key=lambda kv: TN_REGION_EN.get(kv[0], kv[0])))
     upd = str(ts.get("updated") or "")[:10]
     upd_s = f" · updated {date.fromisoformat(upd):%d/%m/%Y}" if upd else ""
-    return f"""<section class="band ay-promo" id="tenders-spain"><div class="wrap"><div class="ayp"><div>
+    return f"""<section class="band ay-promo" id="tenders-spain" data-no-it><div class="wrap"><div class="ayp"><div>
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Spain</p>
 <h2>Every open public tender in Spain, from the State to your town council</h2>
 <p class="sub">Every day we read the Public Sector Procurement Platform, with the regional platforms of Catalonia, the Basque Country, Madrid, Galicia, Andalusia and Navarre, and publish every tender open for bids by level of government: State, regional governments, provincial councils, county councils and town councils.</p>
@@ -720,20 +725,21 @@ def topic_chip(t):
     g, en, es, qen, qes, url, url_es, top = t
     ext = url.startswith("http") and "www.ullswaterinvestments.com" not in url
     es_href = f' data-es-href="{url_es}"' if url_es else ""
-    return (f'<a class="tchip" href="{url}"{es_href} data-q="{escape(qen)}" data-es-data-q="{escape(qes)}"'
+    no_it = " data-no-it" if ("Spain" in en + qen or "/es/ayudas/" in url or "/spain/" in url) else ""
+    return (f'<a class="tchip" href="{url}"{es_href}{no_it} data-q="{escape(qen)}" data-es-data-q="{escape(qes)}"'
             f'{" target=\"_blank\" rel=\"noopener\"" if ext else ""}>{en}</a>')
 
 
 def benchmark_chip():
     en, es, qen, qes = C.BENCHMARK_CHIP
     return (f'<a class="tchip bm" href="{C.BENCHMARK_URL}" data-q="{escape(qen)}" data-es-data-q="{escape(qes)}" '
-            f'target="_blank" rel="noopener">{en}</a>')
+            f'target="_blank" rel="noopener" data-no-it>{en}</a>')
 
 
 def benchmark_band():
     """Announcement of the compliance benchmark (benchmark.ullswaterinvestments.com) right under the home hero."""
     en, es, qen, qes = C.BENCHMARK_CHIP
-    return f"""<section class="band bm-promo" id="compliance-benchmark"><div class="wrap"><div class="bmp"><div>
+    return f"""<section class="band bm-promo" id="compliance-benchmark" data-no-it><div class="wrap"><div class="bmp"><div>
 <p class="kicker"><span class="bm-new">New</span>Compliance benchmark · Spain 2027</p>
 <h2>We are building the map of regulatory compliance solutions in Spain</h2>
 <p class="sub">Ullswater Investments is preparing a benchmark of the organisations and solutions that help companies comply with the GDPR, the AI Act, NIS2, the ENS and the EU data rules. It is free and voluntary, with no ranking and no seals: every law firm, consultancy, auditor or technology company presents its solution with the same profile. The results will be published in February 2027 and sent to 50 media outlets.</p>
@@ -748,7 +754,7 @@ def ai_hero(st, ay=None, soon30=None, tn=None):
     groups = ""
     for gid, gen, ges in C.TOPIC_GROUPS:
         chips = "".join(topic_chip(t) for t in C.TOPICS if t[0] == gid)
-        groups += f'<div class="tgroup"><h2>{gen}</h2><div class="tlist">{chips}</div></div>'
+        groups += f'<div class="tgroup"><h2{" data-it-text=\"Trova il tuo finanziamento\"" if gid == "es" else ""}>{gen}</h2><div class="tlist">{chips}</div></div>'
     kpis = ""
     if st:
         # Each figure links to its own page on calls. (one URL per figure, so Cloudflare Web Analytics counts the clicks of each)
@@ -761,12 +767,12 @@ def ai_hero(st, ay=None, soon30=None, tn=None):
         if tn and tn.get("total"):
             tiles.append((tn["total"], f"public tenders open in Europe ({tn['eu']} of the EU institutions)", f"{C.TENDERS}/", "See the tenders →"))
         kpis = '<ul class="kpis">' + "".join(
-            f'<li><a href="{u}" data-kpi="{i}"><strong>{n}</strong><span>{t}</span><span class="go">{g}</span></a></li>'
+            f'<li{" data-no-it" if u.startswith("/es/ayudas/") else ""}><a href="{u}" data-kpi="{i}"><strong>{n}</strong><span>{t}</span><span class="go">{g}</span></a></li>'
             for i, (n, t, u, g) in enumerate(tiles)) + "</ul>"
     return f"""<section class="hero ai" id="top" aria-labelledby="hero-title"><div class="wrap">
 <p class="pre">European funding advisors · Madrid · Brussels · <span>Funding Assistant · AI</span></p>
 <h1 id="hero-title" class="long">Unlock EU funding for your company and bid for public tenders across Europe.</h1>
-<p class="lead">Ask our AI Funding Assistant about EU calls, public tenders across Europe, grants in Spain, our European projects or our services, or start from one of the {len(C.TOPICS)} key topics.</p>
+<p class="lead" data-it-text="Chiedi al nostro assistente IA per i finanziamenti informazioni su bandi UE, gare d'appalto in tutta Europa, i nostri progetti europei o i nostri servizi, oppure parti da uno dei temi principali.">Ask our AI Funding Assistant about EU calls, public tenders across Europe, grants in Spain, our European projects or our services, or start from one of the {len(C.TOPICS)} key topics.</p>
 <form class="ask" id="ai-ask" role="search" action="{C.CALLS}/" method="get">
 <span class="ic" aria-hidden="true">{SPARK_SVG}</span>
 <label for="ai-q" class="vh">Your question</label><input id="ai-q" name="q" type="text" autocomplete="off" maxlength="1000" placeholder="Ask about EU funding, public tenders, grants or our services…">
@@ -891,8 +897,8 @@ def tender_readiness(themes, live=None):
 <section class="band"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Public procurement</p><h2>Why tenders deserve a place in your strategy</h2>{live_line}<div class="grid g3">{cards(C.TR_WHY, 'top')}</div></div></section>
 <section class="band alt"><div class="wrap"><h2>How we work</h2><p class="sub">From the right tender to a submitted offer, with you at every step.</p><div class="flow f4">{steps}</div></div></section>
 <section class="band"><div class="wrap"><h2>Which tenders</h2><p class="sub">We work on the three families of European public contracts.</p><div class="grid g3">{cards(C.TR_WHAT)}</div>
-<div class="actions" style="margin-top:22px;align-items:center;gap:18px"><a class="btn" href="{C.TENDERS}/">Open tenders in Europe</a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions →</a><a href="{C.TENDERS}/es/espana/">Tenders in Spain →</a></div></div></section>
-<section class="band alt" id="factsheets"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Spain · free</p><h2>Tenders read in full, with a free «can you win it?» diagnosis</h2>
+<div class="actions" style="margin-top:22px;align-items:center;gap:18px"><a class="btn" href="{C.TENDERS}/">Open tenders in Europe</a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions →</a><a href="{C.TENDERS}/es/espana/" data-no-it>Tenders in Spain →</a></div></div></section>
+<section class="band alt" id="factsheets" data-no-it><div class="wrap"><p class="kicker" style="color:var(--gold2)">Spain · free</p><h2>Tenders read in full, with a free «can you win it?» diagnosis</h2>
 <p class="sub">For public tenders in Spain we read every official document (administrative and technical specifications and their annexes) and publish our own factsheet: what is being bought, the value, the solvency required, how the 100 points are awarded, the deadlines, the risks and the inconsistencies between documents, citing document and page. Each factsheet comes with a PDF, an assistant that answers your questions about that tender and a free diagnosis that tells you whether you qualify and what score and price you need to win.</p>
 <div class="actions" style="margin-top:18px"><a class="btn" href="{C.TENDERS}/es/espana/fichas/">See the tenders we have analysed</a><a class="btn line" href="{C.TENDERS}/es/espana/">Every open tender in Spain</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Questions about public tenders</h2><div class="grid g2">{cards(C.TR_FAQ)}</div></div></section>
@@ -1003,8 +1009,12 @@ def redirect_stub(target):
 <body><p>This page has moved to <a href="{escape(target)}">{escape(target)}</a>.</p></body></html>"""
 
 
-def es_breadcrumbs(h):
-    """Point the BreadcrumbList of a Spanish page to the /es/ URLs, with Spanish names."""
+BC_NAMES = {"es": {"Home": "Inicio", "EU funding guides": "Guías de financiación UE", "News archive": "Archivo de noticias"},
+            "it": {"Home": "Home", "EU funding guides": "Guide ai finanziamenti UE", "News archive": "Archivio notizie"}}
+
+
+def es_breadcrumbs(h, lang="es"):
+    """Point the BreadcrumbList of a Spanish (or Italian) page to the /es/ (/it/) URLs, with translated names."""
     m = re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
     tm = re.search(r"<title>(.*?)</title>", h, re.S)
     if not m or not tm:
@@ -1017,12 +1027,12 @@ def es_breadcrumbs(h):
         return h
     from html import unescape
     es_title = re.split(r" [|·] Ullswater", unescape(tm.group(1)))[0].strip()
-    names = {"Home": "Inicio", "EU funding guides": "Guías de financiación UE", "News archive": "Archivo de noticias"}
+    names = BC_NAMES[lang]
     for x in lds:
         if x.get("@type") == "BreadcrumbList":
             items = x["itemListElement"]
             for i, it in enumerate(items):
-                it["item"] = it["item"].replace(BASE + "/", BASE + "/es/", 1) if not it["item"].startswith(BASE + "/es/") else it["item"]
+                it["item"] = it["item"].replace(BASE + "/", f"{BASE}/{lang}/", 1) if not it["item"].startswith(f"{BASE}/{lang}/") else it["item"]
                 it["name"] = es_title if i == len(items) - 1 else names.get(it["name"], it["name"])
     return h[:m.start(1)] + json.dumps(lds, ensure_ascii=False) + h[m.end(1):]
 
@@ -1048,6 +1058,37 @@ def build_es(pages, live=None):
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(h, encoding="utf-8")
     (ROOT / "content" / "i18n_es_missing.json").write_text(json.dumps(sorted(t.missing), ensure_ascii=False, indent=0), encoding="utf-8")
+    return len(out), len(t.missing)
+
+
+def it_page(h, path):
+    """Italian-only adjustments before translation: the IT entry of the language switcher and, in review mode,
+    noindex, no hreflang (so the language redirect never takes the reviewer away) and a review banner."""
+    if 'data-lang="it"' not in h:
+        h = h.replace('data-lang="es">ES</a></nav>', f'data-lang="es">ES</a><a href="/it{path}" hreflang="it" lang="it" data-lang="it">IT</a></nav>', 1)
+    if not IT_LIVE:
+        h = re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]*">', "", h)
+        h = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex,nofollow">', h, count=1)
+        h = h.replace('<a class="skip" href="#main">Skip to content</a>', '<a class="skip" href="#main">Skip to content</a>'
+                      '<div class="staging" data-no-es>Versione italiana in revisione, non ancora pubblicata.</div>', 1)
+    return h
+
+
+def build_it(pages):
+    """Write the Italian twin of every page under /it/ (EU content only: the Spain-only blocks carry data-no-it)."""
+    t = i18n.Translator("it")
+    src = {p: it_page(h, p) for p, h in pages.items()}
+    it_paths = set(pages)
+    out = {p: i18n.to_lang(h, p, it_paths, t, "it") for p, h in src.items()}
+    if t.missing and i18n.translate_missing(t):
+        t.missing = {}
+        out = {p: i18n.to_lang(h, p, it_paths, t, "it") for p, h in src.items()}
+    out = {p: es_breadcrumbs(h, "it") for p, h in out.items()}
+    for p, h in out.items():
+        d = SITE / "it" / p.strip("/")
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(h, encoding="utf-8")
+    (ROOT / "content" / "i18n_it_missing.json").write_text(json.dumps(sorted(t.missing), ensure_ascii=False, indent=0), encoding="utf-8")
     return len(out), len(t.missing)
 
 
@@ -1154,15 +1195,17 @@ def main():
     (SITE / "404.html").write_text(page("/404.html", "Page not found | Ullswater Investments", "Page not found.",
         hero("404", "Page not found", "The page you are looking for has moved or no longer exists.", actions=f'<a class="btn" href="/">Home</a><a class="btn ghost" href="{C.CALLS}/">Open EU calls</a>'), themes, bilingual=False), encoding="utf-8")
     es_count, missing = build_es(pages, live)
+    it_count, it_missing = build_it(pages)
     print("shell.json for the subdomains:", shell.write_shell(SITE, BASE, CSS, JS), "bytes")
     today = date.today().isoformat()
     ayudas_paths = build_ayudas(ay_cache)
 
     def alts(u):
         return (f'<xhtml:link rel="alternate" hreflang="en" href="{BASE}{u}"/><xhtml:link rel="alternate" hreflang="es" href="{BASE}/es{u}"/>'
-                f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{u}"/>')
+                + (f'<xhtml:link rel="alternate" hreflang="it" href="{BASE}/it{u}"/>' if IT_LIVE else "")
+                + f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{u}"/>')
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
-        + "".join(f"<url><loc>{BASE}{p}{u}</loc><lastmod>{today}</lastmod>{alts(u)}</url>" for u in pages for p in ("", "/es"))
+        + "".join(f"<url><loc>{BASE}{p}{u}</loc><lastmod>{today}</lastmod>{alts(u)}</url>" for u in pages for p in ("", "/es") + (("/it",) if IT_LIVE else ()))
         + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>" for u in ayudas_paths) + "</urlset>\n", encoding="utf-8")
     # Sitemap index for the whole Ullswater network (www, project landings, calls, news, events).
     # Cross-subdomain entries are valid because the domain property ullswaterinvestments.com is verified in Search Console.
@@ -1201,7 +1244,7 @@ def main():
 
 ## Spanish version
 - Every page is also available in Spanish under {BASE}/es/ (e.g. [Proyectos europeos]({BASE}/es/projects/)), linked with hreflang.
-
+{f"- Every page is also available in Italian under {BASE}/it/ (EU funding and tenders), linked with hreflang." + chr(10) if IT_LIVE else ""}
 ## Grants in Spain (Spanish only, updated daily)
 - [Ayudas y subvenciones para empresas en España]({BASE}/es/ayudas/): open State and regional calls for companies from the Base de Datos Nacional de Subvenciones, with one page per region and per call · [JSON]({BASE}/es/ayudas/ayudas.json)
 
@@ -1219,6 +1262,7 @@ def main():
         f.write("source,target,status\n")
         for old, new in sorted(redirects.items()):
             f.write(f"www.ullswaterinvestments.com{old},{new if new.startswith('http') else BASE + new},301\n")
+    print(f"Italian site: {it_count} pages, {it_missing} texts still in English, live={IT_LIVE}")
     print(f"Built {len(pages)} pages + {es_count} Spanish pages ({missing} texts still in English) and {len(redirects)} redirects (staging={STAGING})")
 
 

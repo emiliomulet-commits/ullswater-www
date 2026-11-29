@@ -22,15 +22,21 @@ INLINE = {"a", "b", "strong", "em", "i", "small", "span", "br", "code", "sup", "
 SKIP = {"script", "style", "noscript", "svg", "code", "pre"}
 ATTRS = ("alt", "aria-label", "title", "placeholder")
 NUM = re.compile(r"\d+(?:[.,:]\d+)*")
-NOT_LINKED = ("/assets/", "/data/", "/favicon", "/sitemap", "/llms", "/robots", "/es/")
+NOT_LINKED = ("/assets/", "/data/", "/favicon", "/sitemap", "/llms", "/robots", "/es/", "/it/")
+LOCALE = {"es": "es_ES", "it": "it_IT"}
 
 
-def load():
-    return json.loads(DICT.read_text(encoding="utf-8")) if DICT.exists() else {}
+def dict_path(lang="es"):
+    return ROOT / "content" / f"i18n_{lang}.json"
 
 
-def save(d):
-    DICT.write_text(json.dumps(dict(sorted(d.items())), ensure_ascii=False, indent=0), encoding="utf-8")
+def load(lang="es"):
+    p = dict_path(lang)
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+def save(d, lang="es"):
+    dict_path(lang).write_text(json.dumps(dict(sorted(d.items())), ensure_ascii=False, indent=0), encoding="utf-8")
 
 
 def mask(s):
@@ -54,8 +60,9 @@ def needs(text):
 
 
 class Translator:
-    def __init__(self):
-        self.d = load()
+    def __init__(self, lang="es"):
+        self.lang = lang
+        self.d = load(lang)
         self.missing = {}
         self.exact = {}  # live texts with an official Spanish version (news. and events. feeds), matched verbatim
 
@@ -101,8 +108,16 @@ def _segments(node, out):
 
 
 def to_es(html, path, es_paths, t):
+    return to_lang(html, path, es_paths, t, "es")
+
+
+def to_lang(html, path, lang_paths, t, lang="es"):
+    """Turn an English page into its /es/ or /it/ twin. Elements marked data-no-<lang> are removed (e.g. the
+    Spain-only grants and tenders blocks in the Italian site); data-<lang>-* attributes override media/texts."""
     soup = BeautifulSoup(html, "html.parser")
-    soup.html["lang"] = "es"
+    soup.html["lang"] = lang
+    for x in soup.select(f"[data-no-{lang}]"):
+        x.decompose()
     head = soup.head
     if soup.title and soup.title.string:
         soup.title.string = t.tr(soup.title.string)
@@ -110,12 +125,12 @@ def to_es(html, path, es_paths, t):
         if m.get("name") == "description" or m.get("property") in ("og:title", "og:description"):
             m["content"] = t.tr(m["content"])
         if m.get("property") == "og:locale":
-            m["content"] = "es_ES"
+            m["content"] = LOCALE[lang]
         if m.get("property") == "og:url":
-            m["content"] = m["content"].replace("ullswaterinvestments.com/", "ullswaterinvestments.com/es/", 1)
+            m["content"] = m["content"].replace("ullswaterinvestments.com/", f"ullswaterinvestments.com/{lang}/", 1)
     canon = head.find("link", rel="canonical")
     if canon:
-        canon["href"] = canon["href"].replace("ullswaterinvestments.com/", "ullswaterinvestments.com/es/", 1)
+        canon["href"] = canon["href"].replace("ullswaterinvestments.com/", f"ullswaterinvestments.com/{lang}/", 1)
     body = soup.body
     segs = []
     _segments(body, segs)
@@ -130,12 +145,16 @@ def to_es(html, path, es_paths, t):
         for a in ATTRS:
             if tag.has_attr(a):
                 tag[a] = t.tr(tag[a])
+        if lang != "es" and tag.has_attr("data-q"):  # questions for the AI assistant (Spanish ones come ready in data-es-data-q)
+            tag["data-q"] = t.tr(tag["data-q"])
         if tag.name == "a" and tag.has_attr("href") and not tag.has_attr("data-lang"):
             h = tag["href"]
             if h.startswith("/") and not h.startswith(NOT_LINKED):
                 p, _, frag = h.partition("#")
-                if p in es_paths:
-                    tag["href"] = "/es" + p + ("#" + frag if frag else "")
+                if p in lang_paths:
+                    tag["href"] = f"/{lang}" + p + ("#" + frag if frag else "")
+            if lang != "es":
+                continue  # the subdomains (news., events., tenders.) have no Italian twins yet
             # news. and events. have Spanish versions under /es/ (calls. stays English only)
             m = re.match(r"(https://(?:news|events)\.ullswaterinvestments\.com)(/[^?#]*)?(.*)$", h)
             if m and not (m.group(2) or "/").startswith(("/es/", "/calls/", "/assets/")) and not re.search(r"\.(ics|json|txt)$", m.group(2) or ""):
@@ -149,10 +168,13 @@ def to_es(html, path, es_paths, t):
     # Language-specific media: data-es-<attr>="…" replaces <attr> in the Spanish twin (e.g. the Spanish animated
     # presentation instead of the English YouTube video); data-es-text replaces the element's text.
     for tag in body.find_all(True):
-        for k in sorted([k for k in tag.attrs if k.startswith("data-es-")], key=lambda k: k != "data-es-drop"):
+        for k in [k for k in tag.attrs if k.startswith(("data-es-", "data-it-", "data-no-")) and not k.startswith(f"data-{lang}-")]:
+            del tag[k]
+        pre = f"data-{lang}-"
+        for k in sorted([k for k in tag.attrs if k.startswith(pre)], key=lambda k: k != pre + "drop"):
             v = tag[k]
             del tag[k]
-            name = k[len("data-es-"):]
+            name = k[len(pre):]
             if name == "text":
                 tag.string = v
             elif name == "drop":
@@ -162,7 +184,7 @@ def to_es(html, path, es_paths, t):
             else:
                 tag[name] = v
     for a in body.select("a[data-lang]"):
-        if a["data-lang"] == "es":
+        if a["data-lang"] == lang:
             a["aria-current"] = "true"
         elif a.has_attr("aria-current"):
             del a["aria-current"]
@@ -187,6 +209,25 @@ if _G.exists():
                + "\nStyle rules for call titles:\n" + "\n".join(f"- {r}" for r in _g.get("reglas", [])) + "\n")
 
 
+PROMPT_IT = """You translate the English website of Ullswater Investments (EU funding advisors, Madrid and Brussels) into Italian (Italy).
+Return ONLY a JSON object mapping each input key to its Italian translation.
+Rules:
+- Keep every HTML tag and attribute exactly as it is; translate only visible text (and keep href/mailto values untouched).
+- Keep placeholders such as {0} {1} exactly.
+- Keep acronyms, call identifiers, programme codes and proper names (Ullswater Investments, Software in a Box, ITEA, EIC, EIF, EIB, ERC, MSCA, LIFE).
+- Official Italian EU names: Horizon Europe -> Horizon Europe (Orizzonte Europa); Digital Europe Programme -> programma Europa digitale; European Innovation Council -> Consiglio europeo per l'innovazione (EIC); European Investment Fund -> Fondo europeo per gli investimenti (FEI); European Investment Bank -> Banca europea per gli investimenti (BEI); European Defence Fund -> Fondo europeo per la difesa; European Commission -> Commissione europea; call (for proposals) -> bando / invito a presentare proposte; grant -> sovvenzione (contributo a fondo perduto); public tender -> gara d'appalto; SME -> PMI.
+- Professional, concise, natural Italian for business owners and managers; use the formal "Lei" sparingly, prefer impersonal style; imperatives for buttons ("Prenota una riunione").
+- Text about Spain-specific services stays about Spain (do not localise facts); prices and euro amounts stay as they are.
+"""
+_GI = ROOT / "content" / "glosario-it.json"
+if _GI.exists():
+    _g = json.loads(_GI.read_text(encoding="utf-8"))
+    PROMPT_IT += ("\nAlways use this official EU terminology (English -> Italian):\n"
+                  + "\n".join(f"- {x['en']} -> {x['it']}" for x in _g.get("terminos", []))
+                  + "\nStyle rules:\n" + "\n".join(f"- {r}" for r in _g.get("reglas", [])) + "\n")
+PROMPTS = {"es": PROMPT, "it": PROMPT_IT}
+
+
 def translate_missing(t, limit=1500):
     """Translate the segments the dictionary lacks with Claude (needs ANTHROPIC_API_KEY). Returns how many were added."""
     key = os.environ.get("ANTHROPIC_API_KEY")
@@ -199,7 +240,7 @@ def translate_missing(t, limit=1500):
         chunk = todo[i:i + 60]
         req = urllib.request.Request("https://api.anthropic.com/v1/messages", method="POST", headers={
             "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-            data=json.dumps({"model": model, "max_tokens": 16000, "system": PROMPT,
+            data=json.dumps({"model": model, "max_tokens": 16000, "system": PROMPTS[t.lang],
                              "messages": [{"role": "user", "content": json.dumps({k: k for k in chunk}, ensure_ascii=False)}]}).encode())
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
@@ -214,5 +255,5 @@ def translate_missing(t, limit=1500):
                 t.d[k] = v
                 added += 1
     if added:
-        save(t.d)
+        save(t.d, t.lang)
     return added
