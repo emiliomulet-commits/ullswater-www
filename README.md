@@ -31,7 +31,10 @@ Local build: `pip install beautifulsoup4 && python3 scripts/build.py` → `site/
 - Spain-only blocks (`data-no-it`) are also removed from `/pt/`; `data-only-pt` blocks appear only there:
   the Interreg Spain-Portugal (POCTEP) band on the home page, menu links to Portugal 2030 notices and to tenders in Portugal.
 - Visitors from Portugal, or with a pt-PT browser, get `/pt/` by default (`scripts/ulang.js`).
-- Next phases: Ayudas Portugal (Portugal 2030 notices) and Licitaciones Portugal (portal BASE).
+- `/pt/apoios/` (Apoios em Portugal, `scripts/apoios_pt.py`): open and scheduled notices of Portugal 2030 read every build from the
+  portugal2030.pt API (cache `content/apoios_pt_cache.json`), one page per notice, `/pt/apoios/apoios.json` for the AI assistant.
+  «Para empresas» is an indicative label from the notice title and operation types.
+- Next phase: Licitaciones Portugal (portal BASE).
 
 ## Default language (all Ullswater sites)
 - `scripts/ulang.js` is inlined in the `<head>` of every page of www, news, events and the project landings (same file, copied there).

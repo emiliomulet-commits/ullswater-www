@@ -23,6 +23,7 @@ import guides  # noqa: E402
 import shell  # noqa: E402
 import i18n  # noqa: E402
 import ayudas  # noqa: E402
+import apoios_pt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -55,7 +56,7 @@ PT2030_AVISOS = "https://portugal2030.pt/avisos/"
 
 def pt_menu_links():
     return (f'<a href="/#interreg-es-pt" data-only-pt><b>Interreg Spain-Portugal (POCTEP)</b></a>'
-            f'<a href="{PT2030_AVISOS}" data-only-pt target="_blank" rel="noopener">Portugal 2030: open calls ↗</a>')
+            f'<a href="/pt/apoios/" data-only-pt>Grants in Portugal (Portugal 2030)</a>')
 
 
 VER = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
@@ -743,6 +744,19 @@ def italy_tenders_band(ti):
 <p class="ayp-src">Source: ANAC, Banca dati nazionale dei contratti pubblici (Pubblicità Legale){upd_s}</p></div></section>"""
 
 
+def pt_grants_band(ap):
+    """Portuguese site only (data-only-pt): promotion of /pt/apoios/ (open notices of Portugal 2030), same layout as the Spanish grants band."""
+    if not ap or not ap.get("open"):
+        return ""
+    return f"""<section class="band ay-promo" id="grants-portugal" data-only-pt><div class="wrap"><div class="ayp"><div>
+<p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Grants in Portugal</p>
+<h2>Every open Portugal 2030 notice, in one place</h2>
+<p class="sub">Every day we read the notices of Portugal 2030 (COMPETE, Sustainable, People, the regional programmes and Mar 2030) and publish the open ones with deadline, budget, funds and the official documents, marking those aimed at companies.</p>
+<div class="actions"><a class="btn" href="/pt/apoios/">See the {ap["open"]} open notices →</a><a class="btn line" href="#interreg-es-pt">Interreg Spain-Portugal</a></div></div>
+<ul class="ayp-stats"><li><strong>{ap["open"]}</strong>notices open today</li><li><strong>{ap["companies"]}</strong>for companies</li><li><strong>{ap["soon"]}</strong>opening soon</li><li class="hl"><strong>{ap["closing7"]}</strong>closing in the next 7 days</li></ul></div>
+<p class="ayp-src">Source: Portugal 2030 (portugal2030.pt) · updated {date.fromisoformat(ap["updated"][:10]):%d/%m/%Y}</p></div></section>"""
+
+
 def interreg_pt_band(tn=None):
     """Portuguese site only (data-only-pt): Interreg Spain-Portugal (POCTEP), the most useful EU programme for Spanish-Portuguese
     projects (Emilio, 29 Nov 2026), plus the open tenders in Portugal from tenders. (TED)."""
@@ -754,7 +768,7 @@ def interreg_pt_band(tn=None):
 <p class="sub">Interreg Spain-Portugal (POCTEP) co-finances projects carried out jointly by Portuguese and Spanish companies, universities, technology centres and public bodies: innovation, competitiveness of SMEs, digitalisation, climate and environment, tourism and services in the border regions. We find the right call, build the consortium with partners on both sides of the border and write the proposal.</p>
 <div class="actions"><a class="btn" href="{POCTEP}" target="_blank" rel="noopener">Calls and rules of POCTEP ↗</a><a class="btn line" href="{C.BOOK}" target="_blank" rel="noopener">Find partners with us</a></div></div>
 <ul class="ayp-stats"><li><strong>2</strong>countries, one consortium</li><li><strong>1</strong>application for both sides of the border</li>{pt_li}<li class="hl"><strong>48 h</strong>for our first assessment of your idea</li></ul></div>
-<p class="ayp-src">Also in Portugal: <a href="{PT2030_AVISOS}" target="_blank" rel="noopener">open calls of Portugal 2030</a> · <a href="{C.TENDERS}/country/pt/">open public tenders in Portugal</a></p></div></section>"""
+<p class="ayp-src">Also in Portugal: <a href="/pt/apoios/">open calls of Portugal 2030</a> · <a href="{C.TENDERS}/country/pt/">open public tenders in Portugal</a></p></div></section>"""
 
 
 def spain_tenders_band(ts):
@@ -888,7 +902,7 @@ def home(live, themes, ay=None):
 <div class="panel"><h3><a href="{C.NEWS}/">Latest news</a></h3><ul class="list">{news}</ul><a class="more" href="{C.NEWS}/">EU Funding News →</a></div>
 <div class="panel"><h3><a href="{C.EVENTS}/">Upcoming events</a></h3><ul class="list">{evs}</ul><a class="more" href="{C.EVENTS}/">All events →</a></div></div></div></section>"""
     vc = "".join(f'<div class="card"><div class="ic" aria-hidden="true">{i}</div><h3>{escape(t)}</h3><p>{escape(d)}</p></div>' for i, t, d in C.VC_DOMAINS)
-    body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_tenders_band(live.get("tenders_it")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + projects_band() + f"""
+    body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + projects_band() + f"""
 <section class="band"><div class="wrap split"><div><p class="kicker" style="color:var(--gold2)">Who we are</p><h2>Senior advisors for EU grants, loans and equity</h2>
 <p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote">{escape(C.PARTNER_QUOTE)}<cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>
 <section class="band alt"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Our services</p><h2>From the right call to a funded project</h2><p class="sub">Three complementary services that take you from strategy to signed grant agreement or investment.</p><div class="grid g3">{svc}</div></div></section>
@@ -1187,6 +1201,20 @@ def build_ayudas(cache=None):
                         cache=cache, staging=STAGING, book=C.BOOK, email=C.EMAIL)
 
 
+def build_apoios_pt(cache):
+    """Portuguese-only section /pt/apoios/ (open notices of Portugal 2030). Reuses the Portuguese header and footer."""
+    ref = (SITE / "pt" / "about" / "index.html").read_text(encoding="utf-8")
+    head = ULANG + "".join(t for t in re.findall(r"<link\b[^>]*>", ref) if re.search(r'rel="(?:icon|preconnect|stylesheet)"', t))
+    body = ref.split("<body>", 1)[1]
+    header_html = body.split('<main id="main">', 1)[0]
+    after = body.split("</main>", 1)[1]
+    footer_html, _, tail = after.partition("</footer>")
+    footer_html += "</footer>"
+    tail = tail.replace("</body></html>", "").replace("</body>", "").replace("</html>", "")
+    return apoios_pt.build(SITE, BASE, {"head": head, "header": header_html, "footer": footer_html, "tail": tail},
+                           cache=cache, staging=STAGING or not PT_LIVE, book=C.BOOK, email=C.EMAIL)
+
+
 def write_llms_full(pages):
     """llms-full.txt: the readable English text of every page, so AI assistants can read the whole site in one request."""
     from bs4 import BeautifulSoup
@@ -1254,6 +1282,12 @@ def main():
         ayudas_ia.update(ay_cache)
     except Exception as e:  # noqa: BLE001
         print("ayudas_ia: failed, using cached fichas:", e)
+    try:
+        ap_cache = apoios_pt.refresh()
+    except Exception as e:  # noqa: BLE001
+        print("apoios_pt: refresh failed, using cache:", e)
+        ap_cache = apoios_pt.load_cache()
+    live["apoios_pt"] = apoios_pt.summary(ap_cache) if ap_cache.get("items") else None
     pages = {"/": home(live, themes, ayudas.summary(ay_cache)), "/investment-readiness/": investment_readiness(themes), "/eu-fund-matching/": fund_matching(themes),
              "/strategic-positioning/": strategic_positioning(themes), "/tender-readiness/": tender_readiness(themes, live), "/about/": about(themes), "/courses/": courses(themes),
              "/privacy/": privacy(themes), "/legal/": legal(themes), "/projects/": projects_page(themes)}
@@ -1277,6 +1311,7 @@ def main():
     print("shell.json for the subdomains:", shell.write_shell(SITE, BASE, CSS, JS), "bytes")
     today = date.today().isoformat()
     ayudas_paths = build_ayudas(ay_cache)
+    apoios_paths = build_apoios_pt(ap_cache) if ap_cache.get("items") else []
 
     def alts(u):
         return (f'<xhtml:link rel="alternate" hreflang="en" href="{BASE}{u}"/><xhtml:link rel="alternate" hreflang="es" href="{BASE}/es{u}"/>'
@@ -1284,7 +1319,7 @@ def main():
                 + f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{u}"/>')
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
         + "".join(f"<url><loc>{BASE}{p}{u}</loc><lastmod>{today}</lastmod>{alts(u)}</url>" for u in pages for p in ("", "/es") + tuple(f"/{l}" for l, on in INTL_LIVE.items() if on))
-        + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>" for u in ayudas_paths) + "</urlset>\n", encoding="utf-8")
+        + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>" for u in ayudas_paths + (apoios_paths if PT_LIVE else [])) + "</urlset>\n", encoding="utf-8")
     # Sitemap index for the whole Ullswater network (www, project landings, calls, news, events).
     # Cross-subdomain entries are valid because the domain property ullswaterinvestments.com is verified in Search Console.
     (SITE / "sitemap-projects.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
@@ -1326,7 +1361,7 @@ def main():
 ## Grants in Spain (Spanish only, updated daily)
 - [Ayudas y subvenciones para empresas en España]({BASE}/es/ayudas/): open State and regional calls for companies from the Base de Datos Nacional de Subvenciones, with one page per region and per call · [JSON]({BASE}/es/ayudas/ayudas.json)
 
-## Live data
+{f"## Grants in Portugal (Portuguese only, updated daily){chr(10)}- [Apoios e fundos europeus em Portugal]({BASE}/pt/apoios/): open notices of Portugal 2030 (thematic, regional and Mar 2030 programmes) with one page per notice · [JSON]({BASE}/pt/apoios/apoios.json){chr(10)}{chr(10)}" if PT_LIVE else ""}## Live data
 - [Open EU funding calls, updated daily]({C.CALLS}/) · [JSON]({C.CALLS}/data/calls.json)
 - [EU Funding News]({C.NEWS}/) · [RSS]({C.NEWS}/feed.xml)
 - [EU Funding Events]({C.EVENTS}/)
