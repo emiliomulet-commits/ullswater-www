@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated": "2026-11-29T15:02:18+00:00",
+  "updated": "2026-11-29T16:57:21+00:00",
   "open": 242,
   "forthcoming": 268,
   "total": 510,
@@ -808,6 +808,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
   },
   {
+   "id": "NASCHA-46827222",
+   "title": "First Open Call",
+   "status": "open",
+   "deadline": "2027-01-18",
+   "programme": "I3",
+   "kind": "cascade",
+   "budget": 600000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
+  },
+  {
    "id": "EIT INNOBC-48939740",
    "title": "FACTORYX",
    "status": "open",
@@ -1016,16 +1026,6 @@
    "kind": "cascade",
    "budget": 11500000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46695847"
-  },
-  {
-   "id": "FARM360TECH-46827222",
-   "title": "FARM360TECH Open Call for Innovative Agritech SMEs",
-   "status": "open",
-   "deadline": "2027-01-29",
-   "programme": "I3",
-   "kind": "cascade",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
   },
   {
    "id": "EDITO 2-47374969",
@@ -5169,12 +5169,12 @@
   }
  ],
  "tenders": {
-  "updated": "2026-11-29T14:47:58+00:00",
-  "total": 33975,
-  "eu": 231,
+  "updated": "2026-11-29T16:58:40+00:00",
+  "total": 33946,
+  "eu": 202,
   "ted": 33744,
-  "closingIn30Days": 26014,
-  "closingIn7Days": 8262,
+  "closingIn30Days": 25996,
+  "closingIn7Days": 8256,
   "countries": {
    "DEU": 7852,
    "POL": 4068,
@@ -5225,7 +5225,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-11-29T14:55:29+00:00",
+  "updated": "2026-11-29T17:06:01+00:00",
   "total": 8306,
   "levels": {
    "nacional": 1612,
@@ -5453,7 +5453,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-11-29T14:55:34+00:00",
+  "updated": "2026-11-29T17:06:09+00:00",
   "total": 2550,
   "levels": {
    "nacional": 203,
