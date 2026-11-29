@@ -118,6 +118,10 @@ def to_lang(html, path, lang_paths, t, lang="es"):
     soup.html["lang"] = lang
     for x in soup.select(f"[data-no-{lang}]"):
         x.decompose()
+    for x in soup.find_all(lambda tg: any(k.startswith("data-only-") and k != f"data-only-{lang}" for k in tg.attrs)):
+        x.decompose()
+    for x in soup.select(f"[data-only-{lang}]"):
+        del x[f"data-only-{lang}"]
     head = soup.head
     if soup.title and soup.title.string:
         soup.title.string = t.tr(soup.title.string)
