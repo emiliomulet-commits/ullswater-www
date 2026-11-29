@@ -363,7 +363,7 @@ PROJECTS = [
      "facts": [("2", "countries: Türkiye, Spain"), ("2", "funding lines"), ("5", "core innovations")]},
     # Own product of Software in a Box (not an ITEA/Eureka project): its site lives on softwareinabox.eu, so "url" overrides the subdomain.
     {"slug": "argos", "acronym": "ARGOS", "title": "Verified Compliance Agent for EU data rules",
-     "programme": "Software in a Box · Own product", "challenge": "LegalTech · GDPR, EHDS & AI Act", "status": "proposal", "group": "lead", "live": True,
+     "programme": "Software in a Box · Own product", "challenge": "LegalTech · GDPR, EHDS & AI Act", "status": "proposal", "group": "lead", "live": True, "in_footer": False,  # Emilio 30/11/2026: not in the footer of any site
      "url": "https://argos.softwareinabox.eu/",
      "role": "Product owner, through Software in a Box",
      "pitch": "A sovereign AI agent that actively tests a company's information systems against the GDPR, the European Health Data Space and the AI Act, and proves compliance with technical evidence instead of declarations.",
