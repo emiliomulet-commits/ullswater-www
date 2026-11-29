@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated": "2026-11-29T16:57:21+00:00",
+  "updated": "2026-11-29T20:16:20+00:00",
   "open": 242,
   "forthcoming": 268,
   "total": 510,
@@ -808,16 +808,6 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
   },
   {
-   "id": "NASCHA-46827222",
-   "title": "First Open Call",
-   "status": "open",
-   "deadline": "2027-01-18",
-   "programme": "I3",
-   "kind": "cascade",
-   "budget": 600000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
-  },
-  {
    "id": "EIT INNOBC-48939740",
    "title": "FACTORYX",
    "status": "open",
@@ -1026,6 +1016,16 @@
    "kind": "cascade",
    "budget": 11500000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46695847"
+  },
+  {
+   "id": "FARM360TECH-46827222",
+   "title": "FARM360TECH Open Call for Innovative Agritech SMEs",
+   "status": "open",
+   "deadline": "2027-01-29",
+   "programme": "I3",
+   "kind": "cascade",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
   },
   {
    "id": "EDITO 2-47374969",
@@ -5169,7 +5169,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-11-29T17:52:53+00:00",
+  "updated": "2026-11-29T20:16:06+00:00",
   "total": 33975,
   "eu": 231,
   "ted": 33744,
@@ -5225,49 +5225,49 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-11-29T18:01:28+00:00",
-  "total": 8306,
+  "updated": "2026-11-29T20:24:58+00:00",
+  "total": 8386,
   "levels": {
-   "nacional": 1612,
-   "autonomico": 1793,
-   "diputacion": 477,
-   "comarca": 99,
-   "ayuntamiento": 3717,
-   "otros": 608
+   "nacional": 1642,
+   "autonomico": 1801,
+   "diputacion": 483,
+   "comarca": 101,
+   "ayuntamiento": 3746,
+   "otros": 613
   },
-  "closingIn7Days": 2966,
-  "closingIn30Days": 7749,
+  "closingIn7Days": 2964,
+  "closingIn30Days": 7798,
   "regions": {
-   "Andalucía": 1170,
-   "Aragón": 262,
-   "Asturias": 150,
-   "Canarias": 287,
-   "Cantabria": 94,
+   "Andalucía": 1181,
+   "Aragón": 264,
+   "Asturias": 152,
+   "Canarias": 293,
+   "Cantabria": 97,
    "Castilla y León": 347,
-   "Castilla-La Mancha": 281,
+   "Castilla-La Mancha": 283,
    "Cataluña": 1305,
    "Ceuta": 18,
-   "Comunidad de Madrid": 508,
-   "Comunitat Valenciana": 642,
-   "Extremadura": 273,
-   "Galicia": 289,
-   "Illes Balears": 171,
+   "Comunidad de Madrid": 514,
+   "Comunitat Valenciana": 649,
+   "Extremadura": 277,
+   "Galicia": 291,
+   "Illes Balears": 173,
    "La Rioja": 73,
    "Melilla": 20,
    "Navarra": 94,
    "País Vasco": 537,
-   "Región de Murcia": 171
+   "Región de Murcia": 174
   },
   "regionLevels": {
    "Andalucía": {
-    "ayuntamiento": 757,
+    "ayuntamiento": 767,
     "autonomico": 202,
-    "diputacion": 102,
+    "diputacion": 103,
     "comarca": 12,
     "otros": 97
    },
    "Aragón": {
-    "ayuntamiento": 188,
+    "ayuntamiento": 190,
     "otros": 9,
     "autonomico": 53,
     "comarca": 8,
@@ -5275,19 +5275,19 @@
    },
    "Asturias": {
     "autonomico": 56,
-    "ayuntamiento": 91,
+    "ayuntamiento": 93,
     "otros": 3
    },
    "Canarias": {
-    "autonomico": 65,
+    "autonomico": 68,
     "ayuntamiento": 142,
-    "diputacion": 59,
+    "diputacion": 62,
     "otros": 17,
     "comarca": 4
    },
    "Cantabria": {
     "autonomico": 45,
-    "ayuntamiento": 46,
+    "ayuntamiento": 49,
     "otros": 1,
     "comarca": 2
    },
@@ -5299,8 +5299,8 @@
     "otros": 10
    },
    "Castilla-La Mancha": {
-    "autonomico": 44,
-    "ayuntamiento": 178,
+    "autonomico": 45,
+    "ayuntamiento": 179,
     "diputacion": 44,
     "otros": 6,
     "comarca": 9
@@ -5318,34 +5318,34 @@
     "otros": 1
    },
    "Comunidad de Madrid": {
-    "ayuntamiento": 261,
-    "autonomico": 221,
-    "otros": 19,
+    "ayuntamiento": 264,
+    "autonomico": 223,
+    "otros": 20,
     "comarca": 7
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 412,
+    "ayuntamiento": 414,
     "comarca": 5,
-    "autonomico": 128,
+    "autonomico": 129,
     "diputacion": 35,
-    "otros": 62
+    "otros": 66
    },
    "Extremadura": {
-    "diputacion": 45,
-    "ayuntamiento": 152,
+    "diputacion": 46,
+    "ayuntamiento": 155,
     "autonomico": 72,
     "otros": 3,
     "comarca": 1
    },
    "Galicia": {
-    "ayuntamiento": 181,
+    "ayuntamiento": 183,
     "autonomico": 49,
     "diputacion": 22,
     "otros": 37
    },
    "Illes Balears": {
-    "autonomico": 46,
-    "diputacion": 38,
+    "autonomico": 47,
+    "diputacion": 39,
     "ayuntamiento": 73,
     "otros": 13,
     "comarca": 1
@@ -5373,87 +5373,87 @@
     "comarca": 10
    },
    "Región de Murcia": {
-    "ayuntamiento": 111,
+    "ayuntamiento": 112,
     "autonomico": 47,
-    "comarca": 13
+    "comarca": 15
    }
   },
   "provinces": {
-   "A Coruña": 107,
+   "A Coruña": 109,
    "Albacete": 58,
-   "Alicante": 199,
-   "Almería": 96,
-   "Asturias": 180,
-   "Badajoz": 196,
-   "Barcelona": 106,
-   "Bizkaia": 16,
+   "Alicante": 201,
+   "Almería": 98,
+   "Asturias": 182,
+   "Badajoz": 200,
+   "Barcelona": 107,
+   "Bizkaia": 17,
    "Burgos": 53,
-   "Cantabria": 128,
-   "Castellón": 101,
+   "Cantabria": 131,
+   "Castellón": 102,
    "Ceuta": 39,
    "Ciudad Real": 89,
    "Cuenca": 40,
    "Cáceres": 86,
    "Cádiz": 166,
-   "Córdoba": 114,
+   "Córdoba": 115,
    "Gipuzkoa": 3,
    "Girona": 9,
-   "Granada": 104,
-   "Guadalajara": 45,
-   "Huelva": 99,
+   "Granada": 105,
+   "Guadalajara": 46,
+   "Huelva": 101,
    "Huesca": 77,
-   "Illes Balears": 205,
-   "Jaén": 75,
+   "Illes Balears": 207,
+   "Jaén": 77,
    "La Rioja": 45,
-   "Las Palmas": 180,
+   "Las Palmas": 184,
    "León": 64,
    "Lleida": 1,
    "Lugo": 21,
-   "Madrid": 1368,
-   "Melilla": 32,
-   "Murcia": 190,
+   "Madrid": 1395,
+   "Melilla": 34,
+   "Murcia": 194,
    "Málaga": 176,
    "Navarra": 3,
-   "Ourense": 21,
+   "Ourense": 23,
    "Palencia": 21,
    "Pontevedra": 61,
    "Salamanca": 56,
-   "Santa Cruz de Tenerife": 152,
+   "Santa Cruz de Tenerife": 155,
    "Segovia": 26,
-   "Sevilla": 257,
+   "Sevilla": 260,
    "Soria": 30,
    "Tarragona": 7,
-   "Teruel": 28,
-   "Toledo": 69,
-   "Valencia": 380,
+   "Teruel": 29,
+   "Toledo": 70,
+   "Valencia": 385,
    "Valladolid": 95,
    "Zamora": 15,
-   "Zaragoza": 185,
+   "Zaragoza": 186,
    "Ávila": 19
   },
   "nature": {
-   "works": 2056,
-   "other": 241,
-   "services": 3880,
-   "supplies": 2129
+   "works": 2064,
+   "other": 242,
+   "services": 3929,
+   "supplies": 2151
   },
   "funds": {
-   "none": 7884,
-   "eu": 389,
-   "ngeu": 33
+   "none": 7960,
+   "eu": 392,
+   "ngeu": 34
   },
   "award": {
-   "price": 1197,
+   "price": 1208,
    "unknown": 2571,
-   "quality": 4538
+   "quality": 4607
   },
-  "splitIntoLots": 1388,
-  "concessions": 128,
+  "splitIntoLots": 1408,
+  "concessions": 130,
   "duplicatesDropped": 1,
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-11-29T18:01:43+00:00",
+  "updated": "2026-11-29T20:25:12+00:00",
   "total": 2550,
   "levels": {
    "nacional": 203,
@@ -5749,6 +5749,151 @@
   "marketConsultations": 390,
   "noCpvCode": 43,
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
+ },
+ "tenders_pt": {
+  "updated": "2026-11-29T20:25:29+00:00",
+  "total": 1169,
+  "levels": {
+   "nacional": 490,
+   "autonomico": 36,
+   "diputacion": 45,
+   "comarca": 13,
+   "ayuntamiento": 427,
+   "otros": 158
+  },
+  "closingIn7Days": 463,
+  "closingIn30Days": 1113,
+  "regions": {
+   "Aveiro": 25,
+   "Açores": 25,
+   "Beja": 6,
+   "Braga": 31,
+   "Bragança": 12,
+   "Castelo Branco": 6,
+   "Coimbra": 27,
+   "Faro": 26,
+   "Guarda": 11,
+   "Leiria": 23,
+   "Lisboa": 131,
+   "Madeira": 26,
+   "Portalegre": 7,
+   "Porto": 77,
+   "Santarém": 19,
+   "Setúbal": 31,
+   "Viana do Castelo": 13,
+   "Vila Real": 20,
+   "Viseu": 23,
+   "Évora": 6
+  },
+  "regionLevels": {
+   "Aveiro": {
+    "ayuntamiento": 21,
+    "otros": 4
+   },
+   "Açores": {
+    "ayuntamiento": 17,
+    "autonomico": 6,
+    "otros": 2
+   },
+   "Beja": {
+    "otros": 3,
+    "ayuntamiento": 3
+   },
+   "Braga": {
+    "ayuntamiento": 27,
+    "otros": 4
+   },
+   "Bragança": {
+    "ayuntamiento": 12
+   },
+   "Castelo Branco": {
+    "ayuntamiento": 6
+   },
+   "Coimbra": {
+    "otros": 9,
+    "ayuntamiento": 17,
+    "comarca": 1
+   },
+   "Faro": {
+    "ayuntamiento": 21,
+    "otros": 3,
+    "comarca": 1,
+    "diputacion": 1
+   },
+   "Guarda": {
+    "ayuntamiento": 11
+   },
+   "Leiria": {
+    "ayuntamiento": 21,
+    "otros": 2
+   },
+   "Lisboa": {
+    "comarca": 8,
+    "ayuntamiento": 95,
+    "diputacion": 14,
+    "otros": 14
+   },
+   "Madeira": {
+    "autonomico": 19,
+    "ayuntamiento": 3,
+    "comarca": 1,
+    "otros": 3
+   },
+   "Portalegre": {
+    "ayuntamiento": 7
+   },
+   "Porto": {
+    "ayuntamiento": 57,
+    "otros": 16,
+    "comarca": 1,
+    "diputacion": 3
+   },
+   "Santarém": {
+    "comarca": 1,
+    "ayuntamiento": 18
+   },
+   "Setúbal": {
+    "ayuntamiento": 30,
+    "otros": 1
+   },
+   "Viana do Castelo": {
+    "ayuntamiento": 12,
+    "otros": 1
+   },
+   "Vila Real": {
+    "ayuntamiento": 18,
+    "otros": 2
+   },
+   "Viseu": {
+    "ayuntamiento": 18,
+    "otros": 4,
+    "diputacion": 1
+   },
+   "Évora": {
+    "ayuntamiento": 5,
+    "otros": 1
+   }
+  },
+  "provinces": {},
+  "nature": {
+   "other": 1155,
+   "services": 4,
+   "works": 8,
+   "supplies": 2
+  },
+  "funds": {
+   "unknown": 1160,
+   "ngeu": 4,
+   "eu": 5
+  },
+  "value": {
+   "250k": 629,
+   "500k": 376,
+   "1M": 205
+  },
+  "ti": 50,
+  "noCpvCode": 1155,
+  "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [
   {
