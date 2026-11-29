@@ -40,6 +40,12 @@ INTL_LIVE = {"it": IT_LIVE, "pt": PT_LIVE}
 # Elements marked data-only-it are hidden on the EN and ES pages (CSS) and only kept in /it/ (scripts/i18n.py).
 # IT_TENDERS: tenders. publishes the Italian tenders section (set in main from /data/it/stats.json).
 IT_TENDERS = False
+# PT_TENDERS: tenders. publishes the Portuguese tenders section /pt/portugal/ (set in main from /data/pt/stats.json); until then the TED country page.
+PT_TENDERS = False
+
+
+def pt_tenders(path=""):
+    return f"{C.TENDERS}/pt/portugal/{path}" if PT_TENDERS else f"{C.TENDERS}/country/pt/"
 
 
 def it_tenders_links(cls=""):
@@ -57,6 +63,13 @@ PT2030_AVISOS = "https://portugal2030.pt/avisos/"
 def pt_menu_links():
     return (f'<a href="/#interreg-es-pt" data-only-pt><b>Interreg Spain-Portugal (POCTEP)</b></a>'
             f'<a href="/pt/apoios/" data-only-pt>Grants in Portugal (Portugal 2030)</a>')
+
+
+def pt_tenders_links():
+    if not PT_TENDERS:
+        return f'<a href="{C.TENDERS}/country/pt/" data-only-pt><b>Portugal: public tenders</b></a>'
+    return (f'<a href="{pt_tenders()}" data-only-pt><b>Portugal: public tenders by level (State, regions, local)</b></a>'
+            f'<a href="{pt_tenders("informatica/")}" data-only-pt>Portugal: IT, software and digital tenders</a>')
 
 
 VER = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
@@ -122,6 +135,10 @@ def load_live():
         live["tenders_it"] = json.loads(fetch(C.TENDERS + "/data/it/stats.json"))
     except Exception as e:
         print("Italian tenders fetch failed:", e)
+    try:  # Portuguese public tenders by level of government (tenders./pt/portugal/, from Portal BASE): band and menu of the Portuguese site /pt/
+        live["tenders_pt"] = json.loads(fetch(C.TENDERS + "/data/pt/stats.json"))
+    except Exception as e:
+        print("Portuguese tenders fetch failed:", e)
     try:
         live["themes"] = json.loads(fetch(CALLS + "/data/themes.json"))
     except Exception as e:
@@ -424,7 +441,7 @@ def header(themes, current):
 <nav class="main" aria-label="Main">
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('calls')}>EU opportunities</button><div class="menu wide"><div>
 <div class="lbl">Grants · live EU calls</div><a href="{C.CALLS}/"><b>All open EU calls</b></a><a href="{C.CALLS}/closing-soon/">Closing soon</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check of your idea</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.CALLS}/spain/" data-no-it>Spain: national and regional calls</a><a href="/es/ayudas/" data-no-it><b>Grants for companies in Spain (Spanish)</b></a>{pt_menu_links()}<a href="/guides/"><b>EU funding guides</b></a>
-</div><div><div class="lbl">Public contracts · tenders</div><a href="{C.TENDERS}/"><b>All open public tenders</b></a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it><b>Spain: tenders by level (State, regions, local)</b></a>{it_tenders_links()}<a href="{C.TENDERS}/country/pt/" data-only-pt><b>Portugal: public tenders</b></a><a href="{C.TENDERS}/closing-soon/">Tenders closing soon</a><a href="/tender-readiness/"{cur('tenders')}><b>Tender Readiness: bid with us</b></a>
+</div><div><div class="lbl">Public contracts · tenders</div><a href="{C.TENDERS}/"><b>All open public tenders</b></a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it><b>Spain: tenders by level (State, regions, local)</b></a>{it_tenders_links()}{pt_tenders_links()}<a href="{C.TENDERS}/closing-soon/">Tenders closing soon</a><a href="/tender-readiness/"{cur('tenders')}><b>Tender Readiness: bid with us</b></a>
 <hr><div class="lbl">Grants by theme</div>{tl}<a href="{C.CALLS}/theme/"><b>All themes →</b></a></div></div></div>
 <a href="{C.NEWS}/">News</a><a href="{C.EVENTS}/">Events</a><a class="nav-hl" href="/es/ayudas/" data-no-it>Grants in Spain</a><a href="/projects/"{cur('projects')}>Projects</a>
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('services')}>Services</button><div class="menu">
@@ -647,7 +664,7 @@ def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=Tru
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="EU Funding News" href="{C.NEWS}/feed.xml">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v={VER}"><script type="application/ld+json">{json.dumps(lds if len(lds) > 1 else ORG, ensure_ascii=False)}</script></head><body>
-<a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", (f'<a href="{C.TENDERS}/it/italia/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "") + f'<a href="{C.TENDERS}/country/pt/" data-only-pt>Public tenders in Portugal</a><a href="/#interreg-es-pt" data-only-pt>Interreg Spain-Portugal</a>')}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
+<a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", (f'<a href="{C.TENDERS}/it/italia/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "") + f'<a href="{pt_tenders()}" data-only-pt>Public tenders in Portugal</a><a href="/#interreg-es-pt" data-only-pt>Interreg Spain-Portugal</a>')}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
 
 
 def hero(kicker, h1, lead, crumbs="", small=True, actions="", extra=""):
@@ -716,7 +733,7 @@ def tenders_band(tn):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Europe</p>
 <h2>Every open public tender in Europe, in one place</h2>
 <p class="sub">Every day we collect the calls for tenders of the EU institutions and agencies and the national, regional and local tenders of every European country published in TED, with deadline, buyer, sector (CPV), estimated value and the official notice. Ask our AI assistant or search by country and sector.</p>
-<div class="actions"><a class="btn" href="{C.TENDERS}/" data-es-href="{C.TENDERS}/es/">See the {tn["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/country/es/" data-es-href="{C.TENDERS}/es/pais/es/" data-it-href="{C.TENDERS}/country/it/" data-it-text="Gare d'appalto in Italia" data-pt-href="{C.TENDERS}/country/pt/" data-pt-text="Concursos públicos em Portugal">Tenders in Spain</a></div></div>
+<div class="actions"><a class="btn" href="{C.TENDERS}/" data-es-href="{C.TENDERS}/es/">See the {tn["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/country/es/" data-es-href="{C.TENDERS}/es/pais/es/" data-it-href="{C.TENDERS}/country/it/" data-it-text="Gare d'appalto in Italia" data-pt-href="{pt_tenders()}" data-pt-text="Concursos públicos em Portugal">Tenders in Spain</a></div></div>
 <ul class="ayp-stats"><li><strong>{tn["total"]}</strong>tenders open today</li><li><strong>{tn.get("eu", 0)}</strong>of the EU institutions</li><li data-no-it><strong>{cc.get("ESP", 0)}</strong>in Spain</li>{soon_li}</ul></div>
 <nav class="ayp-regions" aria-label="Tenders by country">{pills}</nav>
 <p class="ayp-src">Source: EU Funding &amp; Tenders Portal and TED (Publications Office of the EU){upd_s}</p></div></section>"""
@@ -757,6 +774,30 @@ def pt_grants_band(ap):
 <p class="ayp-src">Source: Portugal 2030 (portugal2030.pt) · updated {date.fromisoformat(ap["updated"][:10]):%d/%m/%Y}</p></div></section>"""
 
 
+PT_DISTRICT_EN = {"Lisboa": "Lisbon", "Açores": "Azores"}
+
+
+def portugal_tenders_band(tp):
+    """Portuguese site only (data-only-pt): promotion of tenders./pt/portugal/ (public tenders in Portugal from Portal BASE), same layout as the Italian band."""
+    if not PT_TENDERS or not tp or not tp.get("total"):
+        return ""
+    lv = tp.get("levels") or {}
+    local = sum(lv.get(k, 0) for k in ("diputacion", "comarca", "ayuntamiento"))
+    pills = "".join(
+        f'<a href="{pt_tenders(ayudas.slug(r) + "/")}">{escape(r)}<span>{n}</span></a>'
+        for r, n in sorted((tp.get("regions") or {}).items(), key=lambda kv: ayudas.slug(kv[0])))
+    upd = str(tp.get("updated") or "")[:10]
+    upd_s = f" · updated {date.fromisoformat(upd):%d/%m/%Y}" if upd else ""
+    return f"""<section class="band ay-promo" id="tenders-portugal" data-only-pt><div class="wrap"><div class="ayp"><div>
+<p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Portugal</p>
+<h2>Every open public tender in Portugal, from the State to your parish</h2>
+<p class="sub">Every day we read Portal BASE, where every Portuguese contracting authority publishes its procedure notices, and list every tender open for bids by level of government and district: State and national health service, Azores and Madeira, intermunicipal bodies, municipalities and parishes, with a dedicated page for IT, software and digital tenders.</p>
+<div class="actions"><a class="btn" href="{pt_tenders()}">See the {tp["total"]} open tenders →</a><a class="btn line" href="{pt_tenders("informatica/")}">IT and digital tenders</a></div></div>
+<ul class="ayp-stats"><li><strong>{tp["total"]}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0)}</strong>of the State</li><li><strong>{local}</strong>of local authorities</li><li><strong>{tp.get("closingIn7Days", 0)}</strong>closing in the next 7 days</li><li class="hl"><strong>{tp.get("ti", 0)}</strong>IT, software and digital</li></ul></div>
+<nav class="ayp-regions" aria-label="Tenders by district">{pills}</nav>
+<p class="ayp-src">Source: Portal BASE (IMPIC), procedure notices published in the Diário da República{upd_s}</p></div></section>"""
+
+
 def interreg_pt_band(tn=None):
     """Portuguese site only (data-only-pt): Interreg Spain-Portugal (POCTEP), the most useful EU programme for Spanish-Portuguese
     projects (Emilio, 29 Nov 2026), plus the open tenders in Portugal from tenders. (TED)."""
@@ -768,7 +809,7 @@ def interreg_pt_band(tn=None):
 <p class="sub">Interreg Spain-Portugal (POCTEP) co-finances projects carried out jointly by Portuguese and Spanish companies, universities, technology centres and public bodies: innovation, competitiveness of SMEs, digitalisation, climate and environment, tourism and services in the border regions. We find the right call, build the consortium with partners on both sides of the border and write the proposal.</p>
 <div class="actions"><a class="btn" href="{POCTEP}" target="_blank" rel="noopener">Calls and rules of POCTEP ↗</a><a class="btn line" href="{C.BOOK}" target="_blank" rel="noopener">Find partners with us</a></div></div>
 <ul class="ayp-stats"><li><strong>2</strong>countries, one consortium</li><li><strong>1</strong>application for both sides of the border</li>{pt_li}<li class="hl"><strong>48 h</strong>for our first assessment of your idea</li></ul></div>
-<p class="ayp-src">Also in Portugal: <a href="/pt/apoios/">open calls of Portugal 2030</a> · <a href="{C.TENDERS}/country/pt/">open public tenders in Portugal</a></p></div></section>"""
+<p class="ayp-src">Also in Portugal: <a href="/pt/apoios/">open calls of Portugal 2030</a> · <a href="{pt_tenders()}">open public tenders in Portugal</a></p></div></section>"""
 
 
 def spain_tenders_band(ts):
@@ -902,7 +943,7 @@ def home(live, themes, ay=None):
 <div class="panel"><h3><a href="{C.NEWS}/">Latest news</a></h3><ul class="list">{news}</ul><a class="more" href="{C.NEWS}/">EU Funding News →</a></div>
 <div class="panel"><h3><a href="{C.EVENTS}/">Upcoming events</a></h3><ul class="list">{evs}</ul><a class="more" href="{C.EVENTS}/">All events →</a></div></div></div></section>"""
     vc = "".join(f'<div class="card"><div class="ic" aria-hidden="true">{i}</div><h3>{escape(t)}</h3><p>{escape(d)}</p></div>' for i, t, d in C.VC_DOMAINS)
-    body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + projects_band() + f"""
+    body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + portugal_tenders_band(live.get("tenders_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + projects_band() + f"""
 <section class="band"><div class="wrap split"><div><p class="kicker" style="color:var(--gold2)">Who we are</p><h2>Senior advisors for EU grants, loans and equity</h2>
 <p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote">{escape(C.PARTNER_QUOTE)}<cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>
 <section class="band alt"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Our services</p><h2>From the right call to a funded project</h2><p class="sub">Three complementary services that take you from strategy to signed grant agreement or investment.</p><div class="grid g3">{svc}</div></div></section>
@@ -1246,9 +1287,10 @@ def write_llms_full(pages):
 
 
 def main():
-    global IT_TENDERS
+    global IT_TENDERS, PT_TENDERS
     live = load_live()
     IT_TENDERS = bool((live.get("tenders_it") or {}).get("total"))
+    PT_TENDERS = bool((live.get("tenders_pt") or {}).get("total"))
     themes = live.get("themes", [])
     redirects = dict(REDIRECTS)
     for t in themes:
