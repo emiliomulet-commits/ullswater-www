@@ -4638,7 +4638,7 @@
 "acoes": [
 "Habitação social (RSO4.7)"
 ],
-"alterado": "2026-09-09",
+"alterado": "2026-11-30",
 "codigo": "ALGARVE-2026-13",
 "decisao_dias": 60,
 "documentos": [
@@ -13303,7 +13303,7 @@
 "acoes": [
 "Alocação específica RUP (RSO1.3)"
 ],
-"alterado": "2026-11-10",
+"alterado": "2026-11-30",
 "codigo": "M2030-2026-38",
 "decisao_dias": 60,
 "documentos": [
@@ -13321,11 +13321,16 @@
 "nome": "Aviso M2030-2026-38 OCS V1.4.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F5ac5f011-dc7b-4a23-ac48-2424bcbcab4f%2F2a3699ca-633c-4cce-88f4-163f7527d97a&filename=Aviso+M2030-2026-38+OCS+V1.4.pdf"
+},
+{
+"nome": "Aviso M2030-2026-38 OCS 1ª Alteração.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F5ac5f011-dc7b-4a23-ac48-2424bcbcab4f%2F1998b5eb-4cdd-4eeb-8f71-179ef7a62540&filename=Aviso+M2030-2026-38+OCS+1%C2%AA+Altera%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 20400000,
 "estado_api": 7,
-"fim": "2026-12-04",
+"fim": "2026-12-11",
 "fundos": [
 "FEDER"
 ],
@@ -14298,7 +14303,7 @@
 }
 ],
 "dotacao": 80000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEAMPA"
@@ -14334,7 +14339,7 @@
 "acoes": [
 "Execução da Estratégias de Desenvolvimento Local"
 ],
-"alterado": "2026-10-26",
+"alterado": "2026-11-30",
 "codigo": "MAR2030-2026-23",
 "decisao_dias": 60,
 "documentos": [
@@ -14390,7 +14395,7 @@
 }
 ],
 "dotacao": 385946.5,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEAMPA"
@@ -14979,6 +14984,54 @@
 ],
 "titulo": "Apoio à preparação e execução dos planos anuais de produção e de comercialização das organizações de produtores – Plano de Produção e Comercialização de 2026.",
 "titulo_en": "Support for the preparation and execution of annual production and marketing plans for producer organizations – Production and Marketing Plan for 2026."
+},
+"MAR2030-2026-38": {
+"acoes": [
+"Execução da Estratégias de Desenvolvimento Local"
+],
+"alterado": "2026-11-30",
+"codigo": "MAR2030-2026-38",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "MAR2030-2026-38 - ADREPES Costeiro.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F5ef60e40-95bf-4522-874f-60035015bd13%2F038d2c4d-5bae-4358-b2a3-fea84c02fdf0&filename=MAR2030-2026-38+-+ADREPES+Costeiro.pdf"
+}
+],
+"dotacao": 200996.93,
+"estado_api": 6,
+"fim": "2026-12-31",
+"fundos": [
+"FEAMPA"
+],
+"gid": 34358,
+"inicio": "2026-12-02",
+"marcas": [
+"MAR2030"
+],
+"objetivos": [
+"Desenvolvimento sustentável das comunidades piscatórias"
+],
+"prioridades": [
+"Promoção do desenvolvimento de uma economia azul sustentável nas regiões costeiras, insulares e interiores e fomento do desenvolvimento das comunidades piscatórias e de aquicultura"
+],
+"programas": [
+"Programa MAR2030"
+],
+"publicado": "2026-11-30",
+"territorial": null,
+"tipologias": [
+"Investimento em sistemas de energias renováveis",
+"Desenvolvimento da inovação comercial",
+"Investimentos de apoio ao desenvolvimento de empresas (desenvolvimento de estratégias, administração, equipamento)",
+"Recuperação e/ou eliminação de lixo marinho",
+"Desenvolvimento sociocultural",
+"Investimentos específicos para melhorar os habitats aquáticos e a biodiversidade",
+"Outras atividades de diversificação de empresas que não envolvam pescas, aquicultura ou inovação"
+],
+"titulo": "Execução da EDL do GAL ADREPES COSTEIRO",
+"titulo_en": "Implementation of ADREPES local action group Development Strategy"
 },
 "MPr-2026-1": {
 "acoes": [
