@@ -498,7 +498,7 @@
 }
 ],
 "dotacao": 4000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -642,7 +642,7 @@
 }
 ],
 "dotacao": 10500000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -783,7 +783,7 @@
 }
 ],
 "dotacao": 18000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -857,7 +857,7 @@
 }
 ],
 "dotacao": 15000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -964,7 +964,7 @@
 }
 ],
 "dotacao": 2500000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -1056,7 +1056,7 @@
 }
 ],
 "dotacao": 10000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -1178,7 +1178,7 @@
 }
 ],
 "dotacao": 1525000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -2099,7 +2099,7 @@
 }
 ],
 "dotacao": 20000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -5751,7 +5751,7 @@
 }
 ],
 "dotacao": 3866215.0,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -6204,7 +6204,7 @@
 }
 ],
 "dotacao": 1000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -8786,7 +8786,7 @@
 }
 ],
 "dotacao": null,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -8906,7 +8906,7 @@
 }
 ],
 "dotacao": null,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
@@ -12145,7 +12145,7 @@
 }
 ],
 "dotacao": 6060968.11,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FSE+"
@@ -14350,7 +14350,7 @@
 }
 ],
 "dotacao": 125000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEAMPA"
@@ -18611,7 +18611,7 @@
 }
 ],
 "dotacao": 2157367.46,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-11-30",
 "fundos": [
 "FEDER"
