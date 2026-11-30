@@ -5165,7 +5165,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-11-27",
+"alterado": "2026-11-30",
 "codigo": "ALGARVE-2026-27",
 "decisao_dias": 60,
 "documentos": [
@@ -5176,7 +5176,7 @@
 }
 ],
 "dotacao": null,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-11-30",
 "fundos": [
 "FEDER"
@@ -20579,7 +20579,7 @@
 "acoes": [
 "Qualidade do sistema de educação e formação (ESO4.6)"
 ],
-"alterado": "2026-11-27",
+"alterado": "2026-11-30",
 "codigo": "PESSOAS-2026-18",
 "decisao_dias": 60,
 "documentos": [
@@ -20590,7 +20590,7 @@
 }
 ],
 "dotacao": 8823529.41,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-02-04",
 "fundos": [
 "FSE+"
@@ -20619,5 +20619,5 @@
 }
 },
 "source": "https://portugal2030.pt/avisos/",
-"updated": "2026-11-29"
+"updated": "2026-11-30"
 }

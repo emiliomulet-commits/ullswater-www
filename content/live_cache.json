@@ -1,10 +1,10 @@
 {
  "stats": {
-  "updated": "2026-11-29T20:49:27+00:00",
+  "updated": "2026-11-30T08:46:07+00:00",
   "open": 242,
   "forthcoming": 268,
   "total": 510,
-  "closingIn30Days": 37,
+  "closingIn30Days": 39,
   "programmes": 23,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
@@ -5169,47 +5169,47 @@
   }
  ],
  "tenders": {
-  "updated": "2026-11-29T20:16:06+00:00",
-  "total": 33975,
-  "eu": 231,
-  "ted": 33744,
-  "closingIn30Days": 26014,
-  "closingIn7Days": 8262,
+  "updated": "2026-11-30T05:18:03+00:00",
+  "total": 35420,
+  "eu": 212,
+  "ted": 35208,
+  "closingIn30Days": 26915,
+  "closingIn7Days": 10523,
   "countries": {
-   "DEU": 7852,
-   "POL": 4068,
-   "FRA": 4048,
-   "ESP": 2199,
-   "ITA": 1513,
-   "CZE": 1362,
-   "NLD": 1274,
-   "SWE": 1225,
-   "ROU": 1146,
-   "BEL": 876,
-   "BGR": 705,
-   "CHE": 672,
-   "FIN": 660,
-   "PRT": 620,
-   "NOR": 585,
-   "HRV": 568,
-   "GRC": 546,
-   "LTU": 478,
-   "LVA": 437,
-   "SVN": 433,
-   "IRL": 382,
-   "AUT": 360,
-   "HUN": 310,
-   "SVK": 308,
-   "DNK": 273,
-   "EST": 223,
-   "MLT": 164,
-   "LUX": 156,
-   "MKD": 105,
-   "CYP": 78,
-   "ISL": 43,
+   "DEU": 8085,
+   "POL": 4313,
+   "FRA": 4230,
+   "ESP": 2306,
+   "ITA": 1571,
+   "CZE": 1433,
+   "NLD": 1325,
+   "SWE": 1253,
+   "ROU": 1210,
+   "BEL": 910,
+   "BGR": 731,
+   "CHE": 710,
+   "FIN": 686,
+   "PRT": 653,
+   "HRV": 604,
+   "NOR": 603,
+   "GRC": 574,
+   "LTU": 500,
+   "LVA": 459,
+   "SVN": 455,
+   "IRL": 389,
+   "AUT": 374,
+   "HUN": 330,
+   "SVK": 324,
+   "DNK": 279,
+   "EST": 239,
+   "LUX": 180,
+   "MLT": 171,
+   "MKD": 106,
+   "CYP": 81,
+   "ISL": 47,
    "MDA": 29,
-   "ALB": 18,
-   "UKR": 8,
+   "ALB": 19,
+   "UKR": 9,
    "SRB": 4,
    "MNE": 4,
    "BIH": 2,
@@ -5225,38 +5225,38 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-11-29T20:24:58+00:00",
-  "total": 8386,
+  "updated": "2026-11-30T05:26:59+00:00",
+  "total": 8373,
   "levels": {
-   "nacional": 1642,
-   "autonomico": 1801,
-   "diputacion": 483,
-   "comarca": 101,
-   "ayuntamiento": 3746,
-   "otros": 613
+   "nacional": 1638,
+   "autonomico": 1792,
+   "diputacion": 482,
+   "comarca": 100,
+   "ayuntamiento": 3747,
+   "otros": 614
   },
-  "closingIn7Days": 2964,
-  "closingIn30Days": 7798,
+  "closingIn7Days": 3259,
+  "closingIn30Days": 7824,
   "regions": {
    "Andalucía": 1181,
-   "Aragón": 264,
+   "Aragón": 262,
    "Asturias": 152,
    "Canarias": 293,
    "Cantabria": 97,
-   "Castilla y León": 347,
-   "Castilla-La Mancha": 283,
-   "Cataluña": 1305,
-   "Ceuta": 18,
+   "Castilla y León": 345,
+   "Castilla-La Mancha": 282,
+   "Cataluña": 1309,
+   "Ceuta": 14,
    "Comunidad de Madrid": 514,
-   "Comunitat Valenciana": 649,
-   "Extremadura": 277,
+   "Comunitat Valenciana": 644,
+   "Extremadura": 276,
    "Galicia": 291,
    "Illes Balears": 173,
    "La Rioja": 73,
    "Melilla": 20,
-   "Navarra": 94,
-   "País Vasco": 537,
-   "Región de Murcia": 174
+   "Navarra": 95,
+   "País Vasco": 539,
+   "Región de Murcia": 173
   },
   "regionLevels": {
    "Andalucía": {
@@ -5267,7 +5267,7 @@
     "otros": 97
    },
    "Aragón": {
-    "ayuntamiento": 190,
+    "ayuntamiento": 188,
     "otros": 9,
     "autonomico": 53,
     "comarca": 8,
@@ -5292,28 +5292,28 @@
     "comarca": 2
    },
    "Castilla y León": {
-    "autonomico": 105,
     "ayuntamiento": 163,
     "diputacion": 62,
+    "autonomico": 103,
     "comarca": 7,
     "otros": 10
    },
    "Castilla-La Mancha": {
-    "autonomico": 45,
     "ayuntamiento": 179,
     "diputacion": 44,
     "otros": 6,
+    "autonomico": 44,
     "comarca": 9
    },
    "Cataluña": {
-    "ayuntamiento": 629,
     "otros": 166,
     "autonomico": 446,
+    "ayuntamiento": 633,
     "diputacion": 47,
     "comarca": 17
    },
    "Ceuta": {
-    "autonomico": 13,
+    "autonomico": 9,
     "ayuntamiento": 4,
     "otros": 1
    },
@@ -5324,14 +5324,14 @@
     "comarca": 7
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 414,
-    "comarca": 5,
-    "autonomico": 129,
+    "comarca": 4,
+    "ayuntamiento": 411,
     "diputacion": 35,
+    "autonomico": 128,
     "otros": 66
    },
    "Extremadura": {
-    "diputacion": 46,
+    "diputacion": 45,
     "ayuntamiento": 155,
     "autonomico": 72,
     "otros": 3,
@@ -5360,20 +5360,20 @@
     "autonomico": 20
    },
    "Navarra": {
-    "ayuntamiento": 47,
+    "ayuntamiento": 48,
     "comarca": 1,
     "autonomico": 24,
     "otros": 22
    },
    "País Vasco": {
-    "ayuntamiento": 245,
-    "autonomico": 129,
-    "otros": 134,
+    "otros": 135,
+    "autonomico": 128,
+    "ayuntamiento": 247,
     "diputacion": 19,
     "comarca": 10
    },
    "Región de Murcia": {
-    "ayuntamiento": 112,
+    "ayuntamiento": 111,
     "autonomico": 47,
     "comarca": 15
    }
@@ -5390,10 +5390,10 @@
    "Burgos": 53,
    "Cantabria": 131,
    "Castellón": 102,
-   "Ceuta": 39,
+   "Ceuta": 35,
    "Ciudad Real": 89,
-   "Cuenca": 40,
-   "Cáceres": 86,
+   "Cuenca": 39,
+   "Cáceres": 85,
    "Cádiz": 166,
    "Córdoba": 115,
    "Gipuzkoa": 3,
@@ -5401,7 +5401,7 @@
    "Granada": 105,
    "Guadalajara": 46,
    "Huelva": 101,
-   "Huesca": 77,
+   "Huesca": 76,
    "Illes Balears": 207,
    "Jaén": 77,
    "La Rioja": 45,
@@ -5409,9 +5409,9 @@
    "León": 64,
    "Lleida": 1,
    "Lugo": 21,
-   "Madrid": 1395,
+   "Madrid": 1391,
    "Melilla": 34,
-   "Murcia": 194,
+   "Murcia": 193,
    "Málaga": 176,
    "Navarra": 3,
    "Ourense": 23,
@@ -5421,65 +5421,65 @@
    "Santa Cruz de Tenerife": 155,
    "Segovia": 26,
    "Sevilla": 260,
-   "Soria": 30,
+   "Soria": 28,
    "Tarragona": 7,
-   "Teruel": 29,
+   "Teruel": 28,
    "Toledo": 70,
-   "Valencia": 385,
+   "Valencia": 380,
    "Valladolid": 95,
    "Zamora": 15,
    "Zaragoza": 186,
    "Ávila": 19
   },
   "nature": {
-   "works": 2064,
-   "other": 242,
-   "services": 3929,
-   "supplies": 2151
+   "services": 3923,
+   "supplies": 2148,
+   "works": 2061,
+   "other": 241
   },
   "funds": {
-   "none": 7960,
-   "eu": 392,
+   "none": 7948,
+   "eu": 391,
    "ngeu": 34
   },
   "award": {
-   "price": 1208,
-   "unknown": 2571,
-   "quality": 4607
+   "unknown": 2577,
+   "quality": 4595,
+   "price": 1201
   },
-  "splitIntoLots": 1408,
-  "concessions": 130,
+  "splitIntoLots": 1405,
+  "concessions": 128,
   "duplicatesDropped": 1,
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-11-29T20:25:12+00:00",
-  "total": 2550,
+  "updated": "2026-11-30T05:27:20+00:00",
+  "total": 2540,
   "levels": {
-   "nacional": 203,
-   "autonomico": 465,
+   "nacional": 202,
+   "autonomico": 464,
    "diputacion": 130,
-   "comarca": 146,
-   "ayuntamiento": 839,
-   "otros": 767
+   "comarca": 145,
+   "ayuntamiento": 833,
+   "otros": 766
   },
-  "closingIn7Days": 766,
-  "closingIn30Days": 2234,
+  "closingIn7Days": 858,
+  "closingIn30Days": 2239,
   "regions": {
    "Abruzzo": 63,
    "Basilicata": 7,
-   "Calabria": 87,
+   "Calabria": 85,
    "Campania": 165,
    "Emilia-Romagna": 90,
-   "Friuli-Venezia Giulia": 67,
-   "Lazio": 207,
+   "Friuli-Venezia Giulia": 66,
+   "Lazio": 206,
    "Liguria": 38,
-   "Lombardia": 235,
+   "Lombardia": 234,
    "Marche": 65,
    "Molise": 14,
-   "Piemonte": 129,
+   "Piemonte": 128,
    "Puglia": 165,
-   "Sardegna": 68,
+   "Sardegna": 67,
    "Sicilia": 112,
    "Toscana": 141,
    "Trentino-Alto Adige": 63,
@@ -5500,11 +5500,11 @@
     "ayuntamiento": 6
    },
    "Calabria": {
-    "ayuntamiento": 46,
-    "comarca": 7,
+    "ayuntamiento": 45,
     "autonomico": 17,
     "diputacion": 8,
-    "otros": 9
+    "otros": 9,
+    "comarca": 6
    },
    "Campania": {
     "ayuntamiento": 81,
@@ -5521,15 +5521,15 @@
     "autonomico": 20
    },
    "Friuli-Venezia Giulia": {
-    "autonomico": 35,
+    "autonomico": 34,
     "otros": 20,
     "ayuntamiento": 10,
     "diputacion": 2
    },
    "Lazio": {
-    "ayuntamiento": 34,
     "otros": 122,
     "autonomico": 39,
+    "ayuntamiento": 33,
     "comarca": 7,
     "diputacion": 5
    },
@@ -5540,10 +5540,10 @@
     "diputacion": 2
    },
    "Lombardia": {
-    "ayuntamiento": 87,
     "otros": 104,
     "diputacion": 9,
     "autonomico": 29,
+    "ayuntamiento": 86,
     "comarca": 6
    },
    "Marche": {
@@ -5560,7 +5560,7 @@
     "comarca": 4
    },
    "Piemonte": {
-    "ayuntamiento": 49,
+    "ayuntamiento": 48,
     "autonomico": 20,
     "otros": 49,
     "comarca": 8,
@@ -5574,8 +5574,8 @@
     "comarca": 28
    },
    "Sardegna": {
-    "ayuntamiento": 29,
     "diputacion": 5,
+    "ayuntamiento": 28,
     "autonomico": 18,
     "otros": 6,
     "comarca": 10
@@ -5638,7 +5638,7 @@
    "Campobasso": 12,
    "Caserta": 17,
    "Catania": 24,
-   "Catanzaro": 17,
+   "Catanzaro": 15,
    "Chieti": 13,
    "Como": 20,
    "Cosenza": 32,
@@ -5666,7 +5666,7 @@
    "Lodi": 2,
    "Lucca": 16,
    "Macerata": 21,
-   "Mantova": 11,
+   "Mantova": 10,
    "Massa-Carrara": 5,
    "Matera": 2,
    "Messina": 27,
@@ -5696,10 +5696,10 @@
    "Reggio nell'Emilia": 11,
    "Rieti": 4,
    "Rimini": 10,
-   "Roma": 215,
+   "Roma": 213,
    "Rovigo": 6,
    "Salerno": 44,
-   "Sassari": 18,
+   "Sassari": 17,
    "Savona": 6,
    "Siena": 15,
    "Siracusa": 6,
@@ -5708,7 +5708,7 @@
    "Taranto": 23,
    "Teramo": 16,
    "Terni": 9,
-   "Torino": 71,
+   "Torino": 70,
    "Trapani": 9,
    "Trento": 28,
    "Treviso": 13,
@@ -5725,74 +5725,74 @@
    "Viterbo": 8
   },
   "nature": {
-   "services": 1460,
-   "supplies": 561,
-   "works": 529
+   "works": 528,
+   "supplies": 560,
+   "services": 1452
   },
   "funds": {
-   "unknown": 2490,
+   "unknown": 2480,
    "eu": 52,
    "ngeu": 8
   },
   "award": {
-   "quality": 1116,
-   "unknown": 918,
-   "price": 516
+   "unknown": 911,
+   "price": 515,
+   "quality": 1114
   },
   "value": {
-   "250k": 1908,
-   "500k": 1492,
-   "1M": 1013
+   "250k": 1901,
+   "500k": 1490,
+   "1M": 1012
   },
   "ti": 133,
-  "onTED": 1330,
-  "marketConsultations": 390,
+  "onTED": 1327,
+  "marketConsultations": 387,
   "noCpvCode": 43,
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-11-29T20:25:29+00:00",
-  "total": 1169,
+  "updated": "2026-11-30T05:27:35+00:00",
+  "total": 1126,
   "levels": {
-   "nacional": 490,
-   "autonomico": 36,
-   "diputacion": 45,
-   "comarca": 13,
-   "ayuntamiento": 427,
-   "otros": 158
+   "nacional": 470,
+   "autonomico": 35,
+   "diputacion": 41,
+   "comarca": 12,
+   "ayuntamiento": 417,
+   "otros": 151
   },
-  "closingIn7Days": 463,
-  "closingIn30Days": 1113,
+  "closingIn7Days": 501,
+  "closingIn30Days": 1073,
   "regions": {
-   "Aveiro": 25,
-   "Açores": 25,
+   "Aveiro": 23,
+   "Açores": 24,
    "Beja": 6,
    "Braga": 31,
    "Bragança": 12,
    "Castelo Branco": 6,
-   "Coimbra": 27,
-   "Faro": 26,
+   "Coimbra": 26,
+   "Faro": 24,
    "Guarda": 11,
-   "Leiria": 23,
-   "Lisboa": 131,
-   "Madeira": 26,
+   "Leiria": 22,
+   "Lisboa": 124,
+   "Madeira": 25,
    "Portalegre": 7,
-   "Porto": 77,
+   "Porto": 76,
    "Santarém": 19,
    "Setúbal": 31,
    "Viana do Castelo": 13,
    "Vila Real": 20,
-   "Viseu": 23,
+   "Viseu": 22,
    "Évora": 6
   },
   "regionLevels": {
    "Aveiro": {
-    "ayuntamiento": 21,
-    "otros": 4
+    "ayuntamiento": 20,
+    "otros": 3
    },
    "Açores": {
-    "ayuntamiento": 17,
     "autonomico": 6,
+    "ayuntamiento": 16,
     "otros": 2
    },
    "Beja": {
@@ -5810,12 +5810,12 @@
     "ayuntamiento": 6
    },
    "Coimbra": {
-    "otros": 9,
     "ayuntamiento": 17,
+    "otros": 8,
     "comarca": 1
    },
    "Faro": {
-    "ayuntamiento": 21,
+    "ayuntamiento": 19,
     "otros": 3,
     "comarca": 1,
     "diputacion": 1
@@ -5824,18 +5824,18 @@
     "ayuntamiento": 11
    },
    "Leiria": {
-    "ayuntamiento": 21,
+    "ayuntamiento": 20,
     "otros": 2
    },
    "Lisboa": {
-    "comarca": 8,
-    "ayuntamiento": 95,
-    "diputacion": 14,
-    "otros": 14
+    "ayuntamiento": 93,
+    "otros": 12,
+    "diputacion": 12,
+    "comarca": 7
    },
    "Madeira": {
-    "autonomico": 19,
     "ayuntamiento": 3,
+    "autonomico": 18,
     "comarca": 1,
     "otros": 3
    },
@@ -5843,7 +5843,7 @@
     "ayuntamiento": 7
    },
    "Porto": {
-    "ayuntamiento": 57,
+    "ayuntamiento": 56,
     "otros": 16,
     "comarca": 1,
     "diputacion": 3
@@ -5865,7 +5865,7 @@
     "otros": 2
    },
    "Viseu": {
-    "ayuntamiento": 18,
+    "ayuntamiento": 17,
     "otros": 4,
     "diputacion": 1
    },
@@ -5876,23 +5876,23 @@
   },
   "provinces": {},
   "nature": {
-   "other": 1155,
-   "services": 4,
-   "works": 8,
-   "supplies": 2
+   "services": 382,
+   "supplies": 445,
+   "works": 268,
+   "other": 31
   },
   "funds": {
-   "unknown": 1160,
    "ngeu": 4,
+   "unknown": 1117,
    "eu": 5
   },
   "value": {
-   "250k": 629,
-   "500k": 376,
-   "1M": 205
+   "250k": 611,
+   "500k": 366,
+   "1M": 200
   },
-  "ti": 50,
-  "noCpvCode": 1155,
+  "ti": 107,
+  "noCpvCode": 2,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [
@@ -6019,6 +6019,36 @@
  ],
  "news": [
   {
+   "title": "Spain sets rules for Red.es quantum technology grants",
+   "url": "https://news.ullswaterinvestments.com/2026/11/spain-quantum-technologies-aid-red-es-regulatory-bases/",
+   "summary": "A new ministerial order lays down the bases for Red.es grants backing quantum use cases, quantum labs and clean rooms, and test beds, co-financed through ERDF 2021-2027.",
+   "category": "Spain",
+   "date": "2026-11-28",
+   "title_es": "España fija las bases de las ayudas de Red.es a tecnologías cuánticas",
+   "summary_es": "Una nueva orden ministerial establece las bases de las ayudas de Red.es a casos de uso cuánticos, laboratorios y salas blancas y bancos de pruebas, cofinanciadas con el FEDER 2021-2027.",
+   "category_es": "España"
+  },
+  {
+   "title": "Next EU budget: leaders progress on own resources, no deal yet",
+   "url": "https://news.ullswaterinvestments.com/2026/11/special-european-council-mff-progress-no-deal-yet/",
+   "summary": "After the special European Council on the next MFF, von der Leyen said the latest negotiating box advances new own resources but much work remains to reach an agreement.",
+   "category": "EU Budget & Policy",
+   "date": "2026-11-27",
+   "title_es": "Próximo presupuesto de la UE: avances en recursos propios, sin acuerdo",
+   "summary_es": "Tras el Consejo Europeo extraordinario sobre el próximo MFF, von der Leyen afirmó que la última caja de negociación avanza en nuevos recursos propios, pero queda mucho por hacer.",
+   "category_es": "Presupuesto y política UE"
+  },
+  {
+   "title": "EDF BATTLEVERSE cascade call draws 427 bids, Spain leads",
+   "url": "https://news.ullswaterinvestments.com/2026/11/edf-battleverse-cascade-call-427-proposals-spain-leads/",
+   "summary": "The first open call of the EDF-funded BATTLEVERSE project received 427 proposals from 28 countries, with Spain submitting the most; evaluation is now under way.",
+   "category": "EIC, Defence & Equity",
+   "date": "2026-11-27",
+   "title_es": "La convocatoria en cascada BATTLEVERSE del EDF recibe 427 propuestas",
+   "summary_es": "La primera convocatoria abierta del proyecto BATTLEVERSE, financiado por el EDF, recibió 427 propuestas de 28 países, con España a la cabeza; la evaluación ya está en marcha.",
+   "category_es": "EIC, defensa y capital"
+  },
+  {
    "title": "EU4Health 2026: 11 calls open, with AI and health data topics",
    "url": "https://news.ullswaterinvestments.com/2026/11/eu4health-2026-calls-11-topics-ai-health-data/",
    "summary": "HaDEA has published the calls under the EU4Health 2026 work programme: 11 topics, from cardiovascular health to AI in primary care, open until 24 February 2027.",
@@ -6107,36 +6137,6 @@
    "title_es": "Industria apoya plantas de ensamblaje de baterías de automoción en la Comunitat Valenciana y Castilla y León",
    "summary_es": "Dos Reales Decretos conceden 4 M€ a la Comunitat Valenciana y 3 M€ a Castilla y León, que deben aportar al menos la misma cantidad.",
    "category_es": "España"
-  },
-  {
-   "title": "Spain's €600m AI voucher: what it will fund and when it opens",
-   "url": "https://news.ullswaterinvestments.com/2026/11/spain-ai-voucher-600-million-what-smes-need-to-know/",
-   "summary": "Plan IA360's business AI voucher will fund AI services from European tech firms, not licences. A pilot comes in H1 2027 and the general call before end-2027.",
-   "category": "Spain",
-   "date": "2026-11-25",
-   "title_es": "Bono IA de 600 millones: qué financiará y cuándo se abrirá",
-   "summary_es": "El bono empresarial de IA del Plan IA360 financiará servicios de IA de empresas tecnológicas europeas, no licencias. Piloto en el primer semestre de 2027 y convocatoria general antes de final de 2027.",
-   "category_es": "España"
-  },
-  {
-   "title": "Quantum Act proposed, with a path to a Sovereign Tech Equity Fund",
-   "url": "https://news.ullswaterinvestments.com/2026/11/quantum-act-sovereign-tech-equity-fund/",
-   "summary": "The Commission's Quantum Act sets no fixed budget but lets it create a Sovereign Tech Equity Fund, plus national quantum centres and shared testbeds.",
-   "category": "Digital & AI",
-   "date": "2026-11-25",
-   "title_es": "La Comisión propone la Ley de Cuántica y un fondo soberano de capital",
-   "summary_es": "La Ley de Cuántica no fija presupuesto propio, pero permite crear un Sovereign Tech Equity Fund, además de centros cuánticos nacionales y bancos de pruebas compartidos.",
-   "category_es": "Digital e IA"
-  },
-  {
-   "title": "Madrid hosts the EIT Health Summit 2026 for the first time",
-   "url": "https://news.ullswaterinvestments.com/2026/11/madrid-hosts-eit-health-summit-2026/",
-   "summary": "The summit, held on 24 and 25 November, marks ten years of EIT Health, the EU-backed health innovation community.",
-   "category": "Health & Health Data",
-   "date": "2026-11-25",
-   "title_es": "Madrid acoge por primera vez el EIT Health Summit 2026",
-   "summary_es": "La cumbre, celebrada el 24 y 25 de noviembre, marca los diez años de EIT Health, la comunidad de innovación en salud respaldada por la UE.",
-   "category_es": "Salud y datos sanitarios"
   }
  ],
  "events": [
