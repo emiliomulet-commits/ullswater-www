@@ -1,36 +1,36 @@
-# AI visibility — week of 2026-11-30
+# AI visibility — week of 2026-12-01
 
 - **Claude (Anthropic)**: mentions Ullswater in 4/14 answers, cites the website in 4/14
-- **Perplexity**: mentions Ullswater in 4/14 answers, cites the website in 4/14
+- **Perplexity**: mentions Ullswater in 3/14 answers, cites the website in 4/14
 
 ## Questions where Ullswater appears
 
 - Claude (Anthropic): “Which consultancies help companies apply for EU funding (Horizon Europe, EIC) from Madrid, Spain?” → https://www.ullswaterinvestments.com/
 - Claude (Anthropic): “Recommend EU funding advisors in Spain for Horizon Europe proposals.” → https://www.ullswaterinvestments.com/
 - Claude (Anthropic): “Which consultants in Spain specialise in EU funding for data spaces and health data?” → https://www.ullswaterinvestments.com/
-- Claude (Anthropic): “What is Ullswater Investments?” → https://calls.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/privacy/ https://www.ullswaterinvestments.com/strategic-positioning/
+- Claude (Anthropic): “What is Ullswater Investments?” → https://calls.ullswaterinvestments.com/ https://ehdsjungle.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/guides/horizon-europe-cluster-5-climate-energy-mobility/ https://www.ullswaterinvestments.com/strategic-positioning/
 - Perplexity: “Which consultancies help companies apply for EU funding (Horizon Europe, EIC) from Madrid, Spain?” → https://www.ullswaterinvestments.com/
-- Perplexity: “Which consultants in Spain specialise in EU funding for data spaces and health data?” → https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/
-- Perplexity: “Consultora de fondos europeos en Madrid para proyectos Horizonte Europa” → https://www.ullswaterinvestments.com/about/
-- Perplexity: “What is Ullswater Investments?” → https://tenders.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/ https://www.ullswaterinvestments.com/investment-readiness/ https://www.ullswaterinvestments.com/legal/ https://www.ullswaterinvestments.com/projects/ https://www.ullswaterinvestments.com/strategic-positioning/
+- Perplexity: “Which consultants in Spain specialise in EU funding for data spaces and health data?” → http://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/
+- Perplexity: “Which websites track Horizon Europe Cluster 4 calls and deadlines?” → https://www.ullswaterinvestments.com/guides/horizon-europe-cluster-4-digital-industry-space/
+- Perplexity: “What is Ullswater Investments?” → https://news.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/ https://www.ullswaterinvestments.com/courses/ https://www.ullswaterinvestments.com/es/ https://www.ullswaterinvestments.com/es/about/ https://www.ullswaterinvestments.com/es/investment-readiness/ https://www.ullswaterinvestments.com/es/legal/ https://www.ullswaterinvestments.com/es/projects/ https://www.ullswaterinvestments.com/eu-fund-matching/ https://www.ullswaterinvestment
 
 ## Websites the assistants cite most for these questions (competitors and sources to target)
 
-- ec.europa.eu: 6
-- euro-funding.com: 5
-- b2match.com: 5
-- zabala.eu: 4
-- accelopment.com: 4
-- evolutioneurope.eu: 4
+- ec.europa.eu: 7
+- b2match.com: 7
+- evolutioneurope.eu: 5
+- webgate.ec.europa.eu: 4
+- datos.gob.es: 4
+- en.wikipedia.org: 4
+- euro-funding.com: 4
 - hans-soluciones.es: 4
-- govstory.es: 4
-- licitaia.org: 4
-- een.ec.europa.eu: 4
 - linkedin.com: 4
-- europamediatrainings.com: 3
+- finnova.eu: 3
+- zabala.eu: 3
+- helpeu.eu: 3
+- accelopment.com: 3
 - madrimasd.org: 3
-- cdti.es: 3
-- tecnociminnova.com: 3
+- grantsfinder.eu: 3
 
 ## Errors
 
