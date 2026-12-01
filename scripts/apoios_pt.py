@@ -292,7 +292,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         hdr = chrome["header"].replace(' aria-current="page"', "")
         sw = ('<nav class="lang" aria-label="Idioma"><a href="/" hreflang="en" lang="en" data-lang="en">EN</a><a href="/es/" hreflang="es" lang="es" data-lang="es">ES</a>'
               f'<a href="/it/" hreflang="it" lang="it" data-lang="it">IT</a><a href="{path}" hreflang="pt" lang="pt" data-lang="pt" aria-current="true">PT</a></nav>')
-        hdr = re.sub(r'<nav class="lang".*?</nav>', sw, hdr, count=1, flags=re.S)
+        hdr = re.sub(r'<nav[^>]*class="lang"[^>]*>.*?</nav>', sw, hdr, count=1, flags=re.S)
         ld = {"@context": "https://schema.org", "@graph": [org_ld] + lds}
         html = f"""<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{base}{path}"><link rel="alternate" hreflang="pt" href="{base}{path}">{robots}
