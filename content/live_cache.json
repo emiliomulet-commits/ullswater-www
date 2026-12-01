@@ -1,8 +1,8 @@
 {
  "stats": {
-  "updated": "2026-12-01T11:03:04+00:00",
-  "open": 225,
-  "forthcoming": 268,
+  "updated": "2026-12-01T18:19:31+00:00",
+  "open": 228,
+  "forthcoming": 265,
   "total": 493,
   "closingIn30Days": 19,
   "programmes": 23,
@@ -608,6 +608,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
   },
   {
+   "id": "NASCHA-46827222",
+   "title": "First Open Call",
+   "status": "open",
+   "deadline": "2027-01-18",
+   "programme": "I3",
+   "kind": "cascade",
+   "budget": 600000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
+  },
+  {
    "id": "EIT INNOBC-48939740",
    "title": "FACTORYX",
    "status": "open",
@@ -816,16 +826,6 @@
    "kind": "cascade",
    "budget": 11500000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46695847"
-  },
-  {
-   "id": "FARM360TECH-46827222",
-   "title": "FARM360TECH Open Call for Innovative Agritech SMEs",
-   "status": "open",
-   "deadline": "2027-01-29",
-   "programme": "I3",
-   "kind": "cascade",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
   },
   {
    "id": "EDITO 2-47374969",
@@ -1808,6 +1808,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CODEV"
   },
   {
+   "id": "LIFE-2027-CET-ENERCOMFACILITY",
+   "title": "European Energy Communities Facility",
+   "status": "open",
+   "deadline": "2027-03-02",
+   "programme": "LIFE",
+   "kind": "topic",
+   "budget": 15000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2027-CET-ENERCOMFACILITY"
+  },
+  {
    "id": "HORIZON-BRIDGING-2027-05-01",
    "title": "Skills for innovative SMEs",
    "status": "open",
@@ -1906,6 +1916,16 @@
    "kind": "topic",
    "budget": 32000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EURATOM-2027-01-01"
+  },
+  {
+   "id": "ESC-SOLID-2027-VTHPA",
+   "title": "ESC-SOLID-2027-VTHPA",
+   "status": "open",
+   "deadline": "2027-03-04",
+   "programme": "ESC",
+   "kind": "topic",
+   "budget": 5500000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ESC-SOLID-2027-VTHPA"
   },
   {
    "id": "JUST-2027-JTRA",
@@ -2176,6 +2196,16 @@
    "kind": "cascade",
    "budget": 300000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48351428"
+  },
+  {
+   "id": "HORIZON-EIC-2027-DEFENCE-01",
+   "title": "EIC STEP Defence",
+   "status": "open",
+   "deadline": "2027-06-01",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 100000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-DEFENCE-01"
   },
   {
    "id": "SBEP-44092120",
@@ -2458,16 +2488,6 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-YOUTH-TOG"
   },
   {
-   "id": "LIFE-2027-CET-ENERCOMFACILITY",
-   "title": "European Energy Communities Facility",
-   "status": "forthcoming",
-   "deadline": "2027-03-02",
-   "programme": "LIFE",
-   "kind": "topic",
-   "budget": 15000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2027-CET-ENERCOMFACILITY"
-  },
-  {
    "id": "ERASMUS-YOUTH-2027-CB-SSA",
    "title": "Capacity Building in the field of Youth in Sub-Saharan Africa",
    "status": "forthcoming",
@@ -2506,16 +2526,6 @@
    "kind": "topic",
    "budget": 2900000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-NE"
-  },
-  {
-   "id": "ESC-SOLID-2027-VTHPA",
-   "title": "ESC-SOLID-2027-VTHPA",
-   "status": "forthcoming",
-   "deadline": "2027-03-04",
-   "programme": "ESC",
-   "kind": "topic",
-   "budget": 5500000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ESC-SOLID-2027-VTHPA"
   },
   {
    "id": "InnovativeSMEs-44087099",
@@ -3206,16 +3216,6 @@
    "kind": "topic",
    "budget": 5750000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CB-VET-WB"
-  },
-  {
-   "id": "HORIZON-EIC-2027-DEFENCE-01",
-   "title": "EIC STEP Defence",
-   "status": "forthcoming",
-   "deadline": "2027-06-01",
-   "programme": "HORIZON",
-   "kind": "topic",
-   "budget": 100000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-DEFENCE-01"
   },
   {
    "id": "HORIZON-MSCA-2027-CITIZENS-01-01",
@@ -4999,12 +4999,12 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-01T08:10:39+00:00",
-  "total": 34088,
-  "eu": 231,
+  "updated": "2026-12-01T18:15:29+00:00",
+  "total": 34070,
+  "eu": 213,
   "ted": 33857,
-  "closingIn30Days": 25300,
-  "closingIn7Days": 9180,
+  "closingIn30Days": 25288,
+  "closingIn7Days": 9173,
   "countries": {
    "DEU": 7880,
    "POL": 4091,
@@ -5056,7 +5056,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-01T08:18:51+00:00",
+  "updated": "2026-12-01T18:23:04+00:00",
   "total": 7966,
   "levels": {
    "nacional": 1555,
@@ -5284,7 +5284,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-01T08:24:33+00:00",
+  "updated": "2026-12-01T18:23:36+00:00",
   "total": 2544,
   "levels": {
    "nacional": 188,
@@ -5583,7 +5583,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-01T08:24:53+00:00",
+  "updated": "2026-12-01T18:23:49+00:00",
   "total": 1142,
   "levels": {
    "nacional": 486,
@@ -5741,7 +5741,7 @@
    "short": "EIC",
    "old": "/calls/eic-pre-accelerator",
    "count": 6,
-   "open": 5
+   "open": 6
   },
   {
    "slug": "closing-this-year",
@@ -5805,7 +5805,7 @@
    "short": "Food & Environment",
    "old": "/calls/horizon-food-environment",
    "count": 62,
-   "open": 10
+   "open": 11
   },
   {
    "slug": "missions-bridging",
@@ -5837,7 +5837,7 @@
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
    "count": 116,
-   "open": 74
+   "open": 76
   },
   {
    "slug": "international-cooperation",
