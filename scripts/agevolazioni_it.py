@@ -351,7 +351,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
 
     search_page("/it/agevolazioni/", "", "Agevolazioni e incentivi per le imprese in Italia",
                 "Tutti gli incentivi aperti del catalogo nazionale «Incentivi Italia»: Stato, Regioni, Province autonome, Camere di commercio e altri enti, "
-                "con scadenza, stanziamento, forma dell'agevolazione e la scheda ufficiale. Aggiornato ogni giorno.",
+                "con scadenza, stanziamento, forma dell'agevolazione e la scheda ufficiale. Dati aggiornati al " + fdate(updated) + ".",
                 '<a href="/it/">Home</a> › Agevolazioni in Italia',
                 f"Agevolazioni e incentivi per le imprese in Italia ({s['open']} aperti) | Ullswater Investments",
                 f"Cerca tra i {s['open']} incentivi aperti in Italia (Stato, Regioni, Camere di commercio): fondo perduto, prestiti agevolati, garanzie. Scadenze, importi e schede ufficiali.")

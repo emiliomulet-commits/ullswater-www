@@ -752,7 +752,7 @@ def italy_grants_band(ag):
     return f"""<section class="band ay-promo" id="grants-italy" data-only-it><div class="wrap"><div class="ayp"><div>
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Grants for companies in Italy</p>
 <h2>Every open incentive for companies in Italy, in one place</h2>
-<p class="sub">Every day we read the national catalogue of incentives «Incentivi Italia» (Ministry of Enterprises and Made in Italy), with the measures of the State, the regions, the autonomous provinces and the chambers of commerce, and publish the open ones with deadline, budget, form of support and the official factsheet, region by region.</p>
+<p class="sub">We read the national catalogue of incentives «Incentivi Italia» (Ministry of Enterprises and Made in Italy), with the measures of the State, the regions, the autonomous provinces and the chambers of commerce, and publish the open ones with deadline, budget, form of support and the official factsheet, region by region.</p>
 <div class="actions"><a class="btn" href="/it/agevolazioni/">See the {ag["open"]} open incentives →</a><a class="btn line" href="/it/agevolazioni/lombardia/">Incentives in Lombardy</a></div></div>
 <ul class="ayp-stats"><li><strong>{ag["open"]}</strong>incentives open today</li><li><strong>{ag["companies"]}</strong>for companies</li><li><strong>{ag["grants"]}</strong>non-repayable grants</li><li class="hl"><strong>{ag["closing30"]}</strong>closing in the next 30 days</li></ul></div>
 <p class="ayp-src">Source: Incentivi Italia, Ministry of Enterprises and Made in Italy (incentivi.gov.it) · updated {date.fromisoformat(ag["updated"][:10]):%d/%m/%Y}</p></div></section>"""
