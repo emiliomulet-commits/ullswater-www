@@ -1,9 +1,9 @@
 {
  "stats": {
-  "updated": "2026-12-01T02:58:58+00:00",
-  "open": 224,
+  "updated": "2026-12-01T11:03:04+00:00",
+  "open": 225,
   "forthcoming": 268,
-  "total": 492,
+  "total": 493,
   "closingIn30Days": 19,
   "programmes": 23,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
@@ -608,16 +608,6 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
   },
   {
-   "id": "NASCHA-46827222",
-   "title": "First Open Call",
-   "status": "open",
-   "deadline": "2027-01-18",
-   "programme": "I3",
-   "kind": "cascade",
-   "budget": 600000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
-  },
-  {
    "id": "EIT INNOBC-48939740",
    "title": "FACTORYX",
    "status": "open",
@@ -826,6 +816,16 @@
    "kind": "cascade",
    "budget": 11500000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46695847"
+  },
+  {
+   "id": "FARM360TECH-46827222",
+   "title": "FARM360TECH Open Call for Innovative Agritech SMEs",
+   "status": "open",
+   "deadline": "2027-01-29",
+   "programme": "I3",
+   "kind": "cascade",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
   },
   {
    "id": "EDITO 2-47374969",
@@ -2086,6 +2086,16 @@
    "kind": "topic",
    "budget": 25000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-05-DIGITAL-EMERGING-03"
+  },
+  {
+   "id": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+   "title": "Quantum Chips: Enabling Technologies",
+   "status": "open",
+   "deadline": "2027-03-31",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 30000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA"
   },
   {
    "id": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
@@ -5778,8 +5788,8 @@
    "title": "Digital, industry and space calls (Cluster 4)",
    "short": "Digital, Industry & Space",
    "old": "/calls/horizon-digital",
-   "count": 36,
-   "open": 29
+   "count": 37,
+   "open": 30
   },
   {
    "slug": "climate-energy-mobility",
