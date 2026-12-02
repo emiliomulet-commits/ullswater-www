@@ -6626,15 +6626,10 @@
 "acoes": [
 "Habitação social (RSO5.3)"
 ],
-"alterado": "2026-08-27",
+"alterado": "2026-12-02",
 "codigo": "ALT2030-2026-31",
 "decisao_dias": 60,
 "documentos": [
-{
-"nome": "Checklist Contratação Publica.xlsx",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2Ffccba917-054f-4e64-bd4a-ca34b4546068%2F487ab204-c507-451f-8b18-d1f8ad29f023&filename=Checklist+Contrata%C3%A7%C3%A3o+Publica.xlsx"
-},
 {
 "nome": "Declaração Compromisso Beneficiário.docx",
 "tipo": "Anexo",
@@ -6674,6 +6669,11 @@
 "nome": "Republicação Aviso_20.08.2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F8%2Ffccba917-054f-4e64-bd4a-ca34b4546068%2F496f94ac-32d1-46f3-8481-0ac74b0e9d10&filename=Republica%C3%A7%C3%A3o+Aviso_20.08.2026.pdf"
+},
+{
+"nome": "checklist Contratação Publica.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Ffccba917-054f-4e64-bd4a-ca34b4546068%2F8ef42a80-a0ad-4df7-b800-e4d522b65895&filename=checklist+Contrata%C3%A7%C3%A3o+Publica.xlsx"
 }
 ],
 "dotacao": 9200000,
@@ -6708,7 +6708,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-08-07",
+"alterado": "2026-12-02",
 "codigo": "ALT2030-2026-32",
 "decisao_dias": 60,
 "documentos": [
@@ -6743,11 +6743,6 @@
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F1b6f463b-4fcb-440c-906e-c98ef1be2592%2F0c252d32-c83d-4d98-8a56-469a62e67abd&filename=Declara%C3%A7%C3%A3o+Compromisso+_Aux%C3%ADlios+Estado.docx"
 },
 {
-"nome": "Checklist Contratação Pública.xlsx",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F1b6f463b-4fcb-440c-906e-c98ef1be2592%2F83c09dbc-f260-4f16-bf34-eed2c3d98343&filename=Checklist+Contrata%C3%A7%C3%A3o+P%C3%BAblica.xlsx"
-},
-{
 "nome": "Orientação de Gestão N.º1_2024_projetos geradores receitas.pdf",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F1b6f463b-4fcb-440c-906e-c98ef1be2592%2Fee6e0d36-2902-4af5-8535-9638d5374ca4&filename=Orienta%C3%A7%C3%A3o+de+Gest%C3%A3o+N.%C2%BA1_2024_projetos+geradores+receitas.pdf"
@@ -6771,6 +6766,11 @@
 "nome": "ALT2030-2026-32 Republicação_07.08.2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F8%2F1b6f463b-4fcb-440c-906e-c98ef1be2592%2F2a5fce31-e97b-4648-9396-15758fd82762&filename=ALT2030-2026-32+Republica%C3%A7%C3%A3o_07.08.2026.pdf"
+},
+{
+"nome": "checklist Contratação Publica.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F1b6f463b-4fcb-440c-906e-c98ef1be2592%2Fdd1a5d4e-c81f-4874-9a76-78e26f0243ea&filename=checklist+Contrata%C3%A7%C3%A3o+Publica.xlsx"
 }
 ],
 "dotacao": 5343436,
@@ -6805,7 +6805,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-07-27",
+"alterado": "2026-12-02",
 "codigo": "ALT2030-2026-33",
 "decisao_dias": 60,
 "documentos": [
@@ -6823,11 +6823,6 @@
 "nome": "Orçamento_Global.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F42df97ae-1e3c-4e1b-8eb7-df7b2e67990e%2F06c32841-5f53-40e5-ad7c-005aba7dacf4&filename=Or%C3%A7amento_Global.xlsx"
-},
-{
-"nome": "Checklist Contratação Pública.xlsx",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F42df97ae-1e3c-4e1b-8eb7-df7b2e67990e%2F1f5f25ad-c7ee-4a33-8e34-1b063b1be21c&filename=Checklist+Contrata%C3%A7%C3%A3o+P%C3%BAblica.xlsx"
 },
 {
 "nome": "Orientação Técnica n.º 1_2026_ADC.pdf",
@@ -6848,6 +6843,11 @@
 "nome": "ALT2030-2026-33.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F7%2F42df97ae-1e3c-4e1b-8eb7-df7b2e67990e%2F94a28dfd-76b6-4441-a451-cb1a12411241&filename=ALT2030-2026-33.pdf"
+},
+{
+"nome": "checklist Contratação Publica.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F42df97ae-1e3c-4e1b-8eb7-df7b2e67990e%2F779b33ac-6017-4013-839c-df31f56825d6&filename=checklist+Contrata%C3%A7%C3%A3o+Publica.xlsx"
 }
 ],
 "dotacao": 4500000,
@@ -7313,7 +7313,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-09-15",
+"alterado": "2026-12-02",
 "codigo": "ALT2030-2026-45",
 "decisao_dias": 60,
 "documentos": [
@@ -7331,11 +7331,6 @@
 "nome": "Declaração Compromisso Beneficiário.docx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F7%2Fcaea5d37-530b-4429-b8cb-bf68a41e98ff%2Fcf04d12f-9b30-4b4f-b62a-0bef72efe011&filename=Declara%C3%A7%C3%A3o+Compromisso+Benefici%C3%A1rio.docx"
-},
-{
-"nome": "Checklist Contratação Publica.xlsx",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F7%2Fcaea5d37-530b-4429-b8cb-bf68a41e98ff%2F07a68469-3e32-4cbb-be19-686bcd98c295&filename=Checklist+Contrata%C3%A7%C3%A3o+Publica.xlsx"
 },
 {
 "nome": "Ficha de Verificação do Cumprimento da Legislação Ambiental.docx",
@@ -7356,6 +7351,11 @@
 "nome": "ALT2030-2026-45.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2Fcaea5d37-530b-4429-b8cb-bf68a41e98ff%2Fe32730b3-c9b9-4546-9dab-dbc73ad49e82&filename=ALT2030-2026-45.pdf"
+},
+{
+"nome": "checklist Contratação Publica.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fcaea5d37-530b-4429-b8cb-bf68a41e98ff%2F56dedfc4-90c1-4e3f-92dd-a97fcac38579&filename=checklist+Contrata%C3%A7%C3%A3o+Publica.xlsx"
 }
 ],
 "dotacao": 11393412,
@@ -8994,7 +8994,7 @@
 "acoes": [
 "Eficiência energética na AP Regional e Local"
 ],
-"alterado": "2026-11-17",
+"alterado": "2026-12-02",
 "codigo": "ALT2030-2026-72",
 "decisao_dias": 60,
 "documentos": [
@@ -9044,11 +9044,6 @@
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F83ddd8c0-5f2b-4c0d-91af-6ba825a72410%2F748f8147-a7e6-43cd-8e27-97911f9875d0&filename=Anexo+06_Nota+T%C3%A9cnica+NT_SCE_02_Adene.pdf"
 },
 {
-"nome": "Checklist Contratação Pública.xlsx",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F83ddd8c0-5f2b-4c0d-91af-6ba825a72410%2F77cf0968-8fa7-4b6a-ad69-543e23dbd6ce&filename=Checklist+Contrata%C3%A7%C3%A3o+P%C3%BAblica.xlsx"
-},
-{
 "nome": "Declaração Auxilios Estado.docx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F83ddd8c0-5f2b-4c0d-91af-6ba825a72410%2Ff09559b6-58a4-4837-9ad4-3dc5fc32695d&filename=Declara%C3%A7%C3%A3o+Auxilios+Estado.docx"
@@ -9057,6 +9052,11 @@
 "nome": "PR Alentejo 2030_Instruções para submissão de ficheiros.pdf",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F83ddd8c0-5f2b-4c0d-91af-6ba825a72410%2F5e3a0f5b-971f-4ae2-b54f-f18ca6ec0c6b&filename=PR+Alentejo+2030_Instru%C3%A7%C3%B5es+para+submiss%C3%A3o+de+ficheiros.pdf"
+},
+{
+"nome": "checklist Contratação Publica.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F83ddd8c0-5f2b-4c0d-91af-6ba825a72410%2Fb900e717-f338-48ad-829d-745d24d4348f&filename=checklist+Contrata%C3%A7%C3%A3o+Publica.xlsx"
 }
 ],
 "dotacao": 18181527.09,
@@ -12471,7 +12471,7 @@
 "acoes": [
 "Investimento empresarial e valorização económica do conhecimento"
 ],
-"alterado": "2026-11-26",
+"alterado": "2026-12-02",
 "codigo": "COMPETE2030-2026-19",
 "decisao_dias": 6,
 "documentos": [
@@ -12479,11 +12479,16 @@
 "nome": "AVISO_CONVITE_BPF - IF CAPITAL_25_11_2026_Publicado.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F7d230a01-2dea-4b3e-811d-50e01922ca1a%2Fb42b022e-17f8-4169-bba3-41a3971b94ba&filename=AVISO_CONVITE_BPF+-+IF+CAPITAL_25_11_2026_Publicado.pdf"
+},
+{
+"nome": "AVISO_CONVITE_BPF - IF CAPITAL_02_12_2026_Republicado.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7d230a01-2dea-4b3e-811d-50e01922ca1a%2F192eb4f2-8434-489a-9fe6-cd473712d97c&filename=AVISO_CONVITE_BPF+-+IF+CAPITAL_02_12_2026_Republicado.pdf"
 }
 ],
 "dotacao": 180000000,
 "estado_api": 7,
-"fim": "2026-12-02",
+"fim": "2026-12-07",
 "fundos": [
 "FEDER"
 ],
@@ -18997,6 +19002,63 @@
 ],
 "titulo": "Guimarães, Capital Verde Europeia 2026 - Restauro Ecológico do Parque Afonso I",
 "titulo_en": "Guimarães, European Green Capital 2026 – Ecological Restoration of Afonso I Park"
+},
+"NORTE2030-2026-40": {
+"acoes": [
+"Habitação a custos acessíveis (RSO5.3)"
+],
+"alterado": "2026-12-02",
+"codigo": "NORTE2030-2026-40",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Anexo A.6 - TIPAU2014.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F3d99b8ad-29e9-4d02-ad64-839b5982d1b3%2F504d05e6-ccba-40da-8d76-6aa54c496765&filename=Anexo+A.6+-+TIPAU2014.pdf"
+},
+{
+"nome": "Anexo 5_a_NORTE2030 Nota técnica sobre aplicação princípios clima e ambiente.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F3d99b8ad-29e9-4d02-ad64-839b5982d1b3%2F36022897-39e9-499b-afdc-23fe84edeba8&filename=Anexo+5_a_NORTE2030+Nota+t%C3%A9cnica+sobre+aplica%C3%A7%C3%A3o+princ%C3%ADpios+clima+e+ambiente.pdf"
+},
+{
+"nome": "Anexo 5_b_NORTE2030 Ficha Demonstração DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F3d99b8ad-29e9-4d02-ad64-839b5982d1b3%2F4d2c5ea3-848c-4821-ab2f-1ae09e31515b&filename=Anexo+5_b_NORTE2030+Ficha+Demonstra%C3%A7%C3%A3o+DNSH.docx"
+},
+{
+"nome": "NORTE2030-2026-40_Habitação para arrendamento a custos acessíveis (IT)_27-11-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F3d99b8ad-29e9-4d02-ad64-839b5982d1b3%2Fe7119c90-4a76-425c-b005-04d97c135d2c&filename=NORTE2030-2026-40_Habita%C3%A7%C3%A3o+para+arrendamento+a+custos+acess%C3%ADveis+%28IT%29_27-11-2026.pdf"
+}
+],
+"dotacao": 67182368,
+"estado_api": 7,
+"fim": "2027-04-30",
+"fundos": [
+"FEDER"
+],
+"gid": 34361,
+"inicio": "2026-12-02",
+"marcas": [
+"NORTE2030"
+],
+"objetivos": [
+"Habitação a preços acessíveis"
+],
+"prioridades": [
+"Norte mais Inclusivo: Habitação Social – Prioridades Intermunicipais"
+],
+"programas": [
+"Programa Regional do Norte 2021-2027"
+],
+"publicado": "2026-12-02",
+"territorial": null,
+"tipologias": [
+"Construção / reabilitação do parque habitacional para arrendamento a custos acessíveis"
+],
+"titulo": "Habitação para arrendamento a custos acessíveis na Região Norte – Prioridade 5H (IT)",
+"titulo_en": "Affordable rental housing in the Northern Region – Priority 5H (IT)"
 },
 "NORTE2030-2026-6": {
 "acoes": [
