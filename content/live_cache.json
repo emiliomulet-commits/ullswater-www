@@ -1,9 +1,9 @@
 {
  "stats": {
-  "updated": "2026-12-01T18:19:31+00:00",
-  "open": 228,
-  "forthcoming": 265,
-  "total": 493,
+  "updated": "2026-12-01T23:54:57+00:00",
+  "open": 234,
+  "forthcoming": 260,
+  "total": 494,
   "closingIn30Days": 19,
   "programmes": 23,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
@@ -608,16 +608,6 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
   },
   {
-   "id": "NASCHA-46827222",
-   "title": "First Open Call",
-   "status": "open",
-   "deadline": "2027-01-18",
-   "programme": "I3",
-   "kind": "cascade",
-   "budget": 600000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
-  },
-  {
    "id": "EIT INNOBC-48939740",
    "title": "FACTORYX",
    "status": "open",
@@ -826,6 +816,16 @@
    "kind": "cascade",
    "budget": 11500000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46695847"
+  },
+  {
+   "id": "FARM360TECH-46827222",
+   "title": "FARM360TECH Open Call for Innovative Agritech SMEs",
+   "status": "open",
+   "deadline": "2027-01-29",
+   "programme": "I3",
+   "kind": "cascade",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
   },
   {
    "id": "EDITO 2-47374969",
@@ -1788,6 +1788,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47589185"
   },
   {
+   "id": "ERASMUS-YOUTH-2027-YOUTH-TOG",
+   "title": "European Youth Together 2027",
+   "status": "open",
+   "deadline": "2027-03-02",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 9250000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-YOUTH-TOG"
+  },
+  {
    "id": "CREA-MEDIA-2027-AUDFILMEDU",
    "title": "Audience Development and Film Education",
    "status": "open",
@@ -1816,6 +1826,46 @@
    "kind": "topic",
    "budget": 15000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2027-CET-ENERCOMFACILITY"
+  },
+  {
+   "id": "ERASMUS-YOUTH-2027-CB-SSA",
+   "title": "Capacity Building in the field of Youth in Sub-Saharan Africa",
+   "status": "open",
+   "deadline": "2027-03-02",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 9000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-SSA"
+  },
+  {
+   "id": "ERASMUS-YOUTH-2027-CB-SMC",
+   "title": "Capacity Building in the field of Youth in South Mediterranean Countries",
+   "status": "open",
+   "deadline": "2027-03-02",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 3000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-SMC"
+  },
+  {
+   "id": "ERASMUS-YOUTH-2027-CB-WB",
+   "title": "Capacity Building in the field of Youth in Western Balkans",
+   "status": "open",
+   "deadline": "2027-03-02",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 3000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-WB"
+  },
+  {
+   "id": "ERASMUS-YOUTH-2027-CB-NE",
+   "title": "Capacity Building in the field of Youth in Neighborhood East",
+   "status": "open",
+   "deadline": "2027-03-02",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 2900000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-NE"
   },
   {
    "id": "HORIZON-BRIDGING-2027-05-01",
@@ -2126,6 +2176,16 @@
    "kind": "topic",
    "budget": 20000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA"
+  },
+  {
+   "id": "HORIZON-JU-EUROHPC-2026-AIFSW-15",
+   "title": "Development of the Artificial Intelligence Factories software stack",
+   "status": "open",
+   "deadline": "2027-04-06",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 20000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-AIFSW-15"
   },
   {
    "id": "Water4All-44093037",
@@ -2476,56 +2536,6 @@
    "kind": "topic",
    "budget": 37500000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PEX-TEACH-ACA"
-  },
-  {
-   "id": "ERASMUS-YOUTH-2027-YOUTH-TOG",
-   "title": "European Youth Together 2027",
-   "status": "forthcoming",
-   "deadline": "2027-03-02",
-   "programme": "ERASMUS",
-   "kind": "topic",
-   "budget": 9250000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-YOUTH-TOG"
-  },
-  {
-   "id": "ERASMUS-YOUTH-2027-CB-SSA",
-   "title": "Capacity Building in the field of Youth in Sub-Saharan Africa",
-   "status": "forthcoming",
-   "deadline": "2027-03-02",
-   "programme": "ERASMUS",
-   "kind": "topic",
-   "budget": 9000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-SSA"
-  },
-  {
-   "id": "ERASMUS-YOUTH-2027-CB-SMC",
-   "title": "Capacity Building in the field of Youth in South Mediterranean Countries",
-   "status": "forthcoming",
-   "deadline": "2027-03-02",
-   "programme": "ERASMUS",
-   "kind": "topic",
-   "budget": 3000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-SMC"
-  },
-  {
-   "id": "ERASMUS-YOUTH-2027-CB-WB",
-   "title": "Capacity Building in the field of Youth in Western Balkans",
-   "status": "forthcoming",
-   "deadline": "2027-03-02",
-   "programme": "ERASMUS",
-   "kind": "topic",
-   "budget": 3000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-WB"
-  },
-  {
-   "id": "ERASMUS-YOUTH-2027-CB-NE",
-   "title": "Capacity Building in the field of Youth in Neighborhood East",
-   "status": "forthcoming",
-   "deadline": "2027-03-02",
-   "programme": "ERASMUS",
-   "kind": "topic",
-   "budget": 2900000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-CB-NE"
   },
   {
    "id": "InnovativeSMEs-44087099",
@@ -4999,49 +5009,49 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-01T18:15:29+00:00",
-  "total": 34070,
-  "eu": 213,
-  "ted": 33857,
-  "closingIn30Days": 25288,
-  "closingIn7Days": 9173,
+  "updated": "2026-12-02T00:03:45+00:00",
+  "total": 34072,
+  "eu": 233,
+  "ted": 33839,
+  "closingIn30Days": 24379,
+  "closingIn7Days": 9052,
   "countries": {
-   "DEU": 7880,
-   "POL": 4091,
-   "FRA": 3942,
-   "ESP": 2214,
-   "ITA": 1489,
-   "CZE": 1401,
-   "NLD": 1277,
+   "DEU": 7761,
+   "POL": 4051,
+   "FRA": 3948,
+   "ESP": 2249,
+   "ITA": 1504,
+   "CZE": 1416,
+   "NLD": 1279,
    "ROU": 1222,
-   "SWE": 1215,
-   "BEL": 880,
-   "CHE": 708,
-   "BGR": 703,
-   "PRT": 644,
+   "SWE": 1216,
+   "BEL": 878,
+   "BGR": 723,
+   "CHE": 721,
+   "PRT": 664,
    "FIN": 639,
-   "NOR": 582,
-   "HRV": 575,
-   "GRC": 555,
-   "LTU": 491,
-   "LVA": 428,
-   "SVN": 425,
-   "IRL": 397,
-   "AUT": 340,
-   "HUN": 313,
-   "SVK": 309,
-   "DNK": 265,
-   "EST": 224,
-   "LUX": 178,
-   "MLT": 170,
-   "MKD": 98,
-   "CYP": 76,
+   "HRV": 576,
+   "NOR": 571,
+   "GRC": 568,
+   "LTU": 495,
+   "LVA": 433,
+   "SVN": 423,
+   "IRL": 396,
+   "AUT": 341,
+   "HUN": 328,
+   "SVK": 312,
+   "DNK": 268,
+   "EST": 232,
+   "LUX": 170,
+   "MLT": 164,
+   "MKD": 95,
+   "CYP": 70,
    "ISL": 47,
    "MDA": 30,
    "ALB": 19,
    "UKR": 8,
    "MNE": 5,
-   "SRB": 4,
+   "SRB": 3,
    "BIH": 2,
    "TUR": 2,
    "GBR": 1,
@@ -5050,279 +5060,279 @@
    "ARG": 1,
    "MAR": 1,
    "CRI": 1,
+   "LIE": 1,
    "COG": 1,
    "PYF": 1,
    "SPM": 1
   }
  },
  "tenders_es": {
-  "updated": "2026-12-01T18:23:04+00:00",
-  "total": 7966,
+  "updated": "2026-12-02T00:11:51+00:00",
+  "total": 7465,
   "levels": {
-   "nacional": 1555,
-   "autonomico": 1727,
-   "diputacion": 451,
-   "comarca": 95,
-   "ayuntamiento": 3544,
-   "otros": 594
+   "nacional": 1465,
+   "autonomico": 1628,
+   "diputacion": 422,
+   "comarca": 91,
+   "ayuntamiento": 3297,
+   "otros": 562
   },
-  "closingIn7Days": 2481,
-  "closingIn30Days": 7384,
+  "closingIn7Days": 3004,
+  "closingIn30Days": 6883,
   "regions": {
-   "Andalucía": 1136,
-   "Aragón": 242,
-   "Asturias": 143,
-   "Canarias": 266,
-   "Cantabria": 90,
-   "Castilla y León": 339,
-   "Castilla-La Mancha": 259,
-   "Cataluña": 1273,
-   "Ceuta": 15,
-   "Comunidad de Madrid": 486,
-   "Comunitat Valenciana": 605,
-   "Extremadura": 254,
-   "Galicia": 280,
-   "Illes Balears": 165,
-   "La Rioja": 66,
-   "Melilla": 18,
-   "Navarra": 93,
-   "País Vasco": 513,
-   "Región de Murcia": 166
+   "Andalucía": 1065,
+   "Aragón": 227,
+   "Asturias": 137,
+   "Canarias": 245,
+   "Cantabria": 79,
+   "Castilla y León": 309,
+   "Castilla-La Mancha": 243,
+   "Cataluña": 1198,
+   "Ceuta": 14,
+   "Comunidad de Madrid": 444,
+   "Comunitat Valenciana": 570,
+   "Extremadura": 243,
+   "Galicia": 260,
+   "Illes Balears": 154,
+   "La Rioja": 64,
+   "Melilla": 17,
+   "Navarra": 91,
+   "País Vasco": 483,
+   "Región de Murcia": 155
   },
   "regionLevels": {
    "Andalucía": {
-    "ayuntamiento": 741,
-    "diputacion": 102,
-    "autonomico": 190,
-    "otros": 92,
+    "autonomico": 180,
+    "ayuntamiento": 692,
+    "otros": 83,
+    "diputacion": 99,
     "comarca": 11
    },
    "Aragón": {
-    "autonomico": 54,
-    "ayuntamiento": 169,
+    "ayuntamiento": 158,
     "otros": 7,
+    "autonomico": 50,
     "comarca": 8,
     "diputacion": 4
    },
    "Asturias": {
-    "ayuntamiento": 92,
-    "autonomico": 48,
+    "ayuntamiento": 89,
+    "autonomico": 45,
     "otros": 3
    },
    "Canarias": {
-    "autonomico": 64,
-    "diputacion": 56,
-    "ayuntamiento": 124,
-    "otros": 18,
-    "comarca": 4
+    "autonomico": 60,
+    "ayuntamiento": 112,
+    "otros": 17,
+    "diputacion": 53,
+    "comarca": 3
    },
    "Cantabria": {
-    "ayuntamiento": 45,
-    "autonomico": 41,
-    "otros": 1,
+    "autonomico": 39,
+    "ayuntamiento": 37,
     "comarca": 3
    },
    "Castilla y León": {
-    "autonomico": 116,
-    "diputacion": 54,
-    "ayuntamiento": 153,
+    "ayuntamiento": 134,
+    "autonomico": 112,
+    "diputacion": 47,
     "otros": 10,
     "comarca": 6
    },
    "Castilla-La Mancha": {
-    "ayuntamiento": 168,
-    "diputacion": 43,
-    "autonomico": 40,
+    "ayuntamiento": 159,
+    "diputacion": 37,
     "otros": 5,
+    "autonomico": 39,
     "comarca": 3
    },
    "Cataluña": {
-    "ayuntamiento": 614,
-    "autonomico": 436,
-    "otros": 159,
-    "diputacion": 46,
-    "comarca": 18
+    "ayuntamiento": 573,
+    "autonomico": 409,
+    "otros": 156,
+    "comarca": 18,
+    "diputacion": 42
    },
    "Ceuta": {
-    "autonomico": 10,
+    "autonomico": 9,
     "ayuntamiento": 4,
     "otros": 1
    },
    "Comunidad de Madrid": {
-    "autonomico": 213,
-    "ayuntamiento": 246,
-    "otros": 19,
-    "comarca": 8
+    "autonomico": 197,
+    "ayuntamiento": 222,
+    "comarca": 8,
+    "otros": 17
    },
    "Comunitat Valenciana": {
-    "autonomico": 117,
-    "ayuntamiento": 388,
-    "diputacion": 34,
-    "otros": 62,
+    "autonomico": 110,
+    "ayuntamiento": 366,
+    "otros": 59,
+    "diputacion": 31,
     "comarca": 4
    },
    "Extremadura": {
-    "ayuntamiento": 142,
-    "autonomico": 68,
     "diputacion": 39,
+    "autonomico": 65,
+    "ayuntamiento": 134,
     "otros": 4,
     "comarca": 1
    },
    "Galicia": {
-    "autonomico": 47,
-    "ayuntamiento": 173,
-    "diputacion": 20,
-    "otros": 40
+    "ayuntamiento": 159,
+    "autonomico": 44,
+    "diputacion": 19,
+    "otros": 38
    },
    "Illes Balears": {
-    "autonomico": 46,
-    "ayuntamiento": 69,
-    "otros": 13,
-    "diputacion": 36,
+    "diputacion": 34,
+    "autonomico": 44,
+    "otros": 12,
+    "ayuntamiento": 63,
     "comarca": 1
    },
    "La Rioja": {
-    "ayuntamiento": 34,
-    "otros": 6,
+    "ayuntamiento": 33,
+    "otros": 5,
     "comarca": 2,
     "autonomico": 24
    },
    "Melilla": {
-    "autonomico": 18
+    "autonomico": 17
    },
    "Navarra": {
-    "ayuntamiento": 46,
+    "ayuntamiento": 44,
     "comarca": 1,
     "autonomico": 24,
     "otros": 22
    },
    "País Vasco": {
-    "autonomico": 125,
-    "otros": 132,
-    "ayuntamiento": 229,
-    "comarca": 10,
-    "diputacion": 17
+    "autonomico": 117,
+    "ayuntamiento": 219,
+    "otros": 123,
+    "diputacion": 17,
+    "comarca": 7
    },
    "Región de Murcia": {
-    "ayuntamiento": 105,
-    "autonomico": 46,
+    "autonomico": 43,
+    "ayuntamiento": 97,
     "comarca": 15
    }
   },
   "provinces": {
-   "A Coruña": 103,
-   "Albacete": 57,
-   "Alicante": 185,
-   "Almería": 95,
-   "Asturias": 173,
-   "Badajoz": 192,
-   "Barcelona": 108,
-   "Bizkaia": 13,
-   "Burgos": 49,
-   "Cantabria": 121,
-   "Castellón": 94,
-   "Ceuta": 33,
-   "Ciudad Real": 77,
-   "Cuenca": 34,
-   "Cáceres": 72,
-   "Cádiz": 164,
-   "Córdoba": 119,
+   "A Coruña": 94,
+   "Albacete": 51,
+   "Alicante": 177,
+   "Almería": 91,
+   "Asturias": 166,
+   "Badajoz": 185,
+   "Barcelona": 100,
+   "Bizkaia": 11,
+   "Burgos": 44,
+   "Cantabria": 110,
+   "Castellón": 85,
+   "Ceuta": 30,
+   "Ciudad Real": 72,
+   "Cuenca": 32,
+   "Cáceres": 67,
+   "Cádiz": 154,
+   "Córdoba": 116,
    "Gipuzkoa": 3,
-   "Girona": 9,
-   "Granada": 101,
-   "Guadalajara": 46,
-   "Huelva": 95,
-   "Huesca": 61,
-   "Illes Balears": 195,
-   "Jaén": 73,
-   "La Rioja": 43,
-   "Las Palmas": 168,
-   "León": 60,
+   "Girona": 7,
+   "Granada": 95,
+   "Guadalajara": 42,
+   "Huelva": 86,
+   "Huesca": 59,
+   "Illes Balears": 184,
+   "Jaén": 66,
+   "La Rioja": 42,
+   "Las Palmas": 157,
+   "León": 54,
    "Lleida": 1,
-   "Lugo": 24,
-   "Madrid": 1319,
-   "Melilla": 33,
-   "Murcia": 183,
-   "Málaga": 172,
+   "Lugo": 23,
+   "Madrid": 1236,
+   "Melilla": 31,
+   "Murcia": 169,
+   "Málaga": 164,
    "Navarra": 3,
-   "Ourense": 21,
-   "Palencia": 19,
-   "Pontevedra": 56,
-   "Salamanca": 61,
-   "Santa Cruz de Tenerife": 140,
-   "Segovia": 23,
-   "Sevilla": 241,
-   "Soria": 35,
-   "Tarragona": 7,
-   "Teruel": 25,
-   "Toledo": 65,
-   "Valencia": 361,
-   "Valladolid": 85,
-   "Zamora": 16,
-   "Zaragoza": 182,
-   "Ávila": 19
+   "Ourense": 20,
+   "Palencia": 17,
+   "Pontevedra": 53,
+   "Salamanca": 56,
+   "Santa Cruz de Tenerife": 130,
+   "Segovia": 20,
+   "Sevilla": 223,
+   "Soria": 29,
+   "Tarragona": 5,
+   "Teruel": 22,
+   "Toledo": 64,
+   "Valencia": 341,
+   "Valladolid": 81,
+   "Zamora": 15,
+   "Zaragoza": 168,
+   "Ávila": 18
   },
   "nature": {
-   "works": 1949,
-   "services": 3767,
-   "supplies": 2033,
-   "other": 217
+   "works": 1821,
+   "services": 3547,
+   "supplies": 1894,
+   "other": 203
   },
   "funds": {
-   "none": 7560,
-   "eu": 375,
-   "ngeu": 31
+   "none": 7076,
+   "eu": 360,
+   "ngeu": 29
   },
   "award": {
-   "unknown": 2470,
-   "quality": 4378,
-   "price": 1118
+   "unknown": 2322,
+   "quality": 4112,
+   "price": 1031
   },
-  "splitIntoLots": 1330,
-  "concessions": 119,
+  "splitIntoLots": 1269,
+  "concessions": 110,
   "duplicatesDropped": 1,
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-01T18:23:36+00:00",
-  "total": 2544,
+  "updated": "2026-12-02T00:13:25+00:00",
+  "total": 2456,
   "levels": {
-   "nacional": 188,
-   "autonomico": 451,
-   "diputacion": 130,
-   "comarca": 145,
-   "ayuntamiento": 837,
-   "otros": 793
+   "nacional": 176,
+   "autonomico": 434,
+   "diputacion": 127,
+   "comarca": 144,
+   "ayuntamiento": 803,
+   "otros": 772
   },
-  "closingIn7Days": 598,
-  "closingIn30Days": 2156,
+  "closingIn7Days": 712,
+  "closingIn30Days": 2068,
   "regions": {
-   "Abruzzo": 58,
+   "Abruzzo": 56,
    "Basilicata": 9,
-   "Calabria": 95,
-   "Campania": 166,
-   "Emilia-Romagna": 86,
-   "Friuli-Venezia Giulia": 54,
-   "Lazio": 231,
-   "Liguria": 36,
-   "Lombardia": 236,
-   "Marche": 58,
+   "Calabria": 92,
+   "Campania": 160,
+   "Emilia-Romagna": 84,
+   "Friuli-Venezia Giulia": 53,
+   "Lazio": 224,
+   "Liguria": 35,
+   "Lombardia": 231,
+   "Marche": 57,
    "Molise": 12,
-   "Piemonte": 130,
-   "Puglia": 163,
-   "Sardegna": 68,
-   "Sicilia": 121,
-   "Toscana": 143,
-   "Trentino-Alto Adige": 65,
+   "Piemonte": 124,
+   "Puglia": 160,
+   "Sardegna": 67,
+   "Sicilia": 115,
+   "Toscana": 138,
+   "Trentino-Alto Adige": 64,
    "Umbria": 32,
-   "Valle d'Aosta": 7,
-   "Veneto": 142
+   "Valle d'Aosta": 6,
+   "Veneto": 136
   },
   "regionLevels": {
    "Abruzzo": {
-    "ayuntamiento": 12,
-    "otros": 18,
+    "ayuntamiento": 11,
     "autonomico": 20,
+    "otros": 17,
     "diputacion": 4,
     "comarca": 4
    },
@@ -5330,57 +5340,57 @@
     "ayuntamiento": 9
    },
    "Calabria": {
-    "ayuntamiento": 50,
     "diputacion": 9,
     "comarca": 9,
     "otros": 9,
-    "autonomico": 18
+    "autonomico": 18,
+    "ayuntamiento": 47
    },
    "Campania": {
-    "ayuntamiento": 79,
-    "otros": 34,
-    "autonomico": 32,
+    "ayuntamiento": 76,
+    "otros": 33,
     "comarca": 13,
+    "autonomico": 30,
     "diputacion": 8
    },
    "Emilia-Romagna": {
-    "ayuntamiento": 17,
-    "comarca": 7,
+    "ayuntamiento": 16,
     "autonomico": 19,
     "otros": 38,
+    "comarca": 6,
     "diputacion": 5
    },
    "Friuli-Venezia Giulia": {
-    "otros": 19,
     "ayuntamiento": 9,
+    "otros": 18,
     "autonomico": 24,
     "diputacion": 2
    },
    "Lazio": {
-    "autonomico": 40,
-    "otros": 133,
+    "otros": 128,
+    "autonomico": 38,
     "ayuntamiento": 44,
     "comarca": 7,
     "diputacion": 7
    },
    "Liguria": {
-    "ayuntamiento": 15,
     "otros": 16,
+    "ayuntamiento": 14,
     "diputacion": 2,
     "autonomico": 3
    },
    "Lombardia": {
-    "otros": 106,
-    "ayuntamiento": 87,
+    "ayuntamiento": 85,
     "autonomico": 29,
+    "otros": 103,
     "comarca": 6,
     "diputacion": 8
    },
    "Marche": {
-    "autonomico": 16,
     "diputacion": 4,
     "otros": 17,
     "ayuntamiento": 19,
+    "autonomico": 15,
     "comarca": 2
    },
    "Molise": {
@@ -5390,43 +5400,43 @@
     "otros": 1
    },
    "Piemonte": {
-    "ayuntamiento": 49,
-    "autonomico": 21,
+    "ayuntamiento": 44,
     "otros": 49,
+    "autonomico": 20,
     "comarca": 7,
     "diputacion": 4
    },
    "Puglia": {
-    "autonomico": 32,
-    "otros": 32,
     "comarca": 28,
+    "autonomico": 30,
     "ayuntamiento": 68,
+    "otros": 31,
     "diputacion": 3
    },
    "Sardegna": {
-    "ayuntamiento": 30,
+    "ayuntamiento": 29,
     "otros": 5,
     "autonomico": 18,
     "comarca": 10,
     "diputacion": 5
    },
    "Sicilia": {
-    "diputacion": 17,
-    "ayuntamiento": 38,
-    "autonomico": 30,
-    "otros": 35,
+    "ayuntamiento": 35,
+    "otros": 34,
+    "autonomico": 29,
+    "diputacion": 16,
     "comarca": 1
    },
    "Toscana": {
-    "autonomico": 19,
-    "otros": 37,
-    "ayuntamiento": 76,
+    "ayuntamiento": 73,
+    "otros": 36,
+    "autonomico": 18,
     "comarca": 8,
     "diputacion": 3
    },
    "Trentino-Alto Adige": {
-    "autonomico": 27,
     "otros": 30,
+    "autonomico": 26,
     "ayuntamiento": 8
    },
    "Umbria": {
@@ -5436,56 +5446,56 @@
     "comarca": 1
    },
    "Valle d'Aosta": {
-    "otros": 5,
-    "ayuntamiento": 2
+    "ayuntamiento": 2,
+    "otros": 4
    },
    "Veneto": {
-    "otros": 67,
-    "ayuntamiento": 50,
-    "autonomico": 21,
+    "ayuntamiento": 48,
+    "otros": 65,
+    "autonomico": 19,
     "diputacion": 2,
     "comarca": 2
    }
   },
   "provinces": {
-   "Agrigento": 11,
+   "Agrigento": 10,
    "Alessandria": 15,
-   "Ancona": 22,
+   "Ancona": 21,
    "Arezzo": 17,
    "Ascoli Piceno": 4,
    "Asti": 6,
-   "Avellino": 16,
+   "Avellino": 15,
    "Bari": 48,
    "Barletta-Andria-Trani": 19,
    "Belluno": 8,
-   "Benevento": 13,
+   "Benevento": 12,
    "Bergamo": 19,
    "Biella": 5,
    "Bologna": 24,
    "Bolzano/Bozen": 39,
    "Brescia": 28,
    "Brindisi": 11,
-   "Cagliari": 35,
+   "Cagliari": 34,
    "Caltanissetta": 2,
    "Campobasso": 11,
-   "Caserta": 19,
-   "Catania": 24,
-   "Catanzaro": 21,
-   "Chieti": 13,
+   "Caserta": 16,
+   "Catania": 22,
+   "Catanzaro": 20,
+   "Chieti": 11,
    "Como": 18,
    "Cosenza": 36,
    "Cremona": 7,
    "Crotone": 4,
-   "Cuneo": 15,
+   "Cuneo": 14,
    "Enna": 3,
    "Fermo": 2,
    "Ferrara": 6,
-   "Firenze": 48,
-   "Foggia": 31,
+   "Firenze": 45,
+   "Foggia": 30,
    "Forlì-Cesena": 5,
    "Frosinone": 10,
    "Genova": 25,
-   "Gorizia": 6,
+   "Gorizia": 4,
    "Grosseto": 11,
    "Imperia": 1,
    "Isernia": 2,
@@ -5493,134 +5503,134 @@
    "La Spezia": 5,
    "Latina": 13,
    "Lecce": 32,
-   "Lecco": 14,
-   "Livorno": 22,
+   "Lecco": 13,
+   "Livorno": 21,
    "Lodi": 2,
    "Lucca": 19,
    "Macerata": 18,
    "Mantova": 10,
    "Massa-Carrara": 5,
    "Matera": 4,
-   "Messina": 29,
-   "Milano": 80,
+   "Messina": 28,
+   "Milano": 77,
    "Modena": 6,
-   "Monza e della Brianza": 10,
-   "Napoli": 83,
+   "Monza e della Brianza": 9,
+   "Napoli": 81,
    "Novara": 15,
    "Nuoro": 8,
    "Oristano": 1,
-   "Padova": 30,
-   "Palermo": 30,
+   "Padova": 29,
+   "Palermo": 29,
    "Parma": 10,
    "Pavia": 18,
    "Perugia": 25,
    "Pesaro e Urbino": 12,
    "Pescara": 13,
-   "Piacenza": 9,
-   "Pisa": 17,
+   "Piacenza": 8,
+   "Pisa": 16,
    "Pistoia": 2,
-   "Pordenone": 8,
+   "Pordenone": 7,
    "Potenza": 5,
    "Prato": 6,
    "Ragusa": 14,
    "Ravenna": 11,
-   "Reggio Calabria": 19,
-   "Reggio nell'Emilia": 11,
+   "Reggio Calabria": 18,
+   "Reggio nell'Emilia": 10,
    "Rieti": 4,
    "Rimini": 9,
-   "Roma": 234,
-   "Rovigo": 5,
+   "Roma": 227,
+   "Rovigo": 3,
    "Salerno": 41,
    "Sassari": 17,
-   "Savona": 5,
+   "Savona": 4,
    "Siena": 12,
    "Siracusa": 7,
-   "Sondrio": 6,
+   "Sondrio": 5,
    "Sud Sardegna": 8,
-   "Taranto": 25,
+   "Taranto": 23,
    "Teramo": 15,
    "Terni": 8,
-   "Torino": 73,
-   "Trapani": 9,
-   "Trento": 26,
-   "Treviso": 18,
+   "Torino": 68,
+   "Trapani": 8,
+   "Trento": 25,
+   "Treviso": 17,
    "Trieste": 16,
    "Udine": 21,
-   "Valle d'Aosta/Vallée d'Aoste": 8,
-   "Varese": 29,
+   "Valle d'Aosta/Vallée d'Aoste": 7,
+   "Varese": 28,
    "Venezia": 29,
    "Verbano-Cusio-Ossola": 2,
    "Vercelli": 5,
-   "Verona": 26,
-   "Vibo Valentia": 15,
-   "Vicenza": 30,
-   "Viterbo": 11
+   "Verona": 25,
+   "Vibo Valentia": 14,
+   "Vicenza": 29,
+   "Viterbo": 10
   },
   "nature": {
-   "services": 1452,
-   "works": 522,
-   "supplies": 570
+   "supplies": 547,
+   "services": 1404,
+   "works": 505
   },
   "funds": {
-   "unknown": 2492,
-   "ngeu": 8,
-   "eu": 44
+   "unknown": 2405,
+   "eu": 44,
+   "ngeu": 7
   },
   "award": {
-   "quality": 1133,
-   "price": 516,
-   "unknown": 895
+   "quality": 1101,
+   "unknown": 854,
+   "price": 501
   },
   "value": {
-   "250k": 1889,
-   "500k": 1502,
-   "1M": 1024
+   "250k": 1839,
+   "500k": 1464,
+   "1M": 996
   },
-  "ti": 138,
-  "onTED": 1340,
-  "marketConsultations": 387,
-  "noCpvCode": 47,
+  "ti": 132,
+  "onTED": 1305,
+  "marketConsultations": 362,
+  "noCpvCode": 46,
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-01T18:23:49+00:00",
-  "total": 1142,
+  "updated": "2026-12-02T00:13:38+00:00",
+  "total": 1118,
   "levels": {
-   "nacional": 486,
+   "nacional": 482,
    "autonomico": 37,
    "diputacion": 38,
    "comarca": 12,
-   "ayuntamiento": 415,
-   "otros": 154
+   "ayuntamiento": 405,
+   "otros": 144
   },
-  "closingIn7Days": 440,
-  "closingIn30Days": 1086,
+  "closingIn7Days": 504,
+  "closingIn30Days": 1064,
   "regions": {
-   "Aveiro": 24,
+   "Aveiro": 23,
    "Açores": 23,
-   "Beja": 6,
-   "Braga": 27,
+   "Beja": 3,
+   "Braga": 25,
    "Bragança": 12,
    "Castelo Branco": 7,
    "Coimbra": 26,
    "Faro": 24,
-   "Guarda": 11,
-   "Leiria": 22,
-   "Lisboa": 124,
+   "Guarda": 10,
+   "Leiria": 21,
+   "Lisboa": 122,
    "Madeira": 27,
-   "Portalegre": 7,
-   "Porto": 74,
-   "Santarém": 18,
-   "Setúbal": 34,
+   "Portalegre": 6,
+   "Porto": 73,
+   "Santarém": 17,
+   "Setúbal": 33,
    "Viana do Castelo": 12,
    "Vila Real": 19,
-   "Viseu": 23,
+   "Viseu": 21,
    "Évora": 6
   },
   "regionLevels": {
    "Aveiro": {
-    "otros": 4,
-    "ayuntamiento": 20
+    "ayuntamiento": 20,
+    "otros": 3
    },
    "Açores": {
     "ayuntamiento": 17,
@@ -5628,12 +5638,11 @@
     "otros": 1
    },
    "Beja": {
-    "otros": 3,
     "ayuntamiento": 3
    },
    "Braga": {
-    "ayuntamiento": 22,
-    "otros": 5
+    "otros": 5,
+    "ayuntamiento": 20
    },
    "Bragança": {
     "ayuntamiento": 12
@@ -5653,14 +5662,14 @@
     "diputacion": 1
    },
    "Guarda": {
-    "ayuntamiento": 11
+    "ayuntamiento": 10
    },
    "Leiria": {
-    "ayuntamiento": 20,
+    "ayuntamiento": 19,
     "otros": 2
    },
    "Lisboa": {
-    "ayuntamiento": 91,
+    "ayuntamiento": 89,
     "diputacion": 10,
     "comarca": 8,
     "otros": 15
@@ -5672,19 +5681,19 @@
     "otros": 3
    },
    "Portalegre": {
-    "ayuntamiento": 7
+    "ayuntamiento": 6
    },
    "Porto": {
-    "otros": 14,
+    "otros": 13,
     "ayuntamiento": 56,
     "comarca": 1,
     "diputacion": 3
    },
    "Santarém": {
-    "ayuntamiento": 18
+    "ayuntamiento": 17
    },
    "Setúbal": {
-    "ayuntamiento": 32,
+    "ayuntamiento": 31,
     "otros": 2
    },
    "Viana do Castelo": {
@@ -5696,8 +5705,8 @@
     "otros": 2
    },
    "Viseu": {
-    "ayuntamiento": 18,
-    "otros": 4,
+    "ayuntamiento": 17,
+    "otros": 3,
     "diputacion": 1
    },
    "Évora": {
@@ -5707,22 +5716,22 @@
   },
   "provinces": {},
   "nature": {
-   "works": 271,
-   "supplies": 455,
-   "services": 387,
-   "other": 29
+   "services": 378,
+   "supplies": 446,
+   "other": 28,
+   "works": 266
   },
   "funds": {
-   "unknown": 1132,
+   "unknown": 1108,
    "eu": 6,
    "ngeu": 4
   },
   "value": {
-   "250k": 626,
-   "500k": 373,
-   "1M": 199
+   "250k": 620,
+   "500k": 370,
+   "1M": 198
   },
-  "ti": 115,
+  "ti": 114,
   "noCpvCode": 2,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
@@ -5732,8 +5741,8 @@
    "title": "AI and generative AI calls",
    "short": "AI & GenAI",
    "old": "/calls/calls-for-genai",
-   "count": 54,
-   "open": 32
+   "count": 55,
+   "open": 33
   },
   {
    "slug": "eic",
@@ -5788,8 +5797,8 @@
    "title": "Digital, industry and space calls (Cluster 4)",
    "short": "Digital, Industry & Space",
    "old": "/calls/horizon-digital",
-   "count": 37,
-   "open": 30
+   "count": 38,
+   "open": 31
   },
   {
    "slug": "climate-energy-mobility",
@@ -5837,7 +5846,7 @@
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
    "count": 116,
-   "open": 76
+   "open": 81
   },
   {
    "slug": "international-cooperation",
@@ -5971,48 +5980,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "interdisciplinary-pathways-green-resilient-societies",
-   "title": "Interdisciplinary Pathways towards Green and Resilient Societies",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "type": "brokerage",
-   "programme": "horizon-europe",
-   "mode": "online",
-   "location": "Online",
-   "organiser": "Horizon Europe NCP Portal",
-   "summary": "An online partner exchange on the green transition and climate resilience, linking social sciences and humanities with STEM fields.",
-   "registration_url": "https://horizoneuropencpportal.eu/stage/save-date-interdisciplinary-pathways-towards-green-and-resilient-societies",
-   "status": "scheduled",
-   "url": "https://events.ullswaterinvestments.com/events/interdisciplinary-pathways-green-resilient-societies/",
-   "url_es": "https://events.ullswaterinvestments.com/es/events/interdisciplinary-pathways-green-resilient-societies/",
-   "theme": null,
-   "calls": [],
-   "title_es": "Interdisciplinary Pathways towards Green and Resilient Societies",
-   "summary_es": "Intercambio de socios en línea sobre la transición verde y la resiliencia climática, que conecta las ciencias sociales y las humanidades con los ámbitos STEM.",
-   "location_es": "En línea"
-  },
-  {
-   "slug": "horizon-europe-cluster-2-national-info-day-2027",
-   "title": "Spanish national info day on the 2027 Horizon Europe Cluster 2 calls",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "type": "info-day",
-   "programme": "cluster-2",
-   "mode": "onsite",
-   "location": "Casa de Convalescència, Universitat Autònoma de Barcelona, Barcelona",
-   "organiser": "Universitat Autònoma de Barcelona (UAB) and the FECYT European Office",
-   "summary": "Spain's national info day on the 2027 calls of Horizon Europe Cluster 2: Culture, Creativity and Inclusive Society.",
-   "registration_url": "https://www.horizonteeuropa.es/la-uab-y-la-oficina-europea-de-fecyt-organizan-el-infoday-nacional-de-las-calls-2027-del-cluster-2",
-   "status": "scheduled",
-   "url": "https://events.ullswaterinvestments.com/events/horizon-europe-cluster-2-national-info-day-2027/",
-   "url_es": "https://events.ullswaterinvestments.com/es/events/horizon-europe-cluster-2-national-info-day-2027/",
-   "theme": "culture-society",
-   "calls": [],
-   "title_es": "Jornada informativa nacional sobre las convocatorias 2027 del Clúster 2 de Horizonte Europa",
-   "summary_es": "Jornada informativa nacional de España sobre las convocatorias 2027 del Clúster 2 de Horizonte Europa: Cultura, Creatividad y Sociedad Inclusiva.",
-   "location_es": "Casa de Convalescència, Universitat Autònoma de Barcelona, Barcelona"
-  },
   {
    "slug": "cef-digital-community-conference-2026",
    "title": "CEF Digital Community Conference 2026",
@@ -6223,6 +6190,48 @@
    "calls": [],
    "title_es": "Jornada informativa de la convocatoria para pymes del Fondo de Innovación 2026",
    "summary_es": "Sesión en línea de mañana sobre la convocatoria 2026 del Fondo de Innovación para pymes, con un presupuesto de 200 millones de euros y dos fechas de corte en 2027.",
+   "location_es": "En línea"
+  },
+  {
+   "slug": "innovation-fund-2026-net-zero-technologies-maritime-info-day",
+   "title": "Innovation Fund 2026 Net-Zero Technologies and Maritime Calls Info Day",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "type": "info-day",
+   "programme": "other",
+   "mode": "online",
+   "location": "Online",
+   "organiser": "CINEA and the European Commission (DG CLIMA)",
+   "summary": "A joint online session on the Innovation Fund's 2026 net-zero technologies call (€3.3 billion) and its maritime call (€200 million).",
+   "registration_url": "https://cinea.ec.europa.eu/news-events/events/innovation-fund-2026-maritime-and-net-zero-technologies-calls-info-day-2026-12-15_en",
+   "status": "scheduled",
+   "url": "https://events.ullswaterinvestments.com/events/innovation-fund-2026-net-zero-technologies-maritime-info-day/",
+   "url_es": "https://events.ullswaterinvestments.com/es/events/innovation-fund-2026-net-zero-technologies-maritime-info-day/",
+   "theme": "other-eu-programmes",
+   "calls": [],
+   "title_es": "Jornada informativa de las convocatorias de tecnologías de cero emisiones netas y marítima del Fondo de Innovación 2026",
+   "summary_es": "Sesión conjunta en línea sobre la convocatoria 2026 de tecnologías de cero emisiones netas del Fondo de Innovación (3.300 millones de euros) y su convocatoria marítima (200 millones de euros).",
+   "location_es": "En línea"
+  },
+  {
+   "slug": "horizon-europe-widera-brokerage-2027",
+   "title": "Horizon Europe WIDERA Brokerage Event 2027",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "type": "brokerage",
+   "programme": "widera",
+   "mode": "online",
+   "location": "Online",
+   "organiser": "NCP_WIDERA.NET",
+   "summary": "An online knowledge day and brokerage event supporting the ERA 2027 call, free of charge with mandatory registration.",
+   "registration_url": "https://www.b2match.com/e/horizon-widera2027",
+   "status": "scheduled",
+   "url": "https://events.ullswaterinvestments.com/events/horizon-europe-widera-brokerage-2027/",
+   "url_es": "https://events.ullswaterinvestments.com/es/events/horizon-europe-widera-brokerage-2027/",
+   "theme": "science-widening",
+   "calls": [],
+   "title_es": "Evento de brokerage WIDERA 2027 de Horizonte Europa",
+   "summary_es": "Jornada de conocimiento y evento de brokerage en línea en apoyo de la convocatoria ERA 2027, gratuito y con inscripción obligatoria.",
    "location_es": "En línea"
   }
  ]
