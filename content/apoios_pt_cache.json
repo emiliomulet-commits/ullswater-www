@@ -4846,7 +4846,7 @@
 "acoes": [
 "Transferência de conhecimento e tecnologia (RSO1.6) STEP"
 ],
-"alterado": "2026-06-30",
+"alterado": "2026-12-02",
 "codigo": "ALGARVE-2026-2",
 "decisao_dias": 60,
 "documentos": [
@@ -4859,11 +4859,16 @@
 "nome": "Algarve-2026-2.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F53f09290-5921-452d-bb35-ab292b31cee3%2Fcb0ce9c1-86be-4891-ba56-e702057f80d4&filename=Algarve-2026-2.pdf"
+},
+{
+"nome": "1 Adenda Algarve-2026-2.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F53f09290-5921-452d-bb35-ab292b31cee3%2F76b4fb32-9fb6-4835-8945-0264e5757ab4&filename=1+Adenda+Algarve-2026-2.pdf"
 }
 ],
 "dotacao": 1050000,
 "estado_api": 7,
-"fim": "2026-12-18",
+"fim": "2027-01-31",
 "fundos": [
 "FEDER"
 ],
@@ -14989,7 +14994,7 @@
 "acoes": [
 "Execução da Estratégias de Desenvolvimento Local"
 ],
-"alterado": "2026-11-30",
+"alterado": "2026-12-02",
 "codigo": "MAR2030-2026-38",
 "decisao_dias": 60,
 "documentos": [
@@ -15000,7 +15005,7 @@
 }
 ],
 "dotacao": 200996.93,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2026-12-31",
 "fundos": [
 "FEAMPA"

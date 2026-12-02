@@ -1,10 +1,10 @@
 {
  "stats": {
-  "updated": "2026-12-01T23:54:57+00:00",
-  "open": 234,
-  "forthcoming": 260,
+  "updated": "2026-12-02T11:10:20+00:00",
+  "open": 235,
+  "forthcoming": 259,
   "total": 494,
-  "closingIn30Days": 19,
+  "closingIn30Days": 18,
   "programmes": 23,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
@@ -15,13 +15,6 @@
    "deadline": "2026-12-02",
    "programme": "HORIZON",
    "budget": 250000
-  },
-  {
-   "id": "FOREST-48213468",
-   "title": "ForestPathways – Building Knowledge and Solutions for Resilient Forests and Sustainable Forest-Based Futures",
-   "deadline": "2026-12-02",
-   "programme": "HORIZON",
-   "budget": 40000000
   },
   {
    "id": "SGA3-NZC-48400288",
@@ -64,6 +57,13 @@
    "deadline": "2026-12-10",
    "programme": "HORIZON",
    "budget": 6000000
+  },
+  {
+   "id": "SoS2LearnDBS-46939903",
+   "title": "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)",
+   "deadline": "2026-12-11",
+   "programme": "HORIZON",
+   "budget": 1125000
   }
  ],
  "calls": [
@@ -76,16 +76,6 @@
    "kind": "cascade",
    "budget": 250000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45657640"
-  },
-  {
-   "id": "FOREST-48213468",
-   "title": "ForestPathways – Building Knowledge and Solutions for Resilient Forests and Sustainable Forest-Based Futures",
-   "status": "open",
-   "deadline": "2026-12-02",
-   "programme": "HORIZON",
-   "kind": "cascade",
-   "budget": 40000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48213468"
   },
   {
    "id": "SGA3-NZC-48400288",
@@ -608,6 +598,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
   },
   {
+   "id": "NASCHA-46827222",
+   "title": "First Open Call",
+   "status": "open",
+   "deadline": "2027-01-18",
+   "programme": "I3",
+   "kind": "cascade",
+   "budget": 600000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
+  },
+  {
    "id": "EIT INNOBC-48939740",
    "title": "FACTORYX",
    "status": "open",
@@ -816,16 +816,6 @@
    "kind": "cascade",
    "budget": 11500000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46695847"
-  },
-  {
-   "id": "FARM360TECH-46827222",
-   "title": "FARM360TECH Open Call for Innovative Agritech SMEs",
-   "status": "open",
-   "deadline": "2027-01-29",
-   "programme": "I3",
-   "kind": "cascade",
-   "budget": null,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
   },
   {
    "id": "EDITO 2-47374969",
@@ -2218,6 +2208,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43966258"
   },
   {
+   "id": "ESC-HUMAID-2027-VOLUN",
+   "title": "Volunteering in support of humanitarian aid operations",
+   "status": "open",
+   "deadline": "2027-04-22",
+   "programme": "ESC",
+   "kind": "topic",
+   "budget": 11400000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ESC-HUMAID-2027-VOLUN"
+  },
+  {
    "id": "CREA-CROSS-2027-INNOVLAB",
    "title": "Creative Innovation Lab",
    "status": "open",
@@ -2266,6 +2266,16 @@
    "kind": "topic",
    "budget": 100000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-DEFENCE-01"
+  },
+  {
+   "id": "FOREST-48213468",
+   "title": "ForestPathways – Building Knowledge and Solutions for Resilient Forests and Sustainable Forest-Based Futures",
+   "status": "open",
+   "deadline": "2027-06-02",
+   "programme": "HORIZON",
+   "kind": "cascade",
+   "budget": 40000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48213468"
   },
   {
    "id": "SBEP-44092120",
@@ -3056,16 +3066,6 @@
    "kind": "topic",
    "budget": 5750000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/JUST-2027-JCOO-CRIMINAL"
-  },
-  {
-   "id": "ESC-HUMAID-2027-VOLUN",
-   "title": "Volunteering in support of humanitarian aid operations",
-   "status": "forthcoming",
-   "deadline": "2027-04-22",
-   "programme": "ESC",
-   "kind": "topic",
-   "budget": 11400000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ESC-HUMAID-2027-VOLUN"
   },
   {
    "id": "HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage",
@@ -5009,12 +5009,12 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-02T00:55:02+00:00",
-  "total": 34072,
-  "eu": 233,
+  "updated": "2026-12-02T10:54:25+00:00",
+  "total": 34073,
+  "eu": 234,
   "ted": 33839,
-  "closingIn30Days": 24379,
-  "closingIn7Days": 9052,
+  "closingIn30Days": 24378,
+  "closingIn7Days": 9049,
   "countries": {
    "DEU": 7761,
    "POL": 4051,
@@ -5067,42 +5067,42 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-02T01:03:52+00:00",
-  "total": 7465,
+  "updated": "2026-12-02T11:01:48+00:00",
+  "total": 7644,
   "levels": {
-   "nacional": 1465,
-   "autonomico": 1628,
-   "diputacion": 422,
-   "comarca": 91,
-   "ayuntamiento": 3297,
-   "otros": 562
+   "nacional": 1466,
+   "autonomico": 1731,
+   "diputacion": 426,
+   "comarca": 95,
+   "ayuntamiento": 3345,
+   "otros": 581
   },
-  "closingIn7Days": 3004,
-  "closingIn30Days": 6883,
+  "closingIn7Days": 2999,
+  "closingIn30Days": 7034,
   "regions": {
-   "Andalucía": 1065,
+   "Andalucía": 1081,
    "Aragón": 227,
    "Asturias": 137,
    "Canarias": 245,
    "Cantabria": 79,
    "Castilla y León": 309,
    "Castilla-La Mancha": 243,
-   "Cataluña": 1198,
+   "Cataluña": 1297,
    "Ceuta": 14,
-   "Comunidad de Madrid": 444,
+   "Comunidad de Madrid": 470,
    "Comunitat Valenciana": 570,
    "Extremadura": 243,
-   "Galicia": 260,
+   "Galicia": 267,
    "Illes Balears": 154,
    "La Rioja": 64,
    "Melilla": 17,
-   "Navarra": 91,
-   "País Vasco": 483,
+   "Navarra": 98,
+   "País Vasco": 506,
    "Región de Murcia": 155
   },
   "regionLevels": {
    "Andalucía": {
-    "autonomico": 180,
+    "autonomico": 196,
     "ayuntamiento": 692,
     "otros": 83,
     "diputacion": 99,
@@ -5147,11 +5147,11 @@
     "comarca": 3
    },
    "Cataluña": {
-    "ayuntamiento": 573,
-    "autonomico": 409,
-    "otros": 156,
-    "comarca": 18,
-    "diputacion": 42
+    "ayuntamiento": 610,
+    "autonomico": 458,
+    "otros": 163,
+    "comarca": 22,
+    "diputacion": 44
    },
    "Ceuta": {
     "autonomico": 9,
@@ -5159,7 +5159,7 @@
     "otros": 1
    },
    "Comunidad de Madrid": {
-    "autonomico": 197,
+    "autonomico": 223,
     "ayuntamiento": 222,
     "comarca": 8,
     "otros": 17
@@ -5179,10 +5179,10 @@
     "comarca": 1
    },
    "Galicia": {
-    "ayuntamiento": 159,
-    "autonomico": 44,
+    "ayuntamiento": 160,
+    "autonomico": 47,
     "diputacion": 19,
-    "otros": 38
+    "otros": 41
    },
    "Illes Balears": {
     "diputacion": 34,
@@ -5201,16 +5201,16 @@
     "autonomico": 17
    },
    "Navarra": {
-    "ayuntamiento": 44,
+    "ayuntamiento": 45,
     "comarca": 1,
-    "autonomico": 24,
-    "otros": 22
+    "autonomico": 28,
+    "otros": 24
    },
    "País Vasco": {
-    "autonomico": 117,
-    "ayuntamiento": 219,
-    "otros": 123,
-    "diputacion": 17,
+    "autonomico": 122,
+    "ayuntamiento": 228,
+    "otros": 130,
+    "diputacion": 19,
     "comarca": 7
    },
    "Región de Murcia": {
@@ -5273,66 +5273,66 @@
    "Ávila": 18
   },
   "nature": {
-   "works": 1821,
-   "services": 3547,
-   "supplies": 1894,
-   "other": 203
+   "works": 1863,
+   "services": 3628,
+   "supplies": 1947,
+   "other": 206
   },
   "funds": {
-   "none": 7076,
-   "eu": 360,
-   "ngeu": 29
+   "none": 7246,
+   "eu": 368,
+   "ngeu": 30
   },
   "award": {
-   "unknown": 2322,
+   "unknown": 2501,
    "quality": 4112,
    "price": 1031
   },
-  "splitIntoLots": 1269,
-  "concessions": 110,
+  "splitIntoLots": 1302,
+  "concessions": 114,
   "duplicatesDropped": 1,
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-02T01:05:21+00:00",
-  "total": 2456,
+  "updated": "2026-12-02T11:04:32+00:00",
+  "total": 2581,
   "levels": {
-   "nacional": 176,
-   "autonomico": 434,
-   "diputacion": 127,
-   "comarca": 144,
-   "ayuntamiento": 803,
-   "otros": 772
+   "nacional": 182,
+   "autonomico": 454,
+   "diputacion": 139,
+   "comarca": 153,
+   "ayuntamiento": 841,
+   "otros": 812
   },
-  "closingIn7Days": 712,
-  "closingIn30Days": 2068,
+  "closingIn7Days": 724,
+  "closingIn30Days": 2138,
   "regions": {
-   "Abruzzo": 56,
+   "Abruzzo": 59,
    "Basilicata": 9,
    "Calabria": 92,
-   "Campania": 160,
-   "Emilia-Romagna": 84,
-   "Friuli-Venezia Giulia": 53,
-   "Lazio": 224,
-   "Liguria": 35,
-   "Lombardia": 231,
-   "Marche": 57,
-   "Molise": 12,
-   "Piemonte": 124,
-   "Puglia": 160,
-   "Sardegna": 67,
-   "Sicilia": 115,
-   "Toscana": 138,
-   "Trentino-Alto Adige": 64,
-   "Umbria": 32,
+   "Campania": 170,
+   "Emilia-Romagna": 91,
+   "Friuli-Venezia Giulia": 58,
+   "Lazio": 235,
+   "Liguria": 39,
+   "Lombardia": 245,
+   "Marche": 59,
+   "Molise": 13,
+   "Piemonte": 129,
+   "Puglia": 171,
+   "Sardegna": 69,
+   "Sicilia": 123,
+   "Toscana": 141,
+   "Trentino-Alto Adige": 67,
+   "Umbria": 33,
    "Valle d'Aosta": 6,
-   "Veneto": 136
+   "Veneto": 146
   },
   "regionLevels": {
    "Abruzzo": {
     "ayuntamiento": 11,
-    "autonomico": 20,
-    "otros": 17,
+    "autonomico": 21,
+    "otros": 19,
     "diputacion": 4,
     "comarca": 4
    },
@@ -5347,101 +5347,101 @@
     "ayuntamiento": 47
    },
    "Campania": {
-    "ayuntamiento": 76,
-    "otros": 33,
+    "ayuntamiento": 78,
+    "otros": 35,
     "comarca": 13,
-    "autonomico": 30,
-    "diputacion": 8
+    "autonomico": 32,
+    "diputacion": 12
    },
    "Emilia-Romagna": {
-    "ayuntamiento": 16,
+    "ayuntamiento": 18,
     "autonomico": 19,
-    "otros": 38,
+    "otros": 42,
     "comarca": 6,
-    "diputacion": 5
+    "diputacion": 6
    },
    "Friuli-Venezia Giulia": {
-    "ayuntamiento": 9,
+    "ayuntamiento": 10,
+    "autonomico": 28,
     "otros": 18,
-    "autonomico": 24,
     "diputacion": 2
    },
    "Lazio": {
-    "otros": 128,
-    "autonomico": 38,
-    "ayuntamiento": 44,
+    "otros": 133,
+    "autonomico": 40,
+    "ayuntamiento": 46,
     "comarca": 7,
-    "diputacion": 7
+    "diputacion": 9
    },
    "Liguria": {
-    "otros": 16,
-    "ayuntamiento": 14,
+    "otros": 19,
+    "ayuntamiento": 15,
     "diputacion": 2,
     "autonomico": 3
    },
    "Lombardia": {
-    "ayuntamiento": 85,
-    "autonomico": 29,
-    "otros": 103,
-    "comarca": 6,
-    "diputacion": 8
+    "ayuntamiento": 91,
+    "autonomico": 31,
+    "otros": 106,
+    "comarca": 7,
+    "diputacion": 10
    },
    "Marche": {
     "diputacion": 4,
     "otros": 17,
-    "ayuntamiento": 19,
+    "ayuntamiento": 21,
     "autonomico": 15,
     "comarca": 2
    },
    "Molise": {
     "autonomico": 1,
-    "ayuntamiento": 6,
+    "ayuntamiento": 7,
     "comarca": 4,
     "otros": 1
    },
    "Piemonte": {
-    "ayuntamiento": 44,
+    "ayuntamiento": 46,
     "otros": 49,
-    "autonomico": 20,
+    "autonomico": 22,
     "comarca": 7,
-    "diputacion": 4
+    "diputacion": 5
    },
    "Puglia": {
-    "comarca": 28,
-    "autonomico": 30,
-    "ayuntamiento": 68,
-    "otros": 31,
+    "comarca": 32,
+    "autonomico": 31,
+    "ayuntamiento": 72,
+    "otros": 33,
     "diputacion": 3
    },
    "Sardegna": {
     "ayuntamiento": 29,
     "otros": 5,
     "autonomico": 18,
-    "comarca": 10,
-    "diputacion": 5
+    "comarca": 11,
+    "diputacion": 6
    },
    "Sicilia": {
-    "ayuntamiento": 35,
-    "otros": 34,
-    "autonomico": 29,
+    "ayuntamiento": 38,
+    "otros": 38,
+    "autonomico": 30,
     "diputacion": 16,
     "comarca": 1
    },
    "Toscana": {
-    "ayuntamiento": 73,
+    "ayuntamiento": 75,
     "otros": 36,
-    "autonomico": 18,
+    "autonomico": 19,
     "comarca": 8,
     "diputacion": 3
    },
    "Trentino-Alto Adige": {
-    "otros": 30,
-    "autonomico": 26,
+    "otros": 32,
+    "autonomico": 27,
     "ayuntamiento": 8
    },
    "Umbria": {
     "ayuntamiento": 6,
-    "otros": 11,
+    "otros": 12,
     "autonomico": 14,
     "comarca": 1
    },
@@ -5450,9 +5450,9 @@
     "otros": 4
    },
    "Veneto": {
-    "ayuntamiento": 48,
-    "otros": 65,
-    "autonomico": 19,
+    "ayuntamiento": 53,
+    "otros": 69,
+    "autonomico": 20,
     "diputacion": 2,
     "comarca": 2
    }
@@ -5465,45 +5465,45 @@
    "Ascoli Piceno": 4,
    "Asti": 6,
    "Avellino": 15,
-   "Bari": 48,
-   "Barletta-Andria-Trani": 19,
+   "Bari": 50,
+   "Barletta-Andria-Trani": 20,
    "Belluno": 8,
    "Benevento": 12,
-   "Bergamo": 19,
+   "Bergamo": 20,
    "Biella": 5,
    "Bologna": 24,
-   "Bolzano/Bozen": 39,
-   "Brescia": 28,
-   "Brindisi": 11,
+   "Bolzano/Bozen": 40,
+   "Brescia": 31,
+   "Brindisi": 12,
    "Cagliari": 34,
-   "Caltanissetta": 2,
-   "Campobasso": 11,
-   "Caserta": 16,
+   "Caltanissetta": 3,
+   "Campobasso": 12,
+   "Caserta": 20,
    "Catania": 22,
    "Catanzaro": 20,
    "Chieti": 11,
-   "Como": 18,
+   "Como": 19,
    "Cosenza": 36,
    "Cremona": 7,
    "Crotone": 4,
    "Cuneo": 14,
    "Enna": 3,
    "Fermo": 2,
-   "Ferrara": 6,
-   "Firenze": 45,
-   "Foggia": 30,
-   "Forlì-Cesena": 5,
-   "Frosinone": 10,
-   "Genova": 25,
-   "Gorizia": 4,
+   "Ferrara": 8,
+   "Firenze": 46,
+   "Foggia": 33,
+   "Forlì-Cesena": 8,
+   "Frosinone": 11,
+   "Genova": 28,
+   "Gorizia": 5,
    "Grosseto": 11,
    "Imperia": 1,
    "Isernia": 2,
-   "L'Aquila": 19,
-   "La Spezia": 5,
-   "Latina": 13,
-   "Lecce": 32,
-   "Lecco": 13,
+   "L'Aquila": 20,
+   "La Spezia": 6,
+   "Latina": 14,
+   "Lecce": 33,
+   "Lecco": 14,
    "Livorno": 21,
    "Lodi": 2,
    "Lucca": 19,
@@ -5511,89 +5511,89 @@
    "Mantova": 10,
    "Massa-Carrara": 5,
    "Matera": 4,
-   "Messina": 28,
-   "Milano": 77,
-   "Modena": 6,
-   "Monza e della Brianza": 9,
-   "Napoli": 81,
+   "Messina": 30,
+   "Milano": 82,
+   "Modena": 7,
+   "Monza e della Brianza": 11,
+   "Napoli": 85,
    "Novara": 15,
    "Nuoro": 8,
    "Oristano": 1,
-   "Padova": 29,
-   "Palermo": 29,
+   "Padova": 31,
+   "Palermo": 30,
    "Parma": 10,
-   "Pavia": 18,
-   "Perugia": 25,
-   "Pesaro e Urbino": 12,
-   "Pescara": 13,
+   "Pavia": 19,
+   "Perugia": 26,
+   "Pesaro e Urbino": 14,
+   "Pescara": 15,
    "Piacenza": 8,
    "Pisa": 16,
    "Pistoia": 2,
    "Pordenone": 7,
    "Potenza": 5,
    "Prato": 6,
-   "Ragusa": 14,
-   "Ravenna": 11,
+   "Ragusa": 16,
+   "Ravenna": 12,
    "Reggio Calabria": 18,
    "Reggio nell'Emilia": 10,
-   "Rieti": 4,
+   "Rieti": 5,
    "Rimini": 9,
-   "Roma": 227,
-   "Rovigo": 3,
-   "Salerno": 41,
-   "Sassari": 17,
+   "Roma": 235,
+   "Rovigo": 4,
+   "Salerno": 43,
+   "Sassari": 19,
    "Savona": 4,
-   "Siena": 12,
-   "Siracusa": 7,
+   "Siena": 14,
+   "Siracusa": 8,
    "Sondrio": 5,
    "Sud Sardegna": 8,
-   "Taranto": 23,
+   "Taranto": 26,
    "Teramo": 15,
    "Terni": 8,
-   "Torino": 68,
-   "Trapani": 8,
-   "Trento": 25,
-   "Treviso": 17,
-   "Trieste": 16,
-   "Udine": 21,
+   "Torino": 73,
+   "Trapani": 9,
+   "Trento": 27,
+   "Treviso": 18,
+   "Trieste": 17,
+   "Udine": 22,
    "Valle d'Aosta/Vallée d'Aoste": 7,
    "Varese": 28,
-   "Venezia": 29,
+   "Venezia": 32,
    "Verbano-Cusio-Ossola": 2,
    "Vercelli": 5,
-   "Verona": 25,
+   "Verona": 28,
    "Vibo Valentia": 14,
-   "Vicenza": 29,
+   "Vicenza": 30,
    "Viterbo": 10
   },
   "nature": {
-   "supplies": 547,
-   "services": 1404,
-   "works": 505
+   "supplies": 573,
+   "services": 1478,
+   "works": 530
   },
   "funds": {
-   "unknown": 2405,
-   "eu": 44,
-   "ngeu": 7
+   "unknown": 2521,
+   "eu": 50,
+   "ngeu": 10
   },
   "award": {
-   "quality": 1101,
-   "unknown": 854,
-   "price": 501
+   "quality": 1146,
+   "unknown": 909,
+   "price": 526
   },
   "value": {
-   "250k": 1839,
-   "500k": 1464,
-   "1M": 996
+   "250k": 1926,
+   "500k": 1531,
+   "1M": 1031
   },
-  "ti": 132,
-  "onTED": 1305,
-  "marketConsultations": 362,
+  "ti": 138,
+  "onTED": 1362,
+  "marketConsultations": 393,
   "noCpvCode": 46,
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-02T01:05:38+00:00",
+  "updated": "2026-12-02T11:04:47+00:00",
   "total": 1118,
   "levels": {
    "nacional": 482,
@@ -5757,8 +5757,8 @@
    "title": "EU calls closing before the end of the year",
    "short": "Closing this year",
    "old": "/calls/calls-2026",
-   "count": 19,
-   "open": 19
+   "count": 18,
+   "open": 18
   },
   {
    "slug": "cascade-funding",
@@ -5846,7 +5846,7 @@
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
    "count": 116,
-   "open": 81
+   "open": 82
   },
   {
    "slug": "international-cooperation",
@@ -5858,6 +5858,36 @@
   }
  ],
  "news": [
+  {
+   "title": "Spain clears €156.8m for ISCIII's 2027 health research call",
+   "url": "https://news.ullswaterinvestments.com/2026/12/isciii-strategic-action-health-2027-157-million/",
+   "summary": "The Council of Ministers lets the Carlos III Health Institute process its 2027 Strategic Action in Health call early, with €156.8 million spread over 2027–2031.",
+   "category": "Health & Health Data",
+   "date": "2026-12-01",
+   "title_es": "España habilita 156,8 millones para la convocatoria 2027 de salud del ISCIII",
+   "summary_es": "El Consejo de Ministros permite al Instituto de Salud Carlos III tramitar de forma anticipada la Acción Estratégica en Salud 2027, con 156,8 millones de euros repartidos entre 2027 y 2031.",
+   "category_es": "Salud y datos sanitarios"
+  },
+  {
+   "title": "Commission partly clears Spain's final €25.9bn recovery payment",
+   "url": "https://news.ullswaterinvestments.com/2026/11/spain-final-recovery-payment-25-9-billion-partial-green-light/",
+   "summary": "Brussels backs most of Spain's seventh and last NextGenerationEU payment request, flags seven unmet milestones and targets and confirms a €627 million cut.",
+   "category": "Spain",
+   "date": "2026-11-30",
+   "title_es": "Bruselas avala en parte el último pago de 25.900 millones a España",
+   "summary_es": "La Comisión respalda la mayor parte de la séptima y última solicitud de pago de España de NextGenerationEU, señala siete hitos y objetivos incumplidos y confirma un recorte de 627 millones.",
+   "category_es": "España"
+  },
+  {
+   "title": "Industrial AI blueprint sets ten game changers for Europe",
+   "url": "https://news.ullswaterinvestments.com/2026/11/industrial-ai-blueprint-snabe-ten-game-changers/",
+   "summary": "Special Envoy Jim Hagemann Snabe hands von der Leyen a blueprint naming six priority sectors and ten initiatives to speed up industrial AI adoption in Europe.",
+   "category": "Digital & AI",
+   "date": "2026-11-30",
+   "title_es": "Un plan de IA industrial propone diez iniciativas clave para Europa",
+   "summary_es": "El enviado especial Jim Hagemann Snabe entrega a Von der Leyen un plan que identifica seis sectores prioritarios y diez iniciativas para acelerar la adopción de la IA industrial en Europa.",
+   "category_es": "Digital e IA"
+  },
   {
    "title": "Spain sets rules for Red.es quantum technology grants",
    "url": "https://news.ullswaterinvestments.com/2026/11/spain-quantum-technologies-aid-red-es-regulatory-bases/",
@@ -5947,36 +5977,6 @@
    "title_es": "Avales del Estado de hasta 1.000 M€ para renovar y descarbonizar la flota mercante",
    "summary_es": "Los avales, disponibles hasta 2029, forman parte del Real Decreto-ley de transporte para 2027.",
    "category_es": "Clima y energía"
-  },
-  {
-   "title": "Spain clears €40 million call for job-creating business projects in just transition areas",
-   "url": "https://news.ullswaterinvestments.com/2026/11/spain-just-transition-40-million-business-call/",
-   "summary": "The Council of Ministers authorises the Just Transition Institute to launch its 2026 call for business projects in areas hit by the closure of coal mines and coal and nuclear power plants.",
-   "category": "Spain",
-   "date": "2026-11-25",
-   "title_es": "El Gobierno autoriza una convocatoria de 40 M€ para proyectos empresariales en zonas de transición justa",
-   "summary_es": "El Consejo de Ministros autoriza al Instituto para la Transición Justa a convocar en 2026 ayudas a proyectos empresariales en zonas afectadas por el cierre de minas y centrales de carbón y nucleares.",
-   "category_es": "España"
-  },
-  {
-   "title": "Spain adds €200 million to its FIEM credit line for SME exporters",
-   "url": "https://news.ullswaterinvestments.com/2026/11/spain-fiem-sme-line-200-million/",
-   "summary": "The Council of Ministers lifts the FIEM line for SMEs and small export and investment projects from €400 million to €600 million, after a record year.",
-   "category": "Spain",
-   "date": "2026-11-25",
-   "title_es": "España amplía en 200 M€ la línea FIEM para pymes exportadoras",
-   "summary_es": "El Consejo de Ministros eleva de 400 a 600 M€ la línea FIEM para pymes y pequeños proyectos de exportación e inversión, tras un año récord.",
-   "category_es": "España"
-  },
-  {
-   "title": "Spain backs battery assembly plants for the automotive sector in Valencia and Castile and León",
-   "url": "https://news.ullswaterinvestments.com/2026/11/spain-battery-assembly-automotive-valencia-castile-leon/",
-   "summary": "Two Royal Decrees give €4 million to the Valencia region and €3 million to Castile and León, which must at least match the amounts.",
-   "category": "Spain",
-   "date": "2026-11-25",
-   "title_es": "Industria apoya plantas de ensamblaje de baterías de automoción en la Comunitat Valenciana y Castilla y León",
-   "summary_es": "Dos Reales Decretos conceden 4 M€ a la Comunitat Valenciana y 3 M€ a Castilla y León, que deben aportar al menos la misma cantidad.",
-   "category_es": "España"
   }
  ],
  "events": [
