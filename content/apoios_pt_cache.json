@@ -140,7 +140,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-08-12",
+"alterado": "2026-12-03",
 "codigo": "ACORES2030-2025-19",
 "decisao_dias": 60,
 "documentos": [
@@ -240,7 +240,7 @@
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F8%2Ff90a925d-7bfc-4971-b2ad-17232199e3cc%2F5ba84e09-8e72-4a6d-8d48-cab61eaf444c&filename=ACORES2030-2025-19+-+5.1+-+5%C2%AA+Altera%C3%A7%C3%A3o.pdf"
 }
 ],
-"dotacao": 11000000,
+"dotacao": 11000000.0,
 "estado_api": 7,
 "fim": "2026-12-31",
 "fundos": [
@@ -263,8 +263,8 @@
 "publicado": "2025-09-30",
 "territorial": null,
 "tipologias": [
-"Reabilitação e regeneração urbanas",
-"Cidades digitais"
+"Cidades digitais",
+"Reabilitação e regeneração urbanas"
 ],
 "titulo": "Promoção do desenvolvimento social, económico e ambiental integrado e inclusivo, a cultura, o património natural, o turismo sustentável e a segurança nas zonas urbanas",
 "titulo_en": "Promoting integrated and inclusive social, economic and environmental development, culture, natural heritage, sustainable tourism and safety in urban areas"
@@ -2380,7 +2380,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-09-29",
+"alterado": "2026-12-03",
 "codigo": "ALGARVE-2024-30",
 "decisao_dias": 60,
 "documentos": [
@@ -14852,7 +14852,7 @@
 "acoes": [
 "Execução da Estratégias de Desenvolvimento Local"
 ],
-"alterado": "2026-11-17",
+"alterado": "2026-12-03",
 "codigo": "MAR2030-2026-35",
 "decisao_dias": 60,
 "documentos": [
@@ -18054,7 +18054,7 @@
 "acoes": [
 "Habitação social (RSO5.3)"
 ],
-"alterado": "2026-07-10",
+"alterado": "2026-12-03",
 "codigo": "NORTE2030-2026-17",
 "decisao_dias": 60,
 "documentos": [
@@ -18077,11 +18077,16 @@
 "nome": "NORTE2030-2026-17_Habitação Social (IT)_10-07-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F7%2Fe2bc66f7-178d-48e0-a909-ee96c2960fc9%2Feaa0644c-73d1-41d3-ace8-b4808a7bfe98&filename=NORTE2030-2026-17_Habita%C3%A7%C3%A3o+Social+%28IT%29_10-07-2026.pdf"
+},
+{
+"nome": "Alteração_NORTE2030-2026-17_Habitação Social (IT)_25-11-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fe2bc66f7-178d-48e0-a909-ee96c2960fc9%2Fbc5c3da7-bd60-46b4-8ad5-17780c0aed1e&filename=Altera%C3%A7%C3%A3o_NORTE2030-2026-17_Habita%C3%A7%C3%A3o+Social+%28IT%29_25-11-2026.pdf"
 }
 ],
 "dotacao": 134000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
