@@ -4,6 +4,7 @@
 Pulls live data from the Ullswater subdomains (calls, news, events) at build time,
 renders every page into site/, and writes redirect stubs for the old Google Sites URLs.
 Set STAGING=1 to build the review copy (noindex)."""
+import html as _html
 import json
 import os
 import re
@@ -650,6 +651,38 @@ ULANG = _ulang()
 
 # "Asistente de ayudas" chat (Worker ullswater-ai, code in the ullswater-calls repo: worker/widget.src.js). Same script on every site of the network.
 CHAT_WIDGET = '<script src="https://api.ullswaterinvestments.com/widget.js" defer data-site="www"></script>'
+
+
+def _cut(text, limit):
+    """Cut at the last word that fits and add an ellipsis (what Google would show anyway)."""
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:·|–-")
+    return cut + "…"
+
+
+def trim_meta(site):
+    """Audit items 71 and 72: <title> of at most 65 characters (brand dropped first) and meta description of at most 160.
+    Only the tags Google reads change; the h1 and the page text stay complete."""
+    n = 0
+    for f in site.rglob("*.html"):
+        s = f.read_text(encoding="utf-8")
+        o = s
+        m = re.search(r"<title>(.*?)</title>", s, re.S)
+        if m and len(_html.unescape(m.group(1))) > 65:
+            t = _html.unescape(m.group(1))
+            t = re.sub(r"\s*\|\s*Ullswater Investments$", "", t)
+            s = s.replace(m.group(0), "<title>" + escape(_cut(t, 65)) + "</title>", 1)
+        m = re.search(r'<meta name="description" content="(.*?)">', s, re.S)
+        if m and len(_html.unescape(m.group(1))) > 160:
+            s = s.replace(m.group(0), '<meta name="description" content="' + escape(_cut(_html.unescape(m.group(1)), 160)) + '">', 1)
+        if s != o:
+            f.write_text(s, encoding="utf-8")
+            n += 1
+    return n
+
+
+NOT_FOUND = "/not-found/"
 
 
 def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=True):
@@ -1399,7 +1432,12 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(redirect_stub(new), encoding="utf-8")
     (SITE / "404.html").write_text(page("/404.html", "Page not found | Ullswater Investments", "Page not found.",
-        hero("404", "Page not found", "The page you are looking for has moved or no longer exists.", actions=f'<a class="btn" href="/">Home</a><a class="btn ghost" href="{C.CALLS}/">Open EU calls</a>'), themes, bilingual=False), encoding="utf-8")
+        hero("404", "Page not found", "The page you are looking for has moved or no longer exists.", actions=f'<a class="btn" href="/">Home</a><a class="btn ghost" href="{C.CALLS}/">Open EU calls</a>'), themes, bilingual=False)
+        .replace("</title>", "</title><script>(function(){var m=location.pathname.match(/^\\/(es|it|pt)\\//);if(m)location.replace('/'+m[1]+'" + NOT_FOUND + "')})()</script>", 1), encoding="utf-8")
+    # Audit item 17: «not found» page in every language; 404.html sends /es/, /it/ and /pt/ addresses to it (kept out of the sitemap)
+    pages[NOT_FOUND] = page(NOT_FOUND, "Page not found | Ullswater Investments", "Page not found.", hero("404", "Page not found",
+        "The page you are looking for has moved or no longer exists.", actions=f'<a class="btn" href="/">Home</a><a class="btn ghost" href="{C.CALLS}/">Open EU calls</a>'),
+        themes).replace('<meta name="robots" content="index,follow,max-image-preview:large">', '<meta name="robots" content="noindex,follow">')
     es_count, missing = build_es(pages, live)
     it_count, it_missing = build_it(pages)
     pt_count, pt_missing = build_intl(pages, "pt")
@@ -1414,7 +1452,7 @@ def main():
                 + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}/{l}{u}"/>' for l, on in INTL_LIVE.items() if on)
                 + f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{u}"/>')
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
-        + "".join(f"<url><loc>{BASE}{p}{u}</loc><lastmod>{today}</lastmod>{alts(u)}</url>" for u in pages for p in ("", "/es") + tuple(f"/{l}" for l, on in INTL_LIVE.items() if on))
+        + "".join(f"<url><loc>{BASE}{p}{u}</loc><lastmod>{today}</lastmod>{alts(u)}</url>" for u in pages if u != NOT_FOUND for p in ("", "/es") + tuple(f"/{l}" for l, on in INTL_LIVE.items() if on))
         + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>" for u in ayudas_paths + (apoios_paths if PT_LIVE else []) + (agev_paths if IT_LIVE else [])) + "</urlset>\n", encoding="utf-8")
     # Sitemap index for the whole Ullswater network (www, project landings, calls, news, events).
     # Cross-subdomain entries are valid because the domain property ullswaterinvestments.com is verified in Search Console.
@@ -1462,7 +1500,7 @@ def main():
 - [EU Funding News]({C.NEWS}/) · [RSS]({C.NEWS}/feed.xml)
 - [EU Funding Events]({C.EVENTS}/)
 """, encoding="utf-8")
-    write_llms_full(pages)
+    write_llms_full({k: v for k, v in pages.items() if k != NOT_FOUND})
     # Audit Dec 2026, item 16: the news archive index (all languages) redirects to EU Funding News.
     for arch_path in ("news/archive", "es/news/archive", "it/news/archive", "pt/news/archive"):
         (SITE / arch_path).mkdir(parents=True, exist_ok=True)
@@ -1478,6 +1516,7 @@ def main():
             f.write(f"www.ullswaterinvestments.com{old},{new if new.startswith('http') else BASE + new},301\n")
     print(f"Italian site: {it_count} pages, {it_missing} texts still in English, live={IT_LIVE}")
     print(f"Portuguese site: {pt_count} pages, {pt_missing} texts still in English, live={PT_LIVE}")
+    print("titles and descriptions shortened:", trim_meta(SITE))
     print(f"Built {len(pages)} pages + {es_count} Spanish pages ({missing} texts still in English) and {len(redirects)} redirects (staging={STAGING})")
 
 
