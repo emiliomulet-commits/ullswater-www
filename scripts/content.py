@@ -15,6 +15,10 @@ MISSION = ("Our mission is to empower European innovation and sustainable growth
 TEAM = ("Our team of senior consultants brings together backgrounds in public finance, grant writing, venture capital and European policy. "
         "We understand not just the written rules of each call for proposals, but also the priorities and logic of the institutions behind it.")
 
+# Mejora 6 (auditoría dic. 2026): qué gana una empresa trabajando con Ullswater, en una frase, arriba de la portada.
+VALUE_PROP = ("One senior team finds the right call, builds the consortium and writes the proposal with you, "
+              "from the first idea to the signed grant agreement.")
+
 PARTNER_QUOTE = ("We work not as transactional consultants but as embedded strategic partners. EU funding demands clear communication and well-defined roles "
                  "among partners, so we join your team to co-develop the funding strategy from the ground up. We manage the whole process: identifying the right call, "
                  "building the consortium, writing the proposal and handling communication after submission. The result is a coherent, powerful application, "
@@ -315,7 +319,7 @@ PROJECTS_INTRO = ("We do not only advise on European funding. We sit inside the 
                   "The only exception is DR-MBANK, which is already funded and in execution.")
 PROJECTS_OPEN_NOTE = ("Projects marked \u201cOpen to new partners\u201d are in preparation: their consortia can still take on new partners and their "
                       "content reflects the current draft proposal. DR-MBANK is funded and in execution and does not accept new partners.")
-PROJECTS_STATS = [("50+", "projects since 2014"), ("14+", "countries in our consortia"), ("7", "new projects open now to NEW PARTNERS")]
+PROJECTS_STATS = [("50+", "projects by our team since 2014"), ("14+", "countries in our consortia"), ("7", "new projects open now to NEW PARTNERS")]
 PROJECTS_FEATURED = "dataspaces"  # European Data Spaces: our strongest line, in the large featured block
 PROJECTS = [
     # Broad own line of Ullswater and Software in a Box (not an ITEA/Eureka call): federated data spaces in several sectors.
