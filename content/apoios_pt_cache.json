@@ -273,7 +273,7 @@
 "acoes": [
 "Mobilidade Sustentável (RSO2.8)"
 ],
-"alterado": "2026-07-08",
+"alterado": "2026-12-03",
 "codigo": "ACORES2030-2025-20",
 "decisao_dias": 60,
 "documentos": [
@@ -353,7 +353,7 @@
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F7%2Fbb4b1ffc-37de-4682-85b4-e411611d2067%2F2c498e65-0975-4f25-b46c-85b397b2baec&filename=ACORES2030-2025-20+-+2.8+-+3%C2%AA+Altera%C3%A7%C3%A3o.pdf"
 }
 ],
-"dotacao": 2500000,
+"dotacao": 2500000.0,
 "estado_api": 7,
 "fim": "2026-12-31",
 "fundos": [
@@ -377,8 +377,8 @@
 "territorial": null,
 "tipologias": [
 "Transportes limpos (RAA)",
-"Mobilidade Ativa (pedonal e ciclável)",
-"Postos de carregamento (RAA)"
+"Postos de carregamento (RAA)",
+"Mobilidade Ativa (pedonal e ciclável)"
 ],
 "titulo": "Criação de ciclovias e Infraestruturas de mobilidade suave (ITI-CTU)",
 "titulo_en": "Creation of cycle paths and soft mobility infrastructures"
@@ -2250,7 +2250,7 @@
 }
 ],
 "dotacao": 3000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-03",
 "fundos": [
 "FSE+"
@@ -7550,7 +7550,7 @@
 "acoes": [
 "Promoção do emprego qualificado"
 ],
-"alterado": "2026-10-13",
+"alterado": "2026-12-03",
 "codigo": "ALT2030-2026-48",
 "decisao_dias": 60,
 "documentos": [
@@ -7572,7 +7572,7 @@
 {
 "nome": "ALT2030-2026-48 Republicação_13.10.2026.pdf",
 "tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2Fcb5756a1-a81b-4ff3-be49-57ee511b59c8%2Ff7b47b03-466c-4b7a-a45f-0dfb416926fc&filename=ALT2030-2026-48+Republica%C3%A7%C3%A3o_13.10.2026.pdf"
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fcb5756a1-a81b-4ff3-be49-57ee511b59c8%2F06f1fc12-5790-4f25-8036-c3510c5d2442&filename=ALT2030-2026-48+Republica%C3%A7%C3%A3o_13.10.2026.pdf"
 }
 ],
 "dotacao": 2125000,
@@ -7607,7 +7607,7 @@
 "acoes": [
 "Promoção do emprego qualificado"
 ],
-"alterado": "2026-10-13",
+"alterado": "2026-12-03",
 "codigo": "ALT2030-2026-49",
 "decisao_dias": 60,
 "documentos": [
@@ -7629,7 +7629,7 @@
 {
 "nome": "ALT2030-2026-49 Republicação_13.10.2026.pdf",
 "tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F66ae92d6-1ea7-44d3-9ba5-35e5b01af2ce%2F8aa2f394-30c4-444c-b062-888a7600afbd&filename=ALT2030-2026-49+Republica%C3%A7%C3%A3o_13.10.2026.pdf"
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F66ae92d6-1ea7-44d3-9ba5-35e5b01af2ce%2F3b7c395d-eb84-45ff-9ec9-8851392f9198&filename=ALT2030-2026-49+Republica%C3%A7%C3%A3o_13.10.2026.pdf"
 }
 ],
 "dotacao": 1400000,
@@ -12398,7 +12398,7 @@
 }
 ],
 "dotacao": 5500000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-03",
 "fundos": [
 "FEDER"
@@ -20744,5 +20744,5 @@
 }
 },
 "source": "https://portugal2030.pt/avisos/",
-"updated": "2026-12-03"
+"updated": "2026-12-04"
 }
