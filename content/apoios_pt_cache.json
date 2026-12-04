@@ -140,7 +140,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-12-03",
+"alterado": "2026-12-04",
 "codigo": "ACORES2030-2025-19",
 "decisao_dias": 60,
 "documentos": [
@@ -240,7 +240,7 @@
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F8%2Ff90a925d-7bfc-4971-b2ad-17232199e3cc%2F5ba84e09-8e72-4a6d-8d48-cab61eaf444c&filename=ACORES2030-2025-19+-+5.1+-+5%C2%AA+Altera%C3%A7%C3%A3o.pdf"
 }
 ],
-"dotacao": 11000000.0,
+"dotacao": 11980271.129999999,
 "estado_api": 7,
 "fim": "2026-12-31",
 "fundos": [
@@ -5170,7 +5170,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-11-30",
+"alterado": "2026-12-04",
 "codigo": "ALGARVE-2026-27",
 "decisao_dias": 60,
 "documentos": [
