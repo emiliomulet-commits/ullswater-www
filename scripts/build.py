@@ -231,7 +231,7 @@ a.card{text-decoration:none;color:inherit;transition:border-color .15s,box-shado
 .card.top{border-top:4px solid var(--gold)}
 .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;background:#eef1f8;color:var(--navy);border-radius:999px;padding:3px 10px;margin-bottom:10px;align-self:flex-start}
 .quote{border-left:4px solid var(--gold);padding:6px 0 6px 26px;font-size:18.5px;line-height:1.55;color:var(--navy);margin:0;font-weight:500}
-.quote cite{display:block;font-size:15px;color:var(--muted);font-style:normal;margin-top:14px;font-weight:600}
+.quote p{margin:0}.quote cite{display:block;font-size:15px;color:var(--muted);font-style:normal;margin-top:14px;font-weight:600}
 .flow{display:grid;grid-template-columns:repeat(3,1fr);gap:0;align-items:stretch;margin:30px 0}
 .flow div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;position:relative;text-align:center}
 .flow div+div{margin-left:38px}.flow div+div::before{content:"→";position:absolute;left:-31px;top:50%;transform:translateY(-50%);color:var(--gold2);font-size:24px;font-weight:700}
@@ -344,6 +344,13 @@ header.site .wrap{max-width:1280px;gap:12px}header.site .brand{flex:0 1 auto;min
 .hero.ai .pre{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 20px;line-height:1.6}.hero.ai .pre span{color:#fff;opacity:.85}
 .hero.ai h1{font-size:clamp(36px,5vw,64px);line-height:1.08;letter-spacing:-.02em;font-weight:700;margin:0 auto;max-width:1000px}.hero.ai h1.long{font-size:clamp(32px,4.3vw,56px);max-width:1080px}
 .hero.ai .lead{max-width:780px;margin:22px auto 0;color:#d5dcef;font-size:20px;line-height:1.5}
+.proof{max-width:900px;margin:22px auto 0}.proof.m{display:none}.proof .why{margin:0 auto;color:#fff;font-size:17px;font-weight:600;line-height:1.45;max-width:780px}
+.pstats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;margin:12px 0 0;padding:0;list-style:none;color:#cbd3ea;font-size:14px}
+.pstats strong{color:var(--gold);font-size:18px;margin-right:6px}
+@media (max-width:480px){header.site .wrap{gap:8px;padding-left:12px;padding-right:12px}header.site .brand{min-width:0;flex:1 1 auto}
+.lang a{padding:6px 6px;font-size:12px}.burger{flex-shrink:0;padding:0 2px}
+.hero.ai .pre{display:none}.hero.ai .wrap{padding:30px 16px 40px}.hero.ai h1.long{font-size:27px;line-height:1.15}.hero.ai .lead{font-size:16px;margin-top:14px}
+.ask{margin-top:20px!important}.btn{white-space:normal;text-align:center}.st{white-space:normal;width:auto;max-width:100%}.pj-row .a,.pj-row .b{flex-basis:100%;min-width:0;padding:22px 18px}.proof.d{display:none}.proof.m{display:block}.proof .why{font-size:15px}.pstats{font-size:13px;gap:6px 16px}.pstats strong{font-size:16px}}
 .ask{max-width:1000px;margin:40px auto 0;display:flex;align-items:center;gap:14px;background:#fff;border-radius:46px;height:80px;padding:0 14px 0 28px;box-shadow:0 18px 50px rgba(0,0,0,.28)}
 .ask .ic{display:flex;color:var(--gold2)}.ask .ic svg{width:24px;height:24px}
 .ask input{flex:1;border:0;outline:0;font:inherit;font-size:20px;color:var(--ink);background:transparent;min-width:0}.ask input::placeholder{color:#6b7280}
@@ -422,7 +429,7 @@ def breadcrumb_ld(path, title):
     items = [("Home", BASE + "/")]
     parts = [x for x in path.strip("/").split("/") if x]
     if len(parts) > 1 and parts[0] in ("guides", "news"):
-        items.append(({"guides": "EU funding guides", "news": "News archive"}[parts[0]], f"{BASE}/{parts[0]}/" if parts[0] == "guides" else f"{BASE}/news/archive/"))
+        items.append(({"guides": "EU funding guides", "news": "News archive"}[parts[0]], f"{BASE}/{parts[0]}/" if parts[0] == "guides" else f"{C.NEWS}/"))
     items.append((name, BASE + path))
     seen, out = set(), []
     for n, u in items:
@@ -627,7 +634,7 @@ FOOTER = f"""<footer class="site"><div class="wrap"><div class="cols">
 <div><h4>Services</h4><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/">Executive courses</a></div>
 <div><h4>Projects</h4>{"".join(f'<a href="{project_url(p)}"' + (' target="_blank" rel="noopener"' if p.get("url") else "") + f'>{escape(p["acronym"])}</a>' for p in C.PROJECTS if p.get("in_footer", True))}<a href="/projects/"><b>All projects →</b></a></div>
 <div><h4>Free tools</h4><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it>Public tenders in Spain</a><a href="/es/ayudas/" data-no-it>Grants in Spain (ES)</a><!--IT-FOOT--></div>
-<div><h4>Insights</h4><a href="{C.NEWS}/">EU Funding News</a><a href="{C.EVENTS}/">EU Funding Events</a><a href="/guides/">EU funding guides</a><a href="/news/archive/">News archive</a><a href="/about/">About us</a><a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn ↗</a><a href="{YOUTUBE}" target="_blank" rel="noopener me">YouTube ↗</a></div>
+<div><h4>Insights</h4><a href="{C.NEWS}/">EU Funding News</a><a href="{C.EVENTS}/">EU Funding Events</a><a href="/guides/">EU funding guides</a><a href="/about/">About us</a><a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn ↗</a><a href="{YOUTUBE}" target="_blank" rel="noopener me">YouTube ↗</a></div>
 </div><div class="legal"><span>© {date.today().year} Ullswater Investments S.L. · CIF B10740942</span><span><a href="/privacy/">Privacy</a><a href="/legal/">Legal notice</a><a href="/sitemap.xml">Sitemap</a></span></div></div></footer>"""
 
 
@@ -878,6 +885,15 @@ def benchmark_band():
 <ul class="bmp-facts"><li><strong>19</strong>regulations in 6 categories</li><li><strong>Free</strong>no fee and no prices requested</li><li><strong>31 Jan 2027</strong>deadline to send your profile</li><li><strong>50</strong>media outlets will receive the report</li></ul></div></div></section>"""
 
 
+def proof(where):
+    """Trust line of the home hero (audit Dec 2026, items 3, 6 and 10): value proposition and the team's track record,
+    from the same PROJECTS_STATS used on /projects/, so the figures cannot drift apart. Rendered twice: 'd' after the
+    lead (desktop) and 'm' after the question box (mobile), so the box stays in the first screen on phones."""
+    st = "".join(f"<li><strong>{n}</strong>{escape(t)}</li>" for n, t in C.PROJECTS_STATS[:2])
+    return (f'<div class="proof {where}"><p class="why">{escape(C.VALUE_PROP)}</p>'
+            f'<ul class="pstats">{st}<li><strong>2</strong>offices, in Madrid and Brussels</li></ul></div>')
+
+
 def ai_hero(st, ay=None, soon30=None, tn=None):
     """Home hero as an AI entry point (ARGOS style, Ullswater colours): a large question box for the Funding Assistant
     and the 20 key topics of the site as chips. Chips are plain links for crawlers and visitors without JavaScript."""
@@ -904,10 +920,12 @@ def ai_hero(st, ay=None, soon30=None, tn=None):
 <p class="pre">European funding advisors · Madrid · Brussels · <span>Funding Assistant · AI</span></p>
 <h1 id="hero-title" class="long">Unlock EU funding for your company and bid for public tenders across Europe.</h1>
 <p class="lead" data-it-text="Chiedi al nostro assistente IA per i finanziamenti informazioni su bandi UE, gare d'appalto in tutta Europa, i nostri progetti europei o i nostri servizi, oppure parti da uno dei temi principali." data-pt-text="Pergunte ao nosso assistente de IA para financiamento sobre concursos da UE, concursos públicos em toda a Europa, o Interreg Espanha-Portugal, os nossos projetos europeus ou os nossos serviços, ou comece por um dos temas principais.">Ask our AI Funding Assistant about EU calls, public tenders across Europe, grants in Spain, our European projects or our services, or start from one of the {len(C.TOPICS)} key topics.</p>
+{proof("d")}
 <form class="ask" id="ai-ask" role="search" action="{C.CALLS}/" method="get">
 <span class="ic" aria-hidden="true">{SPARK_SVG}</span>
 <label for="ai-q" class="vh">Your question</label><input id="ai-q" name="q" type="text" autocomplete="off" maxlength="1000" placeholder="Ask about EU funding, public tenders, grants or our services…">
 <button type="submit" aria-label="Send">{SEND_SVG}</button></form>
+{proof("m")}
 <nav class="tchips" aria-label="Key topics">{top}<button type="button" class="tchip more" aria-expanded="false" aria-controls="tall">See all {len(C.TOPICS)} topics</button></nav>
 <div class="tall" id="tall" hidden><div class="tgrid">{groups}</div></div>
 <p class="ai-note">AI answers can be wrong: always check the official source. Prefer a person? <a href="{C.BOOK}" target="_blank" rel="noopener">Talk to an expert ↗</a></p>
@@ -959,7 +977,7 @@ def home(live, themes, ay=None):
     vc = "".join(f'<div class="card"><div class="ic" aria-hidden="true">{i}</div><h3>{escape(t)}</h3><p>{escape(d)}</p></div>' for i, t, d in C.VC_DOMAINS)
     body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_grants_band(live.get("agevolazioni_it")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + portugal_tenders_band(live.get("tenders_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + projects_band() + f"""
 <section class="band"><div class="wrap split"><div><p class="kicker" style="color:var(--gold2)">Who we are</p><h2>Senior advisors for EU grants, loans and equity</h2>
-<p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote">{escape(C.PARTNER_QUOTE)}<cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>
+<p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote"><p>{escape(C.PARTNER_QUOTE)}</p><cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>
 <section class="band alt"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Our services</p><h2>From the right call to a funded project</h2><p class="sub">Three complementary services that take you from strategy to signed grant agreement or investment.</p><div class="grid g3">{svc}</div></div></section>
 <section class="band"><div class="wrap"><p class="kicker" style="color:var(--gold2)">An insider's guide</p><h2>How European funding works</h2><p class="sub">{escape(C.HOW_FUNDING)}</p><div class="grid g3">{explore}</div></div></section>
 {live_band}
@@ -1095,14 +1113,15 @@ def archive_pages(themes):
         items = "".join(f'<article class="card"><span class="tag">{escape(i["category"])}</span><h3>{escape(i["title"])}</h3><p>{escape(i["summary"])}</p>'
                         + (f'<a class="go" href="{escape(i["url"])}" target="_blank" rel="noopener">Source ↗</a>' if i["url"] else "") + "</article>" for i in a["items"])
         body = hero("EU funding news archive", escape(a["title"]), f'{len(a["items"])} key developments for innovators, researchers and SMEs ({escape(a["period"])}). For current news, see EU Funding News.',
-                    '<div class="crumbs"><a href="/">Home</a> › <a href="/news/archive/">News archive</a> › ' + escape(a["period"]) + "</div>",
+                    f'<div class="crumbs"><a href="/">Home</a> › <a href="{C.NEWS}/">EU Funding News</a> › ' + escape(a["period"]) + "</div>",
                     actions=f'<a class="btn" href="{C.NEWS}/">Latest EU funding news →</a>') + f'<section class="band"><div class="wrap"><div class="grid g3">{items}</div></div></section>'
         path = f"/news/archive/{key}/"
         out[path] = page(path, f"{a['title']} | Ullswater Investments", f"Archive briefing: {len(a['items'])} EU funding and policy developments, {a['period']}.", body, themes)
         tiles += f'<a class="card" href="{path}"><h3>{escape(a["period"])}</h3><p>{len(a["items"])} news items</p><span class="go">Read →</span></a>'
     body = hero("News archive", "EU funding news archive", "Earlier monthly briefings, kept for reference. Current news is published daily on EU Funding News.", crumbs("News archive"),
                 actions=f'<a class="btn" href="{C.NEWS}/">EU Funding News →</a>') + f'<section class="band"><div class="wrap"><div class="grid g3">{tiles}</div></div></section>'
-    out["/news/archive/"] = page("/news/archive/", "EU funding news archive | Ullswater Investments", "Archive of earlier EU funding news briefings by Ullswater Investments.", body, themes)
+    # Audit Dec 2026, item 16: the archive index stopped in Nov 2025. It now redirects to EU Funding News (stubs written in main());
+    # the two monthly briefings stay online because the old Google Sites URLs point to them.
     return out
 
 
@@ -1444,6 +1463,11 @@ def main():
 - [EU Funding Events]({C.EVENTS}/)
 """, encoding="utf-8")
     write_llms_full(pages)
+    # Audit Dec 2026, item 16: the news archive index (all languages) redirects to EU Funding News.
+    for arch_path in ("news/archive", "es/news/archive", "it/news/archive", "pt/news/archive"):
+        (SITE / arch_path).mkdir(parents=True, exist_ok=True)
+        (SITE / arch_path / "index.html").write_text(redirect_stub(C.NEWS + "/"), encoding="utf-8")
+    redirects["/news/archive"] = C.NEWS + "/"
     (SITE / "CNAME").write_text("new.ullswaterinvestments.com\n" if STAGING else "www.ullswaterinvestments.com\n", encoding="utf-8")
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
     key = (ROOT / "content" / "indexnow_key.txt").read_text().strip()
