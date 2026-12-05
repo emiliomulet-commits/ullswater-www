@@ -1,0 +1,75 @@
+// Audit item 30: open the key pages of the three sites on a small Android phone, an iPhone and a tablet
+// after every www publication (and once a day) and check what visitors see first.
+// Checks: page answers 200, has an h1, no horizontal scroll, no JavaScript errors. Screenshots go to the run's artifact.
+// Local test: BASE_MAP='{"https://www.ullswaterinvestments.com":"http://localhost:8000"}' node scripts/mobile_check.mjs
+import { chromium } from "playwright";
+import fs from "node:fs";
+
+const PAGES = [
+  "https://www.ullswaterinvestments.com/",
+  "https://www.ullswaterinvestments.com/es/",
+  "https://www.ullswaterinvestments.com/it/",
+  "https://www.ullswaterinvestments.com/pt/",
+  "https://www.ullswaterinvestments.com/es/eu-fund-matching/",
+  "https://www.ullswaterinvestments.com/es/ayudas/",
+  "https://calls.ullswaterinvestments.com/",
+  "https://calls.ullswaterinvestments.com/spain/",
+  "https://tenders.ullswaterinvestments.com/es/",
+  "https://tenders.ullswaterinvestments.com/es/espana/",
+];
+const DEVICES = [
+  { name: "android-360", viewport: { width: 360, height: 740 }, isMobile: true, hasTouch: true },
+  { name: "iphone-390", viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
+  { name: "tablet-768", viewport: { width: 768, height: 1024 }, isMobile: true, hasTouch: true },
+];
+const map = JSON.parse(process.env.BASE_MAP || "{}");
+const only = process.env.ONLY_HOST || "";
+const local = (u) => Object.entries(map).reduce((x, [a, b]) => x.replace(a, b), u);
+const out = "mobile-check";
+fs.mkdirSync(out, { recursive: true });
+
+const browser = await chromium.launch();
+const rows = [];
+let bad = 0;
+for (const d of DEVICES) {
+  const ctx = await browser.newContext({ viewport: d.viewport, isMobile: d.isMobile, hasTouch: d.hasTouch, deviceScaleFactor: 1 });
+  for (const url of PAGES.filter((u) => u.includes(only))) {
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on("pageerror", (e) => errors.push(e.message.split("\n")[0].slice(0, 120)));
+    let status = 0, info = {};
+    try {
+      const r = await page.goto(local(url), { waitUntil: "load", timeout: 45000 });
+      status = r ? r.status() : 0;
+      await page.waitForTimeout(1500);
+      info = await page.evaluate(() => {
+        const sw = document.documentElement.scrollWidth, w = window.innerWidth;
+        const wide = [];
+        if (sw > w + 1) document.querySelectorAll("body *").forEach((el) => {
+          const r = el.getBoundingClientRect();
+          if (r.width && r.right > w + 1 && getComputedStyle(el).position !== "fixed" && wide.length < 3)
+            wide.push(el.tagName.toLowerCase() + (el.className && typeof el.className === "string" ? "." + el.className.trim().split(/\s+/).join(".") : ""));
+        });
+        return { sw, w, h1: !!document.querySelector("h1"), wide };
+      });
+    } catch (e) {
+      errors.push("load: " + e.message.split("\n")[0].slice(0, 120));
+    }
+    const shot = `${out}/${d.name}_${url.replace(/^https:\/\//, "").replace(/[^a-z0-9]+/gi, "_").replace(/_$/, "")}.png`;
+    await page.screenshot({ path: shot }).catch(() => {});
+    const problems = [];
+    if (status !== 200) problems.push(`status ${status}`);
+    if (info.sw > info.w + 1) problems.push(`horizontal scroll ${info.sw}px > ${info.w}px (${(info.wide || []).join(", ")})`);
+    if (info.h1 === false) problems.push("no h1");
+    if (errors.length) problems.push("JS: " + errors.join(" | "));
+    if (problems.length) bad++;
+    rows.push(`| ${d.name} | ${url} | ${problems.length ? "❌ " + problems.join("; ") : "✅"} |`);
+    await page.close();
+  }
+  await ctx.close();
+}
+await browser.close();
+const report = `## Prueba en móvil y tableta\n\n${bad ? `**${bad} comprobaciones con problemas.**` : "Todo bien."}\n\n| Dispositivo | Página | Resultado |\n|---|---|---|\n${rows.join("\n")}\n`;
+fs.writeFileSync(`${out}/informe.md`, report);
+console.log(report);
+process.exit(bad ? 1 : 0);

@@ -1,0 +1,41 @@
+name: Mobile and tablet check (www, calls, tenders)
+# Audit item 30: after every www publication and once a day, open the key pages on a 360 px Android phone,
+# an iPhone and a tablet. Fails if a page does not answer, has no h1, scrolls sideways or throws a JavaScript error.
+# Screenshots of every page and device are kept for 14 days in the run's artifact. Reading only: it changes nothing.
+on:
+  workflow_run:
+    workflows: ["Build and deploy www"]
+    types: [completed]
+  schedule:
+    - cron: "41 8 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mobile-check
+  cancel-in-progress: true
+jobs:
+  check:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Playwright
+        run: |
+          npm install --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+      - name: Wait for the new pages to reach every server
+        if: github.event_name == 'workflow_run'
+        run: sleep 60
+      - name: Check pages
+        run: node scripts/mobile_check.mjs && cat mobile-check/informe.md >> "$GITHUB_STEP_SUMMARY" || { cat mobile-check/informe.md >> "$GITHUB_STEP_SUMMARY"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mobile-check-${{ github.run_id }}
+          path: mobile-check/
+          retention-days: 14
