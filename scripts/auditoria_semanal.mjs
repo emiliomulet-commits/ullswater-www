@@ -49,8 +49,35 @@ await paso("sitemaps", async () => {
   for (const h of HOSTS.slice(0, 5)) { const s = await sitemapUrls(h); out[h] = { status: s.status, total: s.urls.length, urls: s.urls }; }
   return out;
 });
+// La web cambia cada día: se guarda la lista de URL de esta semana y se compara con la de la ejecución anterior
+// (PREVIO = carpeta con el urls.json de la semana pasada, que el workflow descarga del artefacto anterior).
+const ACTUALES = Object.fromEntries(Object.entries(D.sitemaps || {}).map(([h, s]) => [h, s.urls || []]));
+fs.writeFileSync(`${OUT}/urls.json`, JSON.stringify(ACTUALES));
+let PREVIAS = null, HUELLAS_PREVIAS = {};
+try { PREVIAS = JSON.parse(fs.readFileSync(`${process.env.PREVIO || "previo"}/urls.json`, "utf8")); } catch (e) {}
+try { HUELLAS_PREVIAS = JSON.parse(fs.readFileSync(`${process.env.PREVIO || "previo"}/huellas.json`, "utf8")); } catch (e) {}
+await paso("cambios", async () => {
+  if (!PREVIAS) return { hayPrevio: false, nota: "Primera ejecución: no hay lista de la semana anterior para comparar." };
+  const out = {};
+  for (const [h, urls] of Object.entries(ACTUALES)) {
+    const antes = new Set(PREVIAS[h] || []), ahora = new Set(urls);
+    out[h] = { antes: antes.size, ahora: ahora.size, nuevas: urls.filter((u) => !antes.has(u)), desaparecidas: [...antes].filter((u) => !ahora.has(u)) };
+  }
+  // ¿las desaparecidas redirigen a otra página (bien) o dan 404 (mal)?
+  const desap = Object.values(out).flatMap((x) => x.desaparecidas);
+  const rs = await lotes(muestra(desap, 60), 8, (u) => pedir(u));
+  const destino = Object.fromEntries(rs.map((r, i) => [r.url, r.status]));
+  for (const x of Object.values(out)) { x.desaparecidasSinRedireccion = rs.filter((r) => r.status >= 400 || r.status === 0).map((r) => r.url).filter((u) => x.desaparecidas.includes(u)); x.nuevas = x.nuevas.slice(0, 200); x.desaparecidas = x.desaparecidas.slice(0, 200); }
+  return { hayPrevio: true, porWeb: out };
+});
+// Páginas a revisar a fondo: unas fijas de estructura + hasta 5 nuevas de la semana + muestra al azar del sitemap
+const FIJAS = CLAVE.filter((u) => /\.com\/((es|it|pt)\/)?$/.test(u));
+const NUEVAS = muestra(Object.values((D.cambios || {}).porWeb || {}).flatMap((x) => x.nuevas || []), 5);
+const RESTO = muestra(Object.values(ACTUALES).flat().filter((u) => !FIJAS.includes(u) && !NUEVAS.includes(u) && !/\.(pdf|xml|json)$/.test(u)), 14 - FIJAS.length - NUEVAS.length);
+const REVISAR = [...FIJAS, ...NUEVAS, ...RESTO];
+D.paginasRevisadas = { fijas: FIJAS, nuevas: NUEVAS, muestra: RESTO };
 await paso("enlaces", async () => {
-  const todas = Object.values(D.sitemaps || {}).flatMap((s) => s.urls || []);
+  const todas = Object.values(ACTUALES).flat();
   const urls = muestra(todas, 300);
   const res = await lotes(urls, 10, (u) => pedir(u, { method: "GET" }));
   const rotas = res.filter((r) => r.status !== 200).map((r, i) => ({ url: r.url, status: r.status, error: r.error }));
@@ -61,7 +88,6 @@ await paso("enlaces", async () => {
   const oficiales = fuera.filter((u) => /pap\.hacienda|infosubvenciones|ted\.europa|ec\.europa|europa\.eu|boe\.es|contrataciondelestado|gov\.it|gov\.pt|incentivos\.gov|base\.gov/.test(u));
   const rs = await lotes(muestra(oficiales, 100), 8, (u) => pedir(u, { timeout: 25000 }));
   const oficialesRotos = rs.filter((r) => r.status >= 400 || r.status === 0).map((r) => ({ url: r.url, status: r.status }));
-  for (const s of Object.values(D.sitemaps || {})) delete s.urls;
   return { revisadas: urls.length, rotas, salientesOficialesRevisados: rs.length, oficialesRotos };
 });
 await paso("redirecciones", async () => {
@@ -101,7 +127,7 @@ await paso("cabeceras", async () => {
 // A04 + A06 + A09 + A10 · navegador: SEO, contenido, formularios, cookies y terceros antes del consentimiento
 const browser = await chromium.launch();
 await paso("paginas", async () => {
-  const urls = CLAVE;
+  const urls = REVISAR;
   const out = [];
   for (const u of urls) {
     const ctx = await browser.newContext({ userAgent: UA + " Chrome", viewport: { width: 1280, height: 900 } });
@@ -132,6 +158,7 @@ await paso("paginas", async () => {
           formularios: qa("form").map((f) => ({ action: f.getAttribute("action") || "", campos: f.querySelectorAll("input,select,textarea").length, turnstile: !!f.querySelector(".cf-turnstile,[data-sitekey]"), privacidad: /privac|datos personales|personal data|dati personali|dados pessoais/i.test(f.innerText) })),
           ctas: qa("a").filter((a) => /experto|expert|preséntate|contact|agenda|book|esperto|especialista/i.test(a.textContent)).slice(0, 8).map((a) => ({ t: a.textContent.trim().slice(0, 60), h: a.getAttribute("href") })),
           imgSinAlt: qa("img:not([alt])").length,
+          huella: [document.title, [...document.querySelectorAll('h1,h2')].map((h) => h.textContent.trim()).join('|')].join(' · ').slice(0, 300),
           avisoIA: /asistente de ia|ai assistant|assistente ia|assistente de ia|resumen orientativo|indicative summary/i.test(txt),
         };
       });
@@ -148,7 +175,7 @@ await paso("paginas", async () => {
 await paso("axe", async () => {
   const axe = fs.readFileSync(new URL("../node_modules/axe-core/axe.min.js", import.meta.url), "utf8");
   const out = [];
-  for (const u of CLAVE) {
+  for (const u of REVISAR) {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
     try {
       await page.goto(local(u), { waitUntil: "load", timeout: 45000 });
@@ -177,8 +204,8 @@ await paso("lighthouse", async () => {
       out.push({ url: u, dispositivo: desktop ? "escritorio" : "móvil", rendimiento: Math.round(L.categories.performance.score * 100), accesibilidad: Math.round(L.categories.accessibility.score * 100), buenasPracticas: Math.round(L.categories["best-practices"].score * 100), seo: Math.round(L.categories.seo.score * 100), lcp_s: +(n("largest-contentful-paint") / 1000).toFixed(2), tbt_ms: Math.round(n("total-blocking-time")), cls: +n("cumulative-layout-shift").toFixed(3), ttfb_ms: Math.round(n("server-response-time") || 0), peso_kb: Math.round(n("total-byte-weight") / 1024), pesadas });
     } catch (e) { out.push({ url: u, dispositivo: desktop ? "escritorio" : "móvil", error: String(e.message).slice(0, 200) }); }
   };
-  for (const u of CLAVE) await correr(u, false);
-  for (const u of CLAVE.slice(0, 4)) await correr(u, true);
+  for (const u of REVISAR) await correr(u, false);
+  for (const u of FIJAS.slice(0, 4)) await correr(u, true);
   await chrome.kill();
   return out;
 });
@@ -215,11 +242,20 @@ await paso("asistente", async () => {
   return { raizStatus: raiz.status, widgetStatus: widget.status, widgetKb: Math.round(widget.body.length / 1024), widgetAvisoIA: /\bIA\b|\bAI\b/.test(widget.body), latencia_p50_ms: ms[Math.floor(ms.length / 2)], latencia_max_ms: ms[ms.length - 1], pruebas: res };
 });
 
+for (const s of Object.values(D.sitemaps || {})) delete s.urls;
+const HUELLAS = Object.fromEntries((D.paginas || []).filter((p) => p.huella).map((p) => [p.url, p.huella]));
+fs.writeFileSync(`${OUT}/huellas.json`, JSON.stringify({ ...HUELLAS_PREVIAS, ...HUELLAS }));
+for (const p of D.paginas || []) if (HUELLAS_PREVIAS[p.url] !== undefined) p.contenidoCambiado = HUELLAS_PREVIAS[p.url] !== p.huella;
 fs.writeFileSync(`${OUT}/datos.json`, JSON.stringify(D, null, 1));
 
 // Resumen legible para el issue
 const L = [`# Auditoría semanal · datos ${D.fecha.slice(0, 10)}`, "", "Datos en vivo para los agentes A01–A10. Completo en el comentario «datos.json» y en el artefacto de la ejecución.", ""];
 const e = D.enlaces || {};
+const cb = D.cambios || {};
+L.push("## Cambios desde la semana anterior (la web cambia a diario: esto es información, no un fallo)",
+  ...(cb.hayPrevio ? Object.entries(cb.porWeb).map(([h, x]) => `- ${new URL(h).host.split(".")[0]}: ${x.antes} → ${x.ahora} URL; ${x.nuevas.length} nuevas, ${x.desaparecidas.length} retiradas, de ellas ${x.desaparecidasSinRedireccion.length} dan error en vez de redirigir${x.desaparecidasSinRedireccion.slice(0, 5).map((u) => `\n  - ⚠️ ${u}`).join("")}`) : [`- ${cb.nota || "sin dato"}`]),
+  `- Revisadas a fondo: ${FIJAS.length} fijas, ${NUEVAS.length} nuevas de la semana, ${RESTO.length} al azar del sitemap`,
+  `- Páginas revisadas cuyo título o encabezados cambiaron: ${(D.paginas || []).filter((p) => p.contenidoCambiado).map((p) => p.url.replace("https://", "")).join(", ") || "ninguna o sin dato previo"}`, "");
 L.push("## A01 Disponibilidad", `- Sitemaps: ${Object.entries(D.sitemaps || {}).map(([h, s]) => `${new URL(h).host.split(".")[0]} ${s.status} (${s.total})`).join(" · ")}`,
   `- Enlaces internos: ${e.revisadas || 0} revisados, ${(e.rotas || []).length} rotos${(e.rotas || []).slice(0, 10).map((r) => `\n  - ${r.status} ${r.url}`).join("")}`,
   `- Enlaces oficiales: ${e.salientesOficialesRevisados || 0} revisados, ${(e.oficialesRotos || []).length} rotos`,

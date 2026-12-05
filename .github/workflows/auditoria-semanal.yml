@@ -3,6 +3,8 @@ name: Auditoría semanal (datos para los 10 agentes)
 # (enlaces, redirecciones, TLS, cabeceras, Lighthouse, axe, SEO, contenido, formularios, cookies, asistente).
 # Solo lectura sobre las webs: no envía formularios ni cambia nada. Deja el resumen en un issue con la
 # etiqueta «auditoria-semanal» (el informe de los agentes lo lee de ahí) y los datos completos como artefacto.
+# La web cambia a diario: las páginas a revisar salen del sitemap de cada semana (fijas + nuevas + muestra al azar)
+# y se comparan con la ejecución anterior, de la que se descarga la lista de URL.
 on:
   schedule:
     - cron: "5 7 * * 1"   # lunes 07:05 UTC (08:05 Madrid), después de weekly-ai-report y qa-chat
@@ -10,6 +12,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: read
 concurrency:
   group: auditoria-semanal
   cancel-in-progress: false
@@ -26,7 +29,15 @@ jobs:
         run: |
           npm install --no-save --no-package-lock playwright@1 axe-core@4 lighthouse@12 chrome-launcher@1
           npx playwright install --with-deps chromium
+      - name: Traer la lista de páginas de la semana anterior (para ver qué es nuevo y qué se ha retirado)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh run list --workflow auditoria-semanal.yml --status success -L 1 --json databaseId -q '.[0].databaseId' || true)
+          if [ -n "$id" ]; then gh run download "$id" -n "auditoria-semanal-$id" -D previo || echo "Sin datos previos"; else echo "Primera ejecución"; fi
       - name: Recoger datos
+        env:
+          PREVIO: previo
         run: node scripts/auditoria_semanal.mjs
       - uses: actions/upload-artifact@v4
         if: always()
