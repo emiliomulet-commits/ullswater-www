@@ -5029,7 +5029,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-05T02:27:38+00:00",
+  "updated": "2026-12-05T11:56:03+00:00",
   "total": 32891,
   "eu": 229,
   "ted": 32662,
@@ -5087,7 +5087,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-05T02:35:27+00:00",
+  "updated": "2026-12-05T12:27:39+00:00",
   "total": 6416,
   "levels": {
    "nacional": 1150,
@@ -5311,7 +5311,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-05T02:36:47+00:00",
+  "updated": "2026-12-05T12:28:13+00:00",
   "total": 2503,
   "levels": {
    "nacional": 171,
@@ -5610,18 +5610,18 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-05T02:37:02+00:00",
-  "total": 1145,
+  "updated": "2026-12-05T12:28:32+00:00",
+  "total": 1146,
   "levels": {
    "nacional": 496,
    "autonomico": 37,
    "diputacion": 43,
    "comarca": 10,
    "ayuntamiento": 410,
-   "otros": 149
+   "otros": 150
   },
-  "closingIn7Days": 465,
-  "closingIn30Days": 1083,
+  "closingIn7Days": 466,
+  "closingIn30Days": 1084,
   "regions": {
    "Aveiro": 25,
    "Açores": 21,
@@ -5735,11 +5735,11 @@
   "nature": {
    "works": 268,
    "supplies": 453,
-   "services": 387,
+   "services": 388,
    "other": 37
   },
   "funds": {
-   "unknown": 1132,
+   "unknown": 1133,
    "eu": 7,
    "ngeu": 6
   },
