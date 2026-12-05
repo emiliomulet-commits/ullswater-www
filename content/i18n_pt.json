@@ -174,6 +174,7 @@
 "As of {0} Dec {1}, {2} are open for submission and {3} are forthcoming, according to the European Commission's Funding & Tenders Portal.": "A {0} de dezembro de {1}, {2} estão abertos à apresentação de candidaturas e {3} estão previstos, segundo o Portal de Financiamento e Concursos da Comissão Europeia.",
 "As of {0} Nov {1}, {2} are open for submission and {3} are forthcoming, according to the European Commission's Funding & Tenders Portal.": "A {0} de nov. de {1}, {2} estão abertos a candidaturas e {3} estão previstos, segundo o Portal de Financiamento e Concursos da Comissão Europeia.",
 "Ask about EU funding, public tenders, grants or our services…": "Pergunte sobre financiamento da UE, concursos públicos, apoios ou os nossos serviços…",
+"Ask about EU funding…": "Pergunte sobre fundos UE…",
 "Ask experts for feedback. National Contact Points (NCPs) offer free guidance; in Spain, see the official Horizon Europe portal.": "Peça a opinião de especialistas. Os Pontos de Contacto Nacionais (PCN) dão orientação gratuita; em Portugal, consulte o portal do Horizonte Europa da ANI.",
 "Ask our AI Funding Assistant about EU calls, public tenders across Europe, grants in Spain, our European projects or our services, or start from one of the {0} key topics.": "Pergunte ao nosso assistente de IA para financiamento sobre concursos da UE, concursos públicos em toda a Europa, apoios em Espanha, os nossos projetos europeus ou os nossos serviços, ou comece por um dos {0} temas principais.",
 "Assembly Hall, Regional Development Institute (IDR), Paseo de los Estudiantes s/n, Albacete; streamed to other UCLM campuses": "Salão de Atos, Instituto de Desenvolvimento Regional (IDR), Paseo de los Estudiantes s/n, Albacete; transmitido para outros campus da UCLM",
@@ -702,6 +703,7 @@
 "Investment Readiness": "Investment Readiness",
 "Investment Readiness for EU grants, EIB loans and EIF-backed VC | Ullswater Investments": "Investment Readiness para subvenções da UE, empréstimos do BEI e capital de risco apoiado pelo FEI | Ullswater Investments",
 "Investment readiness & EIF capital": "Preparação para o investimento e capital do FEI",
+"Ireland to seek a €{0}m SAFE defence loan, RTÉ reports": "A Irlanda vai solicitar um empréstimo SAFE para a defesa de {0} milhões de euros, segundo a RTÉ",
 "Ireland<span>{0}</span>": "Irlanda<span>{0}</span>",
 "Is the application flawless, compliant with every rule and presented with absolute clarity?": "A candidatura é impecável, cumpre todas as regras e está apresentada com total clareza?",
 "Is there a tender you want to win?": "Há algum concurso público que queira ganhar?",
@@ -977,6 +979,7 @@
 "Robust financials": "Solidez financeira",
 "Romania<span>{0}</span>": "Roménia<span>{0}</span>",
 "Rules you must get right": "Regras que tem de cumprir",
+"SAFE explained: how the EU's €{0}bn defence loan instrument works": "SAFE explicado: como funciona o instrumento de empréstimos da UE para a defesa, no valor de {0} mil milhões de euros",
 "SAMBA project video": "Vídeo do projeto SAMBA",
 "SECURE-CALL #{0} - SECURE Second Open Call For Proposals": "SECURE-CALL #{0} - Segundo concurso aberto do SECURE",
 "SME Financing": "Financiamento de PME",
@@ -1363,6 +1366,5 @@
 "‘Proof of market’ to improve valorisation and commercialisation of Horizon generated R&I results (IA)": "‘Prova de mercado’ para melhorar a valorização e a comercialização dos resultados de I&I gerados pelo Horizonte (IA)",
 "€{0} million": "{0} milhões de euros",
 "€{0} million for investment projects in Teruel through the {1} FITE fund": "{0} milhões de euros para projetos de investimento em Teruel através do fundo FITE {1}",
-"€{0} million zero-interest loan for the SPAINSAT-NG III satellite": "Empréstimo sem juros de {0} milhões de euros para o satélite SPAINSAT-NG III",
-"Ask about EU funding…": "Pergunte sobre fundos UE…"
+"€{0} million zero-interest loan for the SPAINSAT-NG III satellite": "Empréstimo sem juros de {0} milhões de euros para o satélite SPAINSAT-NG III"
 }

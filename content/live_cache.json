@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated": "2026-12-05T01:39:13+00:00",
+  "updated": "2026-12-05T02:27:37+00:00",
   "open": 259,
   "forthcoming": 237,
   "total": 496,
@@ -5029,7 +5029,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-05T00:35:27+00:00",
+  "updated": "2026-12-05T02:27:38+00:00",
   "total": 32891,
   "eu": 229,
   "ted": 32662,
@@ -5087,7 +5087,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-05T00:42:59+00:00",
+  "updated": "2026-12-05T02:35:27+00:00",
   "total": 6416,
   "levels": {
    "nacional": 1150,
@@ -5311,7 +5311,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-05T00:43:30+00:00",
+  "updated": "2026-12-05T02:36:47+00:00",
   "total": 2503,
   "levels": {
    "nacional": 171,
@@ -5610,7 +5610,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-05T00:43:48+00:00",
+  "updated": "2026-12-05T02:37:02+00:00",
   "total": 1145,
   "levels": {
    "nacional": 496,
@@ -5876,6 +5876,26 @@
  ],
  "news": [
   {
+   "title": "SAFE explained: how the EU's €150bn defence loan instrument works",
+   "url": "https://news.ullswaterinvestments.com/2026/12/safe-explained-150-billion-eu-defence-loans/",
+   "summary": "Loans to Member States for joint defence procurement, a 65% European content rule and a door open to Ukraine and EEA/EFTA countries: the basics of SAFE.",
+   "category": "EIC, Defence & Equity",
+   "date": "2026-12-05",
+   "title_es": "SAFE explicado: cómo funciona el instrumento de préstamos de defensa de 150.000 millones de la UE",
+   "summary_es": "Préstamos a los Estados miembros para compras conjuntas de defensa, una regla de contenido europeo del 65% y una puerta abierta a Ucrania y los países EEE/AELC: lo básico de SAFE.",
+   "category_es": "EIC, defensa y capital"
+  },
+  {
+   "title": "Ireland to seek a €600m SAFE defence loan, RTÉ reports",
+   "url": "https://news.ullswaterinvestments.com/2026/12/ireland-600-million-safe-loan-application/",
+   "summary": "According to RTÉ, the Irish Government approved a non-binding expression of interest for €600 million in SAFE loans for maritime and critical infrastructure.",
+   "category": "EIC, Defence & Equity",
+   "date": "2026-12-04",
+   "title_es": "Irlanda pedirá un préstamo SAFE de defensa de 600 millones, según RTÉ",
+   "summary_es": "Según RTÉ, el Gobierno irlandés aprobó una manifestación de interés no vinculante por 600 millones de euros en préstamos SAFE para infraestructura marítima y crítica.",
+   "category_es": "EIC, defensa y capital"
+  },
+  {
    "title": "Valencia wins €1m European Capital of Innovation 2027, Madrid second",
    "url": "https://news.ullswaterinvestments.com/2026/12/valencia-regensburg-european-capital-innovation-awards-2027/",
    "summary": "Valencia and Regensburg take the 2027 iCapital awards, the Horizon Europe-funded EIC prize for innovative cities; Madrid is runner-up.",
@@ -5974,26 +5994,6 @@
    "title_es": "Los nuevos estatutos del ICO incorporan el fondo España Crece, de 13.691 millones",
    "summary_es": "España hace permanente el papel de banco promocional de su entidad pública de crédito e incorpora el fondo del Plan de Recuperación que canaliza los préstamos de NextGenerationEU.",
    "category_es": "España"
-  },
-  {
-   "title": "Spain consults on €200.4m ERDF STEP-ZERO aid for net-zero manufacturing",
-   "url": "https://news.ullswaterinvestments.com/2026/12/spain-feder-step-zero-200-million-net-zero-manufacturing/",
-   "summary": "MITECO opens public consultation on FEDER STEP-ZERO, a €200.4 million ERDF programme to manufacture renewable, hydrogen, storage, grid and heat-pump components in Spain.",
-   "category": "Climate & Energy",
-   "date": "2026-12-02",
-   "title_es": "España somete a consulta 200,4 millones FEDER para fabricar tecnologías de cero emisiones netas",
-   "summary_es": "El MITECO abre la audiencia pública de FEDER STEP-ZERO, un programa de 200,4 millones de euros del FEDER para fabricar en España componentes renovables, de hidrógeno, almacenamiento, redes y bombas de calor.",
-   "category_es": "Clima y energía"
-  },
-  {
-   "title": "Spain transposes ETS2, opening the way to over €6.8bn from the Social Climate Fund",
-   "url": "https://news.ullswaterinvestments.com/2026/12/spain-ets2-transposition-social-climate-fund-6-8-billion/",
-   "summary": "A royal decree-law completes the transposition of the EU emissions trading reforms, including ETS2 for buildings and road transport fuels from 2028.",
-   "category": "Climate & Energy",
-   "date": "2026-12-02",
-   "title_es": "España transpone el ETS2 y abre la puerta a más de 6.800 millones del Fondo Social para el Clima",
-   "summary_es": "Un real decreto-ley completa la transposición de las reformas europeas del comercio de emisiones, incluido el ETS2 para los combustibles de edificios y transporte por carretera a partir de 2028.",
-   "category_es": "Clima y energía"
   }
  ],
  "events": [
