@@ -1,6 +1,6 @@
 name: Mobile and tablet check (www, calls, tenders)
 # Audit item 30: after every www publication and once a day, open the key pages on a 360 px Android phone,
-# an iPhone and a tablet. Fails if a page does not answer, has no h1, scrolls sideways or throws a JavaScript error.
+# an iPhone and a tablet (portrait and landscape). Fails if a page does not answer, has no h1, scrolls sideways or throws a JavaScript error.
 # Screenshots of every page and device are kept for 14 days in the run's artifact. Reading only: it changes nothing.
 on:
   workflow_run:
