@@ -296,7 +296,7 @@ section.pj{padding:84px 0 88px;border-top:4px solid var(--gold)}
 .pj-feat .side strong{display:block;font-size:30px;line-height:1.15;color:#fff;font-weight:800}.pj-feat .side li{color:#c8d1e8;font-size:14px}
 .pj-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:border-color .15s,box-shadow .15s}
 .pj-card:hover{border-color:var(--gold);box-shadow:0 10px 28px rgba(35,53,103,.1)}
-.pj-card .top{display:flex;justify-content:space-between;align-items:center;gap:8px}.pj-card .prog{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2)}
+.pj-card .top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.pj-card .top .st{white-space:normal;max-width:100%}.pj-card .prog{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2)}
 .pj-card h3{font-size:24px;margin:0;font-weight:800}a.pj-tl{color:inherit;text-decoration:none;display:inline}a.pj-tl:hover,a.pj-tl:focus-visible{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--gold)}.pj-card .t{font-weight:600;font-size:15px;line-height:1.45;color:var(--ink);margin-top:-6px}
 .pj-card p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}
 .pj-role{background:var(--bg);border-radius:8px;padding:11px 14px;margin-top:auto}.pj-role b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2)}.pj-role span{color:var(--navy);font-weight:700;font-size:15px}
