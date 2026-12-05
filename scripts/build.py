@@ -683,6 +683,37 @@ def trim_meta(site):
     return n
 
 
+BOOK_NOTE = {"es": "Se abre la agenda de Outlook en otra pestaña", "it": "Si apre l'agenda di Outlook in un'altra scheda",
+             "pt": "Abre a agenda do Outlook noutro separador", "en": "Opens our Outlook booking page in a new tab"}
+
+
+def mark_booking_links(site):
+    """Audit item 19: every link to the Outlook booking page says, before the click, that it opens in another tab
+    (↗ after the text and a title the screen readers and the mouse show)."""
+    n = 0
+    href = 'href="' + escape(C.BOOK) + '"'
+    for f in site.rglob("*.html"):
+        s = f.read_text(encoding="utf-8")
+        if href not in s and C.BOOK not in s:
+            continue
+        m = re.search(r'<html[^>]*\blang="([a-z]{2})', s)
+        note = escape(BOOK_NOTE.get(m.group(1) if m else "en", BOOK_NOTE["en"]))
+
+        def fix(a):
+            tag, text = a.group(1), a.group(2)
+            if "title=" not in tag:
+                tag = tag[:-1] + f' title="{note}">'
+            if not text.rstrip().endswith("↗"):
+                text = text.rstrip() + " ↗"
+            return tag + text + "</a>"
+        o = s
+        s = re.sub(r'(<a\b[^>]*href="' + re.escape(C.BOOK) + r'"[^>]*>)(.*?)</a>', fix, s, flags=re.S)
+        if s != o:
+            f.write_text(s, encoding="utf-8")
+            n += 1
+    return n
+
+
 NOT_FOUND = "/not-found/"
 
 
@@ -1518,6 +1549,7 @@ def main():
     print(f"Italian site: {it_count} pages, {it_missing} texts still in English, live={IT_LIVE}")
     print(f"Portuguese site: {pt_count} pages, {pt_missing} texts still in English, live={PT_LIVE}")
     print("titles and descriptions shortened:", trim_meta(SITE))
+    print("booking links marked (opens in a new tab):", mark_booking_links(SITE))
     print(f"Built {len(pages)} pages + {es_count} Spanish pages ({missing} texts still in English) and {len(redirects)} redirects (staging={STAGING})")
 
 
