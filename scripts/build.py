@@ -200,7 +200,7 @@ header .btn{padding:9px 15px;font-size:15px}
 .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:460px;height:460px;border-radius:50%;border:70px solid rgba(201,166,70,.12)}
 .hero .wrap{padding:84px 22px 76px;position:relative;z-index:1}.hero.sm .wrap{padding:56px 22px 48px}
-.kicker{font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold);margin:0 0 12px}
+.kicker{font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--gold);margin:0 0 12px}@media (max-width:480px){.hero .kicker{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .hero h1{font-size:50px;line-height:1.1;margin:0 0 18px;max-width:860px;letter-spacing:-.01em}.hero.sm h1{font-size:40px}
 .hero .lead{font-size:20px;color:#d5dcef;max-width:760px;margin:0}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
@@ -673,9 +673,10 @@ def trim_meta(site):
             t = _html.unescape(m.group(1))
             t = re.sub(r"\s*\|\s*Ullswater Investments$", "", t)
             s = s.replace(m.group(0), "<title>" + escape(_cut(t, 65)) + "</title>", 1)
-        m = re.search(r'<meta name="description" content="(.*?)">', s, re.S)
-        if m and len(_html.unescape(m.group(1))) > 160:
-            s = s.replace(m.group(0), '<meta name="description" content="' + escape(_cut(_html.unescape(m.group(1)), 160)) + '">', 1)
+        m = re.search(r'<meta\b[^>]*\bname="description"[^>]*>', s)  # the translated pages write the attributes in another order
+        c = re.search(r'\bcontent="([^"]*)"', m.group(0)) if m else None
+        if c and len(_html.unescape(c.group(1))) > 160:
+            s = s.replace(m.group(0), '<meta name="description" content="' + escape(_cut(_html.unescape(c.group(1)), 160)) + '">', 1)
         if s != o:
             f.write_text(s, encoding="utf-8")
             n += 1
@@ -956,7 +957,7 @@ def ai_hero(st, ay=None, soon30=None, tn=None):
 {proof("d")}
 <form class="ask" id="ai-ask" role="search" action="{C.CALLS}/" method="get">
 <span class="ic" aria-hidden="true">{SPARK_SVG}</span>
-<label for="ai-q" class="vh">Your question</label><input id="ai-q" name="q" type="text" autocomplete="off" maxlength="1000" placeholder="Ask about EU funding, public tenders, grants or our services…">
+<label for="ai-q" class="vh">Your question</label><input id="ai-q" name="q" type="text" autocomplete="off" maxlength="1000" placeholder="Ask about EU funding, public tenders, grants or our services…" title="Ask about EU funding…"><script>(function(i){{if(i&&innerWidth<480&&i.title)i.placeholder=i.title}})(document.getElementById("ai-q"))</script>
 <button type="submit" aria-label="Send">{SEND_SVG}</button></form>
 {proof("m")}
 <nav class="tchips" aria-label="Key topics">{top}<button type="button" class="tchip more" aria-expanded="false" aria-controls="tall">See all {len(C.TOPICS)} topics</button></nav>
