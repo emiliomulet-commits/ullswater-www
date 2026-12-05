@@ -1,0 +1,57 @@
+{
+  "_comment": "Content-Security-Policy for www, calls and tenders (audit item 81). Single source of truth: scripts/csp.py prints it, checks built pages against it and copies it to the Cloudflare content security rule (client-side security, formerly Page Shield). Change it here, never only in the dashboard.",
+  "hosts": [
+    "ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com"
+  ],
+  "directives": {
+    "default-src": ["'self'"],
+    "script-src": [
+      "'self'", "'unsafe-inline'",
+      "https://api.ullswaterinvestments.com",
+      "https://ullswater-ai.emilio-mulet-b52.workers.dev",
+      "https://static.cloudflareinsights.com",
+      "https://challenges.cloudflare.com",
+      "https://checkout.stripe.com"
+    ],
+    "style-src": ["'self'", "'unsafe-inline'"],
+    "font-src": ["'self'"],
+    "img-src": ["'self'", "data:", "https:"],
+    "connect-src": [
+      "'self'",
+      "https://api.ullswaterinvestments.com",
+      "https://ullswater-ai.emilio-mulet-b52.workers.dev",
+      "https://cloudflareinsights.com",
+      "https://cuenta.ullswaterinvestments.com",
+      "https://checkout.stripe.com"
+    ],
+    "frame-src": [
+      "https://outlook.office.com",
+      "https://challenges.cloudflare.com",
+      "https://checkout.stripe.com"
+    ],
+    "form-action": [
+      "'self'",
+      "https://www.ullswaterinvestments.com",
+      "https://calls.ullswaterinvestments.com",
+      "https://tenders.ullswaterinvestments.com",
+      "https://api.ullswaterinvestments.com",
+      "https://cuenta.ullswaterinvestments.com",
+      "https://checkout.stripe.com",
+      "https://billing.stripe.com"
+    ],
+    "frame-ancestors": ["'self'"],
+    "base-uri": ["'self'"],
+    "object-src": ["'none'"]
+  },
+  "why": {
+    "checkout.stripe.com": "Stripe Checkout (chapter 8, decided): the directives Stripe lists for Checkout, plus form-action because the browser also checks the redirect after a form posts to the accounts Worker.",
+    "billing.stripe.com": "Stripe customer portal (change card, cancel), reached by the same kind of redirect.",
+    "cuenta.ullswaterinvestments.com": "Login and account (chapter 5.2): passwordless magic link served by the new accounts Worker on our own domain, so the session cookie is first party.",
+    "www/calls/tenders in form-action": "The AI search box on www submits to calls (form #ai-ask); with only 'self' that fallback submit would be blocked once the policy is enforced.",
+    "font-src 'self'": "Inter and Newsreader are served from each site's /assets/fonts/; no Google Fonts.",
+    "base-uri, object-src": "Same values tenders already enforces through its _headers file."
+  }
+}
