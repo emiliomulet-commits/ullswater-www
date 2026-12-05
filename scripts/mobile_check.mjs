@@ -21,6 +21,7 @@ const DEVICES = [
   { name: "android-360", viewport: { width: 360, height: 740 }, isMobile: true, hasTouch: true },
   { name: "iphone-390", viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
   { name: "tablet-768", viewport: { width: 768, height: 1024 }, isMobile: true, hasTouch: true },
+  { name: "tablet-1024", viewport: { width: 1024, height: 768 }, isMobile: true, hasTouch: true },
 ];
 const map = JSON.parse(process.env.BASE_MAP || "{}");
 const only = process.env.ONLY_HOST || "";
