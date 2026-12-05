@@ -636,7 +636,7 @@ FOOTER = f"""<footer class="site"><div class="wrap"><div class="cols">
 <div><h4>Projects</h4>{"".join(f'<a href="{project_url(p)}"' + (' target="_blank" rel="noopener"' if p.get("url") else "") + f'>{escape(p["acronym"])}</a>' for p in C.PROJECTS if p.get("in_footer", True))}<a href="/projects/"><b>All projects →</b></a></div>
 <div><h4>Free tools</h4><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it>Public tenders in Spain</a><a href="/es/ayudas/" data-no-it>Grants in Spain (ES)</a><!--IT-FOOT--></div>
 <div><h4>Insights</h4><a href="{C.NEWS}/">EU Funding News</a><a href="{C.EVENTS}/">EU Funding Events</a><a href="/guides/">EU funding guides</a><a href="/about/">About us</a><a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn ↗</a><a href="{YOUTUBE}" target="_blank" rel="noopener me">YouTube ↗</a></div>
-</div><div class="legal"><span>© {date.today().year} Ullswater Investments S.L. · CIF B10740942</span><span><a href="/privacy/">Privacy</a><a href="/legal/">Legal notice</a><a href="/sitemap.xml">Sitemap</a></span></div></div></footer>"""
+</div><div class="legal"><span>© {date.today().year} Ullswater Investments S.L. · CIF B10740942</span><span><a href="/privacy/">Privacy</a><a href="/legal/">Legal notice</a><a href="/accessibility/">Accessibility</a><a href="/sitemap.xml">Sitemap</a></span></div></div></footer>"""
 
 
 # Default language (shared by www, news, events and the project landings): visitor's EN/ES choice first,
@@ -738,6 +738,39 @@ def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=Tru
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v={VER}"><script type="application/ld+json">{json.dumps(lds if len(lds) > 1 else ORG, ensure_ascii=False)}</script></head><body>
 <a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", (f'<a href="{C.TENDERS}/it/italia/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "") + f'<a href="{pt_tenders()}" data-only-pt>Public tenders in Portugal</a><a href="/#interreg-es-pt" data-only-pt>Interreg Spain-Portugal</a>')}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
+
+
+NF_TEXT = {  # audit Dec 2026, item 17: one 404.html serves every path; it speaks the language of the address
+    "es": ("Página no encontrada", "La página que buscas ha cambiado de sitio o ya no existe.", "Inicio", "Convocatorias de la UE abiertas"),
+    "it": ("Pagina non trovata", "La pagina che cerchi è stata spostata o non esiste più.", "Home", "Bandi UE aperti"),
+    "pt": ("Página não encontrada", "A página que procura mudou de lugar ou já não existe.", "Início", "Concursos da UE abertos"),
+}
+
+
+def localize_404():
+    """Add the Spanish, Italian and Portuguese header, footer and texts to 404.html; a small script shows them for /es/, /it/ and /pt/ addresses."""
+    f = SITE / "404.html"
+    html = f.read_text(encoding="utf-8")
+    tpl, data = "", {}
+    for lang, (h1, lead, home, calls) in NF_TEXT.items():
+        src = SITE / lang / "index.html"
+        if not src.exists():
+            continue
+        other = src.read_text(encoding="utf-8")
+        hm = re.search(r'<header class="site">.*?</header>', other, re.S)
+        fm = re.search(r'<footer class="site">.*?</footer>', other, re.S)
+        if not (hm and fm):
+            continue
+        tpl += f'<template id="nf-h-{lang}">{hm.group(0)}</template><template id="nf-f-{lang}">{fm.group(0)}</template>'
+        data[lang] = {"t": h1, "l": lead, "h": home, "c": calls, "u": f"/{lang}/"}
+    js = ("<script>(function(){var D=" + json.dumps(data, ensure_ascii=False) + ",m=location.pathname.match(/^\\/(es|it|pt)(\\/|$)/),l=m&&m[1],d=l&&D[l];if(!d)return;"
+          "document.documentElement.lang=l;document.title=d.t+' | Ullswater Investments';"
+          "function sw(sel,id){var a=document.querySelector(sel),t=document.getElementById(id);if(a&&t)a.outerHTML=t.innerHTML}"
+          "sw('header.site','nf-h-'+l);sw('footer.site','nf-f-'+l);var h=document.querySelector('.hero');if(!h)return;"
+          "h.querySelector('h1').textContent=d.t;h.querySelector('.lead').textContent=d.l;var b=h.querySelectorAll('.actions a');"
+          "if(b[0]){b[0].textContent=d.h;b[0].href=d.u}if(b[1])b[1].textContent=d.c;})();</script>")
+    html = html.replace('<script src="/assets/site.js', tpl + js + '<script src="/assets/site.js', 1)
+    f.write_text(html, encoding="utf-8")
 
 
 def hero(kicker, h1, lead, crumbs="", small=True, actions="", extra=""):
@@ -1209,6 +1242,17 @@ def privacy(themes):
     return page("/privacy/", "Privacy policy | Ullswater Investments", "Privacy policy of Ullswater Investments S.L.", body, themes)
 
 
+def accessibility(themes):
+    """Accessibility statement (audit Dec 2026, item 93)."""
+    body = hero("Accessibility", "Accessibility statement", "We want everyone to be able to use our websites, including people who use screen readers, keyboards or zoom.", crumbs("Accessibility")) + f"""
+<section class="band"><div class="wrap narrow"><div class="prose">
+<h2>What we do</h2><p>Our websites (www, calls and tenders) aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1, level AA. Every page has a skip link, headings in order, text alternatives for images, labelled form fields, visible keyboard focus and colours checked for contrast. The automatic accessibility score of our main pages is between 94 and 100 out of 100.</p>
+<h2>Known limitations</h2><p>Some official tender documents and call documents are scanned PDF files published by the contracting authorities, which screen readers cannot read. The AI assistant answers in text that screen readers can read, but long answers may take a few seconds to appear.</p>
+<h2>Tell us about a problem</h2><p>If you find a page or a document you cannot use, write to <a href="mailto:{C.EMAIL}">{C.EMAIL}</a>. We will answer within 10 working days and, if we can, send you the information in another format.</p>
+<p>Last review: December 2026.</p></div></div></section>"""
+    return page("/accessibility/", "Accessibility statement | Ullswater Investments", "Accessibility statement of the Ullswater Investments websites: what we do, known limitations and how to report a problem.", body, themes)
+
+
 def legal(themes):
     body = hero("Legal", "Legal notice", "Information required by Spanish Law 34/2002 on information society services (LSSI).", crumbs("Legal notice")) + f"""
 <section class="band"><div class="wrap narrow"><dl class="facts"><dt>Owner</dt><dd>Ullswater Investments S.L.</dd><dt>CIF</dt><dd>B10740942</dd><dt>Registered office</dt><dd>Calle Costa Brava 15, 2º C, 28034 Madrid, Spain</dd><dt>Madrid office</dt><dd>Calle Ramírez de Arellano 17, 28043 Madrid, Spain</dd><dt>Commercial register</dt><dd>Registro Mercantil de Madrid · incorporated on 27 May 2022</dd><dt>Brussels office</dt><dd>Square de Meeûs 37, 1000 Brussels, Belgium</dd>
@@ -1450,7 +1494,7 @@ def main():
     live["agevolazioni_it"] = agevolazioni_it.summary(ag_cache) if ag_cache.get("items") else None
     pages = {"/": home(live, themes, ayudas.summary(ay_cache)), "/investment-readiness/": investment_readiness(themes), "/eu-fund-matching/": fund_matching(themes),
              "/strategic-positioning/": strategic_positioning(themes), "/tender-readiness/": tender_readiness(themes, live), "/about/": about(themes), "/courses/": courses(themes),
-             "/privacy/": privacy(themes), "/legal/": legal(themes), "/projects/": projects_page(themes)}
+             "/privacy/": privacy(themes), "/legal/": legal(themes), "/accessibility/": accessibility(themes), "/projects/": projects_page(themes)}
     pages.update(archive_pages(themes))
     if live.get("calls"):
         for path, (title, desc, body, ld) in guides.build(live["calls"], C.CALLS).items():
@@ -1474,6 +1518,7 @@ def main():
     it_count, it_missing = build_it(pages)
     pt_count, pt_missing = build_intl(pages, "pt")
     print("shell.json for the subdomains:", shell.write_shell(SITE, BASE, CSS, JS), "bytes")
+    localize_404()
     today = date.today().isoformat()
     ayudas_paths = build_ayudas(ay_cache)
     apoios_paths = build_apoios_pt(ap_cache) if ap_cache.get("items") else []
