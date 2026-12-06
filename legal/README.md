@@ -41,15 +41,19 @@ El contrato Enterprise y el contrato de encargo del tratamiento para Enterprise 
 
 La política dice «datos siempre en la UE». Para que sea cierto hay que cerrar antes:
 
-- [ ] Migrar la D1 `ullswater-ai` (leads, ficha_leads, preguntas) a una base con jurisdicción UE (capítulo 5).
+- [x] Migrar la D1 `ullswater-ai` (leads, ficha_leads, preguntas) a una base con jurisdicción UE (capítulo 5). Hecho el 5 dic 2026: `ullswater-ai-ue` (ullswater-calls#74). Falta borrar la D1 antigua.
 - [ ] Crear la D1 de cuentas con jurisdicción UE.
-- [ ] Confirmar el procesamiento de Claude en región UE (API de Anthropic, Bedrock o Vertex en Fráncfort).
+- [ ] Confirmar el procesamiento de Claude en región UE (API de Anthropic, Bedrock o Vertex en Fráncfort). A 6 dic 2026 el chat y las fichas usan la API global de Claude (fuera de la UE): o se migran, o la privacidad debe declarar la transferencia.
 - [ ] Configurar Resend en región UE o cambiar de proveedor de email.
 - [ ] Decidir qué pasa con la hoja de Google Sheets del registro del chat y de leads (regiones de datos de Workspace o sacar los datos de clientes).
 - [ ] Confirmar la región de Azure SQL (panel BI).
-- [ ] No enviar datos de clientes a Fluence/DeepSeek.
+- [ ] No enviar datos de clientes a Fluence/DeepSeek. A 6 dic 2026 las fichas se siguen generando con DeepSeek vía Fluence (solo documentos públicos); nombrarlo en el aviso IA.
 - [ ] Contratos de encargo (DPA) firmados o aceptados con cada proveedor de la tabla de la sección 6.
 - [ ] Registro de actividades de tratamiento, una fila por tratamiento de la sección 2.
+
+## Traducciones EN, IT y PT
+
+Borradores en [traducciones/](traducciones/README.md), con notas sobre la legislación de Italia y Portugal. Pendientes de revisión humana y legal.
 
 ## Corrección ya detectada en la web actual
 
