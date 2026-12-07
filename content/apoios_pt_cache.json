@@ -12481,7 +12481,7 @@
 "acoes": [
 "Investimento empresarial e valorização económica do conhecimento"
 ],
-"alterado": "2026-12-02",
+"alterado": "2026-12-07",
 "codigo": "COMPETE2030-2026-19",
 "decisao_dias": 6,
 "documentos": [
@@ -12494,11 +12494,16 @@
 "nome": "AVISO_CONVITE_BPF - IF CAPITAL_02_12_2026_Republicado.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7d230a01-2dea-4b3e-811d-50e01922ca1a%2F192eb4f2-8434-489a-9fe6-cd473712d97c&filename=AVISO_CONVITE_BPF+-+IF+CAPITAL_02_12_2026_Republicado.pdf"
+},
+{
+"nome": "AVISO_CONVITE_BPF - IF CAPITAL_07_12_2026_Republicado.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7d230a01-2dea-4b3e-811d-50e01922ca1a%2Fa6871731-3f77-4a8e-8ab3-60efb84a1798&filename=AVISO_CONVITE_BPF+-+IF+CAPITAL_07_12_2026_Republicado.pdf"
 }
 ],
 "dotacao": 180000000,
 "estado_api": 7,
-"fim": "2026-12-07",
+"fim": "2026-12-11",
 "fundos": [
 "FEDER"
 ],

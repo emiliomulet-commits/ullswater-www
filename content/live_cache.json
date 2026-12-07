@@ -1,11 +1,11 @@
 {
  "stats": {
-  "updated": "2026-12-06T20:51:06+00:00",
-  "open": 259,
+  "updated": "2026-12-07T16:57:01+00:00",
+  "open": 271,
   "forthcoming": 237,
-  "total": 496,
-  "closingIn30Days": 20,
-  "programmes": 23,
+  "total": 508,
+  "closingIn30Days": 23,
+  "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
  "soon": [
@@ -45,6 +45,13 @@
    "budget": 1125000
   },
   {
+   "id": "ZMINA.Resilience-47365856",
+   "title": "ZMINA:Resilience. Rolling call for International Showcasing of co-creation projects",
+   "deadline": "2026-12-14",
+   "programme": "CREA",
+   "budget": 950000
+  },
+  {
    "id": "Valleys-48351491",
    "title": "VALLEYS Open Call #1",
    "deadline": "2026-12-14",
@@ -57,13 +64,6 @@
    "deadline": "2026-12-14",
    "programme": "HORIZON",
    "budget": 2000000
-  },
-  {
-   "id": "ISF-2026-TF2-AG-CYBER-DIGITAL",
-   "title": "Digital Investigations",
-   "deadline": "2026-12-15",
-   "programme": "ISF",
-   "budget": 6200000
   }
  ],
  "calls": [
@@ -116,6 +116,16 @@
    "kind": "cascade",
    "budget": 1125000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46939903"
+  },
+  {
+   "id": "ZMINA.Resilience-47365856",
+   "title": "ZMINA:Resilience. Rolling call for International Showcasing of co-creation projects",
+   "status": "open",
+   "deadline": "2026-12-14",
+   "programme": "CREA",
+   "kind": "cascade",
+   "budget": 950000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365856"
   },
   {
    "id": "Valleys-48351491",
@@ -1648,6 +1658,56 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-EUED"
   },
   {
+   "id": "INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+   "title": "Fixed Premium Auction for RFNBO hydrogen production",
+   "status": "open",
+   "deadline": "2027-02-18",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 500000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBO-GENERAL"
+  },
+  {
+   "id": "INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+   "title": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+   "status": "open",
+   "deadline": "2027-02-18",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 500000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL"
+  },
+  {
+   "id": "INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
+   "status": "open",
+   "deadline": "2027-02-18",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 1000000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-HIGHTEMP"
+  },
+  {
+   "id": "INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
+   "status": "open",
+   "deadline": "2027-02-18",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 1000000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-LOWTEMP"
+  },
+  {
+   "id": "INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+   "title": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+   "status": "open",
+   "deadline": "2027-02-18",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 1000000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-AUC-HEAT-MEDTEMP"
+  },
+  {
    "id": "EMFAF-2027-PIA-ScientificAdviceFisheries",
    "title": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
    "status": "open",
@@ -2278,6 +2338,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL4-2027-05-DIGITAL-EMERGING-03"
   },
   {
+   "id": "INNOVFUND-2026-SME",
+   "title": "Innovation Fund 2026 – SME",
+   "status": "open",
+   "deadline": "2027-03-23",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 200000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-SME"
+  },
+  {
    "id": "HORIZON-CL5-2027-02-D2-05",
    "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
    "status": "open",
@@ -2466,6 +2536,56 @@
    "kind": "topic",
    "budget": 7183502,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2027-INNOVLAB"
+  },
+  {
+   "id": "INNOVFUND-2026-MAR",
+   "title": "Innovation Fund 2026 – Maritime",
+   "status": "open",
+   "deadline": "2027-04-22",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 200000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-MAR"
+  },
+  {
+   "id": "INNOVFUND-2026-NZT-CTM-CRM",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+   "status": "open",
+   "deadline": "2027-04-22",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 3300000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-CTM-CRM"
+  },
+  {
+   "id": "INNOVFUND-2026-NZT-GENERAL-LSP",
+   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
+   "status": "open",
+   "deadline": "2027-04-22",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 3300000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-LSP"
+  },
+  {
+   "id": "INNOVFUND-2026-NZT-GENERAL-SMSP",
+   "title": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+   "status": "open",
+   "deadline": "2027-04-22",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 3300000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-GENERAL-SMSP"
+  },
+  {
+   "id": "INNOVFUND-2026-NZT-PILOTS",
+   "title": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
+   "status": "open",
+   "deadline": "2027-04-22",
+   "programme": "INNOVFUND",
+   "kind": "topic",
+   "budget": 3300000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-NZT-PILOTS"
   },
   {
    "id": "EITUM-BP26-28-48939761",
@@ -5774,16 +5894,16 @@
    "title": "EU calls closing before the end of the year",
    "short": "Closing this year",
    "old": "/calls/calls-2026",
-   "count": 15,
-   "open": 15
+   "count": 16,
+   "open": 16
   },
   {
    "slug": "cascade-funding",
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 58,
-   "open": 56
+   "count": 59,
+   "open": 57
   },
   {
    "slug": "health",
@@ -5862,8 +5982,8 @@
    "title": "Other EU programmes: Creative Europe, CERV, Erasmus+, CEF and more",
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
-   "count": 120,
-   "open": 98
+   "count": 132,
+   "open": 110
   },
   {
    "slug": "international-cooperation",
