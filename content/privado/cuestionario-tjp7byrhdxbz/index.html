@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<title>Cuestionario previo · Ullswater Investments</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root{--navy:#233567;--gold:#c9a646;--gold2:#edbc6c;--grey:#5f6b7a;--line:#d9dfea;--bg:#f4f5f7;--light:#eef1f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Inter,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1f2937;font-size:16px;line-height:1.5}
+header{background:var(--navy);padding:18px 20px}
+header .in{max-width:820px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header img{height:30px;width:auto;display:block}
+header span{color:var(--gold2);font-size:12px;letter-spacing:1px;text-transform:uppercase}
+main{max-width:820px;margin:0 auto;padding:20px 14px 140px}
+h1{color:var(--navy);font-size:26px;margin:10px 0 6px;line-height:1.2}
+.lead{color:var(--grey);margin:0 0 18px}
+.card{background:#fff;border-radius:12px;padding:20px 18px;margin:0 0 18px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card h2{color:var(--navy);font-size:20px;margin:0 0 4px;padding-bottom:8px;border-bottom:3px solid var(--gold)}
+.card .sub{color:var(--grey);font-size:14px;margin:8px 0 0}
+.q{padding:16px 0;border-bottom:1px solid var(--line)}
+.q:last-child{border-bottom:0;padding-bottom:0}
+.ql{display:flex;gap:10px;font-weight:600;color:#111827}
+.num{flex:0 0 auto;background:var(--navy);color:#fff;border-radius:6px;font-size:13px;min-width:28px;height:24px;display:inline-flex;align-items:center;justify-content:center;margin-top:1px}
+.why{font-size:13px;color:var(--grey);font-style:italic;margin:6px 0 10px 38px}
+.why b{color:#b08a2e;font-style:normal}
+.opts{margin:8px 0 0 38px;display:grid;gap:6px}
+.opts label{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;background:#fff}
+.opts label:has(input:checked){border-color:var(--navy);background:var(--light)}
+.opts input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--navy);flex:0 0 auto}
+.field{margin:10px 0 0 38px}
+.field span{display:block;font-size:13px;color:var(--grey);margin-bottom:4px}
+input[type=text],input[type=email],input[type=tel],input[type=date],textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #b8c1d1;border-radius:8px;background:#fff}
+input:focus,textarea:focus{outline:2px solid var(--gold2);border-color:var(--navy)}
+textarea{min-height:76px;resize:vertical}
+.periods{margin:14px 0 0}
+.period{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.period b{grid-column:1/-1;color:var(--navy);font-size:14px}
+.period .full{grid-column:1/-1}
+.period label span{display:block;font-size:13px;color:var(--grey);margin-bottom:3px}
+.note{background:var(--light);border-left:4px solid var(--gold);padding:12px 14px;border-radius:6px;font-size:14px;color:#374151}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 -2px 10px rgba(0,0,0,.06);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.bar .in{max-width:820px;margin:0 auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.status{flex:1 1 200px;font-size:13px;color:var(--grey)}
+.prog{height:6px;background:var(--light);border-radius:4px;overflow:hidden;margin-bottom:4px}
+.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+button{font:inherit;font-weight:600;border-radius:8px;padding:11px 18px;cursor:pointer;border:1px solid var(--navy)}
+.b1{background:#fff;color:var(--navy)}
+.b2{background:var(--navy);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+.modal{position:fixed;inset:0;background:rgba(17,24,39,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:10}
+.modal.on{display:flex}
+.modal .box{background:#fff;border-radius:12px;max-width:460px;width:100%;padding:22px}
+.modal h3{margin:0 0 8px;color:var(--navy)}
+.modal .row{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.ok{background:#e8f5ec;border-left:4px solid #2f8f4e;padding:12px 14px;border-radius:6px;margin:0 0 18px;display:none}
+.ok.on{display:block}
+.err{color:#b42318}
+.priv{font-size:12px;color:var(--grey);margin-top:6px}
+.gate{text-align:center;padding:60px 20px;color:var(--grey)}
+@media (max-width:560px){h1{font-size:22px}.opts,.field,.why{margin-left:0}.period{grid-template-columns:1fr}header img{height:24px}}
+</style>
+</head>
+<body>
+<header><div class="in"><img src="/assets/logo.svg" alt="Ullswater Investments" width="230" height="30"><span>Cuestionario previo · Confidencial</span></div></header>
+<main id="app">
+  <div class="gate" id="gate">Cargando…</div>
+</main>
+<div class="bar" id="bar" hidden><div class="in">
+  <div class="status"><div class="prog"><i id="prog"></i></div><span id="st">Sin cambios</span></div>
+  <button class="b1" id="bSave" type="button">Guardar</button>
+  <button class="b2" id="bSend" type="button">Enviar</button>
+</div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box">
+  <h3 id="mt">¿Enviar el cuestionario?</h3>
+  <p id="mx" style="margin:0;color:#374151"></p>
+  <div class="row"><button class="b1" id="mNo" type="button">Seguir editando</button><button class="b2" id="mYes" type="button">Enviar ahora</button></div>
+</div></div>
+<script>
+(function(){
+"use strict";
+var API = "https://ullswater-fichas.emilio-mulet-b52.workers.dev/cuest";
+var key = (location.hash.match(/k=([A-Za-z0-9_-]+)/) || [])[1] || "";
+if (key) { try { sessionStorage.setItem("cuestK", key); } catch (e) {} } else { try { key = sessionStorage.getItem("cuestK") || ""; } catch (e) {} }
+var LS = "cuestionario-gt-v1";
+
+// ---------- Preguntas (mismas que el cuestionario en Word) ----------
+var Y = "Por qué lo preguntamos: ";
+var S = [
+ {t:"1. Datos personales", q:[
+  {id:"q1", l:"Nombre y apellidos completos", k:"text"},
+  {id:"q2", l:"DNI o NIE", w:"Lo necesitamos para el contrato y para su alta en Hacienda y en la Seguridad Social.", k:"text"},
+  {id:"q3", l:"Número de afiliación a la Seguridad Social (NUSS)", w:"Si ya ha trabajado en España, tiene uno. Aparece en su vida laboral.", k:"text", o:["No tengo, nunca he trabajado en España"], multi:true},
+  {id:"q4", l:"Fecha de nacimiento", w:"Algunas ayudas y bonificaciones dependen de la edad.", k:"date"},
+  {id:"q5", l:"Nacionalidad", w:"Para saber si su historial en otros países de la UE puede contar en España.", k:"text"},
+  {id:"q6", l:"Domicilio completo (calle, número, código postal, municipio)", w:"Su domicilio fija la comunidad autónoma de su IRPF y las ayudas regionales a las que puede optar.", k:"area"},
+  {id:"q7", l:"¿Cuántos habitantes tiene su municipio de empadronamiento?", w:"En municipios de menos de 5.000 habitantes la tarifa plana puede durar 24 meses en vez de 12.", o:["Menos de 5.000 habitantes","5.000 habitantes o más (por ejemplo, Granada capital)"]},
+  {id:"q8", l:"¿Desde cuándo está empadronado en ese domicilio?", k:"text"},
+  {id:"q9", l:"Teléfono y correo electrónico personales", k:"contact"}
+ ]},
+ {t:"2. Historial como autónomo", s:"Esta es la parte más importante: de ella depende cuánto pagará de cuota de autónomo.", q:[
+  {id:"q10", l:"¿Ha estado alguna vez de alta como autónomo (RETA) en España?", w:"Si nunca ha sido autónomo, tiene derecho a la tarifa plana desde el primer día.", o:["Nunca","Sí, y ahora estoy de alta","Sí, pero ahora estoy de baja"]},
+  {id:"q11", l:"Si ha sido autónomo, ¿cuál fue la fecha de su última baja?", w:"Si han pasado menos de dos años desde la baja, no puede acceder a la tarifa plana.", k:"date"},
+  {id:"q12", l:"¿Disfrutó alguna vez de la tarifa plana o de otra reducción de la cuota de autónomo?", w:"Si ya la disfrutó, el plazo sin alta que se exige sube de dos a tres años.", o:["No","Sí, la tarifa plana","Sí, otra bonificación (indique cuál)","No lo sé"], d:"Detalles"},
+  {id:"q13", l:"¿Ha sido autónomo colaborador, es decir, trabajando en el negocio de un familiar?", w:"Los autónomos colaboradores no pueden acceder a la tarifa plana.", o:["No","Sí"]},
+  {id:"q14", l:"¿Ha sido socio o administrador de alguna sociedad mercantil (por ejemplo, una S.L.)?", w:"Los administradores y socios con control suelen cotizar como autónomos societarios, y eso cuenta como alta en el RETA.", o:["No","Sí, y lo sigo siendo","Sí, en el pasado"], d:"Nombre de la sociedad y fechas"},
+  {id:"q15", l:"¿Ha trabajado como autónomo en otro país (por ejemplo, Italia)?", w:"Para saber si existe alguna cotización en otro país de la UE que haya que tener en cuenta.", o:["No","Sí (indique país y fechas)"], d:"País y fechas"},
+  {id:"per", l:"Si ha tenido periodos de alta como autónomo, indíquelos del más reciente al más antiguo", k:"periods"}
+ ]},
+ {t:"3. Situación laboral actual", q:[
+  {id:"q16", l:"¿Trabaja ahora mismo por cuenta ajena (con contrato laboral)?", w:"Si compagina un empleo con la actividad de autónomo (pluriactividad), puede tener derecho a la devolución de parte de sus cotizaciones.", o:["No","Sí, a jornada completa","Sí, a tiempo parcial"], d:"Empresa y fecha prevista de fin"},
+  {id:"q17", l:"¿Cobra ahora la prestación por desempleo (paro) o un subsidio?", w:"En algunos casos se puede compatibilizar el paro con el alta como autónomo o cobrarlo de una vez para emprender. Hay que pedirlo antes del alta.", o:["No","Sí, prestación contributiva","Sí, subsidio"], d:"Fecha de fin y días que le quedan"},
+  {id:"q18", l:"¿Tiene algún contrato, pacto de exclusividad o de no competencia con otra empresa?", w:"Para comprobar que puede trabajar para Ullswater y Software in a Box sin conflictos.", o:["No","Sí (explique brevemente)"], d:"Explicación", area:true},
+  {id:"q19", l:"¿Tiene o ha tenido relación profesional con Esprinet o con alguno de los socios de los proyectos ITEA4?", w:"Queremos conocer cualquier relación previa para gestionarla con transparencia.", o:["No","Sí (explique brevemente)"], d:"Explicación", area:true},
+  {id:"q20", l:"¿Tendrá en 2027 otros clientes o ingresos profesionales además de Ullswater y Software in a Box?", w:"Influye en su IRPF y en cómo se califica su relación con cada cliente.", o:["No","Sí (importe anual aproximado)"], d:"Importe anual aproximado"}
+ ]},
+ {t:"4. Situación fiscal", q:[
+  {id:"q21", l:"¿Dónde ha tenido su residencia fiscal en 2025 y en 2026?", w:"Si reside en España más de 183 días al año, tributa aquí por el IRPF.", o:["En España todo el periodo","En otro país (indique cuál y hasta cuándo)"], d:"País y fechas"},
+  {id:"q22", l:"¿Ha estado dado de alta en Hacienda con alguna actividad económica (modelo 036/037)?", w:"Los profesionales que empiezan pueden aplicar una retención del 7 % en sus facturas el año de inicio y los dos siguientes, si no han ejercido una actividad profesional el año anterior.", o:["Nunca","Sí (indique actividad y fechas)"], d:"Actividad y fechas"},
+  {id:"q23", l:"Situación familiar a efectos del IRPF", w:"Los hijos y otros familiares a cargo reducen su IRPF y cambian su neto.", o:["Sin hijos ni familiares a cargo","Con hijos menores de 25 años a cargo (indique cuántos)","Con ascendientes mayores de 65 años a cargo"], multi:true, d:"Detalles"},
+  {id:"q24", l:"¿Pertenece a algún colectivo con bonificaciones especiales (discapacidad reconocida igual o superior al 33 %, víctima de violencia de género o de terrorismo)?", w:"Estos colectivos tienen cuotas reducidas durante más tiempo. No hace falta que indique cuál.", o:["No","Sí","Prefiero comentarlo en persona"]},
+  {id:"q25", l:"¿Tiene deudas pendientes con Hacienda o con la Seguridad Social?", w:"Estar al corriente de pago es un requisito para la tarifa plana y para las ayudas.", o:["No","Sí (indique importe aproximado)"], d:"Importe aproximado"}
+ ]},
+ {t:"5. Disponibilidad y preferencias", q:[
+  {id:"q26", l:"¿Desde qué fecha puede darse de alta como autónomo y empezar a facturar?", k:"date"},
+  {id:"q27", l:"¿Cuántas horas a la semana puede dedicar en diciembre, enero y febrero?", o:["Unas 20 horas (media jornada)","Otra dedicación (indique)"], d:"Dedicación"},
+  {id:"q28", l:"¿Dispone de medios propios para trabajar (ordenador, conexión a internet y espacio de trabajo)?", w:"Como autónomo debe trabajar con sus propios medios.", o:["Sí, todos","Me falta algo (indique qué)"], d:"Qué le falta"},
+  {id:"q29", l:"¿Qué retención de IRPF prefiere en sus facturas?", w:"Con el 7 % cobra más cada mes, pero paga más en la declaración de la renta. Con el 15 % la renta le sale más equilibrada. El impuesto total es el mismo.", o:["7 %","15 %","Prefiero que me lo expliquen"]},
+  {id:"q30", l:"¿Tiene ya gestoría o asesor fiscal?", w:"Ullswater puede proponerle una gestoría para sus altas y declaraciones.", o:["Sí (indique cuál)","No, me interesa que me propongan una"], d:"Gestoría o asesor"},
+  {id:"q31", l:"¿Hay algo más que debamos saber para preparar su propuesta?", k:"area"}
+ ]},
+ {t:"6. Documentación que nos ayuda (opcional)", s:"Marque los documentos que tiene preparados y envíelos por correo a emilio.mulet@ullswaterinvestments.com.", q:[
+  {id:"docs", l:"Documentos que enviará", o:["Informe de vida laboral (sede electrónica de la Seguridad Social, Import@ss). Es el documento más importante.","Copia del DNI o NIE, por las dos caras","Certificado de situación censal (Agencia Tributaria), si ha estado dado de alta en Hacienda","Certificados de estar al corriente con Hacienda y con la Seguridad Social","Resolución de la prestación por desempleo, solo si la está cobrando"], multi:true, nonum:true}
+ ]}
+];
+
+// ---------- Construcción del formulario ----------
+var app = document.getElementById("app"), n = 0, total = 0;
+function el(tag, attrs, html) { var e = document.createElement(tag); for (var a in (attrs||{})) e.setAttribute(a, attrs[a]); if (html != null) e.innerHTML = html; return e; }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function build() {
+  app.innerHTML = "";
+  app.appendChild(el("h1", {}, "Cuestionario previo · Propuesta de colaboración profesional"));
+  app.appendChild(el("p", {class:"lead"}, "Para D. Gianluca Tomasello. Sus respuestas nos permitirán calcular su cuota de autónomo y su neto mensual, y preparar una propuesta ajustada a su caso. Puede contestar desde el ordenador, el móvil o la tableta."));
+  app.appendChild(el("div", {class:"note"}, "<b>Cómo funciona.</b> Sus respuestas se guardan solas en este dispositivo. Pulse <b>Guardar</b> para guardarlas también en nuestro servidor y seguir más tarde desde otro dispositivo con este mismo enlace. Cuando termine, pulse <b>Enviar</b>. Después podrá seguir editando y volver a enviar si cambia algo. Si no sabe una respuesta, déjela en blanco."));
+  app.appendChild(el("div", {class:"ok", id:"okmsg"}));
+  S.forEach(function(sec){
+    var c = el("section", {class:"card"}); c.appendChild(el("h2", {}, esc(sec.t)));
+    if (sec.s) c.appendChild(el("p", {class:"sub"}, esc(sec.s)));
+    sec.q.forEach(function(q){
+      var d = el("div", {class:"q"});
+      var num = q.nonum ? "" : (q.k === "periods" ? "" : String(++n));
+      if (q.k !== "periods" && !q.nonum) total++;
+      q.n = num;
+      d.appendChild(el("div", {class:"ql"}, (num ? '<span class="num">'+num+'</span>' : '') + '<span>'+esc(q.l)+'</span>'));
+      if (q.w) d.appendChild(el("div", {class:"why"}, "<b>"+Y+"</b>"+esc(q.w)));
+      if (q.o) {
+        var o = el("div", {class:"opts"});
+        q.o.forEach(function(t, i){
+          var lab = el("label"); var inp = el("input", {type: q.multi ? "checkbox" : "radio", name: q.id, value: t});
+          lab.appendChild(inp); lab.appendChild(el("span", {}, esc(t))); o.appendChild(lab);
+        });
+        d.appendChild(o);
+      }
+      if (q.k === "text" || q.k === "date") { var f = el("label", {class:"field"}); f.appendChild(el("input", {type: q.k, name: q.id + (q.o ? "t" : ""), autocomplete:"off"})); d.appendChild(f); }
+      if (q.k === "area") { var f2 = el("label", {class:"field"}); f2.appendChild(el("textarea", {name:q.id})); d.appendChild(f2); }
+      if (q.k === "contact") {
+        var f3 = el("label", {class:"field"}, "<span>Teléfono</span>"); f3.appendChild(el("input", {type:"tel", name:"q9a", autocomplete:"tel"})); d.appendChild(f3);
+        var f4 = el("label", {class:"field"}, "<span>Correo electrónico</span>"); f4.appendChild(el("input", {type:"email", name:"q9b", autocomplete:"email"})); d.appendChild(f4);
+      }
+      if (q.d) { var f5 = el("label", {class:"field"}, "<span>"+esc(q.d)+"</span>"); f5.appendChild(el(q.area ? "textarea" : "input", q.area ? {name:q.id+"d"} : {type:"text", name:q.id+"d"})); d.appendChild(f5); }
+      if (q.k === "periods") {
+        var p = el("div", {class:"periods"});
+        for (var i = 1; i <= 3; i++) {
+          p.appendChild(el("div", {class:"period"}, "<b>Periodo "+i+"</b>" +
+            '<label><span>Fecha de alta</span><input type="date" name="p'+i+'a"></label>' +
+            '<label><span>Fecha de baja</span><input type="date" name="p'+i+'b"></label>' +
+            '<label><span>País</span><input type="text" name="p'+i+'c"></label>' +
+            '<label><span>¿Tarifa plana u otra bonificación?</span><input type="text" name="p'+i+'d"></label>'));
+        }
+        d.appendChild(p);
+      }
+      c.appendChild(d);
+    });
+    app.appendChild(c);
+  });
+  var pc = el("p", {class:"priv"}, "Ullswater Investments, S.L. (CIF B10740942) usará estos datos solo para preparar y, en su caso, formalizar la relación de colaboración (RGPD y LOPDGDD). Puede ejercer sus derechos en administracion@ullswaterinvestments.com. Esta página es privada y no aparece en buscadores.");
+  app.appendChild(pc);
+}
+
+// ---------- Datos ----------
+function collect() {
+  var d = {}, f = app.querySelectorAll("input,textarea");
+  f.forEach(function(x){
+    if (x.type === "radio") { if (x.checked) d[x.name] = x.value; }
+    else if (x.type === "checkbox") { if (x.checked) (d[x.name] = d[x.name] || []).push(x.value); }
+    else if (x.value.trim()) d[x.name] = x.value;
+  });
+  return d;
+}
+function fill(d) {
+  if (!d) return;
+  app.querySelectorAll("input,textarea").forEach(function(x){
+    var v = d[x.name];
+    if (x.type === "radio") x.checked = v === x.value;
+    else if (x.type === "checkbox") x.checked = Array.isArray(v) && v.indexOf(x.value) >= 0;
+    else x.value = v || "";
+  });
+}
+function fmtDate(v){ var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v||""); return m ? m[3]+"/"+m[2]+"/"+m[1] : v; }
+function summary(d) {
+  return S.map(function(sec){
+    var items = [];
+    sec.q.forEach(function(q){
+      if (q.k === "periods") {
+        for (var i = 1; i <= 3; i++) {
+          var a = [d["p"+i+"a"] && "Alta: "+fmtDate(d["p"+i+"a"]), d["p"+i+"b"] && "Baja: "+fmtDate(d["p"+i+"b"]), d["p"+i+"c"] && "País: "+d["p"+i+"c"], d["p"+i+"d"] && "Bonificación: "+d["p"+i+"d"]].filter(Boolean).join(" · ");
+          items.push({n:"", q:"Periodo de alta como autónomo "+i, a:a});
+        }
+        return;
+      }
+      var parts = [];
+      var v = d[q.id]; if (Array.isArray(v)) v = v.join("; ");
+      if (q.k === "contact") { if (d.q9a) parts.push("Tel.: "+d.q9a); if (d.q9b) parts.push("Email: "+d.q9b); }
+      else if (q.k === "date") { if (d[q.id]) parts.push(fmtDate(d[q.id])); }
+      else if (v) parts.push(v);
+      if (q.o && d[q.id+"t"]) parts.push(d[q.id+"t"]);
+      if (q.d && d[q.id+"d"]) parts.push(q.d+": "+d[q.id+"d"]);
+      items.push({n:q.n || "·", q:q.l, a:parts.join("\n")});
+    });
+    return {t:sec.t, items:items};
+  });
+}
+function progress(d) {
+  var done = 0;
+  S.forEach(function(sec){ sec.q.forEach(function(q){ if (q.k === "periods" || q.nonum) return;
+    if (d[q.id] || d[q.id+"t"] || d[q.id+"d"] || (q.k === "contact" && (d.q9a || d.q9b))) done++; }); });
+  document.getElementById("prog").style.width = Math.round(100*done/total) + "%";
+  return done;
+}
+
+// ---------- Guardar / enviar ----------
+var st = document.getElementById("st"), dirty = false, timer = null, sentAt = null, sends = 0;
+function setSt(t, err){ st.innerHTML = err ? '<span class="err">'+esc(t)+'</span>' : esc(t); }
+function stamp(t){ return new Date(t*1000).toLocaleString("es-ES", {dateStyle:"medium", timeStyle:"short"}); }
+function local(){ try { localStorage.setItem(LS, JSON.stringify({data:collect(), ts:Math.floor(Date.now()/1000)})); } catch(e){} }
+function api(action, extra) {
+  var body = {k:key, action:action}; for (var x in (extra||{})) body[x] = extra[x];
+  return fetch(API, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)})
+    .then(function(r){ return r.json().then(function(j){ if (!r.ok) throw new Error(j.error || r.status); return j; }); });
+}
+function save(quiet) {
+  var d = collect(); local();
+  if (!quiet) setSt("Guardando…");
+  return api("save", {data:d}).then(function(j){ dirty = false; setSt("Guardado en el servidor · " + stamp(j.updated)); })
+    .catch(function(){ setSt("Guardado solo en este dispositivo. Revise su conexión y pulse Guardar de nuevo.", true); });
+}
+function showOk() {
+  var m = document.getElementById("okmsg");
+  if (!sentAt) { m.className = "ok"; return; }
+  m.className = "ok on";
+  m.innerHTML = "<b>Cuestionario enviado</b> el " + esc(stamp(sentAt)) + (sends > 1 ? " (envío nº " + sends + ")" : "") + ". Gracias. Puede seguir editando sus respuestas y volver a enviarlas si cambia algo.";
+  document.getElementById("bSend").textContent = "Enviar de nuevo";
+}
+function send() {
+  var d = collect();
+  setSt("Enviando…"); document.getElementById("bSend").disabled = true;
+  api("send", {data:d, summary:summary(d)}).then(function(j){
+    sentAt = j.sent; sends = j.sends; dirty = false; local(); showOk();
+    setSt("Enviado · " + stamp(j.sent)); window.scrollTo({top:0, behavior:"smooth"});
+  }).catch(function(e){
+    setSt(e.message === "limit" ? "Se ha alcanzado el número máximo de envíos. Escriba a emilio.mulet@ullswaterinvestments.com." : "No se ha podido enviar. Sus respuestas están guardadas en este dispositivo. Inténtelo de nuevo en unos minutos.", true);
+  }).then(function(){ document.getElementById("bSend").disabled = false; });
+}
+function askSend() {
+  var d = collect(), done = progress(d), m = document.getElementById("modal");
+  document.getElementById("mx").textContent = "Ha contestado " + done + " de " + total + " preguntas. Recibiremos sus respuestas en Ullswater Investments. Después podrá seguir editándolas y volver a enviarlas si cambia algo.";
+  m.className = "modal on"; document.getElementById("mYes").focus();
+}
+
+// ---------- Inicio ----------
+if (!key) { document.getElementById("gate").innerHTML = "Este enlace no es válido. Use el enlace completo que ha recibido por correo."; return; }
+build();
+var loc = null; try { loc = JSON.parse(localStorage.getItem(LS) || "null"); } catch(e) {}
+api("load").then(function(j){
+  var useServer = j.data && (!loc || (j.updated || 0) >= (loc.ts || 0));
+  fill(useServer ? j.data : (loc && loc.data));
+  sentAt = j.sent || null; sends = j.sends || 0; showOk();
+  setSt(j.updated ? "Última versión guardada · " + stamp(Math.max(j.updated, loc && !useServer ? loc.ts : 0)) : "Aún no ha guardado respuestas");
+}).catch(function(e){
+  if (String(e.message) === "forbidden") { app.innerHTML = '<div class="gate">Este enlace no es válido. Use el enlace completo que ha recibido por correo.</div>'; return; }
+  fill(loc && loc.data); setSt("Sin conexión con el servidor. Sus cambios se guardan en este dispositivo.", true);
+}).then(function(){
+  if (!document.getElementById("okmsg")) return;
+  document.getElementById("bar").hidden = false; progress(collect());
+});
+app.addEventListener("input", function(){ dirty = true; local(); progress(collect()); setSt("Cambios sin guardar en el servidor");
+  clearTimeout(timer); timer = setTimeout(function(){ if (dirty) save(true); }, 4000); });
+app.addEventListener("change", function(){ app.dispatchEvent(new Event("input")); });
+document.getElementById("bSave").onclick = function(){ save(false); };
+document.getElementById("bSend").onclick = askSend;
+document.getElementById("mNo").onclick = function(){ document.getElementById("modal").className = "modal"; };
+document.getElementById("mYes").onclick = function(){ document.getElementById("modal").className = "modal"; send(); };
+window.addEventListener("beforeunload", function(){ if (dirty) local(); });
+})();
+</script>
+</body>
+</html>
