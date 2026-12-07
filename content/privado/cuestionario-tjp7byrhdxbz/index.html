@@ -60,6 +60,19 @@ button:disabled{opacity:.5;cursor:default}
 .ok.on{display:block}
 .err{color:#b42318}
 .priv{font-size:12px;color:var(--grey);margin-top:6px}
+.prop h3{color:var(--navy);font-size:17px;margin:18px 0 6px}
+.prop p{margin:0 0 10px}
+.prop ul,.prop ol{margin:0 0 10px;padding-left:22px}
+.prop li{margin:0 0 4px}
+.tw{overflow-x:auto;margin:8px 0 12px}
+.tbl{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+.tbl th{background:var(--navy);color:#fff;text-align:left;padding:8px;font-weight:600}
+.tbl td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+.tbl tr.tot td{font-weight:700;background:var(--light)}
+.tbl td.n{text-align:right;white-space:nowrap}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.nav a{background:#fff;border:1px solid var(--line);border-radius:20px;padding:7px 14px;color:var(--navy);text-decoration:none;font-weight:600;font-size:14px}
+.prev{background:#fff4d6;border-left:4px solid var(--gold);padding:12px 14px;border-radius:6px;margin:0 0 16px;font-size:14px}
 .gate{text-align:center;padding:60px 20px;color:var(--grey)}
 @media (max-width:560px){h1{font-size:22px}.opts,.field,.why{margin-left:0}.period{grid-template-columns:1fr}header img{height:24px}}
 </style>
@@ -79,12 +92,101 @@ button:disabled{opacity:.5;cursor:default}
   <p id="mx" style="margin:0;color:#374151"></p>
   <div class="row"><button class="b1" id="mNo" type="button">Seguir editando</button><button class="b2" id="mYes" type="button">Enviar ahora</button></div>
 </div></div>
+<template id="prop">
+<section class="card prop" id="propuesta">
+<h2>Propuesta de colaboración</h2>
+<p class="sub">Ullswater Investments · Diciembre de 2026</p>
+<h3>1. Resumen</h3>
+<p>Le proponemos trabajar con nosotros como profesional autónomo durante los 12 meses en que su cuota de Seguridad Social es reducida, y pasar después a la plantilla de Ullswater Investments con un contrato laboral indefinido a jornada completa.</p>
+<p>Le garantizamos el mismo neto que tendría como empleado: <b>1.500 € al mes a media jornada</b> y <b>3.000 € al mes a jornada completa</b>, después de pagar su cuota de autónomo y todo su IRPF.</p>
+<div class="tw"><table class="tbl">
+<tr><th>Fase</th><th>Periodo</th><th>Régimen y dedicación</th><th>Su neto mensual</th></tr>
+<tr><td>1</td><td>Desde su alta (diciembre de 2026) hasta el 28 de febrero de 2027</td><td>Autónomo, media jornada para Ullswater Investments</td><td class="n">1.500 €</td></tr>
+<tr><td>2</td><td>1 de marzo a 30 de noviembre de 2027</td><td>Autónomo, jornada completa: media jornada para Ullswater Investments (cuenta de Esprinet) y media jornada para Software in a Box (proyectos ITEA4)</td><td class="n">3.000 €</td></tr>
+<tr><td>3</td><td>Desde el 1 de diciembre de 2027</td><td>Contrato laboral indefinido a jornada completa con Ullswater Investments</td><td class="n">3.000 €</td></tr>
+</table></div>
+<p>Las fechas de las fases 2 y 3 se desplazarán si su alta como autónomo se retrasa, para completar siempre los 12 meses de cuota reducida.</p>
+
+<h3>2. Su cuota de autónomo: la tarifa plana</h3>
+<p>Como nunca ha sido autónomo, puede acogerse a la tarifa plana: pagará <b>88,64 € al mes</b> de Seguridad Social durante 12 meses, en lugar de una cuota de más de 300 €. Debe pedirla en el propio alta y no tener deudas con Hacienda ni con la Seguridad Social.</p>
+<p>La tarifa plana puede alargarse otros 12 meses solo si los ingresos netos de la actividad no superan el salario mínimo. Con esta propuesta sus ingresos de 2027 rondarán los 39.000 €, así que la cuota reducida durará 12 meses. Por eso el contrato laboral empieza al terminar ese periodo.</p>
+<p>Como reside en Granada, quizá pueda recuperar además las cuotas con la <b>Cuota Cero</b> de la Junta de Andalucía, si la Junta abre una nueva convocatoria para 2027. Nuestros cálculos no cuentan con ella; si la obtiene, ese dinero es para usted.</p>
+
+<h3>3. Cuánto factura y cuánto cobra</h3>
+<p>Cada factura está calculada para que, tras pagar su cuota y todo el IRPF del año, le queden exactamente 1.500 € o 3.000 € al mes. El IVA de la factura no es un ingreso suyo: lo cobra e ingresa en Hacienda cada trimestre.</p>
+<div class="tw"><table class="tbl">
+<tr><th>Por mes</th><th>Fase 1 (autónomo)</th><th>Fase 2 (autónomo)</th><th>Fase 3 (empleado)</th></tr>
+<tr><td>Factura sin IVA / salario bruto</td><td class="n">1.821,80 €</td><td class="n">4.036,19 €</td><td class="n">4.221,97 €</td></tr>
+<tr><td>Quién le paga</td><td>Ullswater Investments</td><td>2.018,10 € Ullswater Investments<br>2.018,09 € Software in a Box</td><td>Ullswater Investments</td></tr>
+<tr><td>IVA de la factura (21 %)</td><td class="n">382,58 €</td><td class="n">847,60 €</td><td class="n">—</td></tr>
+<tr><td>Su Seguridad Social</td><td class="n">88,64 €</td><td class="n">88,64 €</td><td class="n">274,43 €</td></tr>
+<tr><td>Su IRPF total del año, prorrateado</td><td class="n">233,16 €</td><td class="n">947,55 €</td><td class="n">947,55 €</td></tr>
+<tr class="tot"><td>Su neto</td><td class="n">1.500,00 €</td><td class="n">3.000,00 €</td><td class="n">3.000,00 €</td></tr>
+</table></div>
+<p>Cálculo con las cifras de 2026, como residente en Granada, soltero y sin hijos. Si su situación es otra, lo ajustaremos con sus respuestas al cuestionario. Si cambian la cuota o el IRPF, revisaremos la factura para mantener su neto.</p>
+
+<h3>4. Sus impuestos</h3>
+<p>Como nuevo profesional puede aplicar en sus facturas una retención de IRPF del 7 % el año del alta y los dos siguientes, en lugar del 15 %. El impuesto total es el mismo; solo cambia cuándo lo paga.</p>
+<div class="tw"><table class="tbl">
+<tr><th>Fase 2, por mes</th><th>Retención del 7 %</th><th>Retención del 15 %</th></tr>
+<tr><td>Retención que le hacen sus clientes</td><td class="n">282,53 €</td><td class="n">605,43 €</td></tr>
+<tr><td>Le queda tras su cuota (sin contar el IVA)</td><td class="n">3.665,01 €</td><td class="n">3.342,12 €</td></tr>
+<tr><td>Le falta por pagar en la renta</td><td class="n">665,02 €</td><td class="n">342,12 €</td></tr>
+<tr class="tot"><td>Neto final</td><td class="n">3.000,00 €</td><td class="n">3.000,00 €</td></tr>
+</table></div>
+<p>Le recomendamos el 7 % en la fase 1 y el 15 % desde marzo, para que la declaración de la renta de 2027 no le deje una cantidad grande a pagar. Con el 7 % todo el año tendría que apartar unos 6.000 €; con el 15 %, unos 3.100 €.</p>
+<ul>
+<li><b>IVA:</b> presentará el modelo 303 cada trimestre y el 390 una vez al año.</li>
+<li><b>Pagos a cuenta del IRPF (modelo 130):</b> no tendrá que presentarlo, porque sus dos clientes le aplican retención.</li>
+<li><b>Gestoría:</b> Ullswater le propondrá una gestoría para sus altas y declaraciones, y asumirá su coste.</li>
+</ul>
+
+<h3>5. Dos clientes, dos contratos</h3>
+<p>Desde marzo trabajará para dos empresas distintas, cada una con su propio contrato de servicios, sus encargos y su factura mensual:</p>
+<ul>
+<li><b>Ullswater Investments, S.L.:</b> atención y desarrollo de la cuenta de Esprinet, media jornada.</li>
+<li><b>Software in a Box:</b> trabajo en los proyectos ITEA4, media jornada.</li>
+</ul>
+<p>Como profesional independiente, organizará su tiempo entre los dos clientes y trabajará con sus propios medios (ordenador, conexión y espacio de trabajo). Recibirá objetivos y entregables con plazos, y una cuenta de correo corporativa para tratar con clientes y socios en nombre de cada empresa.</p>
+
+<h3>6. Lo que conviene que sepa como autónomo</h3>
+<p>Al cotizar por la tarifa plana, durante estos 12 meses su protección es menor que la de un empleado: la prestación por baja médica es más baja, no tiene prestación por desempleo sino cese de actividad, y suma menos para la pensión. Por eso le ofrecemos desde el principio un compromiso firme de contrato laboral.</p>
+
+<h3>7. Contrato laboral desde el 1 de diciembre de 2027</h3>
+<ul>
+<li><b>Contrato:</b> indefinido, a jornada completa, con Ullswater Investments.</li>
+<li><b>Salario:</b> el bruto necesario para 3.000 € netos al mes en 12 pagas, recalculado con los tipos de 2027 (unos 4.222 € brutos con los de 2026).</li>
+<li><b>Lugar de trabajo:</b> Granada, en teletrabajo, con desplazamientos a Madrid y Bruselas cuando haga falta.</li>
+<li><b>Antigüedad:</b> reconocida desde el inicio de la colaboración.</li>
+<li><b>Periodo de prueba:</b> ninguno, porque ya conoceremos su trabajo.</li>
+</ul>
+
+<h3>8. Confidencialidad y clientes</h3>
+<p>Esprinet es el principal cliente de Ullswater y los proyectos ITEA4 son estratégicos, así que le pedimos estos compromisos desde el primer día:</p>
+<ul>
+<li>No contactar con Esprinet ni con nadie de su grupo sin autorización previa de Emilio Mulet. Toda comunicación autorizada se hará en nombre de Ullswater, desde su cuenta corporativa y con copia a Emilio Mulet. Si Esprinet le contacta directamente, lo comunicará el mismo día.</li>
+<li>Comunicarse con los socios de los proyectos ITEA4 solo para las tareas que le encarguen, y no usar fuera de Ullswater y Software in a Box su información ni sus contactos.</li>
+<li>No ofrecer servicios, por su cuenta ni para terceros, a los clientes y socios que conozca a través de nosotros, durante la colaboración y los 24 meses siguientes.</li>
+<li>Guardar secreto sobre la información de Ullswater, sus clientes y sus proyectos durante la colaboración y 5 años después. Los documentos que prepare para nosotros son de Ullswater.</li>
+</ul>
+
+<h3>9. Próximos pasos</h3>
+<ol>
+<li>Usted responde al cuestionario que sigue y nos dice si está de acuerdo con la propuesta.</li>
+<li>Ajustamos los cálculos a su situación y le enviamos los contratos de servicios con Ullswater Investments y con Software in a Box.</li>
+<li>Se da de alta en Hacienda y en la Seguridad Social con tarifa plana, con la ayuda de la gestoría.</li>
+<li>Empieza a facturar desde la fecha de su alta.</li>
+</ol>
+</section>
+</template>
+
 <script>
 (function(){
 "use strict";
 var API = "https://ullswater-fichas.emilio-mulet-b52.workers.dev/cuest";
 var key = ((location.hash + "&" + location.search).match(/[#?&]k=([A-Za-z0-9_-]+)/) || [])[1] || "";
 if (key) { try { sessionStorage.setItem("cuestK", key); } catch (e) {} } else { try { key = sessionStorage.getItem("cuestK") || ""; } catch (e) {} }
+var PREVIEW = /[?&]vista=previa/.test(location.search);
 var sess = ""; try { sess = localStorage.getItem("cuestS") || ""; } catch (e) {}
 var LS = "cuestionario-gt-v1";
 
@@ -102,30 +204,21 @@ var S = [
   {id:"q8", l:"¿Desde cuándo está empadronado en ese domicilio?", k:"text"},
   {id:"q9", l:"Teléfono y correo electrónico personales", k:"contact"}
  ]},
- {t:"2. Historial como autónomo", s:"Esta es la parte más importante: de ella depende cuánto pagará de cuota de autónomo.", q:[
-  {id:"q10", l:"¿Ha estado alguna vez de alta como autónomo (RETA) en España?", w:"Si nunca ha sido autónomo, tiene derecho a la tarifa plana desde el primer día.", o:["Nunca","Sí, y ahora estoy de alta","Sí, pero ahora estoy de baja"]},
-  {id:"q11", l:"Si ha sido autónomo, ¿cuál fue la fecha de su última baja?", w:"Si han pasado menos de dos años desde la baja, no puede acceder a la tarifa plana.", k:"date"},
-  {id:"q12", l:"¿Disfrutó alguna vez de la tarifa plana o de otra reducción de la cuota de autónomo?", w:"Si ya la disfrutó, el plazo sin alta que se exige sube de dos a tres años.", o:["No","Sí, la tarifa plana","Sí, otra bonificación (indique cuál)","No lo sé"], d:"Detalles"},
-  {id:"q13", l:"¿Ha sido autónomo colaborador, es decir, trabajando en el negocio de un familiar?", w:"Los autónomos colaboradores no pueden acceder a la tarifa plana.", o:["No","Sí"]},
-  {id:"q14", l:"¿Ha sido socio o administrador de alguna sociedad mercantil (por ejemplo, una S.L.)?", w:"Los administradores y socios con control suelen cotizar como autónomos societarios, y eso cuenta como alta en el RETA.", o:["No","Sí, y lo sigo siendo","Sí, en el pasado"], d:"Nombre de la sociedad y fechas"},
-  {id:"q15", l:"¿Ha trabajado como autónomo en otro país (por ejemplo, Italia)?", w:"Para saber si existe alguna cotización en otro país de la UE que haya que tener en cuenta.", o:["No","Sí (indique país y fechas)"], d:"País y fechas"},
-  {id:"per", l:"Si ha tenido periodos de alta como autónomo, indíquelos del más reciente al más antiguo", k:"periods"}
- ]},
- {t:"3. Situación laboral actual", q:[
+ {t:"2. Situación laboral actual", q:[
   {id:"q16", l:"¿Trabaja ahora mismo por cuenta ajena (con contrato laboral)?", w:"Si compagina un empleo con la actividad de autónomo (pluriactividad), puede tener derecho a la devolución de parte de sus cotizaciones.", o:["No","Sí, a jornada completa","Sí, a tiempo parcial"], d:"Empresa y fecha prevista de fin"},
   {id:"q17", l:"¿Cobra ahora la prestación por desempleo (paro) o un subsidio?", w:"En algunos casos se puede compatibilizar el paro con el alta como autónomo o cobrarlo de una vez para emprender. Hay que pedirlo antes del alta.", o:["No","Sí, prestación contributiva","Sí, subsidio"], d:"Fecha de fin y días que le quedan"},
   {id:"q18", l:"¿Tiene algún contrato, pacto de exclusividad o de no competencia con otra empresa?", w:"Para comprobar que puede trabajar para Ullswater y Software in a Box sin conflictos.", o:["No","Sí (explique brevemente)"], d:"Explicación", area:true},
   {id:"q19", l:"¿Tiene o ha tenido relación profesional con Esprinet o con alguno de los socios de los proyectos ITEA4?", w:"Queremos conocer cualquier relación previa para gestionarla con transparencia.", o:["No","Sí (explique brevemente)"], d:"Explicación", area:true},
   {id:"q20", l:"¿Tendrá en 2027 otros clientes o ingresos profesionales además de Ullswater y Software in a Box?", w:"Influye en su IRPF y en cómo se califica su relación con cada cliente.", o:["No","Sí (importe anual aproximado)"], d:"Importe anual aproximado"}
  ]},
- {t:"4. Situación fiscal", q:[
+ {t:"3. Situación fiscal", q:[
   {id:"q21", l:"¿Dónde ha tenido su residencia fiscal en 2025 y en 2026?", w:"Si reside en España más de 183 días al año, tributa aquí por el IRPF.", o:["En España todo el periodo","En otro país (indique cuál y hasta cuándo)"], d:"País y fechas"},
   {id:"q22", l:"¿Ha estado dado de alta en Hacienda con alguna actividad económica (modelo 036/037)?", w:"Los profesionales que empiezan pueden aplicar una retención del 7 % en sus facturas el año de inicio y los dos siguientes, si no han ejercido una actividad profesional el año anterior.", o:["Nunca","Sí (indique actividad y fechas)"], d:"Actividad y fechas"},
   {id:"q23", l:"Situación familiar a efectos del IRPF", w:"Los hijos y otros familiares a cargo reducen su IRPF y cambian su neto.", o:["Sin hijos ni familiares a cargo","Con hijos menores de 25 años a cargo (indique cuántos)","Con ascendientes mayores de 65 años a cargo"], multi:true, d:"Detalles"},
   {id:"q24", l:"¿Pertenece a algún colectivo con bonificaciones especiales (discapacidad reconocida igual o superior al 33 %, víctima de violencia de género o de terrorismo)?", w:"Estos colectivos tienen cuotas reducidas durante más tiempo. No hace falta que indique cuál.", o:["No","Sí","Prefiero comentarlo en persona"]},
   {id:"q25", l:"¿Tiene deudas pendientes con Hacienda o con la Seguridad Social?", w:"Estar al corriente de pago es un requisito para la tarifa plana y para las ayudas.", o:["No","Sí (indique importe aproximado)"], d:"Importe aproximado"}
  ]},
- {t:"5. Disponibilidad y preferencias", q:[
+ {t:"4. Disponibilidad y preferencias", q:[
   {id:"q26", l:"¿Desde qué fecha puede darse de alta como autónomo y empezar a facturar?", k:"date"},
   {id:"q27", l:"¿Cuántas horas a la semana puede dedicar en diciembre, enero y febrero?", o:["Unas 20 horas (media jornada)","Otra dedicación (indique)"], d:"Dedicación"},
   {id:"q28", l:"¿Dispone de medios propios para trabajar (ordenador, conexión a internet y espacio de trabajo)?", w:"Como autónomo debe trabajar con sus propios medios.", o:["Sí, todos","Me falta algo (indique qué)"], d:"Qué le falta"},
@@ -133,8 +226,12 @@ var S = [
   {id:"q30", l:"¿Tiene ya gestoría o asesor fiscal?", w:"Ullswater puede proponerle una gestoría para sus altas y declaraciones.", o:["Sí (indique cuál)","No, me interesa que me propongan una"], d:"Gestoría o asesor"},
   {id:"q31", l:"¿Hay algo más que debamos saber para preparar su propuesta?", k:"area"}
  ]},
- {t:"6. Documentación que nos ayuda (opcional)", s:"Marque los documentos que tiene preparados y envíelos por correo a emilio.mulet@ullswaterinvestments.com.", q:[
+ {t:"5. Documentación que nos ayuda (opcional)", s:"Marque los documentos que tiene preparados y envíelos por correo a emilio.mulet@ullswaterinvestments.com.", q:[
   {id:"docs", l:"Documentos que enviará", o:["Informe de vida laboral (sede electrónica de la Seguridad Social, Import@ss). Es el documento más importante.","Copia del DNI o NIE, por las dos caras","Certificado de situación censal (Agencia Tributaria), si ha estado dado de alta en Hacienda","Certificados de estar al corriente con Hacienda y con la Seguridad Social","Resolución de la prestación por desempleo, solo si la está cobrando"], multi:true, nonum:true}
+ ]},
+ {t:"6. Su opinión sobre la propuesta", q:[
+  {id:"q40", l:"¿Está de acuerdo con la propuesta en sus términos generales?", o:["Sí","Sí, con algunos comentarios","Prefiero hablarlo antes"]},
+  {id:"q41", l:"Comentarios, dudas o cambios que propone", k:"area"}
  ]}
 ];
 
@@ -144,9 +241,14 @@ function el(tag, attrs, html) { var e = document.createElement(tag); for (var a 
 function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 function build() {
   app.innerHTML = "";
-  app.appendChild(el("h1", {}, "Cuestionario previo · Propuesta de colaboración profesional"));
-  app.appendChild(el("p", {class:"lead"}, "Para D. Gianluca Tomasello. Sus respuestas nos permitirán calcular su cuota de autónomo y su neto mensual, y preparar una propuesta ajustada a su caso. Puede contestar desde el ordenador, el móvil o la tableta."));
-  app.appendChild(el("div", {class:"note"}, "<b>Cómo funciona.</b> Sus respuestas se guardan solas en este dispositivo. Pulse <b>Guardar</b> para guardarlas también en nuestro servidor y seguir más tarde desde otro dispositivo con este mismo enlace. Cuando termine, pulse <b>Enviar</b>. Después podrá seguir editando y volver a enviar si cambia algo. Si no sabe una respuesta, déjela en blanco."));
+  app.appendChild(el("h1", {}, "Propuesta de colaboración y cuestionario previo"));
+  app.appendChild(el("p", {class:"lead"}, "Para D. Gianluca Tomasello. Lea la propuesta y conteste al cuestionario: con sus respuestas ajustaremos los cálculos a su situación. Puede hacerlo desde el ordenador, el móvil o la tableta."));
+  if (PREVIEW) app.appendChild(el("div", {class:"prev"}, "<b>Vista previa.</b> Así verá Gianluca la página. En esta vista no se guarda ni se envía nada."));
+  app.appendChild(el("nav", {class:"nav"}, '<a href="#propuesta">1. La propuesta</a><a href="#cuestionario">2. El cuestionario</a>'));
+  app.appendChild(document.getElementById("prop").content.cloneNode(true));
+  var hq = el("section", {class:"card", id:"cuestionario"}, "<h2>Cuestionario previo</h2>");
+  hq.appendChild(el("div", {class:"note", style:"margin-top:12px"}, "<b>Cómo funciona.</b> Sus respuestas se guardan solas en este dispositivo. Pulse <b>Guardar</b> para guardarlas también en nuestro servidor y seguir más tarde desde otro dispositivo. Cuando termine, pulse <b>Enviar</b>. Después podrá seguir editando y volver a enviar si cambia algo. Si no sabe una respuesta, déjela en blanco."));
+  app.appendChild(hq);
   app.appendChild(el("div", {class:"ok", id:"okmsg"}));
   S.forEach(function(sec){
     var c = el("section", {class:"card"}); c.appendChild(el("h2", {}, esc(sec.t)));
@@ -329,7 +431,7 @@ api("load").then(function(j){
   document.getElementById("bar").hidden = false; progress(collect());
 });
 }
-app.addEventListener("input", function(){ if (!document.getElementById("okmsg")) return; dirty = true; local(); progress(collect()); setSt("Cambios sin guardar en el servidor");
+app.addEventListener("input", function(){ if (PREVIEW || !document.getElementById("okmsg")) return; dirty = true; local(); progress(collect()); setSt("Cambios sin guardar en el servidor");
   clearTimeout(timer); timer = setTimeout(function(){ if (dirty) save(true); }, 4000); });
 app.addEventListener("change", function(){ app.dispatchEvent(new Event("input")); });
 document.getElementById("bSave").onclick = function(){ save(false); };
@@ -337,7 +439,7 @@ document.getElementById("bSend").onclick = askSend;
 document.getElementById("mNo").onclick = function(){ document.getElementById("modal").className = "modal"; };
 document.getElementById("mYes").onclick = function(){ document.getElementById("modal").className = "modal"; send(); };
 window.addEventListener("beforeunload", function(){ if (dirty) local(); });
-if (!key && !sess) login(); else start();
+if (PREVIEW) { build(); } else if (!key && !sess) login(); else start();
 })();
 </script>
 </body>
