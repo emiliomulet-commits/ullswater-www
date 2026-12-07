@@ -1,0 +1,64 @@
+name: Auditoría semanal (datos para los 10 agentes)
+# Cada lunes recoge los datos en vivo que leen los agentes A01–A10 de la auditoría semanal
+# (enlaces, redirecciones, TLS, cabeceras, Lighthouse, axe, SEO, contenido, formularios, cookies, asistente).
+# Solo lectura sobre las webs: no envía formularios ni cambia nada. Deja el resumen en un issue con la
+# etiqueta «auditoria-semanal» (el informe de los agentes lo lee de ahí) y los datos completos como artefacto.
+# La web cambia a diario: las páginas a revisar salen del sitemap de cada semana (fijas + nuevas + muestra al azar)
+# y se comparan con la ejecución anterior, de la que se descarga la lista de URL.
+on:
+  schedule:
+    - cron: "5 7 * * 1"   # lunes 07:05 UTC (08:05 Madrid), después de weekly-ai-report y qa-chat
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  actions: read
+concurrency:
+  group: auditoria-semanal
+  cancel-in-progress: false
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar Playwright, axe-core y Lighthouse
+        run: |
+          npm install --no-save --no-package-lock playwright@1 axe-core@4 lighthouse@12 chrome-launcher@1
+          npx playwright install --with-deps chromium
+      - name: Traer la lista de páginas de la semana anterior (para ver qué es nuevo y qué se ha retirado)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh run list --workflow auditoria-semanal.yml --status success -L 1 --json databaseId -q '.[0].databaseId' || true)
+          if [ -n "$id" ]; then gh run download "$id" -n "auditoria-semanal-$id" -D previo || echo "Sin datos previos"; else echo "Primera ejecución"; fi
+      - name: Recoger datos
+        env:
+          PREVIO: previo
+        run: node scripts/auditoria_semanal.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: auditoria-semanal-${{ github.run_id }}
+          path: auditoria-semanal/
+          retention-days: 90
+      - name: Publicar el resumen en un issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create auditoria-semanal --color 1F6FEB --description "Datos semanales para los agentes de auditoría" --force >/dev/null 2>&1 || true
+          f=auditoria-semanal/informe.md
+          [ -f "$f" ] || echo "# Auditoría semanal · sin datos (falló la recogida, ver ejecución ${{ github.run_id }})" > "$f"
+          printf '\n\nEjecución: %s/%s/actions/runs/%s\n' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> "$f"
+          head -c 64000 "$f" > cuerpo.md
+          n=$(gh issue create --title "Auditoría semanal · datos $(date -u +%F)" --label auditoria-semanal --body-file cuerpo.md | grep -o '[0-9]*$')
+          if [ -f auditoria-semanal/datos.json ]; then
+            split -b 60000 auditoria-semanal/datos.json parte_
+            for p in $(ls parte_* | head -8); do { echo "datos.json ($p)"; echo '```json'; cat "$p"; echo; echo '```'; } > c.md; gh issue comment "$n" --body-file c.md; done
+          fi
+          # deja abierto solo el issue de esta semana
+          for o in $(gh issue list --label auditoria-semanal --state open --json number -q '.[].number'); do [ "$o" != "$n" ] && gh issue close "$o" --reason completed || true; done
