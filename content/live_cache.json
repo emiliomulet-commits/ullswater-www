@@ -5029,7 +5029,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-06T16:29:01+00:00",
+  "updated": "2026-12-06T22:30:21+00:00",
   "total": 32822,
   "eu": 227,
   "ted": 32595,
@@ -5087,7 +5087,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-06T16:36:09+00:00",
+  "updated": "2026-12-06T22:38:06+00:00",
   "total": 6392,
   "levels": {
    "nacional": 1147,
@@ -5311,7 +5311,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-06T16:36:31+00:00",
+  "updated": "2026-12-06T22:38:43+00:00",
   "total": 2486,
   "levels": {
    "nacional": 169,
@@ -5610,7 +5610,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-06T16:36:46+00:00",
+  "updated": "2026-12-06T22:39:08+00:00",
   "total": 1113,
   "levels": {
    "nacional": 485,
@@ -5876,6 +5876,26 @@
  ],
  "news": [
   {
+   "title": "Spain sets grant rules for Spanish Space Agency R&D calls",
+   "url": "https://news.ullswaterinvestments.com/2026/12/spain-space-agency-rd-grant-rules-peicti/",
+   "summary": "A new order sets the rules for State R&D Plan aid managed by the Spanish Space Agency: space R&D projects, industrial cooperation and PhD grants, with ERDF-backed advances.",
+   "category": "Spain",
+   "date": "2026-12-07",
+   "title_es": "España fija las bases de las ayudas de I+D de la Agencia Espacial Española",
+   "summary_es": "Una nueva orden fija las bases de las ayudas del Plan Estatal de I+D+I que gestiona la Agencia Espacial Española: proyectos de I+D espacial, cooperación industrial y ayudas predoctorales, con anticipos FEDER.",
+   "category_es": "España"
+  },
+  {
+   "title": "Cluster 5 info day replays online: 2027 climate, energy and mobility topics",
+   "url": "https://news.ullswaterinvestments.com/2026/12/horizon-europe-cluster-5-info-day-recordings-2027-topics/",
+   "summary": "Recordings of the 19 November Horizon Europe Cluster 5 info day are available, covering the 2027 call topics, with an estimated budget of €873 million.",
+   "category": "Climate & Energy",
+   "date": "2026-12-07",
+   "title_es": "Ya se pueden ver las grabaciones de la jornada del Clúster 5: temas de 2027",
+   "summary_es": "Están disponibles las grabaciones de la jornada informativa del Clúster 5 de Horizonte Europa del 19 de noviembre, sobre los temas de 2027, con un presupuesto estimado de 873 millones de euros.",
+   "category_es": "Clima y energía"
+  },
+  {
    "title": "SAFE explained: how the EU's €150bn defence loan instrument works",
    "url": "https://news.ullswaterinvestments.com/2026/12/safe-explained-150-billion-eu-defence-loans/",
    "summary": "Loans to Member States for joint defence procurement, a 65% European content rule and a door open to Ukraine and EEA/EFTA countries: the basics of SAFE.",
@@ -5894,6 +5914,26 @@
    "title_es": "Irlanda pedirá un préstamo SAFE de defensa de 600 millones, según RTÉ",
    "summary_es": "Según RTÉ, el Gobierno irlandés aprobó una manifestación de interés no vinculante por 600 millones de euros en préstamos SAFE para infraestructura marítima y crítica.",
    "category_es": "EIC, defensa y capital"
+  },
+  {
+   "title": "Innovation Fund opens €5.2bn IF26 calls, incl. new SME and maritime",
+   "url": "https://news.ullswaterinvestments.com/2026/12/innovation-fund-if26-five-calls-5-2-billion/",
+   "summary": "The Commission has opened five Innovation Fund calls funded by EU ETS revenues: €3.3bn for net-zero technologies, two auctions and new €200m SME and maritime calls.",
+   "category": "Climate & Energy",
+   "date": "2026-12-04",
+   "title_es": "El Innovation Fund abre cinco convocatorias IF26 de 5.200 M€, con pymes y marítimo",
+   "summary_es": "La Comisión abre cinco convocatorias del Innovation Fund financiadas con ingresos del RCDE UE: 3.300 M€ para tecnologías de cero emisiones netas, dos subastas y nuevas convocatorias de 200 M€ para pymes y sector marítimo.",
+   "category_es": "Clima y energía"
+  },
+  {
+   "title": "Digital Europe work programme adds counter-drone and open-source AI",
+   "url": "https://news.ullswaterinvestments.com/2026/12/digital-europe-work-programme-third-amendment-counter-drone-open-source-ai/",
+   "summary": "The Commission has amended the Digital Europe Work Programme 2025-2027, adding actions on cybersecurity, counter-drone capabilities, age verification and an open-source AI stack.",
+   "category": "Digital & AI",
+   "date": "2026-12-04",
+   "title_es": "Digital Europe modifica su programa de trabajo: antidrones e IA abierta",
+   "summary_es": "La Comisión ha modificado el programa de trabajo 2025-2027 de Digital Europe y añade acciones de ciberseguridad, capacidades antidrones, verificación de edad y una pila de IA de código abierto.",
+   "category_es": "Digital e IA"
   },
   {
    "title": "Valencia wins €1m European Capital of Innovation 2027, Madrid second",
@@ -5954,46 +5994,6 @@
    "title_es": "España adjudica 56 millones FEDER a tres proyectos de almacenamiento energético en Granada",
    "summary_es": "El presupuesto liberado por dos renuncias se destina a proyectos en lista de espera del PINALM, que ya ha asignado 826 millones a 130 proyectos de almacenamiento.",
    "category_es": "Clima y energía"
-  },
-  {
-   "title": "Spain sets rules for new PADIH grants: up to €45,000 per SME for EDIH services",
-   "url": "https://news.ullswaterinvestments.com/2026/12/spain-padih-edih-sme-innovation-services-45000/",
-   "summary": "Order ITU/1291/2026 lets SMEs buy testing, training and ecosystem-access services from European Digital Innovation Hubs, with grants of up to 80% of costs.",
-   "category": "Digital & AI",
-   "date": "2026-12-02",
-   "title_es": "España aprueba las bases de las nuevas ayudas PADIH: hasta 45.000 euros por pyme para servicios de los EDIH",
-   "summary_es": "La Orden ITU/1291/2026 permite a las pymes contratar servicios de ensayo, formación y acceso a ecosistemas a los Centros Europeos de Innovación Digital, con ayudas de hasta el 80 % del coste.",
-   "category_es": "Digital e IA"
-  },
-  {
-   "title": "MOVES Red de Recarga: €149.85m for light and heavy EV charging on Spain's roads",
-   "url": "https://news.ullswaterinvestments.com/2026/12/spain-moves-charging-network-150-million-light-heavy-vehicles/",
-   "summary": "MITECO approves €149.85 million, which may be ERDF co-funded, for a new IDAE programme covering charging stations for light vehicles on the TEN-T and, for the first time, heavy vehicles.",
-   "category": "Climate & Energy",
-   "date": "2026-12-02",
-   "title_es": "MOVES Red de Recarga: 149,85 millones para recarga de vehículos ligeros y pesados en carretera",
-   "summary_es": "El MITECO aprueba 149,85 millones de euros, cofinanciables con FEDER, para un nuevo programa del IDAE que cubre estaciones de recarga para vehículos ligeros en la red RTE-T y, por primera vez, para vehículos pesados.",
-   "category_es": "Clima y energía"
-  },
-  {
-   "title": "INNOVAE Municipios: €50m for innovative municipal energy-efficiency projects",
-   "url": "https://news.ullswaterinvestments.com/2026/12/spain-innovae-municipios-50-million-municipal-energy-efficiency/",
-   "summary": "IDAE prepares a first call funded by the National Energy Efficiency Fund, with grants of up to €3 million for projects of at least €1 million in municipal buildings and infrastructure.",
-   "category": "Climate & Energy",
-   "date": "2026-12-02",
-   "title_es": "INNOVAE Municipios: 50 millones para proyectos municipales innovadores de eficiencia energética",
-   "summary_es": "El IDAE prepara una primera convocatoria con cargo al Fondo Nacional de Eficiencia Energética, con ayudas de hasta 3 millones para proyectos de al menos 1 millón en edificios e infraestructuras municipales.",
-   "category_es": "Clima y energía"
-  },
-  {
-   "title": "ICO's new statutes build in the €13.7 billion España Crece fund",
-   "url": "https://news.ullswaterinvestments.com/2026/12/spain-ico-statutes-espana-crece-fund-13-7-billion/",
-   "summary": "Spain makes the promotional role of its national development bank permanent and incorporates the Recovery Plan fund that channels NextGenerationEU loans.",
-   "category": "Spain",
-   "date": "2026-12-02",
-   "title_es": "Los nuevos estatutos del ICO incorporan el fondo España Crece, de 13.691 millones",
-   "summary_es": "España hace permanente el papel de banco promocional de su entidad pública de crédito e incorpora el fondo del Plan de Recuperación que canaliza los préstamos de NextGenerationEU.",
-   "category_es": "España"
   }
  ],
  "events": [
