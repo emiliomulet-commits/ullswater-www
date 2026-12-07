@@ -7121,7 +7121,7 @@
 "acoes": [
 "Infraestruturas e equipamentos (de base não tecnológica) de apoio à Competitividade"
 ],
-"alterado": "2026-08-17",
+"alterado": "2026-12-07",
 "codigo": "ALT2030-2026-41",
 "decisao_dias": 60,
 "documentos": [
@@ -7129,11 +7129,16 @@
 "nome": "ALT2030-2026-41.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F8%2Fc6304f6b-8e56-4ed4-a361-b2685a557d88%2Feebde992-02ce-4a0b-adbf-e8bbe31451c5&filename=ALT2030-2026-41.pdf"
+},
+{
+"nome": "ALT2030-2026-41_Republicação 07.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fc6304f6b-8e56-4ed4-a361-b2685a557d88%2Fd33ad898-a054-48c2-b23f-63f2c47bacdc&filename=ALT2030-2026-41_Republica%C3%A7%C3%A3o+07.12.2026.pdf"
 }
 ],
 "dotacao": 10000000,
 "estado_api": 7,
-"fim": "2026-12-21",
+"fim": "2027-04-16",
 "fundos": [
 "FEDER"
 ],
