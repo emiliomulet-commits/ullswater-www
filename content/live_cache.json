@@ -1,21 +1,14 @@
 {
  "stats": {
-  "updated": "2026-12-08T02:29:27+00:00",
-  "open": 275,
-  "forthcoming": 232,
+  "updated": "2026-12-08T16:35:58+00:00",
+  "open": 276,
+  "forthcoming": 231,
   "total": 507,
   "closingIn30Days": 23,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
  "soon": [
-  {
-   "id": "EUBA-EFSA-2026-PLANTS-02",
-   "title": "Database on alternatives to pesticides (emergency authorisations)",
-   "deadline": "2026-12-09",
-   "programme": "EUBA",
-   "budget": 500000
-  },
   {
    "id": "EUBA-EFSA-2026-BIOHAW-01",
    "title": "Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products",
@@ -64,19 +57,16 @@
    "deadline": "2026-12-15",
    "programme": "ISF",
    "budget": 6200000
+  },
+  {
+   "id": "ISF-2026-TF2-AG-CYBER-STANDARD",
+   "title": "Standardisation",
+   "deadline": "2026-12-15",
+   "programme": "ISF",
+   "budget": 6200000
   }
  ],
  "calls": [
-  {
-   "id": "EUBA-EFSA-2026-PLANTS-02",
-   "title": "Database on alternatives to pesticides (emergency authorisations)",
-   "status": "open",
-   "deadline": "2026-12-09",
-   "programme": "EUBA",
-   "kind": "topic",
-   "budget": 500000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02"
-  },
   {
    "id": "EUBA-EFSA-2026-BIOHAW-01",
    "title": "Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products",
@@ -186,6 +176,16 @@
    "kind": "cascade",
    "budget": 3720000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48256791"
+  },
+  {
+   "id": "EUBA-EFSA-2026-PLANTS-02",
+   "title": "Database on alternatives to pesticides (emergency authorisations)",
+   "status": "open",
+   "deadline": "2026-12-22",
+   "programme": "EUBA",
+   "kind": "topic",
+   "budget": 500000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02"
   },
   {
    "id": "Cultural Horizons-47365875",
@@ -2508,6 +2508,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA"
   },
   {
+   "id": "HORIZON-MSCA-2027-COFUND-01-01",
+   "title": "MSCA COFUND 2027",
+   "status": "open",
+   "deadline": "2027-04-06",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 51320085,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01"
+  },
+  {
    "id": "HORIZON-JU-EUROHPC-2026-AIFSW-15",
    "title": "Development of the Artificial Intelligence Factories software stack",
    "status": "open",
@@ -2876,16 +2886,6 @@
    "kind": "topic",
    "budget": 69243000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP"
-  },
-  {
-   "id": "HORIZON-MSCA-2027-COFUND-01-01",
-   "title": "MSCA COFUND 2027",
-   "status": "forthcoming",
-   "deadline": "2027-04-06",
-   "programme": "HORIZON",
-   "kind": "topic",
-   "budget": 51320085,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01"
   },
   {
    "id": "HORIZON-MSCA-2027-COFUND-02-01",
@@ -5959,7 +5959,7 @@
    "short": "Science & Widening",
    "old": "/calls/horizon-science-widening",
    "count": 35,
-   "open": 12
+   "open": 13
   },
   {
    "slug": "digital-europe-defence",
