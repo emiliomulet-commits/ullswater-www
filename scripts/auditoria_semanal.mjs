@@ -150,7 +150,7 @@ await paso("paginas", async () => {
           jsonld: qa('script[type="application/ld+json"]').map((s) => { try { const j = JSON.parse(s.textContent); return [].concat(j["@graph"] || j).map((x) => x["@type"]).flat(); } catch (e) { return ["INVALIDO"]; } }).flat(),
           h1: qa("h1").map((h) => h.textContent.trim().slice(0, 120)),
           palabras: txt.split(/\s+/).length,
-          restos: (txt.match(/lorem ipsum|TODO|\{\{|\}\}|undefined|NaN/gi) || []).slice(0, 5),
+          restos: (txt.match(/[Ll]orem ipsum|\bTODO\b|\{\{|\}\}|\bundefined\b|\bNaN\b/g) || []).slice(0, 5),
           anios: [...new Set(txt.match(/\b20(1\d|2[0-6])\b/g) || [])],
           muestraTexto: txt.replace(/\s+/g, " ").slice(0, 600),
           legal: pie.filter((a) => /legal|privac|cookie|aviso|accesib|terms|términos|termini|termos|note legali|privacidade/i.test(a.t + a.h)),
