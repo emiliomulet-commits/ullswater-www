@@ -852,6 +852,24 @@
       "drafted_on": "2026-12-07",
       "skip_reason": "Solicitudes de préstamo de nueve Estados (España no está entre ellos); valor práctico limitado para empresas españolas. SAFE ya se cubre con el post explicativo.",
       "text": ""
+    },
+    {
+      "news_url": "https://news.ullswaterinvestments.com/2026/12/spain-atrae-2026-39-4-million-38-researchers/",
+      "news_title": "Spain's ATRAE 2026: €39.4m to bring 38 top researchers to Spain",
+      "news_date": "2026-12-02",
+      "status": "skipped",
+      "drafted_on": "2026-12-08",
+      "skip_reason": "Propuesta de resolución de un programa de la AEI para centros de investigación, no para empresas; sin convocatoria abierta ni utilidad práctica directa para una empresa española que busca financiación.",
+      "text": ""
+    },
+    {
+      "news_url": "https://news.ullswaterinvestments.com/2026/12/ukraine-support-loan-1-79-billion-defence-70-eu-made/",
+      "news_title": "Ukraine Support Loan: €1.79bn for defence, about 70% for EU-made kit",
+      "news_date": "2026-12-04",
+      "status": "skipped",
+      "drafted_on": "2026-12-08",
+      "skip_reason": "Desembolso de la UE a Ucrania, no es una convocatoria ni financiación a la que puedan optar empresas españolas; solo señal de mercado. Defensa ya cubierta con el post explicativo de SAFE.",
+      "text": ""
     }
   ]
 }
