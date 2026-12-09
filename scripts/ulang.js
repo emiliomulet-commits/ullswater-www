@@ -8,7 +8,10 @@
       If the country cannot be read, the browser language decides.
    3. Search engines and AI crawlers are never redirected, so every URL (EN and /es/) stays indexable.
    Path sites (/es/ twins): jumps to the <link rel="alternate" hreflang> twin, only if the page has one.
-   Toggle sites (<html data-lang>, EN/ES in one page): sets data-lang and fires "ulang:change". */
+   Toggle sites (<html data-lang>, EN/ES in one page): sets data-lang and fires "ulang:change".
+   Measurement (audit S-14): ULANG.first is 1 when the visitor has no ulang/ucc cookie yet; before a redirect the script
+   leaves sessionStorage "ulang_redir" = {f: first, t: performance.timeOrigin} so /assets/rum.js on the target page can
+   report the redirect and the LCP counted from the first navigation. */
 (function (w, d) {
   var ES = " ES MX CO AR PE VE CL EC GT CU BO DO HN PY SV NI CR PA UY PR GQ ", IT = " IT SM VA ", PT = " PT ";
   var BOT = /bot|crawl|spider|slurp|archiver|preview|facebookexternalhit|lighthouse|headless|google-|chatgpt|gptbot|claude|anthropic|perplexity|bytespider|yandex|baidu|duckduck|applebot|petal|semrush|ahrefs/i;
@@ -38,11 +41,14 @@
     }
     if (a) {
       var p = a.getAttribute("href").replace(/^https?:\/\/[^\/]+/, "") || "/";
-      if (p !== location.pathname) { location.replace(p + location.search + location.hash); return; }
+      if (p !== location.pathname) {
+        try { sessionStorage.setItem("ulang_redir", JSON.stringify({ f: w.ULANG.first, t: Math.round(performance.timeOrigin) })); } catch (e) {}
+        location.replace(p + location.search + location.hash); return;
+      }
     }
     reveal();
   }
-  w.ULANG = { lang: null, save: function (l) { if (ok(l)) put("ulang", l, YEAR); } };
+  w.ULANG = { lang: null, first: get("ulang") || get("ucc") ? 0 : 1, save: function (l) { if (ok(l)) put("ulang", l, YEAR); } };
   /* any EN/ES control on any site records the visitor's choice */
   d.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest(".lang a, .lang button");
