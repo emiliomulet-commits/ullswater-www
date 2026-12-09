@@ -1,0 +1,52 @@
+## www
+tls1 acepta
+tls1_1 acepta
+tls1_2 acepta
+tls1_3 acepta
+issuer=C=US, O=Let's Encrypt, CN=YE1
+subject=CN=ullswaterinvestments.com
+notBefore=Nov  3 10:17:47 2026 GMT
+notAfter=Feb  1 10:17:46 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:*.ullswaterinvestments.com, DNS:ullswaterinvestments.com
+HTTP/3 alt-svc: alt-svc: h3=":443"; ma=86400
+
+## calls
+tls1 acepta
+tls1_1 acepta
+tls1_2 acepta
+tls1_3 acepta
+issuer=C=US, O=Let's Encrypt, CN=YE1
+subject=CN=ullswaterinvestments.com
+notBefore=Nov  3 10:17:47 2026 GMT
+notAfter=Feb  1 10:17:46 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:*.ullswaterinvestments.com, DNS:ullswaterinvestments.com
+HTTP/3 alt-svc: alt-svc: h3=":443"; ma=86400
+
+## tenders
+tls1 acepta
+tls1_1 acepta
+tls1_2 acepta
+tls1_3 acepta
+issuer=C=US, O=Google Trust Services, CN=WE1
+subject=CN=ullswaterinvestments.com
+notBefore=Nov 27 15:39:54 2026 GMT
+notAfter=Feb 25 16:39:51 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:ullswaterinvestments.com, DNS:tenders.ullswaterinvestments.com, DNS:*.tenders.ullswaterinvestments.com
+HTTP/3 alt-svc: alt-svc: h3=":443"; ma=86400
+
+## api
+tls1 acepta
+tls1_1 acepta
+tls1_2 acepta
+tls1_3 acepta
+issuer=C=US, O=Google Trust Services, CN=WE1
+subject=CN=ullswaterinvestments.com
+notBefore=Dec  4 20:00:39 2026 GMT
+notAfter=Mar  4 21:00:36 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:ullswaterinvestments.com, DNS:api.ullswaterinvestments.com, DNS:*.api.ullswaterinvestments.com
+HTTP/3 alt-svc: alt-svc: h3=":443"; ma=86400
+

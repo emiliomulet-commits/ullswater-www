@@ -1,0 +1,107 @@
+{
+ "url": "https://events.ullswaterinvestments.com/",
+ "cat": {
+  "performance": 97,
+  "accessibility": 95,
+  "best-practices": 100,
+  "seo": 100
+ },
+ "lcp": 1915.7320000000002,
+ "fcp": 1858.4470000000001,
+ "tbt": 0,
+ "cls": 0.06818235798188851,
+ "si": 1858.4470000000001,
+ "peso": 175375,
+ "fallos": [
+  {
+   "id": "first-contentful-paint",
+   "t": "First Contentful Paint",
+   "s": 0.88,
+   "d": "1.9 s",
+   "n": []
+  },
+  {
+   "id": "target-size",
+   "t": "Touch targets do not have sufficient size or spacing.",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-0-A\",\"path\":\"1,HTML,1,BODY,2,MAIN,1,DIV,0,SECTION,4,DIV,1,DIV,0,DIV,0,A\",\"selector\":\"div.ev > div > div.meta > a.tag\",\"boundingRect\":{\"top\":2144,\"bottom\":2168,\"left\":119,\"right\":192,\"widt",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-2-A\",\"path\":\"1,HTML,1,BODY,2,MAIN,1,DIV,0,SECTION,8,DIV,1,DIV,0,DIV,0,A\",\"selector\":\"div.ev > div > div.meta > a.tag\",\"boundingRect\":{\"top\":3417,\"bottom\":3440,\"left\":119,\"right\":192,\"widt",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-4-A\",\"path\":\"1,HTML,1,BODY,2,MAIN,1,DIV,0,SECTION,9,DIV,1,DIV,0,DIV,0,A\",\"selector\":\"div.ev > div > div.meta > a.tag\",\"boundingRect\":{\"top\":3685,\"bottom\":3709,\"left\":119,\"right\":192,\"widt",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-6-A\",\"path\":\"1,HTML,1,BODY,2,MAIN,1,DIV,0,SECTION,10,DIV,1,DIV,0,DIV,0,A\",\"selector\":\"div.ev > div > div.meta > a.tag\",\"boundingRect\":{\"top\":3904,\"bottom\":3928,\"left\":119,\"right\":192,\"wid"
+   ]
+  },
+  {
+   "id": "uses-long-cache-ttl",
+   "t": "Serve static assets with an efficient cache policy",
+   "s": 0.5,
+   "d": "3 resources found",
+   "n": [
+    "{\"url\":\"https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js\",\"debugData\":{\"type\":\"debugdata\",\"public\":true,\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":16763,\"was",
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"debugData\":{\"type\":\"debugdata\",\"public\":true,\"max-age\":86400},\"cacheLifetimeMs\":86400000,\"cacheHitProbability\":",
+    "{\"url\":\"https://events.ullswaterinvestments.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js\",\"debugData\":{\"type\":\"debugdata\",\"public\":true},\"cacheLifetimeMs\":172794000,\"cacheHitProbability\":0.699993055"
+   ]
+  },
+  {
+   "id": "render-blocking-resources",
+   "t": "Eliminate render-blocking resources",
+   "s": 0,
+   "d": "Est savings of 160 ms",
+   "n": [
+    "{\"url\":\"https://events.ullswaterinvestments.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js\",\"totalBytes\":1055,\"wastedMs\":271}",
+    "{\"url\":\"https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap\",\"totalBytes\":1234,\"wastedMs\":792}"
+   ]
+  },
+  {
+   "id": "unminified-javascript",
+   "t": "Minify JavaScript",
+   "s": 0.5,
+   "d": "Est savings of 3 KiB",
+   "n": [
+    "{\"url\":\"https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js\",\"totalBytes\":16264,\"wastedBytes\":3118,\"wastedPercent\":19.173815003370763}"
+   ]
+  },
+  {
+   "id": "legacy-javascript",
+   "t": "Avoid serving legacy JavaScript to modern browsers",
+   "s": 0.5,
+   "d": "Est savings of 10 KiB",
+   "n": [
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"wastedBytes\":10414,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"signal\":\"Array.prototype.at\",\"location\":{\"type\":\"so"
+   ]
+  },
+  {
+   "id": "cache-insight",
+   "t": "Use efficient cache lifetimes",
+   "s": 0,
+   "d": "Est savings of 19 KiB",
+   "n": [
+    "{\"url\":\"https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":16763,\"wastedBytes\":15366.083333333332}",
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"cacheLifetimeMs\":86400000,\"totalBytes\":10478,\"wastedBytes\":4191.2}",
+    "{\"url\":\"https://events.ullswaterinvestments.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js\",\"cacheLifetimeMs\":172796000,\"totalBytes\":1055,\"wastedBytes\":316.5048842592593}"
+   ]
+  },
+  {
+   "id": "network-dependency-tree-insight",
+   "t": "Network dependency tree",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"58E9A4C61FEB57B6C2F78E0B04204FD2\":{\"url\":\"https://events.ullswaterinvestments.com/\",\"navStartToEndTime\":287,\"transferSize\":11032,\"isLongest\":true,\"children",
+    "{\"type\":\"list-section\",\"title\":\"Preconnected origins\",\"description\":\"[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in th",
+    "{\"type\":\"list-section\",\"title\":\"Preconnect candidates\",\"description\":\"Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use n"
+   ]
+  },
+  {
+   "id": "render-blocking-insight",
+   "t": "Render blocking requests",
+   "s": 0,
+   "d": "Est savings of 160 ms",
+   "n": [
+    "{\"url\":\"https://events.ullswaterinvestments.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js\",\"totalBytes\":1055,\"wastedMs\":271}",
+    "{\"url\":\"https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap\",\"totalBytes\":1234,\"wastedMs\":792}"
+   ]
+  }
+ ]
+}

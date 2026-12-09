@@ -1,0 +1,56 @@
+## A ullswaterinvestments.com
+172.67.179.128
+104.21.51.111
+## AAAA ullswaterinvestments.com
+2606:4700:3032::ac43:b380
+2606:4700:3030::6815:336f
+## MX ullswaterinvestments.com
+0 ullswaterinvestments-com.mail.protection.outlook.com.
+## TXT ullswaterinvestments.com
+"MS=ms69118309"
+"google-site-verification=1l7VpPfekPzSXkXR_FBWZyY6Y1xogqvNorhw9Rqdn5I"
+"v=spf1 include:spf.protection.outlook.com -all"
+## NS ullswaterinvestments.com
+blakely.ns.cloudflare.com.
+salvador.ns.cloudflare.com.
+## CAA ullswaterinvestments.com
+## SOA ullswaterinvestments.com
+blakely.ns.cloudflare.com. dns.cloudflare.com. 2422135241 10000 2400 604800 1800
+## TXT _dmarc
+"v=DMARC1; p=none; rua=mailto:3ca318b99aad4d6e9842d23eefd6036e@dmarc-reports.cloudflare.net;"
+## TXT selector1._domainkey
+selector1-ullswaterinvestments-com._domainkey.technovacorp.y-v1.dkim.mail.microsoft.
+"v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6adOUlAQ7BvTxEEc1JkXJBMMLOsXS5HSk6vTRu4R55dbJ530bK+QRR31YL/OTU1msprapfp4fO7A/fqOBigFTwnSc5VhCU7f3dk0AbGqgbBXllNLn81YX0SN1So+Vj8j6abx9uHDBbnfh34PPeFrQ5z2QUSrLV324+YqVFRyz1aXY1XqXlcITskmchdZfhMTk" "9YHfBX3PaWekn/RSM/6JHt6IIGGxt4PVhnuNLpQcseUEpwg36vrt9gRTWSRVGi5hxW3li2WMU8rJ7FeWsW6LbqeENZZAQtEKESk/Kr/dsgpsQ8f3ZwkyNxj2LFR406KizIZ1ZfU/RaFZuym+oh1FQIDAQAB;"
+## TXT selector2._domainkey
+selector2-ullswaterinvestments-com._domainkey.technovacorp.y-v1.dkim.mail.microsoft.
+"v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtcbJs74hkOxTfQ9Z9V5tQGUAP9+fXdMHb9D3rJKkz7swJuqQi0FhnB+kiCjUm4na81s8fgpo108zF7gdwkyxCqosBnv+E/I/1TF6TMq+G48q+ALoumluhRRxTymCMW66uKD/XnrJc7wVGmAADzQCgqN2qM10JACDrgBsrNCmXxgRzDv/kRrPFTS4Gvd0QVosz" "85ZdX7FD6UseqijDApkkn1Ooq8RKgfNpou+BHZeKaJbo1NK7lpCxuvRbP4SBJO4fWuH8SbAoRMEEFpSGyt4fF+jMSKtuhwA4sJx6K3lNuPukb/HL1UqT68ziIJOIZnWd76ym4aiM4xHB+4BGRGd3QIDAQAB;"
+## TXT google._domainkey
+## DS (DNSSEC)
+## DNSKEY
+## MTA-STS
+## TLSRPT
+## BIMI
+## CNAME www
+172.67.179.128
+104.21.51.111
+## CNAME calls
+104.21.51.111
+172.67.179.128
+## CNAME tenders
+172.67.179.128
+104.21.51.111
+## CNAME news
+104.21.51.111
+172.67.179.128
+## CNAME events
+104.21.51.111
+172.67.179.128
+## CNAME api
+172.67.179.128
+104.21.51.111
+## CNAME dataspaces
+104.21.51.111
+172.67.179.128
+## CNAME benchmark
+172.67.179.128
+104.21.51.111

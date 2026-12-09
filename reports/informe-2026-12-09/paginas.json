@@ -1,0 +1,7452 @@
+{
+ "paginas": [
+  {
+   "id": "www-home",
+   "url": "https://www.ullswaterinvestments.com/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2368,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 19,
+   "kb": 736,
+   "porTipo": {
+    "document": 23,
+    "script": 29,
+    "font": 48,
+    "stylesheet": 8,
+    "image": 626,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "api.ullswaterinvestments.com",
+    "static.cloudflareinsights.com"
+   ],
+   "fallidas": [],
+   "title": "Ullswater Investments · EU Funding Advisors | Horizon Europe…",
+   "lang": "en",
+   "h1": [
+    "Unlock EU funding for your company and bid for public tenders across Europe."
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "European funding advisors in Madrid and Brussels: we match projects with EU grants, EIB loans and EIF-backed capital, build consortia and write winning…",
+   "canonical": "https://www.ullswaterinvestments.com/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 12,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 11,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 34,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 304,
+   "blank": 59,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "benchmark.ullswaterinvestments.com",
+    "www.poctep.eu",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "argos.softwareinabox.eu",
+    "research-and-innovation.ec.europa.eu",
+    "commission.europa.eu",
+    "www.eif.org",
+    "investeu.europa.eu",
+    "www.google.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": "https://calls.ullswaterinvestments.com/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 1211,
+   "htmlBytes": 98023,
+   "smallTargets": 15,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 131,
+    "dcl": 348,
+    "load": 349,
+    "proto": "h2",
+    "transfer": 22708
+   }
+  },
+  {
+   "id": "www-es",
+   "url": "https://www.ullswaterinvestments.com/es/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2246,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 11,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "image": -2,
+    "script": -4,
+    "document": 21,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Ullswater Investments · Asesores en financiación europea…",
+   "lang": "es",
+   "h1": [
+    "Consigue financiación de la UE para tu Empresa y participa en las licitaciones de toda Europa."
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Asesores de financiación europea en Madrid y Bruselas: conectamos proyectos con subvenciones de la UE, préstamos del BEI y capital respaldado por el FEI…",
+   "canonical": "https://www.ullswaterinvestments.com/es/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 12,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 11,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 29,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 261,
+   "blank": 57,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "benchmark.ullswaterinvestments.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "argos.softwareinabox.eu",
+    "research-and-innovation.ec.europa.eu",
+    "commission.europa.eu",
+    "www.eif.org",
+    "investeu.europa.eu",
+    "www.google.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": "https://calls.ullswaterinvestments.com/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 1044,
+   "htmlBytes": 83440,
+   "smallTargets": 15,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 174,
+    "dcl": 234,
+    "load": 234,
+    "proto": "h3",
+    "transfer": 20161
+   }
+  },
+  {
+   "id": "www-it",
+   "url": "https://www.ullswaterinvestments.com/it/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2214,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 10,
+   "kb": 9,
+   "porTipo": {
+    "stylesheet": -2,
+    "script": -4,
+    "font": -2,
+    "image": -4,
+    "document": 20,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Ullswater Investments · Consulenti per i finanziamenti UE…",
+   "lang": "it",
+   "h1": [
+    "Accedi ai finanziamenti UE per la tua azienda e partecipa alle gare d'appalto in tutta Europa."
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Consulenti per i finanziamenti europei a Madrid e Bruxelles: abbiniamo i progetti a sovvenzioni UE, prestiti della BEI e capitale sostenuto dal FEI…",
+   "canonical": "https://www.ullswaterinvestments.com/it/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 12,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 11,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 27,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 212,
+   "blank": 51,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "argos.softwareinabox.eu",
+    "research-and-innovation.ec.europa.eu",
+    "commission.europa.eu",
+    "www.eif.org",
+    "investeu.europa.eu",
+    "www.google.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": "https://calls.ullswaterinvestments.com/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Note legali",
+    "Accessibilità"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 933,
+   "htmlBytes": 77058,
+   "smallTargets": 14,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 143,
+    "dcl": 196,
+    "load": 201,
+    "proto": "h3",
+    "transfer": 19134
+   }
+  },
+  {
+   "id": "www-pt",
+   "url": "https://www.ullswaterinvestments.com/pt/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2200,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 11,
+   "porTipo": {
+    "stylesheet": -2,
+    "script": -4,
+    "font": -2,
+    "image": -2,
+    "document": 20,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Ullswater Investments · Consultores de financiamento da UE…",
+   "lang": "pt",
+   "h1": [
+    "Obtenha financiamento da UE para a sua empresa e concorra a concursos públicos em toda a Europa."
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Consultores de financiamento europeu em Madrid e Bruxelas: ligamos projetos a subvenções da UE, empréstimos do BEI e capital apoiado pelo FEI, formamos…",
+   "canonical": "https://www.ullswaterinvestments.com/pt/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 12,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 11,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 28,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 237,
+   "blank": 53,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.poctep.eu",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "argos.softwareinabox.eu",
+    "research-and-innovation.ec.europa.eu",
+    "commission.europa.eu",
+    "www.eif.org",
+    "investeu.europa.eu",
+    "www.google.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": "https://calls.ullswaterinvestments.com/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidade",
+    "Aviso legal"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 998,
+   "htmlBytes": 80040,
+   "smallTargets": 17,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 137,
+    "dcl": 189,
+    "load": 189,
+    "proto": "h3",
+    "transfer": 19707
+   }
+  },
+  {
+   "id": "www-about",
+   "url": "https://www.ullswaterinvestments.com/about/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2187,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 11,
+   "kb": -4,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "image": -6,
+    "document": 9,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "About Ullswater Investments: EU funding advisors in Madrid",
+   "lang": "en",
+   "h1": [
+    "About Ullswater Investments"
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Ullswater Investments S.L. is a Madrid-based European funding advisory and venture-building firm for SMEs, start-ups, technology centres and consortia.",
+   "canonical": "https://www.ullswaterinvestments.com/about/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 4,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 3,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 13,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 101,
+   "blank": 9,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.google.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 309,
+   "htmlBytes": 34162,
+   "smallTargets": 11,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 139,
+    "dcl": 173,
+    "load": 175,
+    "proto": "h3",
+    "transfer": 8575
+   }
+  },
+  {
+   "id": "www-tender-readiness-es",
+   "url": "https://www.ullswaterinvestments.com/es/tender-readiness/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2216,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 2,
+   "porTipo": {
+    "stylesheet": -2,
+    "script": -4,
+    "font": -2,
+    "image": -2,
+    "document": 11,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Tender Readiness: gana licitaciones públicas europeas y…",
+   "lang": "es",
+   "h1": [
+    "Tender Readiness"
+   ],
+   "h": "H1,H2,H3,H3,H3,H2,H2,H3,H3,H3,H2,H2,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Análisis de si conviene presentarse, redacción de la oferta y formación de UTE para licitaciones de las instituciones de la UE y licitaciones nacionales…",
+   "canonical": "https://www.ullswaterinvestments.com/es/tender-readiness/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 14,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 92,
+   "blank": 7,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 318,
+   "htmlBytes": 38021,
+   "smallTargets": 6,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 172,
+    "dcl": 205,
+    "load": 207,
+    "proto": "h3",
+    "transfer": 9974
+   }
+  },
+  {
+   "id": "www-fund-matching-es",
+   "url": "https://www.ullswaterinvestments.com/es/eu-fund-matching/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2297,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 1,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "font": -2,
+    "document": 11,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Búsqueda de fondos UE: la subvención, el préstamo o el capital…",
+   "lang": "es",
+   "h1": [
+    "Búsqueda de fondos UE"
+   ],
+   "h": "H1,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Asociamos tu proyecto al programa y la convocatoria de la UE adecuados: Horizonte Europa, Europa Digital, LIFE, préstamos del BEI, InvestEU y capital riesgo…",
+   "canonical": "https://www.ullswaterinvestments.com/es/eu-fund-matching/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 20,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 106,
+   "blank": 19,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "research-and-innovation.ec.europa.eu",
+    "digital-strategy.ec.europa.eu",
+    "investeu.europa.eu",
+    "cinea.ec.europa.eu",
+    "culture.ec.europa.eu",
+    "erasmus-plus.ec.europa.eu",
+    "ec.europa.eu",
+    "agriculture.ec.europa.eu",
+    "next-generation-eu.europa.eu",
+    "www.eib.org",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 364,
+   "htmlBytes": 38780,
+   "smallTargets": 6,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 254,
+    "dcl": 287,
+    "load": 287,
+    "proto": "h3",
+    "transfer": 9777
+   }
+  },
+  {
+   "id": "www-ayudas-es",
+   "url": "https://www.ullswaterinvestments.com/es/ayudas/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2421,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 26,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "font": -2,
+    "script": -4,
+    "document": 36,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Ayudas y subvenciones para empresas en España (171 abiertas)",
+   "lang": "es",
+   "h1": [
+    "Ayudas públicas para empresas en España"
+   ],
+   "h": "H1,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Buscador de las 171 ayudas públicas estatales y autonómicas abiertas para pymes y grandes empresas: plazo, presupuesto, fondos europeos y enlace oficial.…",
+   "canonical": "https://www.ullswaterinvestments.com/es/ayudas/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "es"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 30,
+   "preload": [],
+   "links": 180,
+   "blank": 30,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.infosubvenciones.es",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 797,
+   "htmlBytes": 209832,
+   "smallTargets": 9,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 325,
+    "dcl": 410,
+    "load": 410,
+    "proto": "h3",
+    "transfer": 35227
+   }
+  },
+  {
+   "id": "www-guide",
+   "url": "https://www.ullswaterinvestments.com/guides/horizon-europe-cluster-4-digital-industry-space/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2189,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 1,
+   "porTipo": {
+    "font": -2,
+    "stylesheet": -2,
+    "image": -2,
+    "document": 10,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Horizon Europe Cluster 4 (Digital, Industry and Space) calls…",
+   "lang": "en",
+   "h1": [
+    "Horizon Europe Cluster 4 (Digital, Industry and Space) calls 2026–2027: deadlines and budgets"
+   ],
+   "h": "H1,H2,H2,H4,H4,H4,H4",
+   "desc": "31 open and 7 forthcoming Horizon Europe Cluster 4 (Digital, Industry and Space) calls, next deadline 28 Jan 2027. Deadlines and budgets from the EU Funding &…",
+   "canonical": "https://www.ullswaterinvestments.com/guides/horizon-europe-cluster-4-digital-industry-space/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 16,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 117,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 417,
+   "htmlBytes": 46252,
+   "smallTargets": 17,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 135,
+    "dcl": 171,
+    "load": 179,
+    "proto": "h3",
+    "transfer": 9568
+   }
+  },
+  {
+   "id": "www-privacy",
+   "url": "https://www.ullswaterinvestments.com/privacy/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2184,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 0,
+   "porTipo": {
+    "stylesheet": -2,
+    "script": -4,
+    "font": -2,
+    "image": -2,
+    "document": 10,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Privacy policy | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "Privacy policy"
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H4,H4,H4,H4",
+   "desc": "Privacy policy of Ullswater Investments S.L.",
+   "canonical": "https://www.ullswaterinvestments.com/privacy/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 10,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 97,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.aepd.es",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 263,
+   "htmlBytes": 32820,
+   "smallTargets": 9,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 143,
+    "dcl": 173,
+    "load": 175,
+    "proto": "h3",
+    "transfer": 8733
+   }
+  },
+  {
+   "id": "www-legal",
+   "url": "https://www.ullswaterinvestments.com/legal/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2177,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": -1,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "script": -4,
+    "image": -2,
+    "document": 8,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Legal notice | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "Legal notice"
+   ],
+   "h": "H1,H4,H4,H4,H4",
+   "desc": "Legal notice of Ullswater Investments S.L.",
+   "canonical": "https://www.ullswaterinvestments.com/legal/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 10,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 95,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 257,
+   "htmlBytes": 29596,
+   "smallTargets": 7,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 138,
+    "dcl": 166,
+    "load": 166,
+    "proto": "h3",
+    "transfer": 7249
+   }
+  },
+  {
+   "id": "www-accessibility",
+   "url": "https://www.ullswaterinvestments.com/accessibility/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2210,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": -1,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "script": -4,
+    "document": 8,
+    "image": -2,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Accessibility statement | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "Accessibility statement"
+   ],
+   "h": "H1,H2,H2,H2,H4,H4,H4,H4",
+   "desc": "Accessibility statement of the Ullswater Investments websites: what we do, known limitations and how to report a problem.",
+   "canonical": "https://www.ullswaterinvestments.com/accessibility/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 9,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 95,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 246,
+   "htmlBytes": 29983,
+   "smallTargets": 7,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 162,
+    "dcl": 189,
+    "load": 198,
+    "proto": "h3",
+    "transfer": 7382
+   }
+  },
+  {
+   "id": "www-404",
+   "url": "https://www.ullswaterinvestments.com/no-existe-informe/",
+   "dev": "desk",
+   "st": 404,
+   "ms": 2195,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 404 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 2,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "document": 11,
+    "script": -4,
+    "image": -2,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [
+    "404 https://www.ullswaterinvestments.com/no-existe-informe/"
+   ],
+   "title": "Page not found | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "Page not found"
+   ],
+   "h": "H1,H4,H4,H4,H4",
+   "desc": "Page not found.",
+   "canonical": "",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 9,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 91,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 233,
+   "htmlBytes": 52407,
+   "smallTargets": 5,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 142,
+    "dcl": 183,
+    "load": 185,
+    "proto": "h3",
+    "transfer": 10698
+   }
+  },
+  {
+   "id": "www-it-404",
+   "url": "https://www.ullswaterinvestments.com/it/no-existe-informe/",
+   "dev": "desk",
+   "st": 404,
+   "ms": 2337,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 404 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 17,
+   "kb": 0,
+   "porTipo": {
+    "stylesheet": -4,
+    "font": -4,
+    "script": -8,
+    "image": -4,
+    "document": 19,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [
+    "404 https://www.ullswaterinvestments.com/it/no-existe-informe/"
+   ],
+   "title": "Pagina non trovata | Ullswater Investments",
+   "lang": "it",
+   "h1": [
+    "Pagina non trovata"
+   ],
+   "h": "H1,H4,H4,H4,H4",
+   "desc": "Pagina non trovata.",
+   "canonical": "https://www.ullswaterinvestments.com/it/not-found/",
+   "robots": "noindex,follow",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 9,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 83,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Note legali",
+    "Accessibilità"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 220,
+   "htmlBytes": 27721,
+   "smallTargets": 5,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 152,
+    "dcl": 182,
+    "load": 183,
+    "proto": "h3",
+    "transfer": 6767
+   }
+  },
+  {
+   "id": "www-it-ficha",
+   "url": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/113827-regione-lombardia-piani-di-manutenzione-programmata-delle-aler-2026-20/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2243,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 0,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "script": -4,
+    "document": 10,
+    "font": -2,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Regione Lombardia - Piani di manutenzione programmata delle…",
+   "lang": "it",
+   "h1": [
+    "Regione Lombardia - Piani di manutenzione programmata delle Aler 2026-2028"
+   ],
+   "h": "H1,H2,H2,H2,H2,H4,H4,H4,H4",
+   "desc": "Regione Lombardia - Piani di manutenzione programmata delle Aler 2026-2028: Piani di manutenzione programmata 2026-2028 delle Aler lombarde. A chi si rivolge…",
+   "canonical": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/113827-regione-lombardia-piani-di-manutenzione-programmata-delle-aler-2026-20/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "it"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 13,
+   "preload": [],
+   "links": 90,
+   "blank": 9,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.regione.lombardia.it",
+    "www.incentivi.gov.it",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Note legali",
+    "Accessibilità"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 287,
+   "htmlBytes": 34640,
+   "smallTargets": 9,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 191,
+    "dcl": 227,
+    "load": 232,
+    "proto": "h3",
+    "transfer": 8845
+   }
+  },
+  {
+   "id": "calls-home",
+   "url": "https://calls.ullswaterinvestments.com/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2567,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 237,
+   "porTipo": {
+    "document": 94,
+    "script": 9,
+    "font": 132,
+    "xhr": 1
+   },
+   "hosts": [
+    "calls.ullswaterinvestments.com",
+    "api.ullswaterinvestments.com",
+    "static.cloudflareinsights.com"
+   ],
+   "fallidas": [],
+   "title": "Open EU funding calls 2026–2027: 279 open, 228 forthcoming",
+   "lang": "en",
+   "h1": [
+    "Open EU funding calls 2026–2027"
+   ],
+   "h": "H1,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2",
+   "desc": "Search 507 open and forthcoming EU funding calls (Horizon Europe, Digital Europe, EDF, LIFE, EU4Health, cascade funding). Deadlines and budgets, updated 8 Dec 2026.",
+   "canonical": "https://calls.ullswaterinvestments.com/",
+   "robots": "",
+   "og": [
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image",
+    "og:image:width",
+    "og:image:height"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://calls.ullswaterinvestments.com/assets/ficha.js",
+    "https://calls.ullswaterinvestments.com/assets/app.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 1,
+   "styles": [],
+   "inlineStyleAttr": 3,
+   "preload": [
+    "preload:https://calls.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff"
+   ],
+   "links": 2092,
+   "blank": 512,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "ec.europa.eu",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 12334,
+   "htmlBytes": 784000,
+   "smallTargets": 107,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 153,
+    "dcl": 418,
+    "load": 546,
+    "proto": "h2",
+    "transfer": 95711
+   }
+  },
+  {
+   "id": "calls-call",
+   "url": "https://calls.ullswaterinvestments.com/call/sos2learndbs-46939903/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2168,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 404 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 7,
+   "porTipo": {
+    "font": -4,
+    "script": -5,
+    "document": 9,
+    "xhr": 1,
+    "fetch": 6
+   },
+   "hosts": [
+    "calls.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [
+    "404 https://calls.ullswaterinvestments.com/fichas/index.json"
+   ],
+   "title": "SoS2LearnDBS 1st Open Call for Transition Agendas…",
+   "lang": "en",
+   "h1": [
+    "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)"
+   ],
+   "h": "H1,H2,H3,H3,H3,H2,H2",
+   "desc": "Horizon Europe call SoS2LearnDBS, deadline 11 Dec 2026. Organisations with a track record, typical consortium and where to find partners.",
+   "canonical": "https://calls.ullswaterinvestments.com/call/sos2learndbs-46939903/",
+   "robots": "",
+   "og": [
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image",
+    "og:image:width",
+    "og:image:height"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://calls.ullswaterinvestments.com/assets/ficha.js",
+    "https://calls.ullswaterinvestments.com/assets/app.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 1,
+   "styles": [],
+   "inlineStyleAttr": 3,
+   "preload": [
+    "preload:https://calls.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff"
+   ],
+   "links": 61,
+   "blank": 12,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "ec.europa.eu",
+    "docs.google.com",
+    "een.ec.europa.eu",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 237,
+   "htmlBytes": 37397,
+   "smallTargets": 30,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 121,
+    "dcl": 155,
+    "load": 159,
+    "proto": "h3",
+    "transfer": 8558
+   }
+  },
+  {
+   "id": "calls-closing",
+   "url": "https://calls.ullswaterinvestments.com/closing-soon/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2287,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 48,
+   "porTipo": {
+    "script": -6,
+    "font": -4,
+    "document": 57,
+    "xhr": 1
+   },
+   "hosts": [
+    "calls.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "EU funding calls closing in the next 30 days (22)",
+   "lang": "en",
+   "h1": [
+    "EU funding calls closing in the next 30 days"
+   ],
+   "h": "H1,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2",
+   "desc": "22 EU funding calls with deadlines in the next 30 days. Updated 8 Dec 2026.",
+   "canonical": "https://calls.ullswaterinvestments.com/closing-soon/",
+   "robots": "",
+   "og": [
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image",
+    "og:image:width",
+    "og:image:height"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://calls.ullswaterinvestments.com/assets/ficha.js",
+    "https://calls.ullswaterinvestments.com/assets/app.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 1,
+   "styles": [],
+   "inlineStyleAttr": 2,
+   "preload": [
+    "preload:https://calls.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff"
+   ],
+   "links": 1151,
+   "blank": 284,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "ec.europa.eu",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 6579,
+   "htmlBytes": 426125,
+   "smallTargets": 101,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 153,
+    "dcl": 266,
+    "load": 271,
+    "proto": "h3",
+    "transfer": 57480
+   }
+  },
+  {
+   "id": "calls-spain",
+   "url": "https://calls.ullswaterinvestments.com/spain/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2242,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 404 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 8,
+   "kb": 30,
+   "porTipo": {
+    "font": -2,
+    "document": 30,
+    "script": -5,
+    "fetch": 6,
+    "xhr": 1
+   },
+   "hosts": [
+    "calls.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [
+    "404 https://calls.ullswaterinvestments.com/fichas/index.json"
+   ],
+   "title": "Spanish State and regional grants for companies (219 open or…",
+   "lang": "en",
+   "h1": [
+    "Spanish State and regional grants for companies"
+   ],
+   "h": "H1,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3",
+   "desc": "Competitive national and regional grants in Spain for companies (R&D&I, industry, SMEs, trade, agri-food, employment), from the official BDNS, updated daily, with a PDF factsheet for each call.",
+   "canonical": "https://calls.ullswaterinvestments.com/spain/",
+   "robots": "",
+   "og": [
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image",
+    "og:image:width",
+    "og:image:height"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://calls.ullswaterinvestments.com/assets/ficha.js",
+    "https://calls.ullswaterinvestments.com/assets/app.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [],
+   "inlineStyleAttr": 3,
+   "preload": [
+    "preload:https://calls.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff"
+   ],
+   "links": 474,
+   "blank": 224,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "www.infosubvenciones.es",
+    "ec.europa.eu",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 4864,
+   "htmlBytes": 301903,
+   "smallTargets": 86,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 148,
+    "dcl": 229,
+    "load": 230,
+    "proto": "h3",
+    "transfer": 29446
+   }
+  },
+  {
+   "id": "tenders-es",
+   "url": "https://tenders.ullswaterinvestments.com/es/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2190,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 329,
+   "porTipo": {
+    "script": 6,
+    "document": 14,
+    "image": -2,
+    "stylesheet": 14,
+    "font": 48,
+    "xhr": 1,
+    "fetch": 247
+   },
+   "hosts": [
+    "static.cloudflareinsights.com",
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Licitaciones públicas abiertas en Europa: 33,332 licitaciones UE y nacionales | Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "Licitaciones públicas abiertas en Europa"
+   ],
+   "h": "H1,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H2,H4,H4,H4,H4",
+   "desc": "Todas las licitaciones abiertas de las instituciones y agencias de la UE y las licitaciones nacionales, regionales y locales de todos los países de la UE publicadas en TED. Busca por país, sector (CPV), tipo de contrato y plazo. Se actualiza cada día.",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css"
+   ],
+   "inlineStyleAttr": 18,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 376,
+   "blank": 157,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "docs.google.com",
+    "ted.europa.eu",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com"
+   ],
+   "forms": [
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 1967,
+   "htmlBytes": 124294,
+   "smallTargets": 124,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 50,
+    "dcl": 179,
+    "load": 180,
+    "proto": "h2",
+    "transfer": 13662
+   }
+  },
+  {
+   "id": "tenders-espana",
+   "url": "https://tenders.ullswaterinvestments.com/es/espana/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2147,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 10,
+   "kb": 751,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "image": -2,
+    "document": 12,
+    "script": 7,
+    "xhr": 1,
+    "fetch": 736
+   },
+   "hosts": [
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Licitaciones públicas en España: 6.057 abiertas por nivel de administración | Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "Todas las licitaciones públicas abiertas en España, del Estado a tu ayuntamiento"
+   ],
+   "h": "H1,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H4,H4,H4,H4",
+   "desc": "Cada día revisamos la Plataforma de Contratación del Sector Público (PLACSP), que agrega también las plataformas autonómicas de Cataluña, País Vasco, Madrid, Galicia, Andalucía, Navarra y La Rioja, y publicamos todas las licitaciones en plazo: Estado, comunidades autónomas, diputaciones, consejos co",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/espana/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://tenders.ullswaterinvestments.com/assets/spain.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css"
+   ],
+   "inlineStyleAttr": 13,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 270,
+   "blank": 156,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "contrataciondelestado.es",
+    "docs.google.com",
+    "www.contratacion.euskadi.eus",
+    "contractaciopublica.cat",
+    "www.contratosdegalicia.gal",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com"
+   ],
+   "forms": [
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 1969,
+   "htmlBytes": 126806,
+   "smallTargets": 121,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 54,
+    "dcl": 134,
+    "load": 136,
+    "proto": "h3",
+    "transfer": 11026
+   }
+  },
+  {
+   "id": "tenders-pt-ficha",
+   "url": "https://tenders.ullswaterinvestments.com/es/portugal/licitacion/461527/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2139,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 8,
+   "kb": 14,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "image": -2,
+    "document": 22,
+    "script": -3,
+    "xhr": 1
+   },
+   "hosts": [
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "32,6 M€ en licencias y soporte Microsoft para la sanidad…",
+   "lang": "es",
+   "h1": [
+    "32,6 M€ en licencias y soporte Microsoft para la sanidad portuguesa"
+   ],
+   "h": "H1,H2,H2,H3,H3,H3,H3,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H4,H4,H4,H4",
+   "desc": "La SPMS compra licenciamiento Microsoft, suscripciones cloud y soporte Unified Enterprise para el SNS por 32,58 M€ sin IVA, en 2 lotes y 36 meses. Solo…",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/portugal/licitacion/461527/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "es"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css"
+   ],
+   "inlineStyleAttr": 19,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 205,
+   "blank": 106,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "files.diariodarepublica.pt",
+    "www.base.gov.pt",
+    "community.vortal.biz",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com"
+   ],
+   "forms": [
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 907,
+   "htmlBytes": 102091,
+   "smallTargets": 117,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 38,
+    "dcl": 128,
+    "load": 128,
+    "proto": "h3",
+    "transfer": 21237
+   }
+  },
+  {
+   "id": "tenders-diagnostico",
+   "url": "https://tenders.ullswaterinvestments.com/es/espana/licitacion/21027501/diagnostico/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2247,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 10,
+   "kb": 30,
+   "porTipo": {
+    "document": 10,
+    "stylesheet": 3,
+    "image": -2,
+    "font": -2,
+    "script": 20,
+    "xhr": 1
+   },
+   "hosts": [
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Diagnóstico gratuito: Adecuación del entorno del lavadero de El Villar, en Chinchilla de Montearagón | Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "¿Puedes ganar esta licitación?"
+   ],
+   "h": "H1,H2,H2,H4,H4,H4,H4",
+   "desc": "¿Puedes ganar «Adecuación del entorno del lavadero de El Villar, en Chinchilla de Montearagón»? Requisitos, puntuación, rebaja recomendada y hoja de ruta, gratis y en 5 minutos.",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/espana/licitacion/21027501/diagnostico/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "es"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/diagnostico.js",
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css",
+    "https://tenders.ullswaterinvestments.com/assets/diagnostico.css"
+   ],
+   "inlineStyleAttr": 12,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 83,
+   "blank": 6,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 4,
+     "labels": 4
+    },
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 268,
+   "htmlBytes": 38009,
+   "smallTargets": 8,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 71,
+    "dcl": 238,
+    "load": 238,
+    "proto": "h3",
+    "transfer": 9699
+   }
+  },
+  {
+   "id": "tenders-italia",
+   "url": "https://tenders.ullswaterinvestments.com/es/italia/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2308,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 10,
+   "kb": 418,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "font": -2,
+    "document": 11,
+    "script": 15,
+    "xhr": 1,
+    "fetch": 396
+   },
+   "hosts": [
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Licitaciones públicas en Italia: 2.475 abiertas por nivel de administración | Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "Todas las licitaciones públicas abiertas en Italia, de los ministerios al último comune"
+   ],
+   "h": "H1,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H4,H4,H4,H4",
+   "desc": "Cada día revisamos la plataforma oficial de publicidad de la Autoridad Anticorrupción italiana (ANAC – Pubblicità Legale), donde desde 2024 todas las administraciones italianas tienen que publicar sus licitaciones, y publicamos todas las que siguen en plazo: Estado, regiones y sanidad regional, prov",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/italia/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://tenders.ullswaterinvestments.com/assets/italy.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css"
+   ],
+   "inlineStyleAttr": 14,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 322,
+   "blank": 205,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "pubblicitalegale.anticorruzione.it",
+    "maeci.traspare.com",
+    "docs.google.com",
+    "www.acquistinretepa.it",
+    "amministrazionetrasparente.comune.modena.it",
+    "www.bandi-altoadige.it",
+    "unionecomunimonviso.tuttogare.it",
+    "supplier.snam.it",
+    "www.onaosi.it",
+    "www.comune.ponte-di-legno.bs.it",
+    "appalti.provincia.imperia.it",
+    "comunemassa-appalti.maggiolicloud.it",
+    "provviterbo-appalti.maggiolicloud.it",
+    "cucterradileuca.tuttogare.it",
+    "cucsorgentidelbiferno.acquistitelematici.it",
+    "appaltisuam.regione.marche.it",
+    "eappalti.regione.fvg.it",
+    "www.carabinieri.it",
+    "eprocurement.gruppofs.it",
+    "intercenter.regione.emilia-romagna.it",
+    "appalti.comune.moncalieri.to.it",
+    "start.toscana.it",
+    "app.albofornitori.it"
+   ],
+   "forms": [
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 1903,
+   "htmlBytes": 126116,
+   "smallTargets": 151,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 162,
+    "dcl": 295,
+    "load": 296,
+    "proto": "h3",
+    "transfer": 10243
+   }
+  },
+  {
+   "id": "news-home",
+   "url": "https://news.ullswaterinvestments.com/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2408,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 7,
+   "kb": 79,
+   "porTipo": {
+    "document": 12,
+    "script": 17,
+    "stylesheet": 1,
+    "font": 48,
+    "xhr": 1
+   },
+   "hosts": [
+    "news.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "ullswater-ai.emilio-mulet-b52.workers.dev"
+   ],
+   "fallidas": [],
+   "title": "EU Funding News · Horizon Europe, EIC and EU grants | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "EU Funding News"
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2",
+   "desc": "Daily, verified news on European funding for innovators, researchers and SMEs: Horizon Europe, EIC, Digital Europe, defence, cohesion funds and Spanish R&D grants, with links to the official sources.",
+   "canonical": "https://news.ullswaterinvestments.com/",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+   "og": [
+    "og:site_name",
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 2,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+   ],
+   "inlineStyleAttr": 5,
+   "preload": [
+    "preconnect:https://fonts.googleapis.com/",
+    "preconnect:https://fonts.gstatic.com/"
+   ],
+   "links": 96,
+   "blank": 2,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 454,
+   "htmlBytes": 50853,
+   "smallTargets": 46,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 156,
+    "dcl": 399,
+    "load": 400,
+    "proto": "h2",
+    "transfer": 12544
+   }
+  },
+  {
+   "id": "events-home",
+   "url": "https://events.ullswaterinvestments.com/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2232,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 8,
+   "kb": 93,
+   "porTipo": {
+    "stylesheet": -1,
+    "font": 82,
+    "document": 11,
+    "script": 0,
+    "xhr": 1
+   },
+   "hosts": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "events.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "ullswater-ai.emilio-mulet-b52.workers.dev"
+   ],
+   "fallidas": [],
+   "title": "EU funding events 2026–2027: info days and brokerage · Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "EU funding events: info days and brokerage"
+   ],
+   "h": "H1,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H2,H3",
+   "desc": "Horizon Europe info days and brokerage events to build consortia and prepare proposals, with dates, locations and official links, checked by Ullswater Investments.",
+   "canonical": "https://events.ullswaterinvestments.com/",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+   "og": [
+    "og:site_name",
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+   ],
+   "inlineStyleAttr": 3,
+   "preload": [
+    "preconnect:https://fonts.googleapis.com/",
+    "preconnect:https://fonts.gstatic.com/"
+   ],
+   "links": 100,
+   "blank": 2,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 541,
+   "htmlBytes": 49914,
+   "smallTargets": 71,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 153,
+    "dcl": 223,
+    "load": 223,
+    "proto": "h2",
+    "transfer": 10582
+   }
+  },
+  {
+   "id": "events-ficha",
+   "url": "https://events.ullswaterinvestments.com/events/innovation-fund-2026-sme-call-info-day/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2234,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 7,
+   "kb": 4,
+   "porTipo": {
+    "stylesheet": -1,
+    "script": -2,
+    "document": 7,
+    "font": -1,
+    "xhr": 1
+   },
+   "hosts": [
+    "fonts.googleapis.com",
+    "events.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "ullswater-ai.emilio-mulet-b52.workers.dev",
+    "fonts.gstatic.com"
+   ],
+   "fallidas": [],
+   "title": "Innovation Fund 2026 SME Call Info Day · 10 December 2026",
+   "lang": "en",
+   "h1": [
+    "Innovation Fund 2026 SME Call Info Day"
+   ],
+   "h": "H1,H2,H2,H2,H2",
+   "desc": "An online morning session on the Innovation Fund's 2026 call for SMEs, which has a budget of €200 million and two cut-off dates in 2027.",
+   "canonical": "https://events.ullswaterinvestments.com/events/innovation-fund-2026-sme-call-info-day/",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+   "og": [
+    "og:site_name",
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 2,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+   ],
+   "inlineStyleAttr": 4,
+   "preload": [
+    "preconnect:https://fonts.googleapis.com/",
+    "preconnect:https://fonts.gstatic.com/"
+   ],
+   "links": 33,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "cinea.ec.europa.eu",
+    "docs.google.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 177,
+   "htmlBytes": 28123,
+   "smallTargets": 16,
+   "fontFamilies": [
+    "Inter",
+    "Arial"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 191,
+    "dcl": 221,
+    "load": 225,
+    "proto": "h3",
+    "transfer": 6861
+   }
+  },
+  {
+   "id": "dataspaces-home",
+   "url": "https://dataspaces.ullswaterinvestments.com/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 3054,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 28,
+   "kb": 2537,
+   "porTipo": {
+    "document": 47,
+    "script": 77,
+    "stylesheet": 13,
+    "image": 855,
+    "media": 1545,
+    "xhr": 1
+   },
+   "hosts": [
+    "dataspaces.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "ullswater-ai.emilio-mulet-b52.workers.dev"
+   ],
+   "fallidas": [],
+   "title": "Espacios de datos: normas europeas, sanciones y agentes de IA · Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "The data economy runs on data spacesLa economía del dato necesita espacios de datos"
+   ],
+   "h": "H1,H2,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H2,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H2,H3,H2,H3,H3,H3,H3,H3,H2,H2,H2,H2",
+   "desc": "EU rules now govern how companies share data and deploy AI. Timeline 2024–2031, maximum penalties, real fines and how data spaces let you share data and use AI agents while keeping control.",
+   "canonical": "https://dataspaces.ullswaterinvestments.com/",
+   "robots": "index,follow",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:locale:alternate",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [],
+   "jsonld": 1,
+   "imgs": 33,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 32,
+   "scripts": [
+    "https://dataspaces.ullswaterinvestments.com/lang.js",
+    "https://dataspaces.ullswaterinvestments.com/sectors.js",
+    "https://dataspaces.ullswaterinvestments.com/videos.js?v=20261123f",
+    "https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://dataspaces.ullswaterinvestments.com/styles.css?v=20261123f",
+    "https://dataspaces.ullswaterinvestments.com/design.css?v=20261123f"
+   ],
+   "inlineStyleAttr": 14,
+   "preload": [],
+   "links": 409,
+   "blank": 21,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.youtube.com",
+    "argos.softwareinabox.eu",
+    "softwareinabox.eu",
+    "eur-lex.europa.eu",
+    "digital-strategy.ec.europa.eu",
+    "dssc.eu",
+    "www.tno.nl",
+    "internationaldataspaces.org",
+    "single-market-economy.ec.europa.eu",
+    "www.europarl.europa.eu",
+    "www.dirittobancario.it",
+    "fpf.org",
+    "interoperable-europe.ec.europa.eu",
+    "www.enisa.europa.eu",
+    "www.democrata.es",
+    "www.freshfields.com",
+    "digital-markets-act.ec.europa.eu",
+    "www.hsfkramer.com",
+    "www.twobirds.com",
+    "digital.gob.es",
+    "health.ec.europa.eu",
+    "www.cliffordchance.com",
+    "www.forvismazars.com",
+    "trade.ec.europa.eu",
+    "environment.ec.europa.eu",
+    "cms.law",
+    "www.legislation.gov.uk",
+    "ai-act-service-desk.ec.europa.eu"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "PrivacyPrivacidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 3721,
+   "htmlBytes": 219472,
+   "smallTargets": 323,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 168,
+    "dcl": 668,
+    "load": 1026,
+    "proto": "h2",
+    "transfer": 48084
+   }
+  },
+  {
+   "id": "benchmark-home",
+   "url": "https://benchmark.ullswaterinvestments.com/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 3719,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 401 ()",
+    "error: Failed to load resource: the server responded with a status of 401 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 23,
+   "kb": 701,
+   "porTipo": {
+    "document": 12,
+    "script": 26,
+    "stylesheet": 11,
+    "image": 634,
+    "fetch": 18,
+    "xhr": 1
+   },
+   "hosts": [
+    "benchmark.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "dataspaces.ullswaterinvestments.com",
+    "argos.softwareinabox.eu"
+   ],
+   "fallidas": [],
+   "title": "Benchmark de Soluciones de Cumplimiento Normativo · España 2027 · Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "El mapa de las soluciones de cumplimiento normativo en España\n      The map of regulatory compliance"
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H3,H2,H2,H2,H3,H4,H4,H4,H3,H2,H3,H3,H2,H4,H4,H4,H4,H4,H2,H2,H3,H3,H3",
+   "desc": "Catálogo comparativo e independiente de despachos, consultoras y empresas tecnológicas que ayudan a cumplir el RGPD, el Reglamento de IA, NIS2, el ENS y la normativa europea de datos en España. Participación gratuita y abierta a proveedores con actividad en España.",
+   "canonical": "https://benchmark.ullswaterinvestments.com/",
+   "robots": "",
+   "og": [
+    "og:title",
+    "og:description",
+    "og:type",
+    "og:url"
+   ],
+   "tw": 0,
+   "hreflang": [],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://benchmark.ullswaterinvestments.com/evento.js?v=20261127c",
+    "https://benchmark.ullswaterinvestments.com/lang.js?v=20261124f",
+    "https://benchmark.ullswaterinvestments.com/assistant.js?v=20261130b",
+    "https://benchmark.ullswaterinvestments.com/mapa.js?v=20261124g",
+    "https://benchmark.ullswaterinvestments.com/videos.js?v=20261129a",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://benchmark.ullswaterinvestments.com/styles.css?v=20261130a"
+   ],
+   "inlineStyleAttr": 14,
+   "preload": [],
+   "links": 31,
+   "blank": 7,
+   "blankNoRel": 1,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 4,
+     "labels": 4
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Aviso legalLegal notice",
+    "PrivacidadPrivacy",
+    "Bases de participaciónTerms of participation"
+   ],
+   "skip": false,
+   "main": false,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 1461,
+   "htmlBytes": 97418,
+   "smallTargets": 14,
+   "fontFamilies": [
+    "Inter",
+    "Arial"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 266,
+    "dcl": 792,
+    "load": 1710,
+    "proto": "h2",
+    "transfer": 12210
+   }
+  },
+  {
+   "id": "api-root",
+   "url": "https://api.ullswaterinvestments.com/",
+   "dev": "desk",
+   "st": 200,
+   "ms": 2073,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 1,
+   "kb": 1,
+   "porTipo": {
+    "document": 1
+   },
+   "hosts": [
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "",
+   "lang": "",
+   "h1": [],
+   "h": "",
+   "desc": "",
+   "canonical": "",
+   "robots": "",
+   "og": [],
+   "tw": 0,
+   "hreflang": [],
+   "jsonld": 0,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [],
+   "inlineScripts": 0,
+   "styles": [],
+   "inlineStyleAttr": 0,
+   "preload": [],
+   "links": 0,
+   "blank": 0,
+   "blankNoRel": 0,
+   "ext": [],
+   "forms": [],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": false,
+   "sw": 1440,
+   "w": 1440,
+   "wide": [],
+   "domNodes": 7,
+   "htmlBytes": 287,
+   "smallTargets": 0,
+   "fontFamilies": [],
+   "lcp": null,
+   "nav": {
+    "ttfb": 56,
+    "dcl": 64,
+    "load": 64,
+    "proto": "h3",
+    "transfer": 409
+   }
+  },
+  {
+   "id": "www-home",
+   "url": "https://www.ullswaterinvestments.com/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2200,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 139,
+   "porTipo": {
+    "document": 23,
+    "script": 29,
+    "stylesheet": 8,
+    "image": 29,
+    "font": 48,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Ullswater Investments · EU Funding Advisors | Horizon Europe…",
+   "lang": "en",
+   "h1": [
+    "Unlock EU funding for your company and bid for public tenders across Europe."
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "European funding advisors in Madrid and Brussels: we match projects with EU grants, EIB loans and EIF-backed capital, build consortia and write winning…",
+   "canonical": "https://www.ullswaterinvestments.com/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 12,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 11,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 34,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 304,
+   "blank": 59,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "benchmark.ullswaterinvestments.com",
+    "www.poctep.eu",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "argos.softwareinabox.eu",
+    "research-and-innovation.ec.europa.eu",
+    "commission.europa.eu",
+    "www.eif.org",
+    "investeu.europa.eu",
+    "www.google.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": "https://calls.ullswaterinvestments.com/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 1211,
+   "htmlBytes": 97983,
+   "smallTargets": 17,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 84,
+    "dcl": 190,
+    "load": 191,
+    "proto": "h2",
+    "transfer": 22701
+   }
+  },
+  {
+   "id": "www-es",
+   "url": "https://www.ullswaterinvestments.com/es/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2154,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 12,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "font": -2,
+    "document": 21,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Ullswater Investments · Asesores en financiación europea…",
+   "lang": "es",
+   "h1": [
+    "Consigue financiación de la UE para tu Empresa y participa en las licitaciones de toda Europa."
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Asesores de financiación europea en Madrid y Bruselas: conectamos proyectos con subvenciones de la UE, préstamos del BEI y capital respaldado por el FEI…",
+   "canonical": "https://www.ullswaterinvestments.com/es/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 12,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 11,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 29,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 261,
+   "blank": 57,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "benchmark.ullswaterinvestments.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "argos.softwareinabox.eu",
+    "research-and-innovation.ec.europa.eu",
+    "commission.europa.eu",
+    "www.eif.org",
+    "investeu.europa.eu",
+    "www.google.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": "https://calls.ullswaterinvestments.com/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 1044,
+   "htmlBytes": 83391,
+   "smallTargets": 14,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 67,
+    "dcl": 127,
+    "load": 141,
+    "proto": "h3",
+    "transfer": 20188
+   }
+  },
+  {
+   "id": "www-it",
+   "url": "https://www.ullswaterinvestments.com/it/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2128,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 11,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "font": -2,
+    "document": 20,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Ullswater Investments · Consulenti per i finanziamenti UE…",
+   "lang": "it",
+   "h1": [
+    "Accedi ai finanziamenti UE per la tua azienda e partecipa alle gare d'appalto in tutta Europa."
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Consulenti per i finanziamenti europei a Madrid e Bruxelles: abbiniamo i progetti a sovvenzioni UE, prestiti della BEI e capitale sostenuto dal FEI…",
+   "canonical": "https://www.ullswaterinvestments.com/it/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 12,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 11,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 27,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 212,
+   "blank": 51,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "argos.softwareinabox.eu",
+    "research-and-innovation.ec.europa.eu",
+    "commission.europa.eu",
+    "www.eif.org",
+    "investeu.europa.eu",
+    "www.google.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": "https://calls.ullswaterinvestments.com/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Note legali",
+    "Accessibilità"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 933,
+   "htmlBytes": 76988,
+   "smallTargets": 14,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 63,
+    "dcl": 111,
+    "load": 115,
+    "proto": "h3",
+    "transfer": 19141
+   }
+  },
+  {
+   "id": "www-pt",
+   "url": "https://www.ullswaterinvestments.com/pt/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2121,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 11,
+   "porTipo": {
+    "document": 20,
+    "font": -2,
+    "stylesheet": -2,
+    "image": -2,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Ullswater Investments · Consultores de financiamento da UE…",
+   "lang": "pt",
+   "h1": [
+    "Obtenha financiamento da UE para a sua empresa e concorra a concursos públicos em toda a Europa."
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Consultores de financiamento europeu em Madrid e Bruxelas: ligamos projetos a subvenções da UE, empréstimos do BEI e capital apoiado pelo FEI, formamos…",
+   "canonical": "https://www.ullswaterinvestments.com/pt/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 12,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 11,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 28,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 237,
+   "blank": 53,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.poctep.eu",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "argos.softwareinabox.eu",
+    "research-and-innovation.ec.europa.eu",
+    "commission.europa.eu",
+    "www.eif.org",
+    "investeu.europa.eu",
+    "www.google.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": "https://calls.ullswaterinvestments.com/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidade",
+    "Aviso legal"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 998,
+   "htmlBytes": 79980,
+   "smallTargets": 16,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 53,
+    "dcl": 109,
+    "load": 110,
+    "proto": "h3",
+    "transfer": 19709
+   }
+  },
+  {
+   "id": "www-about",
+   "url": "https://www.ullswaterinvestments.com/about/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2086,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 10,
+   "kb": 46,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "document": 9,
+    "image": 43,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "About Ullswater Investments: EU funding advisors in Madrid",
+   "lang": "en",
+   "h1": [
+    "About Ullswater Investments"
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Ullswater Investments S.L. is a Madrid-based European funding advisory and venture-building firm for SMEs, start-ups, technology centres and consortia.",
+   "canonical": "https://www.ullswaterinvestments.com/about/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 4,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 3,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 13,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 101,
+   "blank": 9,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.google.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 309,
+   "htmlBytes": 34162,
+   "smallTargets": 13,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 40,
+    "dcl": 76,
+    "load": 76,
+    "proto": "h3",
+    "transfer": 8554
+   }
+  },
+  {
+   "id": "www-tender-readiness-es",
+   "url": "https://www.ullswaterinvestments.com/es/tender-readiness/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2091,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 2,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "document": 11,
+    "script": -4,
+    "image": -2,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Tender Readiness: gana licitaciones públicas europeas y…",
+   "lang": "es",
+   "h1": [
+    "Tender Readiness"
+   ],
+   "h": "H1,H2,H3,H3,H3,H2,H2,H3,H3,H3,H2,H2,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Análisis de si conviene presentarse, redacción de la oferta y formación de UTE para licitaciones de las instituciones de la UE y licitaciones nacionales…",
+   "canonical": "https://www.ullswaterinvestments.com/es/tender-readiness/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 14,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 92,
+   "blank": 7,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 318,
+   "htmlBytes": 38021,
+   "smallTargets": 7,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 45,
+    "dcl": 82,
+    "load": 82,
+    "proto": "h3",
+    "transfer": 9967
+   }
+  },
+  {
+   "id": "www-fund-matching-es",
+   "url": "https://www.ullswaterinvestments.com/es/eu-fund-matching/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2075,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 1,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "document": 11,
+    "image": -2,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Búsqueda de fondos UE: la subvención, el préstamo o el capital…",
+   "lang": "es",
+   "h1": [
+    "Búsqueda de fondos UE"
+   ],
+   "h": "H1,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Asociamos tu proyecto al programa y la convocatoria de la UE adecuados: Horizonte Europa, Europa Digital, LIFE, préstamos del BEI, InvestEU y capital riesgo…",
+   "canonical": "https://www.ullswaterinvestments.com/es/eu-fund-matching/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 20,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 106,
+   "blank": 19,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "research-and-innovation.ec.europa.eu",
+    "digital-strategy.ec.europa.eu",
+    "investeu.europa.eu",
+    "cinea.ec.europa.eu",
+    "culture.ec.europa.eu",
+    "erasmus-plus.ec.europa.eu",
+    "ec.europa.eu",
+    "agriculture.ec.europa.eu",
+    "next-generation-eu.europa.eu",
+    "www.eib.org",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 364,
+   "htmlBytes": 38780,
+   "smallTargets": 7,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 29,
+    "dcl": 65,
+    "load": 65,
+    "proto": "h3",
+    "transfer": 9779
+   }
+  },
+  {
+   "id": "www-ayudas-es",
+   "url": "https://www.ullswaterinvestments.com/es/ayudas/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2126,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 26,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "document": 35,
+    "script": -4,
+    "font": -2,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Ayudas y subvenciones para empresas en España (171 abiertas)",
+   "lang": "es",
+   "h1": [
+    "Ayudas públicas para empresas en España"
+   ],
+   "h": "H1,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H4,H4,H4,H4",
+   "desc": "Buscador de las 171 ayudas públicas estatales y autonómicas abiertas para pymes y grandes empresas: plazo, presupuesto, fondos europeos y enlace oficial.…",
+   "canonical": "https://www.ullswaterinvestments.com/es/ayudas/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "es"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 30,
+   "preload": [],
+   "links": 180,
+   "blank": 30,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.infosubvenciones.es",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 797,
+   "htmlBytes": 209832,
+   "smallTargets": 9,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 43,
+    "dcl": 114,
+    "load": 114,
+    "proto": "h3",
+    "transfer": 35220
+   }
+  },
+  {
+   "id": "www-guide",
+   "url": "https://www.ullswaterinvestments.com/guides/horizon-europe-cluster-4-digital-industry-space/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2075,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 1,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "font": -2,
+    "document": 10,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Horizon Europe Cluster 4 (Digital, Industry and Space) calls…",
+   "lang": "en",
+   "h1": [
+    "Horizon Europe Cluster 4 (Digital, Industry and Space) calls 2026–2027: deadlines and budgets"
+   ],
+   "h": "H1,H2,H2,H4,H4,H4,H4",
+   "desc": "31 open and 7 forthcoming Horizon Europe Cluster 4 (Digital, Industry and Space) calls, next deadline 28 Jan 2027. Deadlines and budgets from the EU Funding &…",
+   "canonical": "https://www.ullswaterinvestments.com/guides/horizon-europe-cluster-4-digital-industry-space/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 16,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 117,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 417,
+   "htmlBytes": 46252,
+   "smallTargets": 9,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 30,
+    "dcl": 65,
+    "load": 65,
+    "proto": "h3",
+    "transfer": 9578
+   }
+  },
+  {
+   "id": "www-privacy",
+   "url": "https://www.ullswaterinvestments.com/privacy/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2070,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 0,
+   "porTipo": {
+    "stylesheet": -2,
+    "document": 10,
+    "script": -4,
+    "image": -2,
+    "font": -2,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Privacy policy | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "Privacy policy"
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H4,H4,H4,H4",
+   "desc": "Privacy policy of Ullswater Investments S.L.",
+   "canonical": "https://www.ullswaterinvestments.com/privacy/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 10,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 97,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.aepd.es",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 263,
+   "htmlBytes": 32820,
+   "smallTargets": 11,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 29,
+    "dcl": 58,
+    "load": 61,
+    "proto": "h3",
+    "transfer": 8725
+   }
+  },
+  {
+   "id": "www-legal",
+   "url": "https://www.ullswaterinvestments.com/legal/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2074,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": -1,
+   "porTipo": {
+    "stylesheet": -2,
+    "font": -2,
+    "document": 8,
+    "image": -2,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Legal notice | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "Legal notice"
+   ],
+   "h": "H1,H4,H4,H4,H4",
+   "desc": "Legal notice of Ullswater Investments S.L.",
+   "canonical": "https://www.ullswaterinvestments.com/legal/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 10,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 95,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 257,
+   "htmlBytes": 29596,
+   "smallTargets": 9,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 30,
+    "dcl": 66,
+    "load": 66,
+    "proto": "h3",
+    "transfer": 7235
+   }
+  },
+  {
+   "id": "www-accessibility",
+   "url": "https://www.ullswaterinvestments.com/accessibility/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2071,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": -1,
+   "porTipo": {
+    "document": 8,
+    "stylesheet": -2,
+    "script": -4,
+    "image": -2,
+    "font": -2,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Accessibility statement | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "Accessibility statement"
+   ],
+   "h": "H1,H2,H2,H2,H4,H4,H4,H4",
+   "desc": "Accessibility statement of the Ullswater Investments websites: what we do, known limitations and how to report a problem.",
+   "canonical": "https://www.ullswaterinvestments.com/accessibility/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 9,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 95,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 246,
+   "htmlBytes": 29983,
+   "smallTargets": 9,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 30,
+    "dcl": 58,
+    "load": 63,
+    "proto": "h3",
+    "transfer": 7402
+   }
+  },
+  {
+   "id": "www-404",
+   "url": "https://www.ullswaterinvestments.com/no-existe-informe/",
+   "dev": "mov",
+   "st": 404,
+   "ms": 2091,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 404 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 2,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "font": -2,
+    "document": 11,
+    "script": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [
+    "404 https://www.ullswaterinvestments.com/no-existe-informe/"
+   ],
+   "title": "Page not found | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "Page not found"
+   ],
+   "h": "H1,H4,H4,H4,H4",
+   "desc": "Page not found.",
+   "canonical": "",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 9,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 91,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Legal notice",
+    "Accessibility"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 233,
+   "htmlBytes": 52407,
+   "smallTargets": 5,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 56,
+    "dcl": 83,
+    "load": 83,
+    "proto": "h3",
+    "transfer": 10692
+   }
+  },
+  {
+   "id": "www-it-404",
+   "url": "https://www.ullswaterinvestments.com/it/no-existe-informe/",
+   "dev": "mov",
+   "st": 404,
+   "ms": 2105,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 404 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 17,
+   "kb": 0,
+   "porTipo": {
+    "stylesheet": -4,
+    "document": 19,
+    "script": -8,
+    "font": -4,
+    "image": -4,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [
+    "404 https://www.ullswaterinvestments.com/it/no-existe-informe/"
+   ],
+   "title": "Pagina non trovata | Ullswater Investments",
+   "lang": "it",
+   "h1": [
+    "Pagina non trovata"
+   ],
+   "h": "H1,H4,H4,H4,H4",
+   "desc": "Pagina non trovata.",
+   "canonical": "https://www.ullswaterinvestments.com/it/not-found/",
+   "robots": "noindex,follow",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image",
+    "og:image:width",
+    "og:image:height",
+    "og:image:alt"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 9,
+   "preload": [
+    "preload:https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2"
+   ],
+   "links": 83,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Note legali",
+    "Accessibilità"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 220,
+   "htmlBytes": 27721,
+   "smallTargets": 6,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 32,
+    "dcl": 61,
+    "load": 61,
+    "proto": "h3",
+    "transfer": 6767
+   }
+  },
+  {
+   "id": "www-it-ficha",
+   "url": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/113827-regione-lombardia-piani-di-manutenzione-programmata-delle-aler-2026-20/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2083,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 0,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "document": 10,
+    "script": -4,
+    "font": -2,
+    "xhr": 1
+   },
+   "hosts": [
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Regione Lombardia - Piani di manutenzione programmata delle…",
+   "lang": "it",
+   "h1": [
+    "Regione Lombardia - Piani di manutenzione programmata delle Aler 2026-2028"
+   ],
+   "h": "H1,H2,H2,H2,H2,H4,H4,H4,H4",
+   "desc": "Regione Lombardia - Piani di manutenzione programmata delle Aler 2026-2028: Piani di manutenzione programmata 2026-2028 delle Aler lombarde. A chi si rivolge…",
+   "canonical": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/113827-regione-lombardia-piani-di-manutenzione-programmata-delle-aler-2026-20/",
+   "robots": "index,follow,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "it"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://www.ullswaterinvestments.com/assets/site.js?v=202612082328",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://www.ullswaterinvestments.com/assets/site.css?v=202612082328"
+   ],
+   "inlineStyleAttr": 13,
+   "preload": [],
+   "links": 90,
+   "blank": 9,
+   "blankNoRel": 0,
+   "ext": [
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.regione.lombardia.it",
+    "www.incentivi.gov.it",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "www.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacy",
+    "Note legali",
+    "Accessibilità"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 287,
+   "htmlBytes": 34640,
+   "smallTargets": 10,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 34,
+    "dcl": 74,
+    "load": 74,
+    "proto": "h3",
+    "transfer": 8827
+   }
+  },
+  {
+   "id": "calls-home",
+   "url": "https://calls.ullswaterinvestments.com/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2340,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 237,
+   "porTipo": {
+    "document": 94,
+    "script": 9,
+    "font": 132,
+    "xhr": 1
+   },
+   "hosts": [
+    "calls.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Open EU funding calls 2026–2027: 279 open, 228 forthcoming",
+   "lang": "en",
+   "h1": [
+    "Open EU funding calls 2026–2027"
+   ],
+   "h": "H1,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2",
+   "desc": "Search 507 open and forthcoming EU funding calls (Horizon Europe, Digital Europe, EDF, LIFE, EU4Health, cascade funding). Deadlines and budgets, updated 8 Dec 2026.",
+   "canonical": "https://calls.ullswaterinvestments.com/",
+   "robots": "",
+   "og": [
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image",
+    "og:image:width",
+    "og:image:height"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://calls.ullswaterinvestments.com/assets/ficha.js",
+    "https://calls.ullswaterinvestments.com/assets/app.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 1,
+   "styles": [],
+   "inlineStyleAttr": 3,
+   "preload": [
+    "preload:https://calls.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff"
+   ],
+   "links": 2092,
+   "blank": 512,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "ec.europa.eu",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 12334,
+   "htmlBytes": 784100,
+   "smallTargets": 60,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 54,
+    "dcl": 287,
+    "load": 317,
+    "proto": "h2",
+    "transfer": 95710
+   }
+  },
+  {
+   "id": "calls-call",
+   "url": "https://calls.ullswaterinvestments.com/call/sos2learndbs-46939903/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2176,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 404 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 7,
+   "porTipo": {
+    "document": 9,
+    "script": -5,
+    "font": -4,
+    "xhr": 1,
+    "fetch": 6
+   },
+   "hosts": [
+    "calls.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [
+    "404 https://calls.ullswaterinvestments.com/fichas/index.json"
+   ],
+   "title": "SoS2LearnDBS 1st Open Call for Transition Agendas…",
+   "lang": "en",
+   "h1": [
+    "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)"
+   ],
+   "h": "H1,H2,H3,H3,H3,H2,H2",
+   "desc": "Horizon Europe call SoS2LearnDBS, deadline 11 Dec 2026. Organisations with a track record, typical consortium and where to find partners.",
+   "canonical": "https://calls.ullswaterinvestments.com/call/sos2learndbs-46939903/",
+   "robots": "",
+   "og": [
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image",
+    "og:image:width",
+    "og:image:height"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://calls.ullswaterinvestments.com/assets/ficha.js",
+    "https://calls.ullswaterinvestments.com/assets/app.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 1,
+   "styles": [],
+   "inlineStyleAttr": 3,
+   "preload": [
+    "preload:https://calls.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff"
+   ],
+   "links": 61,
+   "blank": 12,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "ec.europa.eu",
+    "docs.google.com",
+    "een.ec.europa.eu",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 237,
+   "htmlBytes": 37397,
+   "smallTargets": 22,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 137,
+    "dcl": 168,
+    "load": 168,
+    "proto": "h3",
+    "transfer": 8558
+   }
+  },
+  {
+   "id": "calls-closing",
+   "url": "https://calls.ullswaterinvestments.com/closing-soon/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2260,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 48,
+   "porTipo": {
+    "font": -4,
+    "document": 57,
+    "script": -6,
+    "xhr": 1
+   },
+   "hosts": [
+    "calls.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "EU funding calls closing in the next 30 days (22)",
+   "lang": "en",
+   "h1": [
+    "EU funding calls closing in the next 30 days"
+   ],
+   "h": "H1,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2",
+   "desc": "22 EU funding calls with deadlines in the next 30 days. Updated 8 Dec 2026.",
+   "canonical": "https://calls.ullswaterinvestments.com/closing-soon/",
+   "robots": "",
+   "og": [
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image",
+    "og:image:width",
+    "og:image:height"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://calls.ullswaterinvestments.com/assets/ficha.js",
+    "https://calls.ullswaterinvestments.com/assets/app.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 1,
+   "styles": [],
+   "inlineStyleAttr": 2,
+   "preload": [
+    "preload:https://calls.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff"
+   ],
+   "links": 1151,
+   "blank": 284,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "ec.europa.eu",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 6579,
+   "htmlBytes": 426193,
+   "smallTargets": 61,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 135,
+    "dcl": 240,
+    "load": 245,
+    "proto": "h3",
+    "transfer": 57484
+   }
+  },
+  {
+   "id": "calls-spain",
+   "url": "https://calls.ullswaterinvestments.com/spain/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2319,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 404 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 8,
+   "kb": 30,
+   "porTipo": {
+    "font": -2,
+    "document": 30,
+    "script": -5,
+    "xhr": 1,
+    "fetch": 6
+   },
+   "hosts": [
+    "calls.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [
+    "404 https://calls.ullswaterinvestments.com/fichas/index.json"
+   ],
+   "title": "Spanish State and regional grants for companies (219 open or…",
+   "lang": "en",
+   "h1": [
+    "Spanish State and regional grants for companies"
+   ],
+   "h": "H1,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3",
+   "desc": "Competitive national and regional grants in Spain for companies (R&D&I, industry, SMEs, trade, agri-food, employment), from the official BDNS, updated daily, with a PDF factsheet for each call.",
+   "canonical": "https://calls.ullswaterinvestments.com/spain/",
+   "robots": "",
+   "og": [
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image",
+    "og:image:width",
+    "og:image:height"
+   ],
+   "tw": 2,
+   "hreflang": [
+    "en",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://calls.ullswaterinvestments.com/assets/ficha.js",
+    "https://calls.ullswaterinvestments.com/assets/app.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [],
+   "inlineStyleAttr": 3,
+   "preload": [
+    "preload:https://calls.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff"
+   ],
+   "links": 474,
+   "blank": 224,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "www.infosubvenciones.es",
+    "ec.europa.eu",
+    "www.linkedin.com",
+    "www.youtube.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 4864,
+   "htmlBytes": 301903,
+   "smallTargets": 235,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 211,
+    "dcl": 290,
+    "load": 304,
+    "proto": "h3",
+    "transfer": 29446
+   }
+  },
+  {
+   "id": "tenders-es",
+   "url": "https://tenders.ullswaterinvestments.com/es/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2188,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 9,
+   "kb": 328,
+   "porTipo": {
+    "document": 14,
+    "image": -2,
+    "script": 6,
+    "stylesheet": 14,
+    "font": 48,
+    "xhr": 1,
+    "fetch": 248
+   },
+   "hosts": [
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Licitaciones públicas abiertas en Europa: 33,332 licitaciones UE y nacionales | Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "Licitaciones públicas abiertas en Europa"
+   ],
+   "h": "H1,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H2,H4,H4,H4,H4",
+   "desc": "Todas las licitaciones abiertas de las instituciones y agencias de la UE y las licitaciones nacionales, regionales y locales de todos los países de la UE publicadas en TED. Busca por país, sector (CPV), tipo de contrato y plazo. Se actualiza cada día.",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css"
+   ],
+   "inlineStyleAttr": 18,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 376,
+   "blank": 157,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "docs.google.com",
+    "ted.europa.eu",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com"
+   ],
+   "forms": [
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 1967,
+   "htmlBytes": 124294,
+   "smallTargets": 108,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 43,
+    "dcl": 166,
+    "load": 175,
+    "proto": "h2",
+    "transfer": 13662
+   }
+  },
+  {
+   "id": "tenders-espana",
+   "url": "https://tenders.ullswaterinvestments.com/es/espana/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2186,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 10,
+   "kb": 751,
+   "porTipo": {
+    "stylesheet": -2,
+    "image": -2,
+    "font": -2,
+    "document": 12,
+    "script": 7,
+    "xhr": 1,
+    "fetch": 737
+   },
+   "hosts": [
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Licitaciones públicas en España: 6.057 abiertas por nivel de administración | Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "Todas las licitaciones públicas abiertas en España, del Estado a tu ayuntamiento"
+   ],
+   "h": "H1,H2,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H4,H4,H4,H4",
+   "desc": "Cada día revisamos la Plataforma de Contratación del Sector Público (PLACSP), que agrega también las plataformas autonómicas de Cataluña, País Vasco, Madrid, Galicia, Andalucía, Navarra y La Rioja, y publicamos todas las licitaciones en plazo: Estado, comunidades autónomas, diputaciones, consejos co",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/espana/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://tenders.ullswaterinvestments.com/assets/spain.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css"
+   ],
+   "inlineStyleAttr": 12,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 270,
+   "blank": 156,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "contrataciondelestado.es",
+    "docs.google.com",
+    "www.contratacion.euskadi.eus",
+    "contractaciopublica.cat",
+    "www.contratosdegalicia.gal",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com"
+   ],
+   "forms": [
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 478,
+   "w": 478,
+   "wide": [],
+   "domNodes": 1969,
+   "htmlBytes": 126778,
+   "smallTargets": 107,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 68,
+    "dcl": 173,
+    "load": 174,
+    "proto": "h3",
+    "transfer": 11026
+   }
+  },
+  {
+   "id": "tenders-pt-ficha",
+   "url": "https://tenders.ullswaterinvestments.com/es/portugal/licitacion/461527/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2145,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 8,
+   "kb": 15,
+   "porTipo": {
+    "document": 22,
+    "stylesheet": -2,
+    "font": -2,
+    "image": -2,
+    "script": -3,
+    "xhr": 1
+   },
+   "hosts": [
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "32,6 M€ en licencias y soporte Microsoft para la sanidad…",
+   "lang": "es",
+   "h1": [
+    "32,6 M€ en licencias y soporte Microsoft para la sanidad portuguesa"
+   ],
+   "h": "H1,H2,H2,H3,H3,H3,H3,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H2,H2,H2,H2,H2,H2,H3,H3,H3,H3,H3,H3,H4,H4,H4,H4",
+   "desc": "La SPMS compra licenciamiento Microsoft, suscripciones cloud y soporte Unified Enterprise para el SNS por 32,58 M€ sin IVA, en 2 lotes y 36 meses. Solo…",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/portugal/licitacion/461527/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "es"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css"
+   ],
+   "inlineStyleAttr": 19,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 205,
+   "blank": 106,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "files.diariodarepublica.pt",
+    "www.base.gov.pt",
+    "community.vortal.biz",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com"
+   ],
+   "forms": [
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 907,
+   "htmlBytes": 102091,
+   "smallTargets": 114,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 52,
+    "dcl": 133,
+    "load": 133,
+    "proto": "h3",
+    "transfer": 21248
+   }
+  },
+  {
+   "id": "tenders-diagnostico",
+   "url": "https://tenders.ullswaterinvestments.com/es/espana/licitacion/21027501/diagnostico/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2182,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 10,
+   "kb": 30,
+   "porTipo": {
+    "document": 10,
+    "stylesheet": 3,
+    "image": -2,
+    "font": -2,
+    "script": 19,
+    "xhr": 1
+   },
+   "hosts": [
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "Diagnóstico gratuito: Adecuación del entorno del lavadero de El Villar, en Chinchilla de Montearagón | Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "¿Puedes ganar esta licitación?"
+   ],
+   "h": "H1,H2,H2,H4,H4,H4,H4",
+   "desc": "¿Puedes ganar «Adecuación del entorno del lavadero de El Villar, en Chinchilla de Montearagón»? Requisitos, puntuación, rebaja recomendada y hoja de ruta, gratis y en 5 minutos.",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/espana/licitacion/21027501/diagnostico/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "es"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/diagnostico.js",
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 4,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css",
+    "https://tenders.ullswaterinvestments.com/assets/diagnostico.css"
+   ],
+   "inlineStyleAttr": 12,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 83,
+   "blank": 6,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "proactedge.ullswaterinvestments.com",
+    "hoskit.ullswaterinvestments.com",
+    "samba.ullswaterinvestments.com",
+    "cognigene.ullswaterinvestments.com",
+    "ehdsjungle.ullswaterinvestments.com",
+    "drmbank.ullswaterinvestments.com",
+    "www.linkedin.com",
+    "www.youtube.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 4,
+     "labels": 4
+    },
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 268,
+   "htmlBytes": 38009,
+   "smallTargets": 7,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 80,
+    "dcl": 170,
+    "load": 171,
+    "proto": "h3",
+    "transfer": 9699
+   }
+  },
+  {
+   "id": "tenders-italia",
+   "url": "https://tenders.ullswaterinvestments.com/es/italia/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2147,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 10,
+   "kb": 418,
+   "porTipo": {
+    "document": 11,
+    "stylesheet": -2,
+    "image": -2,
+    "font": -2,
+    "script": 15,
+    "xhr": 1,
+    "fetch": 396
+   },
+   "hosts": [
+    "tenders.ullswaterinvestments.com",
+    "www.ullswaterinvestments.com",
+    "api.ullswaterinvestments.com",
+    "static.cloudflareinsights.com"
+   ],
+   "fallidas": [],
+   "title": "Licitaciones públicas en Italia: 2.475 abiertas por nivel de administración | Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "Todas las licitaciones públicas abiertas en Italia, de los ministerios al último comune"
+   ],
+   "h": "H1,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H4,H4,H4,H4",
+   "desc": "Cada día revisamos la plataforma oficial de publicidad de la Autoridad Anticorrupción italiana (ANAC – Pubblicità Legale), donde desde 2024 todas las administraciones italianas tienen que publicar sus licitaciones, y publicamos todas las que siguen en plazo: Estado, regiones y sanidad regional, prov",
+   "canonical": "https://tenders.ullswaterinvestments.com/es/italia/",
+   "robots": "index,follow,max-snippet:-1,max-image-preview:large",
+   "og": [
+    "og:type",
+    "og:locale",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:site_name",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 1,
+   "scripts": [
+    "https://tenders.ullswaterinvestments.com/assets/tenders.js",
+    "https://tenders.ullswaterinvestments.com/assets/italy.js",
+    "https://api.ullswaterinvestments.com/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css"
+   ],
+   "inlineStyleAttr": 14,
+   "preload": [
+    "preload:https://tenders.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.wo"
+   ],
+   "links": 322,
+   "blank": 205,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "tenders.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com",
+    "outlook.office.com",
+    "pubblicitalegale.anticorruzione.it",
+    "maeci.traspare.com",
+    "docs.google.com",
+    "www.acquistinretepa.it",
+    "amministrazionetrasparente.comune.modena.it",
+    "www.bandi-altoadige.it",
+    "unionecomunimonviso.tuttogare.it",
+    "supplier.snam.it",
+    "www.onaosi.it",
+    "www.comune.ponte-di-legno.bs.it",
+    "appalti.provincia.imperia.it",
+    "comunemassa-appalti.maggiolicloud.it",
+    "provviterbo-appalti.maggiolicloud.it",
+    "cucterradileuca.tuttogare.it",
+    "cucsorgentidelbiferno.acquistitelematici.it",
+    "appaltisuam.regione.marche.it",
+    "eappalti.regione.fvg.it",
+    "www.carabinieri.it",
+    "eprocurement.gruppofs.it",
+    "intercenter.regione.emilia-romagna.it",
+    "appalti.comune.moncalieri.to.it",
+    "start.toscana.it",
+    "app.albofornitori.it"
+   ],
+   "forms": [
+    {
+     "action": "https://www.ullswaterinvestments.com/es/",
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Privacidad",
+    "Aviso legal",
+    "Accesibilidad"
+   ],
+   "skip": false,
+   "main": true,
+   "sw": 478,
+   "w": 478,
+   "wide": [],
+   "domNodes": 1903,
+   "htmlBytes": 126116,
+   "smallTargets": 158,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 61,
+    "dcl": 135,
+    "load": 135,
+    "proto": "h3",
+    "transfer": 10243
+   }
+  },
+  {
+   "id": "news-home",
+   "url": "https://news.ullswaterinvestments.com/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2270,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 7,
+   "kb": 79,
+   "porTipo": {
+    "document": 13,
+    "script": 17,
+    "stylesheet": 1,
+    "font": 48,
+    "xhr": 1
+   },
+   "hosts": [
+    "news.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "fonts.googleapis.com",
+    "ullswater-ai.emilio-mulet-b52.workers.dev",
+    "fonts.gstatic.com"
+   ],
+   "fallidas": [],
+   "title": "EU Funding News · Horizon Europe, EIC and EU grants | Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "EU Funding News"
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2,H2",
+   "desc": "Daily, verified news on European funding for innovators, researchers and SMEs: Horizon Europe, EIC, Digital Europe, defence, cohesion funds and Spanish R&D grants, with links to the official sources.",
+   "canonical": "https://news.ullswaterinvestments.com/",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+   "og": [
+    "og:site_name",
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 2,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+   ],
+   "inlineStyleAttr": 5,
+   "preload": [
+    "preconnect:https://fonts.googleapis.com/",
+    "preconnect:https://fonts.gstatic.com/"
+   ],
+   "links": 96,
+   "blank": 2,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 454,
+   "htmlBytes": 50853,
+   "smallTargets": 42,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 134,
+    "dcl": 256,
+    "load": 259,
+    "proto": "h2",
+    "transfer": 12537
+   }
+  },
+  {
+   "id": "events-home",
+   "url": "https://events.ullswaterinvestments.com/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2205,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 8,
+   "kb": 93,
+   "porTipo": {
+    "stylesheet": -1,
+    "document": 11,
+    "script": 0,
+    "font": 82,
+    "xhr": 1
+   },
+   "hosts": [
+    "fonts.googleapis.com",
+    "events.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "ullswater-ai.emilio-mulet-b52.workers.dev",
+    "fonts.gstatic.com"
+   ],
+   "fallidas": [],
+   "title": "EU funding events 2026–2027: info days and brokerage · Ullswater Investments",
+   "lang": "en",
+   "h1": [
+    "EU funding events: info days and brokerage"
+   ],
+   "h": "H1,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H2,H3",
+   "desc": "Horizon Europe info days and brokerage events to build consortia and prepare proposals, with dates, locations and official links, checked by Ullswater Investments.",
+   "canonical": "https://events.ullswaterinvestments.com/",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+   "og": [
+    "og:site_name",
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 1,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+   ],
+   "inlineStyleAttr": 3,
+   "preload": [
+    "preconnect:https://fonts.googleapis.com/",
+    "preconnect:https://fonts.gstatic.com/"
+   ],
+   "links": 100,
+   "blank": 2,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 541,
+   "htmlBytes": 49914,
+   "smallTargets": 43,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 102,
+    "dcl": 150,
+    "load": 195,
+    "proto": "h2",
+    "transfer": 10615
+   }
+  },
+  {
+   "id": "events-ficha",
+   "url": "https://events.ullswaterinvestments.com/events/innovation-fund-2026-sme-call-info-day/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2178,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 7,
+   "kb": 4,
+   "porTipo": {
+    "stylesheet": -1,
+    "document": 7,
+    "script": -2,
+    "font": -1,
+    "xhr": 1
+   },
+   "hosts": [
+    "fonts.googleapis.com",
+    "events.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "ullswater-ai.emilio-mulet-b52.workers.dev",
+    "fonts.gstatic.com"
+   ],
+   "fallidas": [],
+   "title": "Innovation Fund 2026 SME Call Info Day · 10 December 2026",
+   "lang": "en",
+   "h1": [
+    "Innovation Fund 2026 SME Call Info Day"
+   ],
+   "h": "H1,H2,H2,H2,H2",
+   "desc": "An online morning session on the Innovation Fund's 2026 call for SMEs, which has a budget of €200 million and two cut-off dates in 2027.",
+   "canonical": "https://events.ullswaterinvestments.com/events/innovation-fund-2026-sme-call-info-day/",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large",
+   "og": [
+    "og:site_name",
+    "og:type",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [
+    "en",
+    "es",
+    "x-default"
+   ],
+   "jsonld": 2,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 3,
+   "styles": [
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+   ],
+   "inlineStyleAttr": 4,
+   "preload": [
+    "preconnect:https://fonts.googleapis.com/",
+    "preconnect:https://fonts.gstatic.com/"
+   ],
+   "links": 33,
+   "blank": 5,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "calls.ullswaterinvestments.com",
+    "news.ullswaterinvestments.com",
+    "events.ullswaterinvestments.com",
+    "cinea.ec.europa.eu",
+    "docs.google.com",
+    "outlook.office.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": true,
+   "sw": 360,
+   "w": 360,
+   "wide": [],
+   "domNodes": 177,
+   "htmlBytes": 28123,
+   "smallTargets": 15,
+   "fontFamilies": [
+    "Inter",
+    "Arial"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 136,
+    "dcl": 168,
+    "load": 168,
+    "proto": "h3",
+    "transfer": 6889
+   }
+  },
+  {
+   "id": "dataspaces-home",
+   "url": "https://dataspaces.ullswaterinvestments.com/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2443,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 22,
+   "kb": 2396,
+   "porTipo": {
+    "document": 47,
+    "script": 77,
+    "stylesheet": 13,
+    "image": 713,
+    "media": 1545,
+    "xhr": 1
+   },
+   "hosts": [
+    "dataspaces.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "ullswater-ai.emilio-mulet-b52.workers.dev"
+   ],
+   "fallidas": [],
+   "title": "Espacios de datos: normas europeas, sanciones y agentes de IA · Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "The data economy runs on data spacesLa economía del dato necesita espacios de datos"
+   ],
+   "h": "H1,H2,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H2,H3,H3,H3,H3,H3,H3,H3,H3,H2,H2,H3,H3,H2,H3,H3,H3,H3,H2,H2,H3,H3,H3,H3,H2,H3,H3,H2,H3,H2,H3,H3,H3,H3,H3,H2,H2,H2,H2",
+   "desc": "EU rules now govern how companies share data and deploy AI. Timeline 2024–2031, maximum penalties, real fines and how data spaces let you share data and use AI agents while keeping control.",
+   "canonical": "https://dataspaces.ullswaterinvestments.com/",
+   "robots": "index,follow",
+   "og": [
+    "og:type",
+    "og:site_name",
+    "og:title",
+    "og:description",
+    "og:url",
+    "og:locale",
+    "og:locale:alternate",
+    "og:image"
+   ],
+   "tw": 1,
+   "hreflang": [],
+   "jsonld": 1,
+   "imgs": 33,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 32,
+   "scripts": [
+    "https://dataspaces.ullswaterinvestments.com/lang.js",
+    "https://dataspaces.ullswaterinvestments.com/sectors.js",
+    "https://dataspaces.ullswaterinvestments.com/videos.js?v=20261123f",
+    "https://ullswater-ai.emilio-mulet-b52.workers.dev/widget.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://dataspaces.ullswaterinvestments.com/styles.css?v=20261123f",
+    "https://dataspaces.ullswaterinvestments.com/design.css?v=20261123f"
+   ],
+   "inlineStyleAttr": 14,
+   "preload": [],
+   "links": 409,
+   "blank": 21,
+   "blankNoRel": 0,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "outlook.office.com",
+    "www.youtube.com",
+    "argos.softwareinabox.eu",
+    "softwareinabox.eu",
+    "eur-lex.europa.eu",
+    "digital-strategy.ec.europa.eu",
+    "dssc.eu",
+    "www.tno.nl",
+    "internationaldataspaces.org",
+    "single-market-economy.ec.europa.eu",
+    "www.europarl.europa.eu",
+    "www.dirittobancario.it",
+    "fpf.org",
+    "interoperable-europe.ec.europa.eu",
+    "www.enisa.europa.eu",
+    "www.democrata.es",
+    "www.freshfields.com",
+    "digital-markets-act.ec.europa.eu",
+    "www.hsfkramer.com",
+    "www.twobirds.com",
+    "digital.gob.es",
+    "health.ec.europa.eu",
+    "www.cliffordchance.com",
+    "www.forvismazars.com",
+    "trade.ec.europa.eu",
+    "environment.ec.europa.eu",
+    "cms.law",
+    "www.legislation.gov.uk",
+    "ai-act-service-desk.ec.europa.eu"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "PrivacyPrivacidad"
+   ],
+   "skip": true,
+   "main": true,
+   "sw": 376,
+   "w": 376,
+   "wide": [],
+   "domNodes": 3721,
+   "htmlBytes": 219469,
+   "smallTargets": 237,
+   "fontFamilies": [
+    "Inter"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 98,
+    "dcl": 409,
+    "load": 425,
+    "proto": "h2",
+    "transfer": 48084
+   }
+  },
+  {
+   "id": "benchmark-home",
+   "url": "https://benchmark.ullswaterinvestments.com/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2446,
+   "errs": [],
+   "cons": [
+    "error: Failed to load resource: the server responded with a status of 401 ()",
+    "error: Failed to load resource: the server responded with a status of 401 ()",
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 23,
+   "kb": 702,
+   "porTipo": {
+    "document": 12,
+    "script": 26,
+    "stylesheet": 11,
+    "image": 634,
+    "fetch": 18,
+    "xhr": 1
+   },
+   "hosts": [
+    "benchmark.ullswaterinvestments.com",
+    "static.cloudflareinsights.com",
+    "dataspaces.ullswaterinvestments.com",
+    "argos.softwareinabox.eu"
+   ],
+   "fallidas": [],
+   "title": "Benchmark de Soluciones de Cumplimiento Normativo · España 2027 · Ullswater Investments",
+   "lang": "es",
+   "h1": [
+    "El mapa de las soluciones de cumplimiento normativo en España\n      The map of regulatory compliance"
+   ],
+   "h": "H1,H2,H2,H2,H2,H2,H2,H3,H2,H2,H2,H3,H4,H4,H4,H3,H2,H3,H3,H2,H4,H4,H4,H4,H4,H2,H2,H3,H3,H3",
+   "desc": "Catálogo comparativo e independiente de despachos, consultoras y empresas tecnológicas que ayudan a cumplir el RGPD, el Reglamento de IA, NIS2, el ENS y la normativa europea de datos en España. Participación gratuita y abierta a proveedores con actividad en España.",
+   "canonical": "https://benchmark.ullswaterinvestments.com/",
+   "robots": "",
+   "og": [
+    "og:title",
+    "og:description",
+    "og:type",
+    "og:url"
+   ],
+   "tw": 0,
+   "hreflang": [],
+   "jsonld": 1,
+   "imgs": 2,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [
+    "https://benchmark.ullswaterinvestments.com/evento.js?v=20261127c",
+    "https://benchmark.ullswaterinvestments.com/lang.js?v=20261124f",
+    "https://benchmark.ullswaterinvestments.com/assistant.js?v=20261130b",
+    "https://benchmark.ullswaterinvestments.com/mapa.js?v=20261124g",
+    "https://benchmark.ullswaterinvestments.com/videos.js?v=20261129a",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+   ],
+   "inlineScripts": 2,
+   "styles": [
+    "https://benchmark.ullswaterinvestments.com/styles.css?v=20261130a"
+   ],
+   "inlineStyleAttr": 14,
+   "preload": [],
+   "links": 31,
+   "blank": 7,
+   "blankNoRel": 1,
+   "ext": [
+    "www.ullswaterinvestments.com",
+    "dataspaces.ullswaterinvestments.com"
+   ],
+   "forms": [
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 4,
+     "labels": 4
+    },
+    {
+     "action": null,
+     "method": "get",
+     "inputs": 1,
+     "labels": 1
+    }
+   ],
+   "inputsNoLabel": 0,
+   "footerLegal": [
+    "Aviso legalLegal notice",
+    "PrivacidadPrivacy",
+    "Bases de participaciónTerms of participation"
+   ],
+   "skip": false,
+   "main": false,
+   "sw": 419,
+   "w": 419,
+   "wide": [],
+   "domNodes": 1461,
+   "htmlBytes": 97413,
+   "smallTargets": 7,
+   "fontFamilies": [
+    "Inter",
+    "Arial"
+   ],
+   "lcp": null,
+   "nav": {
+    "ttfb": 156,
+    "dcl": 332,
+    "load": 436,
+    "proto": "h2",
+    "transfer": 12202
+   }
+  },
+  {
+   "id": "api-root",
+   "url": "https://api.ullswaterinvestments.com/",
+   "dev": "mov",
+   "st": 200,
+   "ms": 2077,
+   "errs": [],
+   "cons": [
+    "warning: Deprecated API for given entry type."
+   ],
+   "reqs": 1,
+   "kb": 1,
+   "porTipo": {
+    "document": 1
+   },
+   "hosts": [
+    "api.ullswaterinvestments.com"
+   ],
+   "fallidas": [],
+   "title": "",
+   "lang": "",
+   "h1": [],
+   "h": "",
+   "desc": "",
+   "canonical": "",
+   "robots": "",
+   "og": [],
+   "tw": 0,
+   "hreflang": [],
+   "jsonld": 0,
+   "imgs": 0,
+   "imgNoAlt": 0,
+   "imgNoDim": 0,
+   "imgLazy": 0,
+   "scripts": [],
+   "inlineScripts": 0,
+   "styles": [],
+   "inlineStyleAttr": 0,
+   "preload": [],
+   "links": 0,
+   "blank": 0,
+   "blankNoRel": 0,
+   "ext": [],
+   "forms": [],
+   "inputsNoLabel": 0,
+   "footerLegal": [],
+   "skip": false,
+   "main": false,
+   "sw": 980,
+   "w": 980,
+   "wide": [],
+   "domNodes": 7,
+   "htmlBytes": 287,
+   "smallTargets": 0,
+   "fontFamilies": [],
+   "lcp": null,
+   "nav": {
+    "ttfb": 62,
+    "dcl": 69,
+    "load": 69,
+    "proto": "h3",
+    "transfer": 409
+   }
+  }
+ ],
+ "extras": {
+  "asistente": "lanzador no encontrado",
+  "presentate_calls-call": "https://docs.google.com/forms/d/e/1FAIpQLScK2yCvR62EAVc1pRxGHuv54TqkjV2zV7310pBoPqE0klQ94w/viewform?usp=pp_url&entry.841001766=SoS2LearnDBS%20%E2%80%93%20SoS2LearnDBS%201st%20Open%20Call%20for%20Transition%20Agendas%20%28OC-TAg1-SoS2LearnDBS-2026%29&entry.2085908736=https%3A//calls.ullswaterinvestments.com/call/sos2learndbs-46939903/",
+  "presentate_tenders-es": "https://docs.google.com/forms/d/e/1FAIpQLScK2yCvR62EAVc1pRxGHuv54TqkjV2zV7310pBoPqE0klQ94w/viewform?usp=pp_url&entry.841001766=Tender%3A%20753854-2026&entry.2085908736=https%3A%2F%2Ftenders.ullswaterinvestments.com%2Fes%2F",
+  "presentate_tenders-espana": "https://docs.google.com/forms/d/e/1FAIpQLScK2yCvR62EAVc1pRxGHuv54TqkjV2zV7310pBoPqE0klQ94w/viewform?usp=pp_url&entry.841001766=Licitaci%C3%B3n%3A%202766%2F2026&entry.2085908736=https%3A%2F%2Ftenders.ullswaterinvestments.com%2Fes%2Fespana%2F"
+ }
+}

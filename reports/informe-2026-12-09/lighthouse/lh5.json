@@ -1,0 +1,133 @@
+{
+ "url": "https://tenders.ullswaterinvestments.com/es/",
+ "cat": {
+  "performance": 96,
+  "accessibility": 98,
+  "best-practices": 100,
+  "seo": 92
+ },
+ "lcp": 2352.0999999999995,
+ "fcp": 1977.1279999999997,
+ "tbt": 20.850999999999885,
+ "cls": 0,
+ "si": 1977.1279999999997,
+ "peso": 397294,
+ "fallos": [
+  {
+   "id": "first-contentful-paint",
+   "t": "First Contentful Paint",
+   "s": 0.85,
+   "d": "2.0 s",
+   "n": []
+  },
+  {
+   "id": "heading-order",
+   "t": "Heading elements are not in a sequentially-descending order",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-0-H4\",\"path\":\"1,HTML,1,BODY,2,DIV,0,FOOTER,0,DIV,0,DIV,1,DIV,0,H4\",\"selector\":\"div.wrap > div.cols > div > h4\",\"boundingRect\":{\"top\":40939,\"bottom\":40962,\"left\":22,\"right\":390,\"width\":368"
+   ]
+  },
+  {
+   "id": "uses-long-cache-ttl",
+   "t": "Serve static assets with an efficient cache policy",
+   "s": 0.5,
+   "d": "4 resources found",
+   "n": [
+    "{\"url\":\"https://api.ullswaterinvestments.com/widget.js\",\"debugData\":{\"type\":\"debugdata\",\"public\":true,\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":16845,\"wastedBytes\":154",
+    "{\"url\":\"https://tenders.ullswaterinvestments.com/assets/tenders.js\",\"debugData\":{\"type\":\"debugdata\",\"public\":true,\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":6935,\"waste",
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/logo.svg\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":14400},\"cacheLifetimeMs\":14400000,\"cacheHitProbability\":0.32,\"totalBytes\":30028,\"wastedBytes\":20419.039999999997}",
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"debugData\":{\"type\":\"debugdata\",\"public\":true,\"max-age\":86400},\"cacheLifetimeMs\":86400000,\"cacheHitProbability\":"
+   ]
+  },
+  {
+   "id": "render-blocking-resources",
+   "t": "Eliminate render-blocking resources",
+   "s": 0.5,
+   "d": "Est savings of 0 ms",
+   "n": [
+    "{\"url\":\"https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css\",\"totalBytes\":14367,\"wastedMs\":368}"
+   ]
+  },
+  {
+   "id": "unminified-javascript",
+   "t": "Minify JavaScript",
+   "s": 0.5,
+   "d": "Est savings of 3 KiB",
+   "n": [
+    "{\"url\":\"https://api.ullswaterinvestments.com/widget.js\",\"totalBytes\":16301,\"wastedBytes\":3126,\"wastedPercent\":19.173815003370763}"
+   ]
+  },
+  {
+   "id": "legacy-javascript",
+   "t": "Avoid serving legacy JavaScript to modern browsers",
+   "s": 0.5,
+   "d": "Est savings of 10 KiB",
+   "n": [
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"wastedBytes\":10414,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"signal\":\"Array.prototype.at\",\"location\":{\"type\":\"so"
+   ]
+  },
+  {
+   "id": "dom-size",
+   "t": "Avoid an excessive DOM size",
+   "s": 0.5,
+   "d": "1,941 elements",
+   "n": [
+    "{\"statistic\":\"Total DOM Elements\",\"value\":{\"type\":\"numeric\",\"granularity\":1,\"value\":1941}}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-379-SMALL\",\"path\":\"1,HTML,1,BODY,1,MAIN,1,SECTION,0,DIV,1,DIV,4,DIV,1,DIV,0,ARTICLE,0,A,0,P,1,SMALL\",\"selector\":\"article.tis-c > a.tis-a > p.tis-v > small\",\"boundingRect\":{\"top\":1556,\"bot",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-380-DIV\",\"path\":\"1,HTML,1,BODY,1,MAIN,6,DIV,2,DIV\",\"selector\":\"body > main > div#finder > div#list\",\"boundingRect\":{\"top\":7837,\"bottom\":35111,\"left\":20,\"right\":392,\"width\":372,\"height\":27"
+   ]
+  },
+  {
+   "id": "link-text",
+   "t": "Links do not have descriptive text",
+   "s": 0,
+   "d": "1 link found",
+   "n": [
+    "{\"href\":\"https://tenders.ullswaterinvestments.com/es/espana/#servicio-ti\",\"text\":\"Más información\",\"textLang\":\"es\"}"
+   ]
+  },
+  {
+   "id": "cache-insight",
+   "t": "Use efficient cache lifetimes",
+   "s": 0,
+   "d": "Est savings of 45 KiB",
+   "n": [
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/logo.svg\",\"cacheLifetimeMs\":14400000,\"totalBytes\":30028,\"wastedBytes\":20419.039999999997}",
+    "{\"url\":\"https://api.ullswaterinvestments.com/widget.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":16845,\"wastedBytes\":15441.25}",
+    "{\"url\":\"https://tenders.ullswaterinvestments.com/assets/tenders.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":6935,\"wastedBytes\":6357.083333333333}",
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"cacheLifetimeMs\":86400000,\"totalBytes\":10478,\"wastedBytes\":4191.2}"
+   ]
+  },
+  {
+   "id": "forced-reflow-insight",
+   "t": "Forced reflow",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"type\":\"table\",\"headings\":[{\"key\":\"source\",\"valueType\":\"source-location\",\"label\":\"Source\"},{\"key\":\"reflowTime\",\"valueType\":\"ms\",\"granularity\":1,\"label\":\"Total reflow time\"}],\"items\":[{\"source\":{\"type\":\"source-location\","
+   ]
+  },
+  {
+   "id": "network-dependency-tree-insight",
+   "t": "Network dependency tree",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"8FEADE960B40ADA4E4C9612B24B7CD60\":{\"url\":\"https://tenders.ullswaterinvestments.com/es/\",\"navStartToEndTime\":142,\"transferSize\":14624,\"isLongest\":true,\"chil",
+    "{\"type\":\"list-section\",\"title\":\"Preconnected origins\",\"description\":\"[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in th",
+    "{\"type\":\"list-section\",\"title\":\"Preconnect candidates\",\"description\":\"Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use n"
+   ]
+  },
+  {
+   "id": "render-blocking-insight",
+   "t": "Render blocking requests",
+   "s": 0.5,
+   "d": "",
+   "n": [
+    "{\"url\":\"https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css\",\"totalBytes\":14367,\"wastedMs\":368}"
+   ]
+  }
+ ]
+}

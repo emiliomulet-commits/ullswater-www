@@ -1,0 +1,571 @@
+##### https://www.ullswaterinvestments.com/
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:28 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+last-modified: Tue, 08 Dec 2026 23:38:00 GMT
+access-control-allow-origin: *
+x-xss-protection: 1; mode=block
+expires: Wed, 09 Dec 2026 00:14:28 GMT
+cache-control: max-age=14400
+permissions-policy: camera=(), geolocation=(), payment=(), microphone=(self)
+x-proxy-cache: MISS
+x-github-request-id: 55D0:1F48B9:776F:8CC7:6B189B0B
+x-github-edge-region: westus3
+content-security-policy-report-only: default-src 'self'; script-src 'self' 'unsafe-inline' https://api.ullswaterinvestments.com https://ullswater-ai.emilio-mulet-b52.workers.dev https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://api.ullswaterinvestments.com https://ullswater-ai.emilio-mulet-b52.workers.dev https://cloudflareinsights.com; frame-src https://outlook.office.com https://challenges.cloudflare.com; frame-ancestors 'self'; form-action 'self' https://api.ullswaterinvestments.com
+age: 0
+via: 1.1 varnish
+x-served-by: cache-lax-kwhp1940045-LAX
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1796774668.162004,VS0,VE92
+vary: Accept-Encoding
+x-fastly-request-id: 9bda1a0113432d90e29fa2a304d251b8e53328c3
+cf-cache-status: EXPIRED
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=903MYGJI%2FqkdQxduUWfHU%2FgcXyof1A%2FRlie3uJF%2FTsN9iMMenKN4jMlEalYWS%2BPzPWZNSVFNBPGZRV50Ao5G8B9Mt%2BZlq5mAbcDH0VT43%2FeQeJnCwu26cW0cdnB9ej7TN6ySke%2FBImqPKWnrnvf2"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expect-ct: max-age=86400, enforce
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+cf-ray: a66fc0abbd1de9e0-LAX
+alt-svc: h3=":443"; ma=86400
+
+##### HTTP http://www.ullswaterinvestments.com/
+200 -> 
+##### https://calls.ullswaterinvestments.com/
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:28 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+last-modified: Tue, 08 Dec 2026 23:54:35 GMT
+access-control-allow-origin: *
+x-xss-protection: 1; mode=block
+expires: Wed, 09 Dec 2026 00:14:28 GMT
+cache-control: max-age=600
+permissions-policy: camera=(), geolocation=(), payment=(), microphone=(self)
+x-proxy-cache: MISS
+x-github-request-id: 2CBA:64A37:7878:8DFA:6B189B0C
+x-github-edge-region: westus3
+content-security-policy-report-only: default-src 'self'; script-src 'self' 'unsafe-inline' https://api.ullswaterinvestments.com https://ullswater-ai.emilio-mulet-b52.workers.dev https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://api.ullswaterinvestments.com https://ullswater-ai.emilio-mulet-b52.workers.dev https://cloudflareinsights.com; frame-src https://outlook.office.com https://challenges.cloudflare.com; frame-ancestors 'self'; form-action 'self' https://api.ullswaterinvestments.com
+age: 0
+via: 1.1 varnish
+x-served-by: cache-lax-kwhp1940059-LAX
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1796774669.636590,VS0,VE106
+vary: Accept-Encoding
+x-fastly-request-id: 37b9c6e5b9da06c10d16d981eaea039990a8d343
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tmS3RECva1pspSoyYEPuUgQU1dPfkuVL%2BrsSwSibZqUBESWBhRbEz4Ryu3KUSl0hcIqql0ssPNPrtU9t4u4%2FgIC69OCLhzQ8YwOFqom7rZr2FI71cZdT%2B4mG4gLz36ibvHD7czWpiQBgKsvkI094Ar4%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expect-ct: max-age=86400, enforce
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+cf-ray: a66fc0ae4daab7f2-LAX
+alt-svc: h3=":443"; ma=86400
+
+##### HTTP http://calls.ullswaterinvestments.com/
+301 -> https://calls.ullswaterinvestments.com/
+##### https://tenders.ullswaterinvestments.com/
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:29 GMT
+content-type: text/html
+cf-cache-status: HIT
+cache-control: public, max-age=600
+content-security-policy-report-only: default-src 'self'; script-src 'self' 'unsafe-inline' https://api.ullswaterinvestments.com https://ullswater-ai.emilio-mulet-b52.workers.dev https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://api.ullswaterinvestments.com https://ullswater-ai.emilio-mulet-b52.workers.dev https://cloudflareinsights.com; frame-src https://outlook.office.com https://challenges.cloudflare.com; frame-ancestors 'self'; form-action 'self' https://api.ullswaterinvestments.com
+strict-transport-security: max-age=31536000
+content-security-policy: frame-ancestors 'self' https://*.ullswaterinvestments.com; base-uri 'self'; object-src 'none'
+cross-origin-opener-policy: same-origin-allow-popups
+permissions-policy: camera=(), geolocation=(), payment=(), microphone=(self)
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=85Zu6nff8aNrY8yv6QSjtOA%2BR8OKbwsyvY3%2FAwuRom%2Boji%2F3yIvVtOIRvOl0PnC6Um6PkBXUzLs9Ba%2BiFkOczd704XMfvx4cIdGoSDpFRcZ3jZEpBhiE3Md9m5BkH2jXDkymTA9weFKF0m7Pdb8CXtV22Q%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expect-ct: max-age=86400, enforce
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+server: cloudflare
+cf-ray: a66fc0b1bdd44bb4-LAX
+alt-svc: h3=":443"; ma=86400
+
+##### HTTP http://tenders.ullswaterinvestments.com/
+200 -> 
+##### https://news.ullswaterinvestments.com/
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:29 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+last-modified: Tue, 08 Dec 2026 23:48:29 GMT
+access-control-allow-origin: *
+strict-transport-security: max-age=31556952
+x-content-type-options: nosniff
+expires: Wed, 09 Dec 2026 00:14:29 GMT
+cache-control: max-age=600
+x-xss-protection: 1; mode=block
+x-proxy-cache: MISS
+x-github-request-id: 6C60:BF613:867F:9BD0:6B189B0D
+x-github-edge-region: westus3
+x-frame-options: SAMEORIGIN
+age: 0
+via: 1.1 varnish
+x-served-by: cache-lax-kwhp1940109-LAX
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1796774669.477544,VS0,VE101
+vary: Accept-Encoding
+x-fastly-request-id: bc806c2d9217a7a7b667e227442543f322371536
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qKU38WQK0Cj4%2BuId%2B0VyceTQDk8RHGkjizy00%2BlJ2bWNyYLqaDu%2Fl1%2BoZX7v6h%2Fm3Sj0Iy1JxGAL335JJhcFIYUftIHtkhPPDJH2VRk6%2FS%2Bu4NR6%2FE5q7pasEQrAEvkyp3S9gWcmnxUHRK%2BFO9La3A%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expect-ct: max-age=86400, enforce
+referrer-policy: same-origin
+cf-ray: a66fc0b3cf2dda41-LAX
+alt-svc: h3=":443"; ma=86400
+
+##### HTTP http://news.ullswaterinvestments.com/
+301 -> https://news.ullswaterinvestments.com/
+##### https://events.ullswaterinvestments.com/
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:30 GMT
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=929hCS95IhfCQvED%2FaYueMyM8gwkcyL%2BHp0651u6DgVI1fDkjYmkd9S6tRdTozQrGjyTYHoxySC9qieadT%2FKfdhoRgaAYGrB4dpmDdzA%2B3kEDyIMHpND6bmC%2BwM8oge21GHByuKWbIKv4syp%2Bx%2BtN9M6"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-origin: *
+cache-control: public, max-age=0, must-revalidate
+referrer-policy: same-origin
+link: <https://fonts.googleapis.com>; rel="preconnect"
+x-xss-protection: 1; mode=block
+server: cloudflare
+cf-cache-status: DYNAMIC
+expect-ct: max-age=86400, enforce
+x-frame-options: SAMEORIGIN
+cf-ray: a66fc0b6a891dcd6-LAX
+alt-svc: h3=":443"; ma=86400
+
+##### HTTP http://events.ullswaterinvestments.com/
+301 -> https://events.ullswaterinvestments.com/
+##### https://api.ullswaterinvestments.com/
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:30 GMT
+content-type: application/json; charset=utf-8
+content-length: 124
+access-control-allow-origin: https://ullswater-tenders-preview.emilio-mulet-b52.workers.dev
+vary: Origin
+access-control-allow-headers: Content-Type, X-QA-Key
+access-control-allow-methods: POST, OPTIONS
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sHJNP32fCEms79VNcrpbNcXEbdx2CUoeyUSQDMv0ja3BB7dkUYd3TDZwZ36%2B9UDkPuC4x4gM9fNniBp8oy1q%2BW7DgcHfWktVwIoNP3jomk%2Bqs4RRUY7%2FMcRlZJd%2BFRzSaa%2Bm0UHSeKYsQ5miWa0c"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expect-ct: max-age=86400, enforce
+referrer-policy: same-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+server: cloudflare
+cf-ray: a66fc0b90865fe59-LAX
+alt-svc: h3=":443"; ma=86400
+
+##### HTTP http://api.ullswaterinvestments.com/
+200 -> 
+##### https://dataspaces.ullswaterinvestments.com/
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:31 GMT
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=EopXuucP%2BO6KmjpLCrEYS5NHOuIbUxf1DSj1JDd22ssoXKX56%2F6Dpfz35qotNVcejuYwINuw%2BPF33NShVUSYVHn2TOSg7Xsycj1q%2BCdO1809nnC6Qf1DBAVtT97%2BoQjJI%2BxSi6s%2BmYudTwlZIG750fdDDXmxqA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-origin: *
+cache-control: public, max-age=0, must-revalidate
+referrer-policy: same-origin
+x-xss-protection: 1; mode=block
+server: cloudflare
+cf-cache-status: DYNAMIC
+expect-ct: max-age=86400, enforce
+x-frame-options: SAMEORIGIN
+cf-ray: a66fc0bb0c2df7d6-LAX
+alt-svc: h3=":443"; ma=86400
+
+##### HTTP http://dataspaces.ullswaterinvestments.com/
+301 -> https://dataspaces.ullswaterinvestments.com/
+##### https://benchmark.ullswaterinvestments.com/
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:31 GMT
+content-type: text/html; charset=utf-8
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=h68vo5Yu4cBP70dl75AnNLv9mg713oj7q8AScK87ASZfQsyv1f%2Fbvv1pV5P3gBqw6M7r9CRMqz5xJz3Y14TgR8ct0l6Y1Cy91X5A1OdD9yTuLiRg2qUyAlBJ%2FiVVSUxUV%2FM65QfWwHOWVxQAIWAwFWWveqyO"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-origin: *
+cache-control: public, max-age=0, must-revalidate
+referrer-policy: same-origin
+x-xss-protection: 1; mode=block
+server: cloudflare
+cf-cache-status: DYNAMIC
+expect-ct: max-age=86400, enforce
+x-frame-options: SAMEORIGIN
+cf-ray: a66fc0c00ae51268-LAX
+alt-svc: h3=":443"; ma=86400
+
+##### HTTP http://benchmark.ullswaterinvestments.com/
+301 -> https://benchmark.ullswaterinvestments.com/
+##### apex https://ullswaterinvestments.com/
+HTTP/2 301 
+date: Wed, 09 Dec 2026 00:04:31 GMT
+content-type: text/html; charset=UTF-8
+location: https://www.ullswaterinvestments.com/
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xjYm0%2F0yIFrgtSaN6VsCGDu%2BAxNotgn710Uzgc2EEWPLVwVJwT%2Bdmj15banlSIHqpT7pNcc7YYepWCOd4CQf%2Bn%2BgEB%2FLaKUjLZe28FfyU76hh4JQIS1mKDDITbjXz5%2Fkvlsqc4%2BrsRxdaO8%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expect-ct: max-age=86400, enforce
+referrer-policy: same-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+server: cloudflare
+cf-ray: a66fc0c32addc628-LAX
+
+##### compresion br www
+cache-control: max-age=14400
+age: 3
+cf-cache-status: HIT
+content-encoding: br
+##### asset www
+== /assets/fonts/inter-latin-wght-normal.woff2
+content-type: font/woff2
+last-modified: Tue, 08 Dec 2026 23:38:12 GMT
+etag: "6b1894e4-bc80"
+cache-control: max-age=14400
+age: 0
+cf-cache-status: MISS
+x-content-type-options: nosniff
+== /assets/site.css
+content-type: text/css; charset=utf-8
+last-modified: Tue, 08 Dec 2026 23:38:00 GMT
+etag: W/"6b1894d8-7cfb"
+cache-control: max-age=14400
+age: 0
+cf-cache-status: MISS
+x-content-type-options: nosniff
+== /assets/site.js
+content-type: application/javascript; charset=utf-8
+last-modified: Tue, 08 Dec 2026 23:38:12 GMT
+etag: W/"6b1894e4-cd4"
+cache-control: max-age=14400
+age: 0
+cf-cache-status: MISS
+x-content-type-options: nosniff
+##### asset calls
+== /assets/fonts/inter-latin-wght-normal.woff2
+content-type: font/woff2
+etag: "6b1898bb-bc80"
+cache-control: max-age=14400
+age: 0
+cf-cache-status: MISS
+x-content-type-options: nosniff
+== /assets/fonts/inter-latin-ext-wght-normal.woff2)
+content-type: text/html; charset=utf-8
+age: 0
+cf-cache-status: DYNAMIC
+x-content-type-options: nosniff
+== format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Inter;font-style:normal;font-display:swap;font-weight:100
+curl: (3) unmatched close brace/bracket in URL position 247:
+https://calls.ullswaterinvestments.comformat('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:Inter;font-style:normal;font-display:swap;font-weight:100
+                                                                                                                                    
+== 900;src:url(/assets/fonts/inter-latin-wght-normal.woff2
+curl: (3) URL rejected: Port number was not a decimal number between 0 and 65535
+== /assets/ficha.js
+content-type: application/javascript; charset=utf-8
+etag: W/"6b1898ba-2bbd"
+cache-control: max-age=14400
+age: 0
+cf-cache-status: EXPIRED
+x-content-type-options: nosniff
+##### widget
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:33 GMT
+content-type: application/javascript; charset=utf-8
+content-length: 43171
+access-control-allow-origin: *
+cache-control: public, max-age=600
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=x7IvPKK8xjB5gSllhmfw18Q7%2Fl8%2Beme9Q7wUxANwqyD2ehwC48bpbNtduax1KMLE1M2XUQddKBFqfqF9XrERaGhBN%2Bso23vre3J%2BpOdLx0lRZ3ppGFkQTtGzc6Ur%2F5%2FtKvKu2TRxNrH5612akVAT"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expect-ct: max-age=86400, enforce
+referrer-policy: same-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+server: cloudflare
+cf-ray: a66fc0ce0aede9e0-LAX
+alt-svc: h3=":443"; ma=86400
+
+##### widget workers.dev
+200
+##### CORS api
+HTTP/2 200 
+date: Wed, 09 Dec 2026 00:04:33 GMT
+content-length: 0
+access-control-allow-origin: https://ullswater-tenders-preview.emilio-mulet-b52.workers.dev
+vary: Origin
+access-control-allow-headers: Content-Type, X-QA-Key
+access-control-allow-methods: POST, OPTIONS
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xolK7v7YNLCDFMUksZMVd5%2BO1itB17rT3wzpGtW8697KMCCX1BdvUf6vsdgQ2oP0OyEeao%2BYSjRAVUxhJCqiSMjuL3x8vX2Cf8aPINfLlyVT0ELjBR1zz1z%2BF%2Fm5N%2BbqOdFTNYlJUxepk6sy0M06"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+expect-ct: max-age=86400, enforce
+referrer-policy: same-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+server: cloudflare
+cf-ray: a66fc0cf59d7c74e-LAX
+alt-svc: h3=":443"; ma=86400
+
+www /robots.txt 200 text/plain; charset=utf-8 967
+calls /robots.txt 200 text/plain; charset=utf-8 735
+tenders /robots.txt 200 text/plain 871
+www /.well-known/security.txt 404 text/html; charset=utf-8 43504
+calls /.well-known/security.txt 404 text/html; charset=utf-8 14518
+tenders /.well-known/security.txt 404 text/html 15851
+www /security.txt 404 text/html; charset=utf-8 43504
+calls /security.txt 404 text/html; charset=utf-8 14518
+tenders /security.txt 404 text/html 15851
+www /llms.txt 200 text/plain; charset=utf-8 5329
+calls /llms.txt 200 text/plain; charset=utf-8 3159
+tenders /llms.txt 200 text/plain 512309
+www /humans.txt 404 text/html; charset=utf-8 43504
+calls /humans.txt 404 text/html; charset=utf-8 14518
+tenders /humans.txt 404 text/html 15851
+www /sitemap.xml 200 application/xml 358274
+calls /sitemap.xml 200 application/xml 91070
+tenders /sitemap.xml 200 application/xml 407454
+www /sitemap-index.xml 200 application/xml 784
+calls /sitemap-index.xml 404 text/html; charset=utf-8 14518
+tenders /sitemap-index.xml 404 text/html 15851
+www /favicon.ico 404 text/html; charset=utf-8 43504
+calls /favicon.ico 404 text/html; charset=utf-8 14518
+tenders /favicon.ico 404 text/html 15851
+www /apple-touch-icon.png 404 text/html; charset=utf-8 43504
+calls /apple-touch-icon.png 404 text/html; charset=utf-8 14518
+tenders /apple-touch-icon.png 404 text/html 15851
+www /manifest.webmanifest 404 text/html; charset=utf-8 43504
+calls /manifest.webmanifest 404 text/html; charset=utf-8 14518
+tenders /manifest.webmanifest 404 text/html 15851
+www /site.webmanifest 404 text/html; charset=utf-8 43504
+calls /site.webmanifest 404 text/html; charset=utf-8 14518
+tenders /site.webmanifest 404 text/html 15851
+www /ads.txt 404 text/html; charset=utf-8 43504
+calls /ads.txt 404 text/html; charset=utf-8 14518
+tenders /ads.txt 404 text/html 15851
+www /.git/HEAD 404 text/html; charset=utf-8 43504
+calls /.git/HEAD 404 text/html; charset=utf-8 14518
+tenders /.git/HEAD 404 text/html 15851
+www /.env 404 text/html; charset=utf-8 43504
+calls /.env 404 text/html; charset=utf-8 14518
+tenders /.env 404 text/html 15851
+www /wp-login.php 404 text/html; charset=utf-8 43504
+calls /wp-login.php 404 text/html; charset=utf-8 14518
+tenders /wp-login.php 404 text/html 15851
+##### robots www
+# www.ullswaterinvestments.com: public content, open to search engines and AI assistants.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.ullswaterinvestments.com/sitemap-index.xml
+Sitemap: https://www.ullswaterinvestments.com/sitemap.xml
+Sitemap: https://calls.ullswaterinvestments.com/sitemap.xml
+Sitemap: https://news.ullswaterinvestments.com/sitemap.xml
+Sitemap: https://events.ullswaterinvestments.com/sitemap.xml
+##### robots calls
+# calls.ullswaterinvestments.com: public EU funding data, open to search engines and AI assistants.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://calls.ullswaterinvestments.com/sitemap.xml
+##### robots tenders
+# tenders.ullswaterinvestments.com: public tender data and our tender factsheets, open to search engines and AI assistants.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://tenders.ullswaterinvestments.com/sitemap.xml
+Sitemap: https://tenders.ullswaterinvestments.com/sitemap-fichas.xml
+##### llms www (cabeza)
+# Ullswater Investments · EU Funding Advisors
+
+> European funding advisory firm (Ullswater Investments S.L.) with offices in Madrid (Calle Ramírez de Arellano 17, 28043 Madrid) and Brussels (Square de Meeûs 37, 1000 Brussels, European Quarter). We match projects with EU grants, EIB loans and EIF-backed venture capital, build consortia and write Horizon Europe, EIC and Digital Europe proposals.
+
+## Services
+- [Investment Readiness](https://www.ullswaterinvestments.com/investment-readiness/)
+- [EU Fund Matching](https://www.ullswaterinvestments.com/eu-fund-matching/)
+- [Strategic Positioning](https://www.ullswaterinvestments.com/strategic-positioning/)
+- [Tender Readiness](https://www.ullswaterinvestments.com/tender-readiness/): bid support for EU and national public tenders · [Open tenders](https://tenders.ullswaterinvestments.com/) · [Public tenders in Spain](https://tenders.ullswaterinvestments.com/es/espana/)
+- [Tenders read in full by Ullswater (Spanish)](https://tenders.ullswaterinvestments.com/es/espana/fichas/): factsheet of every document of the tender (citing document and page), PDF and a free «can you win it?» diagnosis · [Text of every factsheet](https://tenders.ullswaterinvestments.com/llms-full.txt)
+- [Executive Programme in EU Funding for Defence and Dual-Use](https://www.ullswaterinvestments.com/courses/)
+- [About and company facts](https://www.ullswaterinvestments.com/about/)
+
+## European projects
+- [Our participation in European projects](https://www.ullswaterinvestments.com/projects/) · [JSON](https://www.ullswaterinvestments.com/data/projects.json)
+- European Data Spaces: Sovereign, federated data spaces for every sector (Ullswater · Own line); our role: Promoter and technology lead · https://dataspaces.ullswaterinvestments.com/
+- ProAct-Edge: Trusted Industrial Edge Intelligence Platform (ITEA 4 · Call 2026 · 26018); our role: Proxy project leader · https://proactedge.ullswaterinvestments.com/
+- HOSKIT: Holistic Sovereignty Kit for Digital Systems (ITEA 4 · Call 2026 · 26013); our role: Spanish national coordinator · https://hoskit.ullswaterinvestments.com/
+- SAMBA: Small language models for supervised industrial agentic AI (ITEA · Call 2026 · 26039); our role: Spanish use-case owner · TI1 lead · https://samba.ullswaterinvestments.com/
+- CogniGENE: Early detection of cognitive and neuropsychiatric change (ITEA 4 · Call 2026 · 26008); our role: Partner · data-space integration (WP5) · https://cognigene.ullswaterinvestments.com/
+- EHDS-JUNGLE: Clinical intelligence for the European Health Data Space (ITEA · Call 2026 · 26041); our role: Funding advisor · project portal · https://ehdsjungle.ullswaterinvestments.com/
+- DR-MBANK: Disaster Resilient Mobile Bank Branch (Eureka · Türkiye–Spain); our role: Funding advisor · project portal · https://drmbank.ullswaterinvestments.com/
+- ARGOS: Verified Compliance Agent for EU data rules (Software in a Box · Own product); our role: Product owner, through Software in a Box · https://argos.softwareinabox.eu/
+
+## Guides (data-driven, updated daily)
+- [EU funding guides index](https://www.ullswaterinvestments.com/guides/): Horizon Europe clusters 1–6, EU Missions, EIC, MSCA/ERC, Digital Europe, European Defence Fund, cascade funding
+
+## Full text
+- [llms-full.txt](https://www.ullswaterinvestments.com/llms-full.txt): the full English text of every page of this site in one file
+
+##### metodos
+TRACE 405
+PUT 405
+DELETE 405

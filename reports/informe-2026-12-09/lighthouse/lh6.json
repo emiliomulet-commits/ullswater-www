@@ -1,0 +1,136 @@
+{
+ "url": "https://tenders.ullswaterinvestments.com/es/portugal/licitacion/461527/",
+ "cat": {
+  "performance": 97,
+  "accessibility": 97,
+  "best-practices": 100,
+  "seo": 100
+ },
+ "lcp": 2352.8469999999998,
+ "fcp": 1870.5159999999996,
+ "tbt": 0,
+ "cls": 0,
+ "si": 1870.5159999999996,
+ "peso": 151353,
+ "fallos": [
+  {
+   "id": "first-contentful-paint",
+   "t": "First Contentful Paint",
+   "s": 0.88,
+   "d": "1.9 s",
+   "n": []
+  },
+  {
+   "id": "color-contrast",
+   "t": "Background and foreground colors do not have a sufficient contrast ratio.",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-0-DIV\",\"path\":\"1,HTML,1,BODY,1,MAIN,3,DIV,5,MAIN,0,SECTION,2,DIV,0,DIV\",\"selector\":\"main.in > section.sec0 > div.stack > div\",\"boundingRect\":{\"top\":5044,\"bottom\":5104,\"left\":16,\"right\":39",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-1-DIV\",\"path\":\"1,HTML,1,BODY,1,MAIN,3,DIV,5,MAIN,1,SECTION,2,DIV,0,DIV,0,DIV\",\"selector\":\"section.sec0 > div.lots > div.lot > div.lk\",\"boundingRect\":{\"top\":5694,\"bottom\":5713,\"left\":33,\"r",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-3-DIV\",\"path\":\"1,HTML,1,BODY,1,MAIN,3,DIV,5,MAIN,1,SECTION,2,DIV,1,DIV,0,DIV\",\"selector\":\"section.sec0 > div.lots > div.lot > div.lk\",\"boundingRect\":{\"top\":5694,\"bottom\":5713,\"left\":229,\""
+   ]
+  },
+  {
+   "id": "td-has-header",
+   "t": "`<td>` elements in a large `<table>` do not have table headers.",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-5-TABLE\",\"path\":\"1,HTML,1,BODY,1,MAIN,3,DIV,2,SECTION,0,DIV,3,DIV,1,DIV,1,DIV,0,TABLE\",\"selector\":\"div.ti-g > div > div.tw > table.files\",\"boundingRect\":{\"top\":2464,\"bottom\":2884,\"left\":1",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-9-TABLE\",\"path\":\"1,HTML,1,BODY,1,MAIN,3,DIV,5,MAIN,11,SECTION,2,DIV,0,TABLE\",\"selector\":\"main.in > section > div.tw > table.files\",\"boundingRect\":{\"top\":13892,\"bottom\":14088,\"left\":16,\"ri"
+   ]
+  },
+  {
+   "id": "uses-long-cache-ttl",
+   "t": "Serve static assets with an efficient cache policy",
+   "s": 0.5,
+   "d": "4 resources found",
+   "n": [
+    "{\"url\":\"https://api.ullswaterinvestments.com/widget.js\",\"debugData\":{\"type\":\"debugdata\",\"public\":true,\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":16841,\"wastedBytes\":154",
+    "{\"url\":\"https://tenders.ullswaterinvestments.com/assets/tenders.js\",\"debugData\":{\"type\":\"debugdata\",\"public\":true,\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":6951,\"waste",
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/logo.svg\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":14400},\"cacheLifetimeMs\":14400000,\"cacheHitProbability\":0.32,\"totalBytes\":30033,\"wastedBytes\":20422.44}",
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"debugData\":{\"type\":\"debugdata\",\"public\":true,\"max-age\":86400},\"cacheLifetimeMs\":86400000,\"cacheHitProbability\":"
+   ]
+  },
+  {
+   "id": "render-blocking-resources",
+   "t": "Eliminate render-blocking resources",
+   "s": 0.5,
+   "d": "Est savings of 0 ms",
+   "n": [
+    "{\"url\":\"https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css\",\"totalBytes\":14319,\"wastedMs\":264}"
+   ]
+  },
+  {
+   "id": "unminified-javascript",
+   "t": "Minify JavaScript",
+   "s": 0.5,
+   "d": "Est savings of 3 KiB",
+   "n": [
+    "{\"url\":\"https://api.ullswaterinvestments.com/widget.js\",\"totalBytes\":16304,\"wastedBytes\":3126,\"wastedPercent\":19.173815003370763}"
+   ]
+  },
+  {
+   "id": "unused-css-rules",
+   "t": "Reduce unused CSS",
+   "s": 0.5,
+   "d": "Est savings of 11 KiB",
+   "n": [
+    "{\"url\":\"https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css\",\"wastedBytes\":11648,\"wastedPercent\":88.68062752385377,\"totalBytes\":13135}"
+   ]
+  },
+  {
+   "id": "legacy-javascript",
+   "t": "Avoid serving legacy JavaScript to modern browsers",
+   "s": 0.5,
+   "d": "Est savings of 10 KiB",
+   "n": [
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"wastedBytes\":10414,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"signal\":\"Array.prototype.at\",\"location\":{\"type\":\"so"
+   ]
+  },
+  {
+   "id": "dom-size",
+   "t": "Avoid an excessive DOM size",
+   "s": 0.5,
+   "d": "883 elements",
+   "n": [
+    "{\"statistic\":\"Total DOM Elements\",\"value\":{\"type\":\"numeric\",\"granularity\":1,\"value\":883}}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-71-A\",\"path\":\"1,HTML,1,BODY,1,MAIN,3,DIV,2,SECTION,0,DIV,3,DIV,1,DIV,1,DIV,0,TABLE,0,TBODY,0,TR,2,TD,1,A\",\"selector\":\"tbody > tr > td > a.cite\",\"boundingRect\":{\"top\":2650,\"bottom\":2668,\"l",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-218-DIV\",\"path\":\"1,HTML,1,BODY,0,DIV,0,HEADER,0,DIV,1,NAV,0,DIV,1,DIV,1,DIV\",\"selector\":\"nav.main > div.dd > div.menu > div\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":"
+   ]
+  },
+  {
+   "id": "cache-insight",
+   "t": "Use efficient cache lifetimes",
+   "s": 0,
+   "d": "Est savings of 45 KiB",
+   "n": [
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/logo.svg\",\"cacheLifetimeMs\":14400000,\"totalBytes\":30033,\"wastedBytes\":20422.44}",
+    "{\"url\":\"https://api.ullswaterinvestments.com/widget.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":16841,\"wastedBytes\":15437.583333333332}",
+    "{\"url\":\"https://tenders.ullswaterinvestments.com/assets/tenders.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":6951,\"wastedBytes\":6371.75}",
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"cacheLifetimeMs\":86400000,\"totalBytes\":10478,\"wastedBytes\":4191.2}"
+   ]
+  },
+  {
+   "id": "network-dependency-tree-insight",
+   "t": "Network dependency tree",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"B78D36BC302AC05BA86DCD2AB265069F\":{\"url\":\"https://tenders.ullswaterinvestments.com/es/portugal/licitacion/461527/\",\"navStartToEndTime\":192,\"transferSize\":2",
+    "{\"type\":\"list-section\",\"title\":\"Preconnected origins\",\"description\":\"[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in th",
+    "{\"type\":\"list-section\",\"title\":\"Preconnect candidates\",\"description\":\"Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use n"
+   ]
+  },
+  {
+   "id": "render-blocking-insight",
+   "t": "Render blocking requests",
+   "s": 0.5,
+   "d": "",
+   "n": [
+    "{\"url\":\"https://tenders.ullswaterinvestments.com/assets/css/tenders.440d7d6740.css\",\"totalBytes\":14319,\"wastedMs\":264}"
+   ]
+  }
+ ]
+}

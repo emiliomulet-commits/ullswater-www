@@ -1,0 +1,97 @@
+{
+ "url": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/113827-regione-lombardia-piani-di-manutenzione-programmata-delle-aler-2026-20/",
+ "cat": {
+  "performance": 99,
+  "accessibility": 98,
+  "best-practices": 100,
+  "seo": 100
+ },
+ "lcp": 1775.131,
+ "fcp": 1558.2725,
+ "tbt": 0,
+ "cls": 0.02799431606439784,
+ "si": 1558.2725,
+ "peso": 132380,
+ "fallos": [
+  {
+   "id": "heading-order",
+   "t": "Heading elements are not in a sequentially-descending order",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-0-H4\",\"path\":\"1,HTML,1,BODY,3,FOOTER,0,DIV,0,DIV,1,DIV,0,H4\",\"selector\":\"div.wrap > div.cols > div > h4\",\"boundingRect\":{\"top\":2944,\"bottom\":2967,\"left\":22,\"right\":390,\"width\":368,\"height"
+   ]
+  },
+  {
+   "id": "uses-long-cache-ttl",
+   "t": "Serve static assets with an efficient cache policy",
+   "s": 0.5,
+   "d": "7 resources found",
+   "n": [
+    "{\"url\":\"https://api.ullswaterinvestments.com/widget.js\",\"debugData\":{\"type\":\"debugdata\",\"public\":true,\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":16765,\"wastedBytes\":153",
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":14400},\"cacheLifetimeMs\":14400000,\"cacheHitProbability\":0.32,\"totalBytes\":49603,\"wastedBy",
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/logo.svg\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":14400},\"cacheLifetimeMs\":14400000,\"cacheHitProbability\":0.32,\"totalBytes\":29996,\"wastedBytes\":20397.28}",
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/site.css?v=202612082328\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":14400},\"cacheLifetimeMs\":14400000,\"cacheHitProbability\":0.32,\"totalBytes\":8804,\"wastedBytes\":5986.719"
+   ]
+  },
+  {
+   "id": "render-blocking-resources",
+   "t": "Eliminate render-blocking resources",
+   "s": 0.5,
+   "d": "Est savings of 0 ms",
+   "n": [
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/site.css?v=202612082328\",\"totalBytes\":8804,\"wastedMs\":174}"
+   ]
+  },
+  {
+   "id": "unminified-javascript",
+   "t": "Minify JavaScript",
+   "s": 0.5,
+   "d": "Est savings of 3 KiB",
+   "n": [
+    "{\"url\":\"https://api.ullswaterinvestments.com/widget.js\",\"totalBytes\":16262,\"wastedBytes\":3118,\"wastedPercent\":19.173815003370763}"
+   ]
+  },
+  {
+   "id": "legacy-javascript",
+   "t": "Avoid serving legacy JavaScript to modern browsers",
+   "s": 0.5,
+   "d": "Est savings of 10 KiB",
+   "n": [
+    "{\"url\":\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\",\"wastedBytes\":10414,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"signal\":\"Array.prototype.at\",\"location\":{\"type\":\"so"
+   ]
+  },
+  {
+   "id": "cache-insight",
+   "t": "Use efficient cache lifetimes",
+   "s": 0,
+   "d": "Est savings of 80 KiB",
+   "n": [
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/fonts/inter-latin-wght-normal.woff2\",\"cacheLifetimeMs\":14400000,\"totalBytes\":49603,\"wastedBytes\":33730.03999999999}",
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/logo.svg\",\"cacheLifetimeMs\":14400000,\"totalBytes\":29996,\"wastedBytes\":20397.28}",
+    "{\"url\":\"https://api.ullswaterinvestments.com/widget.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":16765,\"wastedBytes\":15367.916666666666}",
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/site.css?v=202612082328\",\"cacheLifetimeMs\":14400000,\"totalBytes\":8804,\"wastedBytes\":5986.719999999999}"
+   ]
+  },
+  {
+   "id": "network-dependency-tree-insight",
+   "t": "Network dependency tree",
+   "s": 0,
+   "d": "",
+   "n": [
+    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"764B1F950CB2A26F44AE64C11F6FD04E\":{\"url\":\"https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/113827-regione-lombardia-piani-di-manutenzione-pro",
+    "{\"type\":\"list-section\",\"title\":\"Preconnected origins\",\"description\":\"[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in th",
+    "{\"type\":\"list-section\",\"title\":\"Preconnect candidates\",\"description\":\"Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use n"
+   ]
+  },
+  {
+   "id": "render-blocking-insight",
+   "t": "Render blocking requests",
+   "s": 0.5,
+   "d": "",
+   "n": [
+    "{\"url\":\"https://www.ullswaterinvestments.com/assets/site.css?v=202612082328\",\"totalBytes\":8804,\"wastedMs\":174}"
+   ]
+  }
+ ]
+}
