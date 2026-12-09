@@ -270,7 +270,7 @@ details.mod ol{margin:0;padding:0 22px 18px 60px}details.mod li{margin-bottom:10
 .cta h2{color:#fff;margin:0 0 6px}.cta p{margin:0;color:#cbd3ea;font-size:18px}
 footer.site{background:#111a33;color:#aab4cf;font-size:15px;padding:52px 0 30px}
 footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:30px}
-footer.site h4{color:#fff;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
+footer.site h2{color:#fff;font-size:14px;font-weight:700;line-height:1.65;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
 footer.site a{color:#dfe5f5;text-decoration:none;display:block;margin-bottom:7px}footer.site a:hover{color:var(--gold)}
 footer.site .legal{border-top:1px solid #26314f;margin-top:34px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 footer.site .legal a{display:inline;margin-left:16px}
@@ -563,7 +563,7 @@ def video_button(p, cls="pv"):
     es_dur = f' data-es-text="{es_len}"' if es else ""
     return (f'<button type="button" class="{cls}" {src}{es_attr} aria-label="Play the {escape(p["acronym"])} project video">'
             f'<img src="{thumb}"{es_img} alt="{escape(p["acronym"])} project video" width="960" height="540" loading="lazy">'
-            f'<span class="play">{PLAY_SVG}</span><span class="dur"{es_dur}>{v["len"]}</span></button>')
+            f'<span class="play">{PLAY_SVG}</span><span class="dur" aria-hidden="true"{es_dur}>{v["len"]}</span></button>')
 
 
 def project_video(p):
@@ -632,10 +632,10 @@ def projects_page(themes):
 FOOTER = f"""<footer class="site"><div class="wrap"><div class="cols">
 <div><img class="flogo" src="/assets/logo.svg" alt="Ullswater Investments" width="200" height="26" loading="lazy"><p style="margin:0 0 10px">European funding advisors in Madrid and Brussels. Grants, loans and equity for innovation.</p>
 <p style="margin:0 0 8px"><b style="color:#fff">Madrid</b> · Calle Ramírez de Arellano 17, 28043 Madrid, Spain</p><p style="margin:0 0 8px"><b style="color:#fff">Brussels</b> · Square de Meeûs 37, 1000 Brussels, Belgium</p><p style="margin:0"><a href="mailto:{C.EMAIL}" style="display:inline">{C.EMAIL}</a></p></div>
-<div><h4>Services</h4><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/">Executive courses</a></div>
-<div><h4>Projects</h4>{"".join(f'<a href="{project_url(p)}"' + (' target="_blank" rel="noopener"' if p.get("url") else "") + f'>{escape(p["acronym"])}</a>' for p in C.PROJECTS if p.get("in_footer", True))}<a href="/projects/"><b>All projects →</b></a></div>
-<div><h4>Free tools</h4><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it>Public tenders in Spain</a><a href="/es/ayudas/" data-no-it>Grants in Spain (ES)</a><!--IT-FOOT--></div>
-<div><h4>Insights</h4><a href="{C.NEWS}/">EU Funding News</a><a href="{C.EVENTS}/">EU Funding Events</a><a href="/guides/">EU funding guides</a><a href="/about/">About us</a><a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn ↗</a><a href="{YOUTUBE}" target="_blank" rel="noopener me">YouTube ↗</a></div>
+<div><h2>Services</h2><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/">Executive courses</a></div>
+<div><h2>Projects</h2>{"".join(f'<a href="{project_url(p)}"' + (' target="_blank" rel="noopener"' if p.get("url") else "") + f'>{escape(p["acronym"])}</a>' for p in C.PROJECTS if p.get("in_footer", True))}<a href="/projects/"><b>All projects →</b></a></div>
+<div><h2>Free tools</h2><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it>Public tenders in Spain</a><a href="/es/ayudas/" data-no-it>Grants in Spain (ES)</a><!--IT-FOOT--></div>
+<div><h2>Insights</h2><a href="{C.NEWS}/">EU Funding News</a><a href="{C.EVENTS}/">EU Funding Events</a><a href="/guides/">EU funding guides</a><a href="/about/">About us</a><a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn ↗</a><a href="{YOUTUBE}" target="_blank" rel="noopener me">YouTube ↗</a></div>
 </div><div class="legal"><span>© {date.today().year} Ullswater Investments S.L. · CIF B10740942</span><span><a href="/privacy/">Privacy</a><a href="/legal/">Legal notice</a><a href="/accessibility/">Accessibility</a><a href="/sitemap.xml">Sitemap</a></span></div></div></footer>"""
 
 
@@ -678,6 +678,50 @@ def trim_meta(site):
         if c and len(_html.unescape(c.group(1))) > 160:
             s = s.replace(m.group(0), '<meta name="description" content="' + escape(_cut(_html.unescape(c.group(1)), 160)) + '">', 1)
         if s != o:
+            f.write_text(s, encoding="utf-8")
+            n += 1
+    return n
+
+
+def _page_code(rel):
+    """Short, stable code for a page taken from its address: the BDNS code, the Incentivi id or the Portugal 2030 notice."""
+    m = re.search(r"/convocatoria/(\d+)/", rel)
+    if m:
+        return "BDNS " + m.group(1)
+    m = re.search(r"/incentivo/(\d+)-", rel)
+    if m:
+        return "n. " + m.group(1)
+    m = re.search(r"/aviso/([a-z0-9-]+)/", rel)
+    if m:
+        return m.group(1).upper()
+    return ""
+
+
+def unique_titles(site):
+    """Audit items 55 and 97 on www: no two indexable pages of the same language share a <title>. Calls with the same
+    official name (lots, provinces, yearly editions) get their own code at the end, still within 65 characters."""
+    seen = {}
+    for f in site.rglob("*.html"):
+        s = f.read_text(encoding="utf-8")
+        head = s[:6000]
+        if 'http-equiv="refresh"' in head or re.search(r'<meta name="robots" content="[^"]*noindex', head):
+            continue
+        m = re.search(r"<title>(.*?)</title>", s, re.S)
+        lang = re.search(r'<html[^>]*\blang="([a-z]{2})', s)
+        if m:
+            seen.setdefault((lang.group(1) if lang else "", m.group(1)), []).append(f)
+    n = 0
+    for (lang, title), files in seen.items():
+        if len(files) < 2:
+            continue
+        base = re.sub(r"\s*\|\s*Ullswater Investments$", "", _html.unescape(title)).rstrip("… ")
+        for f in files:
+            code = _page_code("/" + f.relative_to(site).as_posix())
+            if not code:
+                continue
+            new = _cut(base, 65 - len(code) - 3) + " · " + code
+            s = f.read_text(encoding="utf-8")
+            s = s.replace(f"<title>{title}</title>", "<title>" + escape(new) + "</title>", 1)
             f.write_text(s, encoding="utf-8")
             n += 1
     return n
@@ -1594,6 +1638,7 @@ def main():
     print(f"Italian site: {it_count} pages, {it_missing} texts still in English, live={IT_LIVE}")
     print(f"Portuguese site: {pt_count} pages, {pt_missing} texts still in English, live={PT_LIVE}")
     print("titles and descriptions shortened:", trim_meta(SITE))
+    print("repeated titles made unique:", unique_titles(SITE))
     print("booking links marked (opens in a new tab):", mark_booking_links(SITE))
     # Private, unlisted pages (noindex, not in the sitemap, not translated, not in llms.txt), copied as they are, e.g. the
     # questionnaire for Gianluca Tomasello (Dec 2026) at /privado/cuestionario-tjp7byrhdxbz/ (answers via the ullswater-fichas Worker, /cuest).
