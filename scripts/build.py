@@ -1421,6 +1421,26 @@ def _indexable(u):
     return not (m and "noindex" in m.group(1))
 
 
+def _dedupe_titles(paths):
+    """S-05: two indexable fichas with the same <title> compete with each other. Keep the one with the most text in the
+    index and mark the others noindex,follow (they stay online and linked)."""
+    by_title = {}
+    for u in paths:
+        if not _indexable(u):
+            continue
+        h = (SITE / u.strip("/") / "index.html").read_text(encoding="utf-8")
+        t = re.search(r"<title>(.*?)</title>", h, re.S)
+        by_title.setdefault(t.group(1) if t else u, []).append((len(re.sub(r"<[^>]+>", " ", h).split()), u))
+    n = 0
+    for dups in by_title.values():
+        for _, u in sorted(dups, reverse=True)[1:]:
+            f = SITE / u.strip("/") / "index.html"
+            f.write_text(re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex,follow">', f.read_text(encoding="utf-8"), count=1), encoding="utf-8")
+            n += 1
+    if n:
+        print(f"duplicate titles: {n} fichas set to noindex,follow")
+
+
 def write_sitemaps(pages, ayudas_paths, apoios_paths, agev_paths, redirects):
     """SEO audit Dec 2026: one sitemap per page type (S-03), real lastmod per URL (S-02), only indexable URLs and no
     closed calls (S-06), one index with every sitemap of the network (S-04). sitemap.xml stays as a copy of
@@ -1430,6 +1450,8 @@ def write_sitemaps(pages, ayudas_paths, apoios_paths, agev_paths, redirects):
     langs = ("", "/es") + tuple(f"/{l}" for l, on in INTL_LIVE.items() if on)
     core = [u for u in pages if u != NOT_FOUND and _indexable(u)]
     core_all = [p + u for u in core for p in langs if _indexable(p + u)]
+    for paths in (ayudas_paths, apoios_paths, agev_paths):
+        _dedupe_titles(paths)
     groups = {"ayudas-es": [u for u in ayudas_paths if _indexable(u)], "apoios-pt": [u for u in apoios_paths if _indexable(u)],
               "agevolazioni-it": [u for u in agev_paths if _indexable(u)]}
     store = ROOT / "content" / "lastmod.json"

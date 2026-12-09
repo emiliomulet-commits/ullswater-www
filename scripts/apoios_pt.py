@@ -313,6 +313,22 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
     tail_js = ("<script>(function(){function go(q){q=(q||'').trim();if(!q)return;if(window.UAA&&window.UAA.ask)window.UAA.ask(q);else(window.UAA_Q=window.UAA_Q||[]).push(q)}"
                "document.querySelectorAll('[data-uaa-q]').forEach(function(b){b.addEventListener('click',function(){go(b.getAttribute('data-uaa-q'))})})})()</script>")
 
+    # S-05: a notice is indexable only if it is open or scheduled and has enough text of its own (Portugal 2030 publishes
+    # no description, only typologies, objectives and priorities: most notices stay noindex,follow until they get one)
+    import hubs
+
+    def own_words(v):
+        x = cache["items"][v["codigo"]]
+        return len(" ".join(sum((x.get(k) or [] for k in ("tipologias", "objetivos", "prioridades", "acoes")), [])).split())
+
+    def indexable(v):
+        return v["estado"] != "fechado" and own_words(v) >= hubs.MIN_WORDS
+    idx = sorted((v for v in allv if indexable(v)), key=lambda v: (v["fim"] or "9999", v["titulo"]))
+
+    def li(v):
+        return (v["url"], f'{v["titulo"]} ({v["codigo"]})', f'{v["programa"]} · ' + (f'até {fdate(v["fim"])}' if v["fim"] else "sem data de fecho"))
+    print(f"apoios_pt: {len(idx)} of {len(live)} open or scheduled notices indexable")
+
     # ---- search page
     op = [v for v in live if v["estado"] == "aberto"]
     s = summary(cache, date.fromisoformat(today))
@@ -336,7 +352,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
 <label for="f-sort">Ordenar<select id="f-sort"><option value="fim">Fecho mais próximo</option><option value="dot">Maior dotação</option></select></label></div>
 <div class="ap-bar"><h2 id="rt">Avisos abertos <span id="n">({len(op)})</span></h2><button class="ap-b" id="reset" type="button">Limpar filtros</button></div>
 <div class="ap-list" id="list">{"".join(card_html(v, today) for v in op[:24])}</div><div class="ap-more"><button class="ap-b" id="more" type="button">Ver mais</button></div>
-<p class="ap-src">Projetos com parceiros espanhóis? Veja o <a href="/pt/#interreg-es-pt">Interreg Espanha-Portugal (POCTEP)</a>. Concursos europeus: <a href="https://calls.ullswaterinvestments.com/">concursos da UE abertos</a>. Concursos públicos: <a href="https://tenders.ullswaterinvestments.com/country/pt/">concursos públicos em Portugal</a>. <a href="/pt/apoios/apoios.json">Dados em JSON</a>.</p>
+{hubs.paginate(doc, "/pt/apoios/", "Apoios em Portugal", [li(v) for v in idx], "pt", "ap-hero", '<a href="/pt/">Início</a> › <a href="/pt/apoios/">Apoios em Portugal</a>')}<p class="ap-src">Projetos com parceiros espanhóis? Veja o <a href="/pt/#interreg-es-pt">Interreg Espanha-Portugal (POCTEP)</a>. Concursos europeus: <a href="https://calls.ullswaterinvestments.com/">concursos da UE abertos</a>. Concursos públicos: <a href="https://tenders.ullswaterinvestments.com/country/pt/">concursos públicos em Portugal</a>. <a href="/pt/apoios/apoios.json">Dados em JSON</a>.</p>
 {src_note}</div>{help_band}
 <script>{{const DATA={data};const TODAY="{today}";
 {JS}}}</script>"""
@@ -383,6 +399,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
                 + docs_html + ask
                 + f'<div class="ap-links" style="margin-top:18px"><a class="ap-b p" href="{escape(main_doc or AVISOS)}" rel="noopener nofollow">{"Aviso oficial (PDF)" if main_doc else "Avisos no portal Portugal 2030 ↗"}</a>'
                 f'<a class="ap-b" href="{AVISOS}" target="_blank" rel="noopener">Portal Portugal 2030 ↗</a><a class="ap-b" href="https://balcaofundosue.pt/" target="_blank" rel="noopener">Balcão dos Fundos (candidatura) ↗</a></div>'
+                + hubs.similar(v["url"], [li(w) for w in idx if w["programa"] == v["programa"]] + [li(w) for w in idx if w["programa"] != v["programa"]], "pt")
                 + f'{src_note}</div>'
                 f'<aside class="ap-side"><div class="ap-m">{"Estado" if closed else "Prazo"}</div><div class="big">{escape(fdate(v["fim"]) if v["fim"] else "Aberto")}</div>'
                 f'<div class="ap-m">{escape(pz)}</div><div class="ap-m">Dotação</div><div class="big" style="font-size:22px">{eur(v["dotacao"])}</div>'
@@ -391,7 +408,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         ctx = '<script type="application/json" id="uaa-ctx">' + json.dumps({"sugeridas": q}, ensure_ascii=False).replace("</", "<\\/") + "</script>"
         desc = f"Aviso {v['codigo']} do Portugal 2030: {v['titulo']}. {pz}. Dotação: {eur(v['dotacao'])}. Fundos: {', '.join(v['fundos']) or 'n.d.'}."[:300]
         doc(v["url"], f"{v['titulo'][:70]} ({v['codigo']}) | Apoios em Portugal · Ullswater", desc, body,
-            [bc([("Início", "/pt/"), ("Apoios em Portugal", "/pt/apoios/"), (v["codigo"], v["url"])]), grant_ld(v, base)], ctx, noindex=closed)  # S-06
+            [bc([("Início", "/pt/"), ("Apoios em Portugal", "/pt/apoios/"), (v["codigo"], v["url"])]), grant_ld(v, base)], ctx, noindex=not indexable(v))  # S-05, S-06
 
     (site_dir / "pt" / "apoios" / "apoios.json").write_text(json.dumps(
         {"updated": updated, "source": "Portugal 2030, avisos de abertura de candidaturas (portugal2030.pt)", "count": len(live),

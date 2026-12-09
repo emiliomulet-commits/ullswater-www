@@ -653,11 +653,22 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
 
     # ---- one page per call (open and recently closed)
     import ayudas_ia
+    import hubs
     n_ia = 0
-    for v in group(allv):
+    # S-05: a call is indexable only if it is open and has its own AI ficha (summary, FAQ, sections from the official documents)
+    gv = group(allv)
+    idx = sorted((v for v in gv if v["estado"] != "cerrada" and (ayudas_ia.load(v["id"]) or {}).get("faq")), key=lambda v: (v["fin"] or "9999", v["titulo"]))
+    idx_ids = {v["id"] for v in idx}
+
+    def li(v):
+        return (v["url"], v["titulo"], f'{v["organismo"]} · ' + (f'hasta el {fdate(v["fin"])}' if v["fin"] else "sin fecha de cierre fija"))
+    print(f"ayudas: {len(idx)} of {len(open_v)} open calls indexable (with AI ficha)")
+    for v in gv:
         ia = ayudas_ia.load(v["id"]) or {}
         ia_top, ia_det, ia_ld, ia_js = ia_parts(v, ia) if ia.get("faq") else ("", "", None, "")
         closed = v["estado"] == "cerrada"
+        sim = hubs.similar(v["url"], [li(w) for w in idx if w["region"] == v["region"]] + [li(w) for w in idx if w["region"] != v["region"]
+                                                                                           and set(w["categorias"]) & set(v["categorias"])], "es")  # S-07
         rlink = "/es/ayudas/estatales/" if v["region"] == STATE else f"/es/ayudas/{slug(v['region'])}/"
         if v["fin"]:
             d = days_left(v["fin"], today)
@@ -691,7 +702,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
                 + f'<div class="ay-tags" style="margin-bottom:12px">{tags}</div>{ia_top}<table class="ay-kv"><tbody>{"".join(f"<tr><th scope=row>{k}</th><td>{val}</td></tr>" for k, val in rows)}</tbody></table>'
                 + ia_det + f'<h2>Título oficial</h2><p>{escape(unglue(v["original"]))}</p>'
                 + (f'<h2>Bases reguladoras</h2><p>{escape(ia.get("titulo_bases") or unglue(x["basesTxt"]))}</p>' if x.get("basesTxt") else "")
-                + f'<div class="ay-links" style="margin-top:18px">{"".join(links)}</div>{src_note}{ia_js}</div>'
+                + f'<div class="ay-links" style="margin-top:18px">{"".join(links)}</div>{sim}{src_note}{ia_js}</div>'
                 f'<aside class="ay-side"><div class="ay-m">{"Plazo" if not closed else "Estado"}</div><div class="big">{escape(fdate(v["fin"]) if v["fin"] else "Abierta")}</div>'
                 f'<div class="ay-m">{escape(plazo)}</div><div class="ay-m">Presupuesto</div><div class="big" style="font-size:22px">{eur(v["presupuesto"])}</div>'
                 f'<a class="ay-b p" href="{book}" target="_blank" rel="noopener">¿Te ayudamos a prepararla?</a><a class="ay-b" href="mailto:{email}?subject=BDNS%20{v["id"]}">{email}</a>'
@@ -699,7 +710,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         desc = (v["resumen"] or v["original"])[:150] + f" Plazo: {plazo.lower()}. Presupuesto: {eur(v['presupuesto'])}."
         doc(v["url"], f"{v['titulo'][:80]} | Ayudas en España · Ullswater", desc, body,
             [bc([("Inicio", "/es/"), ("Ayudas en España", "/es/ayudas/"), (v["region"] if v["region"] != STATE else "Estatales", rlink), (v["titulo"][:80], v["url"])]), grant_ld(v, base)]
-            + ([{**ia_ld, "@id": base + v["url"] + "#faq"}] if ia_ld else []), noindex=closed)  # S-06: closed calls stay visible but leave the index
+            + ([{**ia_ld, "@id": base + v["url"] + "#faq"}] if ia_ld else []), noindex=v["id"] not in idx_ids)  # S-05, S-06: closed or thin calls stay visible but leave the index
         if ia.get("faq"):
             (site_dir / v["url"].strip("/") / "ia.json").write_text(json.dumps(ia_public(v, ia, base), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             n_ia += 1
