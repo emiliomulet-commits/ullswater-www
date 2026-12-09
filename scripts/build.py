@@ -1769,6 +1769,14 @@ def main():
     print("booking links marked (opens in a new tab):", mark_booking_links(SITE))
     # Sitemaps after the last HTML rewrite, so the lastmod fingerprints see the final pages (S-02, S-03, S-06)
     write_sitemaps(pages, ayudas_paths, apoios_paths if PT_LIVE else [], agev_paths if IT_LIVE else [], redirects)
+    # S-08: every redirect stub in the site (also those written outside `redirects`, e.g. /data-spaces/ or the news
+    # archives) goes into redirects.csv, the single list loaded into Cloudflare Bulk Redirects
+    for f in SITE.rglob("index.html"):
+        h = f.read_text(encoding="utf-8")[:1500]
+        m = re.search(r'<meta http-equiv="refresh" content="0;url=([^"]+)">', h)
+        if m:
+            old_path = "/" + f.parent.relative_to(SITE).as_posix().strip("/")
+            redirects.setdefault(old_path, _html.unescape(m.group(1)))
     with open(ROOT / "redirects.csv", "w", encoding="utf-8") as f:
         f.write("source,target,status\n")
         for old, new in sorted(redirects.items()):

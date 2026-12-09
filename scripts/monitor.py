@@ -76,6 +76,23 @@ def main():
         if st != 200 or "<loc>" not in body:
             problems.append(f"{sm} (listed in sitemap-index.xml) responds {st}" + (" with no URLs" if st == 200 else ""))
             rebuild |= sm.startswith("https://www.")
+    # S-08: every old address in redirects.csv answers 301 (Cloudflare Bulk Redirects), not a 200 page with meta refresh
+    import csv, http.client
+    from pathlib import Path
+    not301 = []
+    rows = list(csv.DictReader(open(Path(__file__).resolve().parent.parent / "redirects.csv", encoding="utf-8")))
+    for r in rows:
+        host, _, path = r["source"].partition("/")
+        try:
+            c = http.client.HTTPSConnection(host, timeout=30)
+            c.request("HEAD", "/" + path, headers={"User-Agent": UA})
+            res = c.getresponse()
+            if res.status != 301:
+                not301.append(f"/{path} ({res.status})")
+        except Exception as e:  # noqa: BLE001
+            not301.append(f"/{path} ({e})")
+    if not301:
+        problems.append(f"{len(not301)} of {len(rows)} old addresses do not answer 301 (load redirects.csv into Cloudflare Bulk Redirects): " + ", ".join(not301[:6]))
     for host in ["https://www.ullswaterinvestments.com", "https://calls.ullswaterinvestments.com"]:
         st, _, _ = get(host + "/llms.txt")
         if st != 200:
