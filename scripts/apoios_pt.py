@@ -288,14 +288,14 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
     def bc(items):
         return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": base + u} for i, (n, u) in enumerate(items)]}
 
-    def doc(path, title, desc, body, lds, extra=""):
+    def doc(path, title, desc, body, lds, extra="", noindex=False):
         hdr = chrome["header"].replace(' aria-current="page"', "")
         sw = ('<nav class="lang" aria-label="Idioma"><a href="/" hreflang="en" lang="en" data-lang="en">EN</a><a href="/es/" hreflang="es" lang="es" data-lang="es">ES</a>'
               f'<a href="/it/" hreflang="it" lang="it" data-lang="it">IT</a><a href="{path}" hreflang="pt" lang="pt" data-lang="pt" aria-current="true">PT</a></nav>')
         hdr = re.sub(r'<nav[^>]*class="lang"[^>]*>.*?</nav>', sw, hdr, count=1, flags=re.S)
         ld = {"@context": "https://schema.org", "@graph": [org_ld] + lds}
         html = f"""<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{base}{path}"><link rel="alternate" hreflang="pt" href="{base}{path}">{robots}
+<title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{base}{path}"><link rel="alternate" hreflang="pt" href="{base}{path}">{robots if staging or not noindex else '<meta name="robots" content="noindex,follow">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="Ullswater Investments · EU Funding Advisors"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{base}{path}"><meta property="og:locale" content="pt_PT"><meta property="og:image" content="{base}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 {chrome["head"]}<style>{CSS}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>{extra}</head><body>
 {hdr}<main id="main" class="ap">{body}</main>{chrome["footer"]}{chrome["tail"]}</body></html>"""
@@ -391,7 +391,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         ctx = '<script type="application/json" id="uaa-ctx">' + json.dumps({"sugeridas": q}, ensure_ascii=False).replace("</", "<\\/") + "</script>"
         desc = f"Aviso {v['codigo']} do Portugal 2030: {v['titulo']}. {pz}. Dotação: {eur(v['dotacao'])}. Fundos: {', '.join(v['fundos']) or 'n.d.'}."[:300]
         doc(v["url"], f"{v['titulo'][:70]} ({v['codigo']}) | Apoios em Portugal · Ullswater", desc, body,
-            [bc([("Início", "/pt/"), ("Apoios em Portugal", "/pt/apoios/"), (v["codigo"], v["url"])]), grant_ld(v, base)], ctx)
+            [bc([("Início", "/pt/"), ("Apoios em Portugal", "/pt/apoios/"), (v["codigo"], v["url"])]), grant_ld(v, base)], ctx, noindex=closed)  # S-06
 
     (site_dir / "pt" / "apoios" / "apoios.json").write_text(json.dumps(
         {"updated": updated, "source": "Portugal 2030, avisos de abertura de candidaturas (portugal2030.pt)", "count": len(live),

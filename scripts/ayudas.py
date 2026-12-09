@@ -564,14 +564,14 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
     def bc(items):
         return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": base + u} for i, (n, u) in enumerate(items)]}
 
-    def doc(path, title, desc, body, lds, en=None):
+    def doc(path, title, desc, body, lds, en=None, noindex=False):
         lang = chrome["header"].replace(' aria-current="page"', "")
         sw = (f'<nav class="lang" aria-label="Idioma"><a href="{en or "/"}" hreflang="en" lang="en" data-lang="en">EN</a>'
               f'<a href="{path}" hreflang="es" lang="es" data-lang="es" aria-current="true">ES</a></nav>')
         lang = re.sub(r'<nav class="lang".*?</nav>', sw, lang, count=1, flags=re.S)
         ld = {"@context": "https://schema.org", "@graph": [org_ld] + lds}
         html = f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{base}{path}"><link rel="alternate" hreflang="es" href="{base}{path}">{robots}
+<title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{base}{path}"><link rel="alternate" hreflang="es" href="{base}{path}">{robots if staging or not noindex else '<meta name="robots" content="noindex,follow">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="Ullswater Investments · EU Funding Advisors"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{base}{path}"><meta property="og:locale" content="es_ES"><meta property="og:image" content="{base}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 {chrome["head"]}<style>{CSS}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script></head><body>
 {lang}<main id="main" class="ay">{body}</main>{chrome["footer"]}{chrome["tail"]}</body></html>"""
@@ -699,7 +699,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         desc = (v["resumen"] or v["original"])[:150] + f" Plazo: {plazo.lower()}. Presupuesto: {eur(v['presupuesto'])}."
         doc(v["url"], f"{v['titulo'][:80]} | Ayudas en España · Ullswater", desc, body,
             [bc([("Inicio", "/es/"), ("Ayudas en España", "/es/ayudas/"), (v["region"] if v["region"] != STATE else "Estatales", rlink), (v["titulo"][:80], v["url"])]), grant_ld(v, base)]
-            + ([{**ia_ld, "@id": base + v["url"] + "#faq"}] if ia_ld else []))
+            + ([{**ia_ld, "@id": base + v["url"] + "#faq"}] if ia_ld else []), noindex=closed)  # S-06: closed calls stay visible but leave the index
         if ia.get("faq"):
             (site_dir / v["url"].strip("/") / "ia.json").write_text(json.dumps(ia_public(v, ia, base), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             n_ia += 1
