@@ -1,0 +1,28 @@
+{
+ "desk_boton": {
+  "r": [
+   1218,
+   837,
+   204,
+   45
+  ],
+  "vis": "hidden",
+  "disp": "flex",
+  "encima": "uaa"
+ },
+ "desk_ms": 18009,
+ "desk_texto": "¡Hola! Te ayudo con convocatorias europeas, licitaciones públicas de toda Europa, ayudas en España, nuestros servicios, noticias y eventos. ¿Qué estás buscando?¿Qué ayudas hay para digitalizar una pyme en España?Ahora mismo no hay una ayuda estatal general de digitalización abierta en nuestra base; las opciones son sobre todo autonómicas:• Programa de Apoyo a la Digitalización de pymes (Castilla-La Mancha, FEDER): 3 M€, cierra el 20/01/2027.• Cheque TIC (Región de Murcia, INFO): servicios de innovación y competitividad, 900.000 €, cierra el 30/12/2026.• Modernización productiva y digital de la industria balear: grandes inversiones, 5,9 M€, abierta.• INNTERCONECTA-STEP del CDTI: I+D, no digitalización básica; 150 M€, cierra el 23/12/2026.Dependen de tu comunidad autónoma, así que dime dónde está tu pyme y filtro mejor. Puedes ver el listado completo de ayudas. La referencia final es siempre la convocatoria oficial en BDNS.Preparando la respuesta6 sFuentesPrograma de Apoyo a la Digitalización de…Cheque TIC: ayudas a pymes murcianas para…Ayudas a grandes inversiones para la…Ayudas INNTERCONECTA-STEP 2026 del CDTI…Temas relacionados¿Qué ayudas de digitalización hay en Cataluña?¿Qué cub",
+ "mov_boton": {
+  "r": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "vis": "hidden",
+  "disp": "none",
+  "encima": "wrap"
+ },
+ "mov_ms": 18013,
+ "mov_texto": "¡Hola! Te ayudo con convocatorias europeas, licitaciones públicas de toda Europa, ayudas en España, nuestros servicios, noticias y eventos. ¿Qué estás buscando?¿Qué ayudas hay para digitalizar una pyme en España?Hay varias ayudas abiertas, casi todas autonómicas, así que depende de tu comunidad. Las más claras para digitalizar una pyme:• Programa de Apoyo a la Digitalización de pymes en Castilla-La Mancha 2026 (FEDER): 3 M€ de presupuesto, abierta hasta el 20/01/2027.• Cheque TIC de Murcia: subvenciona servicios de innovación y competitividad, con FEDER. Cierra el 30/12/2026.• Grandes inversiones para la modernización productiva y digital de la industria balear: 5,9 M€, para pymes y grandes empresas de Baleares.• Ayuda al sector lácteo bovino y su digitalización en Menorca: solo para explotaciones lácteas. Cierra el 26/02/2027.Dime tu comunidad autónoma y tu sector y afino la búsqueda. Puedes ver todas en el buscador de ayudas. La referencia oficial es siempre la página de la BDNS.Preparando la respuesta5 sFuentesPrograma de Apoyo a la Digitalización de…Cheque TIC: ayudas a pymes murcianas para…Ayudas a grandes inversiones para la…Ayuda 2026 al sector lácteo bovino y su…Temas relac"
+}
