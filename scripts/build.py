@@ -1427,6 +1427,11 @@ def _robots(html):
     return c.group(1) if c else ""
 
 
+def _set_noindex(html):
+    """Replace the robots meta tag (any attribute order) with noindex,follow."""
+    return re.sub(r'<meta\b[^>]*\bname="robots"[^>]*>', '<meta name="robots" content="noindex,follow">', html, count=1)
+
+
 def _dedupe_titles(paths):
     """S-05: two indexable fichas with the same <title> compete with each other. Keep the one with the most text in the
     index and mark the others noindex,follow (they stay online and linked)."""
@@ -1441,7 +1446,7 @@ def _dedupe_titles(paths):
     for dups in by_title.values():
         for _, u in sorted(dups, reverse=True)[1:]:
             f = SITE / u.strip("/") / "index.html"
-            f.write_text(re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex,follow">', f.read_text(encoding="utf-8"), count=1), encoding="utf-8")
+            f.write_text(_set_noindex(f.read_text(encoding="utf-8")), encoding="utf-8")
             n += 1
     if n:
         print(f"duplicate titles: {n} fichas set to noindex,follow")
