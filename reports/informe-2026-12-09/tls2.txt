@@ -1,0 +1,27 @@
+## www
+tls1 => Protocol: TLSv1.3 no protocols available
+tls1_1 => Protocol: TLSv1.3 no protocols available
+tls1_2 => New, TLSv1.2, Cipher is ECDHE-ECDSA-CHACHA20-POLY1305 
+tls1_3 => New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384 
+## calls
+tls1 => Protocol: TLSv1.3 no protocols available
+tls1_1 => Protocol: TLSv1.3 no protocols available
+tls1_2 => New, TLSv1.2, Cipher is ECDHE-ECDSA-CHACHA20-POLY1305 
+tls1_3 => New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384 
+## tenders
+tls1 => Protocol: TLSv1.3 no protocols available
+tls1_1 => Protocol: TLSv1.3 no protocols available
+tls1_2 => New, TLSv1.2, Cipher is ECDHE-ECDSA-CHACHA20-POLY1305 
+tls1_3 => New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384 
+## api
+tls1 => Protocol: TLSv1.3 no protocols available
+tls1_1 => Protocol: TLSv1.3 no protocols available
+tls1_2 => New, TLSv1.2, Cipher is ECDHE-ECDSA-CHACHA20-POLY1305 
+tls1_3 => New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384 
+## news
+tls1 => Protocol: TLSv1.3 no protocols available
+tls1_1 => Protocol: TLSv1.3 no protocols available
+tls1_2 => New, TLSv1.2, Cipher is ECDHE-ECDSA-CHACHA20-POLY1305 
+tls1_3 => New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384 
+## openssl
+OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)

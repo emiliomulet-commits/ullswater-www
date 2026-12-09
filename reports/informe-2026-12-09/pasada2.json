@@ -1,0 +1,239 @@
+{
+ "asistente": "error page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#uaa-b')\n    - locator resolved to <button id=\"",
+ "focos": [
+  "A «Saltar al contenido» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «Ullswater Investments, inicio» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "BUTTON «Oportunidades UE» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «Todas las convocatorias abiertas de la U» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «Cierran pronto» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «Buscador de financiación» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «Precomprobación de tu idea con IA» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «Panel de socios» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «Alertas por correo electrónico» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «España: convocatorias nacionales y regio» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «Ayudas para empresas en España» outline=auto 1px rgb(16, 16, 16) shadow=none",
+  "A «Guías de financiación europea» outline=auto 1px rgb(16, 16, 16) shadow=none"
+ ],
+ "desborde": [
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/n18-credito-dimposta-r-s-innovazione-tecnologica-design-e-ideazione-esteti/",
+   "w": 360,
+   "sw": 497,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/103169-contributi-per-realizzazione-di-attivita-e-manifestazioni-dirette-alla/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/104950-avviso-fesr-1-2024-aiuti-per-l-inserimento-di-manager-nelle-pmi-provin/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/105759-valore-lavoro-avviso-pubblico-per-la-realizzazione-di-azioni-di-inseri/",
+   "w": 360,
+   "sw": 400,
+   "cul": [
+    "table.ag-kv 400px",
+    "tbody 400px",
+    "tr 400px"
+   ]
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/106877-bando-per-la-concessione-di-contributi-a-imprese-e-professionisti-fina/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/10860-acquisizione-della-certificazione-di-qualita-e-delle-procedure-e-delle/",
+   "w": 360,
+   "sw": 400,
+   "cul": [
+    "table.ag-kv 400px",
+    "tbody 400px",
+    "tr 400px"
+   ]
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/113501-bando-matchin-regione-piemonte/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/114031-regione-lazio-bonus-occupazione-per-le-imprese-ospitanti-tirocini-nell/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/114226-provincia-autonoma-di-trento-contributo-per-lattivita-di-tutoraggio-a/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/114467-comune-di-padria-contributi-de-minimis-2026/",
+   "w": 360,
+   "sw": 400,
+   "cul": [
+    "table.ag-kv 400px",
+    "tbody 400px",
+    "tr 400px"
+   ]
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/114745-cciaa-firenze-intervento-a-sostegno-dell-internazionalizzazione-delle/",
+   "w": 360,
+   "sw": 466,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/114949-regione-campania-interventi-non-a-superficie-e-o-a-capo-interventi-non/",
+   "w": 360,
+   "sw": 400,
+   "cul": [
+    "table.ag-kv 400px",
+    "tbody 400px",
+    "tr 400px"
+   ]
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/115091-linea-3-housing-sociale-regione-lombardia-bando-per-il-sostegno-a-prog/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/115229-cciaa-pistoia-prato-bando-a-sostegno-della-digitalizzazione-impresa-4/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/115367-cciaa-vicenza-bando-per-contributi-a-supporto-della-filiera-turistica/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/115503-fondo-nuovo-credito-investimenti-e-liquidita-regione-marche/",
+   "w": 360,
+   "sw": 400,
+   "cul": [
+    "table.ag-kv 400px",
+    "tbody 400px",
+    "tr 400px"
+   ]
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/115625-bando-tec-2026-cciaa-monte-rosa-laghi-alto-piemonte/",
+   "w": 360,
+   "sw": 400,
+   "cul": [
+    "table.ag-kv 400px",
+    "tbody 400px",
+    "tr 400px"
+   ]
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/115711-bando-per-contributi-a-fondo-perduto-per-interventi-in-conto-capitale/",
+   "w": 360,
+   "sw": 419,
+   "cul": [
+    "table.ag-kv 419px",
+    "tbody 419px",
+    "tr 419px"
+   ]
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/115838-contributo-per-il-trasporto-merci-su-rotaia-sulla-tratta-brennero-salo/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/75629-fondo-rischi-per-rilascio-garanzie-neafidi/",
+   "w": 360,
+   "sw": 400,
+   "cul": [
+    "table.ag-kv 400px",
+    "tbody 400px",
+    "tr 400px"
+   ]
+  },
+  {
+   "u": "https://tenders.ullswaterinvestments.com/es/espana/",
+   "w": 360,
+   "sw": 478,
+   "cul": [
+    "span 478px",
+    "span 369px",
+    "span 478px"
+   ]
+  },
+  {
+   "u": "https://tenders.ullswaterinvestments.com/es/italia/",
+   "w": 360,
+   "sw": 478,
+   "cul": [
+    "span 401px",
+    "span 399px",
+    "span 399px"
+   ]
+  },
+  {
+   "u": "https://tenders.ullswaterinvestments.com/es/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://dataspaces.ullswaterinvestments.com/",
+   "w": 360,
+   "sw": 375,
+   "cul": [
+    "div.wrap 372px",
+    "ol.tl 2346px",
+    "li.tl-col.rv 540px"
+   ]
+  },
+  {
+   "u": "https://benchmark.ullswaterinvestments.com/",
+   "w": 360,
+   "sw": 419,
+   "cul": [
+    "button.mp-norm 430px",
+    "i.st.on 431px",
+    "button.mp-norm 636px"
+   ]
+  },
+  {
+   "u": "https://calls.ullswaterinvestments.com/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://news.ullswaterinvestments.com/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  },
+  {
+   "u": "https://events.ullswaterinvestments.com/",
+   "w": 360,
+   "sw": 360,
+   "cul": []
+  }
+ ],
+ "https://tenders.ullswaterinvestments.com/data/stats.json": "200 {\n \"updated\": \"2026-12-08T19:38:22+00:00\",\n \"eu\": 227,\n \"euOpen\": 165,\n \"euForthcoming\": 62,\n \"ted\": 33105,\n \"total\": 33332,\n \"closingIn30Days\": 22756,\n \"closingIn7Days\": 9500,\n \"countries\": {\n  \"DEU\": 7794,\n  \"FRA\": 3851,\n  \"POL\": 3791,\n  \"ESP\": 2313,\n  \"ITA\": 1557,\n  \"CZE\": 1375,\n  \"NLD\": 1278,\n  \"SWE\": 1157,\n  \"ROU\": 1083,\n  \"BEL\": 842,\n  \"CHE\": 704,\n  \"BGR\": 696,\n  \"FIN\": 608,\n  \"PRT\": 605,\n  \"HRV\": 590,\n  \"NOR\": 565,\n  \"GRC\": 556,\n  \"LTU\": 494,\n  \"LVA\": 412,\n  \"SVN\": 396,\n  \"IRL\": 381,\n  \"AUT\": 333,\n  \"HUN\": 299,\n  \"SVK\": 291,\n  \"DNK\": 273,\n  \"EST\": 231,\n  \"MLT\": 169,\n  \"LUX\": 166,\n  \"MKD\": 92,\n  \"CYP\": 58,\n  \"ISL\": 48,\n  \"MDA\": 40,\n  \"ALB\": 19,\n  \"UKR\": 11,\n  \"LIE\": 5,\n  \"SRB\": 4,\n  \"MNE\": 4,\n  \"BIH\": 2,\n  \"COL\": 2,\n  \"TUR\": 2,\n  \"USA\": 1,\n  \"ARG\": 1,\n  \"BLM\": 1,\n  \"MAR\": 1,\n  \"CRI\": 1,\n  \"COG\": 1,\n  \"PYF\": 1,\n  \"SPM\": 1\n },\n \"nature\": {\n  \"services\": 14002,\n  \"works\": 5817,\n  \"supplies\": 13513\n },\n \"sources\": [\n  \"European Commission – Funding & Tenders Portal (SEDIA search API)\",\n  \"Publications Office of the EU – TED (search API v3)\"\n ]\n}",
+ "https://tenders.ullswaterinvestments.com/es/data/stats.json": "404 <!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Page not found</title><meta name=\"description\" content=\"Page not found\"><meta name=\"robots\" content=\"noindex,follow\"><link rel=\"canonical\" href=\"https://tenders.ullswaterinvestments.com/404.html\">\n<meta property=\"og:type\" content=\"website\"><meta property=\"og:locale\" content=\"en_GB\"><meta property=\"og:title\" content=\"Page not found\"><meta property=\"og:description\" content=\"Page not found\"><meta property=\"og:url\" content=\"https://tenders.ullswaterinvestments.com/404.html\"><meta property=\"og:site_name\" content=\"Ullswater Investments · EU Funding Advisors\">\n<meta property=\"og:image\" content=\"https://www.ullswaterinvestments.com/assets/og.png\"><meta name=\"twitter:card\" content=\"summary_large_image\">\n<link rel=\"icon\" href=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23233567'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23c9a646'%3EU%3C/text%3E%3C/svg%3E\">\n<link rel=\"preload\" href=\"/assets/fonts/inter-latin-wght-normal.woff2\" as=\"font\" type=\"font/woff2\" crossorigin><style>@font-face{font-family:Inter;font-style:normal;font-display:swap;font-weight:100 900;src:url(/assets/fonts/inter-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,",
+ "https://calls.ullswaterinvestments.com/data/stats.json": "200 {\n \"updated\": \"2026-12-08T23:44:22+00:00\",\n \"open\": 279,\n \"forthcoming\": 228,\n \"total\": 507,\n \"closingIn30Days\": 23,\n \"programmes\": 24,\n \"source\": \"European Commission – Funding & Tenders Portal (SEDIA search API)\"\n}",
+ "https://calls.ullswaterinvestments.com/fichas/index.json": "404 <!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Page not found | Ullswater Investments EU Funding Calls</title><meta name=\"description\" content=\"Page not found.\"><link rel=\"canonical\" href=\"https://calls.ullswaterinvestments.com/404.html\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://calls.ullswaterinvestments.com/404.html\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://calls.ullswaterinvestments.com/404.html\">\n<meta property=\"og:type\" content=\"website\"><meta property=\"og:title\" content=\"Page not found | Ullswater Investments EU Funding Calls\"><meta property=\"og:description\" content=\"Page not found.\"><meta property=\"og:url\" content=\"https://calls.ullswaterinvestments.com/404.html\"><meta property=\"og:site_name\" content=\"Ullswater Investments · EU Funding Advisors\">\n<meta property=\"og:image\" content=\"https://www.ullswaterinvestments.com/assets/og.png\"><meta property=\"og:image:width\" content=\"1200\"><meta property=\"og:image:height\" content=\"630\"><meta name=\"twitter:card\" content=\"summary_large_image\"><meta name=\"twitter:image\" content=\"https://www.ullswaterinvestments.com/assets/og.png\">\n<link rel=\"icon\" href=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23233567'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23c9a646'%3EU%3C/text%3E%3C/svg"
+}
