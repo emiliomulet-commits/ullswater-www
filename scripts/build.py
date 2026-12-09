@@ -1417,8 +1417,14 @@ def _indexable(u):
     f = SITE / u.strip("/") / "index.html"
     if not f.exists():
         return False
-    m = re.search(r'<meta name="robots" content="([^"]*)"', f.read_text(encoding="utf-8")[:6000])
-    return not (m and "noindex" in m.group(1))
+    return "noindex" not in _robots(f.read_text(encoding="utf-8"))
+
+
+def _robots(html):
+    """Content of the robots meta tag, whatever the attribute order (the translated pages write content= first)."""
+    m = re.search(r'<meta\b[^>]*\bname="robots"[^>]*>', html[:8000])
+    c = re.search(r'\bcontent="([^"]*)"', m.group(0)) if m else None
+    return c.group(1) if c else ""
 
 
 def _dedupe_titles(paths):
