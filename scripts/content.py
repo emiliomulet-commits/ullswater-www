@@ -470,7 +470,9 @@ En español: Ullswater Investments prepara el Benchmark de Soluciones de Cumplim
 
 
 # ---- Service pages by programme (SEO audit Dec 2026, S-09). Text with no dates, budgets or success rates: those change
-# or need evidence. Fees and client cases are left out until Ullswater confirms what can be published.
+# or need evidence. Emilio 9 Dec 2026: NDA yes, mixed fees, whole team named. Client cases stay out until he confirms which can be published.
+TEAM_MEMBERS = ["Emilio Mulet", "Diego Alejandro Castellanos", "Aaron Escobar", "Alejandro Pascolo", "Hakel Obelmejias",
+                "Jose Ramirez", "Jose Reinoza", "Jose Tenorio", "Gianluca Tomasello"]
 PROGRAMME_PAGES = {
     "horizon-europe-consultant": {
         "name": "Horizon Europe consultant",
@@ -482,7 +484,7 @@ PROGRAMME_PAGES = {
         "does": [("Topic selection", "We read the work programme with you and shortlist the topics where your project and your consortium can score highest."),
                  ("Consortium building", "We look for complementary partners, or for the consortium you can join, and agree roles, work packages and budget split."),
                  ("Proposal writing", "We write the Excellence, Impact and Implementation sections with your technical team, so the proposal says what evaluators look for."),
-                 ("Independent review", "A senior consultant who did not write it reviews the draft against the evaluation criteria before submission."),
+                 ("Review before submission", "We review the full draft against the evaluation criteria before it is submitted."),
                  ("Submission and grant preparation", "We prepare the Funding & Tenders Portal submission and, if the project is selected, the grant agreement preparation.")],
         "doesnt": ["We do not do your research or your technical work: the science and the innovation are yours.",
                    "We do not guarantee funding: the European Commission decides, after independent evaluation."],
@@ -493,12 +495,13 @@ PROGRAMME_PAGES = {
                   ("Matching", "Shortlist of topics and an honest view of the fit."),
                   ("Consortium", "Partners, roles, work packages and budget."),
                   ("Writing", "The proposal, written with your team."),
-                  ("Review", "Independent review against the criteria."),
+                  ("Review", "Review of the draft against the evaluation criteria."),
                   ("Submission", "Final checks and submission on the Portal."),
                   ("Grant preparation", "If selected, support until the grant is signed.")],
         "faq": [("Is my project idea kept confidential?", "Yes. We sign a confidentiality agreement before we look at your project in detail, and we only share it with possible partners with your consent."),
                 ("Do you work for companies or for research centres?", "For both. Many of our projects combine companies, research centres and universities, and we can support the coordinator or a single partner."),
                 ("What happens if the proposal is not funded?", "Each proposal receives an Evaluation Summary Report. We read it with you and decide whether to resubmit, to another call or another programme."),
+                ("How do you charge?", "With a mixed model: part of the fee covers the preparation work and part depends on the project being funded. We agree it in writing before we start."),
                 ("Which part of Horizon Europe do you cover?", "The six clusters of Pillar II, the EU Missions and the related partnerships. For the European Innovation Council see our EIC Accelerator page.")],
         "guides": ["horizon-europe-cluster-1-health", "horizon-europe-cluster-2-culture-society", "horizon-europe-cluster-3-civil-security",
                    "horizon-europe-cluster-4-digital-industry-space", "horizon-europe-cluster-5-climate-energy-mobility", "horizon-europe-cluster-6-food-environment",
@@ -529,6 +532,7 @@ PROGRAMME_PAGES = {
         "faq": [("Is my company's information kept confidential?", "Yes. We sign a confidentiality agreement before we review your business plan or your technology."),
                 ("Can you tell me quickly if we are eligible?", "Yes. A first call is usually enough to tell you whether the Accelerator fits, or which other EIC or national instrument does."),
                 ("What happens if we are not selected?", "The EIC sends the evaluators' feedback. We review it with you and decide whether to resubmit or to go for another instrument."),
+                ("How do you charge?", "With a mixed model: part of the fee covers the preparation work and part depends on the project being funded. We agree it in writing before we start."),
                 ("Do you also help with the equity part?", "Yes, through our Investment Readiness service: business plan, financial model and preparation for investor due diligence.")],
         "guides": ["european-innovation-council-eic"],
     },
