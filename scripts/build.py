@@ -1477,7 +1477,8 @@ def write_sitemaps(pages, ayudas_paths, apoios_paths, agev_paths, redirects):
     # Cross-subdomain entries are valid because the domain property ullswaterinvestments.com is verified in Search Console.
     idx = [(f"{BASE}/{n}", max(lm.get(u, "") for u in urls) or None) for n, urls in written.items()]
     idx += [(f"{BASE}/sitemap-projects.xml", None)] + [(u, None) for u in (f"{C.CALLS}/sitemap.xml", f"{C.NEWS}/sitemap.xml", f"{C.NEWS}/news-sitemap.xml",
-                                                                          f"{C.EVENTS}/sitemap.xml", f"{C.TENDERS}/sitemap.xml")]
+                                                                          f"{C.EVENTS}/sitemap.xml", f"{C.TENDERS}/sitemap.xml",
+                                                                          f"{C.TENDERS}/sitemap-fichas.xml")]
     (SITE / "sitemap-index.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<sitemap><loc>{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</sitemap>" for u, d in idx) + "</sitemapindex>\n", encoding="utf-8")
     print("sitemaps:", ", ".join(f"{n} {len(u)}" for n, u in written.items()),
