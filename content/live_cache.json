@@ -1,8 +1,8 @@
 {
  "stats": {
-  "updated": "2026-12-08T16:35:58+00:00",
-  "open": 276,
-  "forthcoming": 231,
+  "updated": "2026-12-08T23:44:22+00:00",
+  "open": 279,
+  "forthcoming": 228,
   "total": 507,
   "closingIn30Days": 23,
   "programmes": 24,
@@ -1708,6 +1708,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EMFAF-2027-PIA-ScientificAdviceFisheries"
   },
   {
+   "id": "ERASMUS-EDU-2027-PEX-TEACH-ACA",
+   "title": "Erasmus + Teacher Academies",
+   "status": "open",
+   "deadline": "2027-02-23",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 37500000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PEX-TEACH-ACA"
+  },
+  {
    "id": "CERV-2026-CITIZENS-REM-TRANSITION",
    "title": "Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights.",
    "status": "open",
@@ -2568,6 +2578,26 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43966258"
   },
   {
+   "id": "JUST-2027-JCOO-CIVIL-EJN",
+   "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters. Priorities Civil Matters and EJN",
+   "status": "open",
+   "deadline": "2027-04-21",
+   "programme": "JUST",
+   "kind": "topic",
+   "budget": 5750000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/JUST-2027-JCOO-CIVIL-EJN"
+  },
+  {
+   "id": "JUST-2027-JCOO-CRIMINAL",
+   "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters. Priority Criminal Matters",
+   "status": "open",
+   "deadline": "2027-04-21",
+   "programme": "JUST",
+   "kind": "topic",
+   "budget": 5750000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/JUST-2027-JCOO-CRIMINAL"
+  },
+  {
    "id": "ESC-HUMAID-2027-VOLUN",
    "title": "Volunteering in support of humanitarian aid operations",
    "status": "open",
@@ -2836,16 +2866,6 @@
    "kind": "cascade",
    "budget": 4000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46236562"
-  },
-  {
-   "id": "ERASMUS-EDU-2027-PEX-TEACH-ACA",
-   "title": "Erasmus + Teacher Academies",
-   "status": "forthcoming",
-   "deadline": "2027-02-23",
-   "programme": "ERASMUS",
-   "kind": "topic",
-   "budget": 37500000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PEX-TEACH-ACA"
   },
   {
    "id": "InnovativeSMEs-44087099",
@@ -3156,26 +3176,6 @@
    "kind": "topic",
    "budget": 5000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-08"
-  },
-  {
-   "id": "JUST-2027-JCOO-CIVIL-EJN",
-   "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters. Priorities Civil Matters and EJN",
-   "status": "forthcoming",
-   "deadline": "2027-04-21",
-   "programme": "JUST",
-   "kind": "topic",
-   "budget": 5750000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/JUST-2027-JCOO-CIVIL-EJN"
-  },
-  {
-   "id": "JUST-2027-JCOO-CRIMINAL",
-   "title": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters. Priority Criminal Matters",
-   "status": "forthcoming",
-   "deadline": "2027-04-21",
-   "programme": "JUST",
-   "kind": "topic",
-   "budget": 5750000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/JUST-2027-JCOO-CRIMINAL"
   },
   {
    "id": "HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage",
@@ -5975,7 +5975,7 @@
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
    "count": 132,
-   "open": 110
+   "open": 113
   },
   {
    "slug": "international-cooperation",
