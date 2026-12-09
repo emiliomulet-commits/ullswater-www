@@ -17982,7 +17982,7 @@
 "acoes": [
 "Participação ativa, igualdade de oportunidades e não discriminação dos grupos vulneráveis"
 ],
-"alterado": "2026-11-23",
+"alterado": "2026-12-09",
 "codigo": "NORTE2030-2026-13",
 "decisao_dias": 60,
 "documentos": [
@@ -18040,11 +18040,16 @@
 "nome": "Norte2030_Aviso_InclusãoCultura_Nov2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F71ee75d5-1c8c-42a1-a7ef-25cc8ebeef68%2F6e562864-405f-4e7b-90f5-73b87dd7760f&filename=Norte2030_Aviso_Inclus%C3%A3oCultura_Nov2026.pdf"
+},
+{
+"nome": "Norte2030_Aviso_InclusãoCultura_dez2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F71ee75d5-1c8c-42a1-a7ef-25cc8ebeef68%2Fc0510cef-3edc-4025-acb3-3fafa3849d69&filename=Norte2030_Aviso_Inclus%C3%A3oCultura_dez2026.pdf"
 }
 ],
 "dotacao": 2000000,
 "estado_api": 7,
-"fim": "2026-12-15",
+"fim": "2026-12-30",
 "fundos": [
 "FSE+"
 ],
