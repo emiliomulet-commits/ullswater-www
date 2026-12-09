@@ -455,7 +455,7 @@ def header(themes, current):
 <hr><div class="lbl">Grants by theme</div>{tl}<a href="{C.CALLS}/theme/"><b>All themes →</b></a></div></div></div>
 <a href="{C.NEWS}/">News</a><a href="{C.EVENTS}/">Events</a><a class="nav-hl" href="/es/ayudas/" data-no-it>Grants in Spain</a><a class="nav-hl" href="/it/agevolazioni/" data-only-it>Grants in Italy</a><a href="/projects/"{cur('projects')}>Projects</a>
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('services')}>Services</button><div class="menu">
-<a href="{DATASPACES}"><b>Data Spaces: EU data rules &amp; AI agents</b></a><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/"{cur('courses')}>Executive courses</a></div></div><a href="/about/"{cur('about')}>About</a>
+<a href="{DATASPACES}"><b>Data Spaces: EU data rules &amp; AI agents</b></a><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/horizon-europe-consultant/">Horizon Europe consultant</a><a href="/eic-accelerator-consultant/">EIC Accelerator consultant</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/"{cur('courses')}>Executive courses</a></div></div><a href="/about/"{cur('about')}>About</a>
 </nav><a class="btn hide-m" href="{C.BOOK}" target="_blank" rel="noopener">Book a meeting</a>
 <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button></div></header>"""
 
@@ -1202,6 +1202,39 @@ def fund_matching(themes):
                 {"@context": "https://schema.org", "@type": "Service", "name": "EU Fund Matching", "provider": {"@id": BASE + "/#org"}, "areaServed": "Europe"})
 
 
+def programme_page(slug, themes):
+    """Service page for one programme (SEO audit Dec 2026, S-09): intent in the h1, scope, who it is for, process, the
+    European projects Ullswater takes part in, buyer questions, links to the related guides (S-10) and a Service schema."""
+    d = C.PROGRAMME_PAGES[slug]
+    path = f"/{slug}/"
+
+    def cards(items):
+        return "".join(f'<div class="card"><h3>{escape(t)}</h3><p>{escape(x)}</p></div>' for t, x in items)
+    steps = "".join(f'<div><b aria-hidden="true">{i}</b><strong>{escape(t)}</strong><span>{escape(x)}</span></div>' for i, (t, x) in enumerate(d["steps"], 1))
+    projects = "".join(f'<a class="card" href="{project_url(p)}"><span class="tag">{escape(p["programme"])}</span><h3>{escape(p["acronym"])}</h3>'
+                       f'<p>{escape(p["role"])}</p></a>' for p in C.PROJECTS if p.get("live"))
+    guide_names = {s_: t for s_, t, *_ in guides.GUIDES}
+    glinks = "".join(f'<li><a href="/guides/{g}/">{escape(guide_names.get(g, g))}: open calls and deadlines</a></li>' for g in d["guides"] if g in guide_names)
+    faq = "".join(f'<details class="mod"><summary>{escape(q)}</summary><p style="padding:0 22px 16px;margin:0;color:var(--muted)">{escape(a)}</p></details>' for q, a in d["faq"])
+    body = hero("Service", escape(d["title"]), escape(d["lead"]), crumbs(d["name"]),
+                actions=f'<a class="btn" href="{C.BOOK}" target="_blank" rel="noopener">Book a first call</a><a class="btn ghost" href="mailto:{C.EMAIL}">Email us</a>') + f"""
+<section class="band"><div class="wrap"><h2>What we do</h2><div class="grid g3">{cards(d["does"])}</div>
+<h3 style="margin-top:32px">What we do not do</h3><ul>{"".join(f"<li>{escape(x)}</li>" for x in d["doesnt"])}</ul></div></section>
+<section class="band alt"><div class="wrap"><h2>Who it is for</h2><div class="grid g3">{cards(d["who"])}</div></div></section>
+<section class="band"><div class="wrap"><h2>How we work</h2><div class="flow f4">{steps}</div></div></section>
+<section class="band alt"><div class="wrap"><h2>Who you work with</h2><p class="sub">{escape(C.TEAM)}</p>
+<p>The work is led by <a href="/about/#emilio-mulet">Emilio Mulet, Managing Partner</a>, from our offices in Madrid and Brussels.</p>
+<p><b>Our team:</b> {escape(", ".join(C.TEAM_MEMBERS))}.</p>
+<h3 style="margin-top:28px">European projects we take part in</h3><div class="grid g3">{projects}</div><p><a href="/projects/">All our European projects →</a></p></div></section>
+<section class="band"><div class="wrap"><h2>Open calls and deadlines</h2><p class="sub">Our data-driven guides list every open and forthcoming topic, updated daily from the European Commission.</p><ul>{glinks}</ul></div></section>
+<section class="band alt"><div class="wrap"><h2>Questions before you start</h2>{faq}</div></section>
+{cta("Tell us about your project", "A first call is free: we will tell you honestly whether the programme fits and what it would take.", "Book a first call")}"""
+    ld = [{"@context": "https://schema.org", "@type": "Service", "@id": BASE + path + "#service", "name": d["name"], "serviceType": d["name"],
+           "description": d["desc"], "provider": {"@id": BASE + "/#org"}, "areaServed": "Europe", "url": BASE + path},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]}]
+    return page(path, d["seo_title"], d["desc"], body, themes, "services", ld)
+
+
 def tender_readiness(themes, live=None):
     tn = (live or {}).get("tenders") or {}
     steps = "".join(f'<div><b aria-hidden="true">{i}</b><strong>{escape(t)}</strong><span>{escape(d)}</span></div>' for i, t, d in C.TR_STEPS)
@@ -1689,7 +1722,7 @@ def main():
         ag_cache = agevolazioni_it.load_cache()
     live["agevolazioni_it"] = agevolazioni_it.summary(ag_cache) if ag_cache.get("items") else None
     pages = {"/": home(live, themes, ayudas.summary(ay_cache)), "/investment-readiness/": investment_readiness(themes), "/eu-fund-matching/": fund_matching(themes),
-             "/strategic-positioning/": strategic_positioning(themes), "/tender-readiness/": tender_readiness(themes, live), "/about/": about(themes), "/courses/": courses(themes),
+             "/strategic-positioning/": strategic_positioning(themes), "/tender-readiness/": tender_readiness(themes, live), **{f"/{k}/": programme_page(k, themes) for k in C.PROGRAMME_PAGES}, "/about/": about(themes), "/courses/": courses(themes),
              "/privacy/": privacy(themes), "/legal/": legal(themes), "/accessibility/": accessibility(themes), "/projects/": projects_page(themes)}
     pages.update(archive_pages(themes))
     if live.get("calls"):

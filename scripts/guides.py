@@ -16,6 +16,20 @@ AUTHOR = {"@type": "Person", "@id": SITE + "/about/#emilio-mulet", "name": "Emil
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
+# SEO audit Dec 2026, S-10: the service page each guide links to, with a descriptive anchor
+_HE = ("/horizon-europe-consultant/", "Get help with your Horizon Europe proposal", "Our Horizon Europe consultancy",
+       "We help companies and research centres choose the right topic, build the consortium and write the proposal, up to grant preparation.")
+SERVICE = {
+    **{g: _HE for g in ("horizon-europe-cluster-1-health", "horizon-europe-cluster-2-culture-society", "horizon-europe-cluster-3-civil-security",
+                        "horizon-europe-cluster-4-digital-industry-space", "horizon-europe-cluster-5-climate-energy-mobility",
+                        "horizon-europe-cluster-6-food-environment", "eu-missions", "msca-erc-research-infrastructures")},
+    "european-innovation-council-eic": ("/eic-accelerator-consultant/", "Get help with your EIC application", "Our EIC Accelerator consultancy",
+                                        "We help start-ups and SMEs check their fit, write the short and full applications and prepare the interview."),
+    "_": ("/eu-fund-matching/", "Get help to apply", "Our EU Fund Matching service",
+          "We match your project with the right call and help you prepare a competitive application."),
+}
+
+
 def _pre(c, *p):
     i = (c.get("id") or "").upper()
     return any(i.startswith(x) for x in p)
@@ -110,10 +124,12 @@ def build(calls, calls_base, today=None):
                  f'<li><strong>{_fmt(nxt["deadline"]) if nxt else "—"}</strong>next deadline</li><li><strong>{_money(budget)}</strong>indicative budget</li></ul>')
         table = (f'<div style="overflow-x:auto"><table class="gt"><thead><tr><th>Call topic</th><th>Status</th><th>Deadline</th><th>Budget</th></tr></thead><tbody>{rows}</tbody></table></div>'
                  if rows else '<div class="panel"><p style="margin:0">No open or forthcoming calls in this group today. The list updates automatically every day.</p></div>')
+        svc_url, svc_label, svc_anchor, svc_text = SERVICE.get(slug, SERVICE["_"])  # S-10: each guide points to the service that sells it
         body = f"""<section class="hero sm"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a> › {escape(title)}</div>
 <p class="kicker">Data refreshed daily · Editorial review: {_fmt(REVIEWED.get(slug, REVIEWED_DEFAULT))}</p><h1>{escape(h1)}</h1><p class="lead">{escape(intro)}</p>{stats}
-<div class="actions"><a class="btn" href="{calls_base}/">Search all EU calls</a><a class="btn ghost" href="/eu-fund-matching/">Get help to apply</a></div></div></section>
+<div class="actions"><a class="btn" href="{calls_base}/">Search all EU calls</a><a class="btn ghost" href="{svc_url}">{escape(svc_label)}</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Upcoming deadlines</h2><p class="sub">Open and forthcoming topics, sorted by next deadline. Source: European Commission, EU Funding &amp; Tenders Portal. Data refreshed daily.</p>{table}
+<div class="panel" style="margin-top:40px"><h2 style="margin-top:0">How Ullswater can help with {escape(title.replace(" calls", ""))}</h2><p style="margin:0">{escape(svc_text)} <a href="{svc_url}">{escape(svc_anchor)} →</a></p></div>
 <h2 style="margin-top:48px">Frequently asked questions</h2>{faq_html}</div></section>"""
         jsonld = [{"@context": "https://schema.org", "@type": "Article", "@id": f"{SITE}/guides/{slug}/#article", "headline": h1[:110],
                    "author": AUTHOR, "publisher": {"@id": SITE + "/#org"}, "datePublished": REVIEWED_DEFAULT,
