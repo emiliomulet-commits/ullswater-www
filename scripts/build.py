@@ -418,6 +418,7 @@ ORG = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": 
                       "Public procurement", "Public tenders in Spain and the EU", "Contratación pública", "Licitaciones públicas", "Ley 9/2017 de Contratos del Sector Público (LCSP)",
                       "Plataforma de Contratación del Sector Público", "TED (Tenders Electronic Daily)", "European Single Procurement Document (ESPD / DEUC)", "Bid / no-bid analysis", "Tender writing"],
        "sameAs": ["https://www.wikidata.org/wiki/Q142106306", LINKEDIN, YOUTUBE, C.CALLS + "/", C.TENDERS + "/", C.NEWS + "/", C.EVENTS + "/"]}
+ORG_REF = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": BASE + "/#org", "name": "Ullswater Investments", "url": BASE + "/"}
 WEBSITE = {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Ullswater Investments · EU Funding Advisors",
            "inLanguage": ["en", "es"], "publisher": {"@id": BASE + "/#org"}}
 
@@ -653,12 +654,81 @@ ULANG = _ulang()
 CHAT_WIDGET = '<script src="https://api.ullswaterinvestments.com/widget.js" defer data-site="www"></script>'
 
 
-def _cut(text, limit):
-    """Cut at the last word that fits and add an ellipsis (what Google would show anyway)."""
+# SEO audit Dec 2026, S-01: titles and descriptions that fit by design, never cut with «…» in the middle of a phrase
+_STOP = set("""a al and as at by con da das de del della delle dei degli di do dos e el em en for from in la las le lo los na nas no nos o of on or
+os para per pela pelo por sul sulla the to un una uno y""".split())
+
+
+def _tidy(t):
+    """Drop dangling words and punctuation at the end of a shortened phrase («… ayudas para la» → «… ayudas»)."""
+    words = t.rstrip(" ,;:·|–-—(/").split(" ")
+    while len(words) > 1 and (words[-1].lower().strip(",.;:") in _STOP or words[-1] in ("–", "-", "·", "|", "(", "—")):
+        words.pop()
+    t = " ".join(words).rstrip(" ,;:·|–-—(/")
+    return t + ")" if t.count("(") > t.count(")") else t
+
+
+def fit_title(text, limit=65):
+    """Longest version of the title that fits, built from its own parts: first the brand and other trailing « | » parts go,
+    then parenthetical asides, then the trailing parts after « · », « – », «: » or «, »; only as a last resort the phrase is
+    shortened at a word boundary. No ellipsis."""
+    text = re.sub(r"\s+", " ", text).strip()
     if len(text) <= limit:
         return text
-    cut = text[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:·|–-")
-    return cut + "…"
+    parts = text.split(" | ")
+    while len(parts) > 1 and len(" | ".join(parts)) > limit:
+        parts.pop()
+    t = " | ".join(parts)
+    if len(t) <= limit:
+        return t
+    t2 = re.sub(r"\s*\([^()0-9]*\)", "", t).strip()  # asides go; codes and years in brackets stay
+    if t2 and len(t2) <= limit:
+        return t2
+    t = t2 or t
+    word_cut = _tidy(t[:limit + 1].rsplit(" ", 1)[0])
+    for sep in (" · ", " – ", " — ", " - ", ": ", ", "):
+        segs = t.split(sep)
+        while len(segs) > 1 and len(sep.join(segs)) > limit:
+            segs.pop()
+        # whole parts read better, but not at the price of most of the title (similar calls would end up with the same one)
+        if len(sep.join(segs)) <= limit and len(sep.join(segs)) >= len(word_cut) * 0.8:
+            return _tidy(sep.join(segs))
+    return word_cut
+
+
+def fit_desc(text, limit=160):
+    """Whole sentences that fit; otherwise the clauses up to the last comma or semicolon that fits, closed with a full stop;
+    only as a last resort a cut at a word boundary. No ellipsis. Abbreviations («L.r. 25», «n. 4», «Int. 3.4.1») are not
+    taken as the end of a sentence."""
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    sents = re.split(r"(?<=[a-zà-ÿ)»\"]{3}[.!?])\s+(?=[A-ZÁÉÍÓÚÀÈÌÒÙÂÊÔÃÕÇÑ¿¡«\"])", text)
+    out = ""
+    for x in sents:
+        if len(out + (" " if out else "") + x) > limit:
+            break
+        out += (" " if out else "") + x
+    first = text[:limit - 1]
+
+    def clause(minimum):
+        for sep in ("; ", ", ", " – ", ": "):
+            i = first.rfind(sep)
+            if i >= minimum:
+                return _tidy(first[:i]) + "."
+        return ""
+    for minimum in (100, 60):
+        if len(out) >= minimum:
+            return out
+        c = clause(minimum)
+        if c:
+            return c
+    return _tidy(first.rsplit(" ", 1)[0]) + "."
+
+
+def _cut(text, limit):
+    """Fit a title (limit up to 100) or a description to `limit` characters without cutting a phrase with «…»."""
+    return fit_desc(text, limit) if limit > 100 else fit_title(text, limit)
 
 
 def trim_meta(site):
@@ -725,7 +795,8 @@ def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=Tru
     it_link = "".join(f'<a href="/{l}{path}" hreflang="{l}" lang="{l}" data-lang="{l}">{l.upper()}</a>' for l, on in INTL_LIVE.items() if on)
     switch = (f'<nav class="lang" aria-label="Language"><a href="{path}" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a>'
               f'<a href="/es{path}" hreflang="es" lang="es" data-lang="es">ES</a>{it_link}</nav>' if bilingual else "")
-    lds = [ORG] + ([WEBSITE] if path == "/" else []) + (jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else [])
+    # S-12: the full organisation entity only on the home and about pages; elsewhere a reference to it by @id
+    lds = [ORG if path in ("/", "/about/") else ORG_REF] + ([WEBSITE] if path == "/" else []) + (jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else [])
     bc = breadcrumb_ld(path, title)
     if bc and not any(isinstance(x, dict) and x.get("@type") == "BreadcrumbList" for x in lds):
         lds.append(bc)
@@ -736,7 +807,7 @@ def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=Tru
 <meta property="og:type" content="website"><meta property="og:site_name" content="Ullswater Investments · EU Funding Advisors"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{canon}"><meta property="og:locale" content="en_GB"><meta property="og:image" content="{BASE}/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Ullswater Investments · EU Funding Advisors"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{BASE}/assets/og.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="EU Funding News" href="{C.NEWS}/feed.xml">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v={VER}"><script type="application/ld+json">{json.dumps(lds if len(lds) > 1 else ORG, ensure_ascii=False)}</script></head><body>
+<link rel="stylesheet" href="/assets/site.css?v={VER}"><script type="application/ld+json">{json.dumps(lds if len(lds) > 1 else lds[0], ensure_ascii=False)}</script></head><body>
 <a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", (f'<a href="{C.TENDERS}/it/italia/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "") + f'<a href="{pt_tenders()}" data-only-pt>Public tenders in Portugal</a><a href="/#interreg-es-pt" data-only-pt>Interreg Spain-Portugal</a>')}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
 
 
@@ -1297,6 +1368,23 @@ def es_breadcrumbs(h, lang="es"):
     return h[:m.start(1)] + json.dumps(lds, ensure_ascii=False) + h[m.end(1):]
 
 
+def _hold_untranslated(out, src, translate, t, lang):
+    """SEO audit Dec 2026, S-15: a translated page that still has English text (no API key, or the API failed) is published
+    with noindex,follow, so it stays out of the index and the sitemap until the next build translates it."""
+    if not t.missing:
+        return out
+    left, held = dict(t.missing), []
+    for p, h in src.items():
+        t.missing = {}
+        out[p] = translate(h, p)
+        if t.missing:
+            out[p] = _set_noindex(out[p])
+            held.append(p)
+    t.missing = left
+    print(f"{lang}: {len(held)} pages with untranslated text held out of the index:", ", ".join(held[:8]) + (" …" if len(held) > 8 else ""))
+    return out
+
+
 def build_es(pages, live=None):
     """Write the Spanish twin of every page under /es/. New texts are translated with the API when a key is available."""
     t = i18n.Translator()
@@ -1312,6 +1400,7 @@ def build_es(pages, live=None):
     if t.missing and i18n.translate_missing(t):
         t.missing = {}
         out = {p: i18n.to_es(h, p, es_paths, t) for p, h in pages.items()}
+    out = _hold_untranslated(out, pages, lambda h, p: i18n.to_es(h, p, es_paths, t), t, "es")
     out = {p: es_breadcrumbs(h) for p, h in out.items()}
     for p, h in out.items():
         d = SITE / "es" / p.strip("/")
@@ -1351,6 +1440,7 @@ def build_intl(pages, lang="it"):
     if t.missing and i18n.translate_missing(t):
         t.missing = {}
         out = {p: i18n.to_lang(h, p, paths, t, lang) for p, h in src.items()}
+    out = _hold_untranslated(out, src, lambda h, p: i18n.to_lang(h, p, paths, t, lang), t, lang)
     out = {p: es_breadcrumbs(h, lang) for p, h in out.items()}
     for p, h in out.items():
         d = SITE / lang / p.strip("/")
