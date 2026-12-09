@@ -2,7 +2,7 @@ name: Capturas para el informe técnico (rama, solo lectura)
 on:
   push:
     branches: [claude/project-thread-6ssdlb]
-    paths: ["scripts/capturas_informe2.mjs", "scripts/sondas_informe2.sh"]
+    paths: ["scripts/capturas_informe3.mjs"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,8 +18,7 @@ jobs:
           npm install --no-save --no-package-lock playwright@1
           npx playwright install --with-deps chromium
           sudo apt-get install -y dnsutils >/dev/null 2>&1 || true
-      - run: bash scripts/sondas_informe2.sh
-      - run: node scripts/capturas_informe2.mjs
+      - run: node scripts/capturas_informe3.mjs
       - name: Guardar en la rama
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
