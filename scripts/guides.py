@@ -149,6 +149,120 @@ EXTRA = {
              "You first submit a short proposal of about 10 pages. Only the proposals that pass are invited to submit a full proposal in the second stage."),
         ],
     },
+    "horizon-europe-cluster-4-digital-industry-space": {
+        "sections": [
+            ("What Cluster 4 Digital, Industry and Space funds",
+             "<p>Cluster 4 is the part of Horizon Europe that funds research and innovation in digital technologies, industry and space, "
+             "with the aim of making Europe more competitive and less dependent on others in key technologies. "
+             "The 2026–2027 work programme groups its topics in these destinations:</p>"
+             '<div style="overflow-x:auto"><table class="gt"><thead><tr><th>Destination</th><th>What it covers</th></tr></thead><tbody>'
+             "<tr><td>Leadership in materials and production for Europe</td><td>Advanced materials, manufacturing, the circular economy and raw materials</td></tr>"
+             "<tr><td>Data services and trustworthy artificial intelligence</td><td>Data infrastructure and data access, trustworthy AI, its deployment and the computing behind it</td></tr>"
+             "<tr><td>Strategic autonomy in digital and emerging enabling technologies</td><td>Quantum, photonics, semiconductors and other emerging technologies</td></tr>"
+             "<tr><td>Space-based infrastructure, services, applications and data</td><td>Access to space, Earth observation, satellite communications and space-grade components</td></tr>"
+             "<tr><td>Digital and industrial technologies for human-centric innovation</td><td>Virtual worlds, Web 4.0, robotics and other technologies centred on people</td></tr>"
+             "</tbody></table></div>"
+             "<p>This guide also lists the calls of the EuroHPC, Chips and Smart Networks and Services (SNS) joint undertakings, which have their own rules and funding rates.</p>"),
+            ("Who can apply",
+             "<ul><li><b>A consortium is required.</b> Most topics need at least three independent organisations, each in a different country: "
+             "one in an EU Member State and two more in other Member States or Associated Countries. Some topics add conditions, so read the topic text.</li>"
+             "<li><b>Who takes part:</b> companies of any size, research centres, universities, technology providers, end users and public authorities. "
+             "Companies, and SMEs in particular, are expected to lead the use of the results: many topics ask for industrial partners and pilots.</li>"
+             "<li><b>Funding rate:</b> up to 100% of eligible costs in Research and Innovation Actions (RIA) and Coordination and Support Actions (CSA). "
+             "In Innovation Actions (IA), companies receive up to 70% and non-profit organisations up to 100%.</li>"
+             "<li><b>Technology readiness:</b> each topic states the Technology Readiness Level (TRL) the project should reach. RIAs usually start lower and IAs "
+             "end closer to the market, with pilots and demonstrators.</li></ul>"),
+            ("How proposals are evaluated",
+             "<p>Independent experts score each proposal from 0 to 5 on three criteria:</p><ul>"
+             "<li><b>Excellence:</b> clear objectives, a sound methodology and ambition beyond the state of the art.</li>"
+             "<li><b>Impact:</b> a credible path to the expected outcomes written in the topic, and measures to use and communicate the results.</li>"
+             "<li><b>Quality and efficiency of the implementation:</b> the work plan, the resources and the right partner for each task.</li></ul>"
+             "<p>The minimum is usually 3 per criterion and 10 out of 15 overall, but only proposals well above it are funded.</p>"),
+            ("Common mistakes that cost points",
+             "<ul><li>Proposing the technology you have instead of answering the expected outcomes of the topic.</li>"
+             "<li>No industrial end users or pilot sites, when the topic asks for deployment or demonstration.</li>"
+             "<li>Ignoring the TRL the topic expects at the start and at the end of the project.</li>"
+             "<li>A vague plan for exploitation, standards and open source, which evaluators look for in digital topics.</li>"
+             "<li>Leaving out data management, ethics and, for AI, trustworthiness, which most Cluster 4 proposals must address.</li></ul>"),
+            ("How to prepare a Cluster 4 proposal",
+             "<ol><li><b>Choose the topic</b> and check your idea against its expected outcomes, scope and TRL.</li>"
+             "<li><b>Build the consortium</b> with research, industrial partners and end users.</li>"
+             "<li><b>Write the proposal</b> with a clear path from results to market or deployment.</li>"
+             "<li><b>Get an independent review</b> against the evaluation criteria.</li>"
+             "<li><b>Submit at least 48 hours before the deadline</b> on the EU Funding &amp; Tenders Portal.</li></ol>"),
+            ("Support in Spain",
+             "<p>Applicants from Spain can get free advice from the Horizon Europe National Contact Points coordinated by CDTI. "
+             "Ullswater Investments, EU funding advisors in Madrid and Brussels, helps companies and research groups choose the topic, "
+             'build the consortium and write and review the proposal. <a href="/horizon-europe-consultant/">See our Horizon Europe consultancy</a>.</p>'),
+        ],
+        "faq": [
+            ("What is Horizon Europe Cluster 4?",
+             "It is the part of Horizon Europe that funds research and innovation in digital technologies, industry and space: AI and data, semiconductors, quantum, advanced materials, manufacturing and space."),
+            ("Can a single company apply to Cluster 4?",
+             "Usually not. Most topics require a consortium of at least three independent organisations from three different countries, one of them in an EU Member State."),
+            ("What is the difference between an RIA and an IA?",
+             "A Research and Innovation Action (RIA) develops new knowledge or technology and is funded up to 100%. An Innovation Action (IA) is closer to the market, with pilots and demonstrators, and funds companies up to 70%."),
+            ("Are the joint undertakings part of Cluster 4?",
+             "They are separate partnerships with their own calls and rules, but their topics are close to Cluster 4, so this guide lists the EuroHPC, Chips and SNS calls too."),
+        ],
+    },
+    "horizon-europe-cluster-5-climate-energy-mobility": {
+        "sections": [
+            ("What Cluster 5 Climate, Energy and Mobility funds",
+             "<p>Cluster 5 is the part of Horizon Europe that funds research and innovation for climate neutrality: climate science, clean energy "
+             "and clean, smart transport. The 2026–2027 work programme is organised in six destinations:</p>"
+             '<div style="overflow-x:auto"><table class="gt"><thead><tr><th>Destination</th><th>What it covers</th></tr></thead><tbody>'
+             "<tr><td>1. Climate sciences and responses for the transformation towards climate neutrality</td><td>Climate change, its impacts and risks, and tools for mitigation and adaptation decisions</td></tr>"
+             "<tr><td>2. Cross-sectoral solutions for the climate transition</td><td>Solutions that cut across energy and transport, such as batteries and clean hydrogen uses</td></tr>"
+             "<tr><td>3. Sustainable, secure and competitive energy supply</td><td>Renewable energy, smart energy systems, grids and storage</td></tr>"
+             "<tr><td>4. Efficient, sustainable and inclusive energy use</td><td>Energy efficiency in buildings and industry</td></tr>"
+             "<tr><td>5. Clean and competitive solutions for all transport modes</td><td>Zero-emission road, waterborne and air transport</td></tr>"
+             "<tr><td>6. Safe, resilient transport and smart mobility services for passengers and goods</td><td>Multimodal, connected and automated mobility, logistics and transport safety</td></tr>"
+             "</tbody></table></div>"
+             "<p>This guide also lists the calls of the related partnerships (Clean Hydrogen, Clean Aviation, Europe's Rail, SESAR and connected and automated mobility), which have their own rules.</p>"),
+            ("Who can apply",
+             "<ul><li><b>A consortium is required.</b> Most topics need at least three independent organisations, each in a different country: "
+             "one in an EU Member State and two more in other Member States or Associated Countries. Some topics add conditions, so read the topic text.</li>"
+             "<li><b>Who takes part:</b> companies of any size, research centres, universities, technology providers, end users and public authorities. "
+             "Energy companies, manufacturers, transport operators, cities and regions often take part as industrial partners, pilot sites or end users.</li>"
+             "<li><b>Funding rate:</b> up to 100% of eligible costs in Research and Innovation Actions (RIA) and Coordination and Support Actions (CSA). "
+             "In Innovation Actions (IA), companies receive up to 70% and non-profit organisations up to 100%.</li>"
+             "<li><b>Technology readiness:</b> each topic states the Technology Readiness Level (TRL) the project should reach. RIAs usually start lower and IAs "
+             "end closer to the market, with pilots and demonstrators.</li></ul>"),
+            ("How proposals are evaluated",
+             "<p>Independent experts score each proposal from 0 to 5 on three criteria:</p><ul>"
+             "<li><b>Excellence:</b> clear objectives, a sound methodology and ambition beyond the state of the art.</li>"
+             "<li><b>Impact:</b> a credible path to the expected outcomes written in the topic, and measures to use and communicate the results.</li>"
+             "<li><b>Quality and efficiency of the implementation:</b> the work plan, the resources and the right partner for each task.</li></ul>"
+             "<p>The minimum is usually 3 per criterion and 10 out of 15 overall, but only proposals well above it are funded.</p>"),
+            ("Common mistakes that cost points",
+             "<ul><li>Describing a technology without showing how it cuts emissions or energy use, with numbers the evaluators can check.</li>"
+             "<li>Demonstration topics without real demonstration sites, operators or cities committed in the consortium.</li>"
+             "<li>Forgetting the social side: affordability, acceptance and the people affected by the transition.</li>"
+             "<li>No plan for replication or market uptake after the project.</li>"
+             "<li>Starting too late. A competitive Cluster 5 proposal needs three to four months of work.</li></ul>"),
+            ("How to prepare a Cluster 5 proposal",
+             "<ol><li><b>Choose the topic</b> and check your idea against its expected outcomes, scope and TRL.</li>"
+             "<li><b>Build the consortium</b> with technology partners, demonstration sites and end users.</li>"
+             "<li><b>Write the proposal</b> with measurable climate and energy impact.</li>"
+             "<li><b>Get an independent review</b> against the evaluation criteria.</li>"
+             "<li><b>Submit at least 48 hours before the deadline</b> on the EU Funding &amp; Tenders Portal.</li></ol>"),
+            ("Support in Spain",
+             "<p>Applicants from Spain can get free advice from the Horizon Europe National Contact Points coordinated by CDTI. "
+             "Ullswater Investments, EU funding advisors in Madrid and Brussels, helps companies and research groups choose the topic, "
+             'build the consortium and write and review the proposal. <a href="/horizon-europe-consultant/">See our Horizon Europe consultancy</a>.</p>'),
+        ],
+        "faq": [
+            ("What is Horizon Europe Cluster 5?",
+             "It is the part of Horizon Europe that funds research and innovation for climate neutrality: climate science, renewable energy, energy efficiency, batteries and clean, smart transport."),
+            ("Can a single company apply to Cluster 5?",
+             "Usually not. Most topics require a consortium of at least three independent organisations from three different countries, one of them in an EU Member State."),
+            ("Can cities and regions take part?",
+             "Yes. Public authorities often join as demonstration sites or end users, especially in energy and mobility topics."),
+            ("Are the transport and hydrogen partnerships part of Cluster 5?",
+             "They are separate partnerships with their own calls and rules, but their topics are close to Cluster 5, so this guide lists their calls too."),
+        ],
+    },
 }
 
 
