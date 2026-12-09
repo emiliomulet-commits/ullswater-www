@@ -314,6 +314,17 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
     forme = sorted({f for v in live for f in v["forme"]})
     obiettivi = sorted({o for v in live for o in v["obiettivi"]})
 
+    # S-05: a scheda is indexable only if it is open or scheduled, names the body that runs it and has its own text
+    import hubs
+
+    def indexable(v):
+        return v["stato"] != "chiuso" and bool(v["ente"]) and len((items[v["id"]].get("descrizione") or "").split()) >= hubs.MIN_WORDS
+    idx = sorted((v for v in allv if indexable(v)), key=lambda v: (v["chiusura"] or "9999", v["titolo"]))
+
+    def li(v):
+        return (v["url"], v["titolo"], f'{v["ente"] or ""} · ' + (f'scade il {fdate(v["chiusura"])}' if v["chiusura"] else "a sportello"))
+    print(f"agevolazioni_it: {len(idx)} of {len(live)} open or scheduled schede indexable")
+
     def regs_nav(cur=""):
         return ('<nav class="ag-regs" aria-label="Agevolazioni per regione">' + "".join(
             f'<a href="/it/agevolazioni/{slug(r)}/"{" aria-current=page" if r == cur else ""}>{escape(r)}<span>{counts[r]}</span></a>' for r in REGIONS) + "</nav>")
@@ -326,6 +337,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
                f"Quali agevolazioni ci sono per le imprese in {reg}?" if reg else "Come funziona il catalogo Incentivi Italia?"]
         ctx = '<script type="application/json" id="uaa-ctx">' + json.dumps({"sugerite": sug, "suggested": sug}, ensure_ascii=False) + "</script>"
         reg_opts = "".join(f"<option{' selected' if r == reg else ''}>{escape(r)}</option>" for r in REGIONS)
+        full = hubs.paginate(doc, path, h1, [li(v) for v in idx if not reg or v["regione"] == reg], "it", "ag-hero", crumbs)  # S-07
         body = f"""<section class="ag-hero"><div class="wrap"><div class="crumbs">{crumbs}</div>
 <h1>{escape(h1)}</h1><p class="lead">{lead}</p>
 <ul class="ag-stats"><li><b>{len(o)}</b>agevolazioni aperte</li><li><b>{sum(1 for v in o if v["imprese"])}</b>per imprese</li><li><b>{sum(1 for v in o if "Contributo/Fondo perduto" in v["forme"])}</b>a fondo perduto</li><li><b>{sum(1 for v in o if not v["chiusura"])}</b>a sportello</li><li><b>{sum(1 for v in lv if v["stato"] == "in arrivo")}</b>in arrivo</li></ul>
@@ -341,7 +353,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
 <label for="f-sort">Ordina<select id="f-sort"><option value="fim">Scadenza più vicina</option><option value="dot">Stanziamento maggiore</option></select></label></div>
 <div class="ag-bar"><h2 id="rt">Agevolazioni aperte <span id="n">({len(o)})</span></h2><button class="ag-b" id="reset" type="button">Azzera i filtri</button></div>
 <div class="ag-list" id="list">{"".join(card_html(v, today) for v in o[:24])}</div><div class="ag-more"><button class="ag-b" id="more" type="button">Mostra altre</button></div>
-<p class="ag-src">Bandi europei: <a href="https://calls.ullswaterinvestments.com/">bandi UE aperti</a>. Gare d'appalto: <a href="https://tenders.ullswaterinvestments.com/it/italia/">gare d'appalto in Italia</a>. <a href="/it/agevolazioni/agevolazioni.json">Dati in JSON</a>.</p>
+{full}<p class="ag-src">Bandi europei: <a href="https://calls.ullswaterinvestments.com/">bandi UE aperti</a>. Gare d'appalto: <a href="https://tenders.ullswaterinvestments.com/it/italia/">gare d'appalto in Italia</a>. <a href="/it/agevolazioni/agevolazioni.json">Dati in JSON</a>.</p>
 {src_note}</div>{help_band}
 <script>{{const DATA={data};const TODAY="{today}";const REG="{escape(reg)}";
 {JS}}}</script>"""
@@ -400,6 +412,9 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
             links += f'<a class="ag-b" href="{escape(x["link_domande"])}" target="_blank" rel="noopener nofollow">Piattaforma per la domanda ↗</a>'
         links += f'<a class="ag-b" href="{CATALOGO}" target="_blank" rel="noopener">Catalogo Incentivi Italia ↗</a>'
         reg_link = f'/it/agevolazioni/{slug(v["regione"])}/' if v["regione"] in REGIONS else "/it/agevolazioni/"
+        ob = set(v["obiettivi"])
+        sim = hubs.similar(v["url"], [li(w) for w in idx if w["regione"] == v["regione"]]
+                           + [li(w) for w in idx if w["regione"] != v["regione"] and ob & set(w["obiettivi"])], "it")  # S-07
         body = (f'<section class="ag-hero"><div class="wrap"><div class="crumbs"><a href="/it/">Home</a> › <a href="/it/agevolazioni/">Agevolazioni in Italia</a> › '
                 + (f'<a href="{reg_link}">{escape(v["regione"])}</a> › ' if v["regione"] in REGIONS else "") + f'Scheda</div>'
                 f'<h1 style="font-size:34px">{escape(v["titolo"])}</h1><p class="lead">{escape(v["ente"] or "—")} · {escape(v["regione"])}</p></div></section>'
@@ -407,7 +422,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
                 + ('<p class="ag-closed">Questa agevolazione è chiusa. Veda le <a href="/it/agevolazioni/">agevolazioni aperte</a> o ci chieda di avvisarla della prossima.</p>' if closed else "")
                 + (f'<p class="ag-soon">Questa agevolazione apre il {fdate(v["apertura"])}. Può già preparare la domanda.</p>' if soon else "")
                 + f'<div class="ag-tags" style="margin-bottom:12px">{tags_html(v)}</div><table class="ag-kv"><tbody>{"".join(f"<tr><th scope=row>{k}</th><td>{val}</td></tr>" for k, val in rows)}</tbody></table>'
-                + desc_html + ask + f'<div class="ag-links" style="margin-top:18px">{links}</div>' + f'{src_note}</div>'
+                + desc_html + ask + f'<div class="ag-links" style="margin-top:18px">{links}</div>' + sim + f'{src_note}</div>'
                 f'<aside class="ag-side"><div class="ag-m">{"Stato" if closed else "Scadenza"}</div><div class="big">{escape(fdate(v["chiusura"]) if v["chiusura"] else "Aperto")}</div>'
                 f'<div class="ag-m">{escape(pz)}</div><div class="ag-m">Agevolazione massima</div><div class="big" style="font-size:22px">{eur(v["agev_max"])}</div>'
                 f'<a class="ag-b p" href="{book}" target="_blank" rel="noopener">Vi aiutiamo a preparare la domanda</a><a class="ag-b" href="mailto:{email}?subject={urllib.parse.quote("Agevolazione " + v["id"])}">{email}</a>'
@@ -416,7 +431,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         first = re.sub(r"^Cos'è\s+", "", (x.get("descrizione") or "")).strip()
         desc = f"{v['titolo']}: {first[:180]}… {pz}. {', '.join(FORMA_SHORT.get(f, f) for f in v['forme'][:2])}."[:300]
         its = [("Home", "/it/"), ("Agevolazioni in Italia", "/it/agevolazioni/")] + ([(v["regione"], reg_link)] if v["regione"] in REGIONS else []) + [(v["titolo"][:60], v["url"])]
-        doc(v["url"], f"{v['titolo'][:80]} | Agevolazioni in Italia · Ullswater", desc, body, [bc(its), grant_ld(v, x, base)], ctx, noindex=closed)  # S-06
+        doc(v["url"], f"{v['titolo'][:80]} | Agevolazioni in Italia · Ullswater", desc, body, [bc(its), grant_ld(v, x, base)], ctx, noindex=not indexable(v))  # S-05, S-06
 
     out = site_dir / "it" / "agevolazioni" / "agevolazioni.json"
     out.write_text(json.dumps(
