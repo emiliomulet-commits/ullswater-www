@@ -1,0 +1,39 @@
+name: Capturas para el informe técnico (rama, solo lectura)
+on:
+  push:
+    branches: [claude/project-thread-6ssdlb]
+    paths: [".github/workflows/capturas-informe.yml", "scripts/capturas_informe.mjs", "scripts/sondas_informe.sh"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  capturas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: |
+          npm install --no-save --no-package-lock playwright@1 lighthouse@12 chrome-launcher@1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y dnsutils >/dev/null 2>&1 || true
+      - run: bash scripts/sondas_informe.sh
+      - run: node scripts/capturas_informe.mjs
+      - name: Lighthouse (4 categorías)
+        run: |
+          O=reports/informe-2026-12-09/lighthouse; mkdir -p $O
+          CHROME=$(node -e "console.log(require('playwright').chromium.executablePath())")
+          i=0
+          for u in https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/es/ https://calls.ullswaterinvestments.com/ https://calls.ullswaterinvestments.com/call/sos2learndbs-46939903/ https://tenders.ullswaterinvestments.com/es/ https://tenders.ullswaterinvestments.com/es/portugal/licitacion/461527/ https://news.ullswaterinvestments.com/ https://events.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/it/agevolazioni/incentivo/113827-regione-lombardia-piani-di-manutenzione-programmata-delle-aler-2026-20/; do
+            i=$((i+1)); CHROME_PATH=$CHROME npx lighthouse "$u" --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=/tmp/lh$i.json || continue
+            node -e '
+              const r=require("/tmp/lh'$i'.json");const c={};for(const[k,v] of Object.entries(r.categories))c[k]=Math.round(v.score*100);
+              const fall=Object.values(r.audits).filter(a=>a.score!==null&&a.score<0.9&&a.scoreDisplayMode!=="informative"&&a.scoreDisplayMode!=="notApplicable").map(a=>({id:a.id,t:a.title,s:a.score,d:a.displayValue||"",n:(a.details&&a.details.items||[]).slice(0,4).map(x=>JSON.stringify(x).slice(0,220))}));
+              const m=k=>r.audits[k]&&r.audits[k].numericValue;
+              require("fs").writeFileSync("'$O'/lh'$i'.json",JSON.stringify({url:r.finalDisplayedUrl,cat:c,lcp:m("largest-contentful-paint"),fcp:m("first-contentful-paint"),tbt:m("total-blocking-time"),cls:m("cumulative-layout-shift"),si:m("speed-index"),peso:m("total-byte-weight"),fallos:fall},null,1));'
+          done
+      - name: Guardar en la rama
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add reports/informe-2026-12-09 && git commit -m "Informe técnico: capturas y medidas en vivo [skip ci]" && git push || echo "nada"
