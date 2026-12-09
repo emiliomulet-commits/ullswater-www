@@ -3759,7 +3759,7 @@
 "acoes": [
 "Adaptação às alterações climáticas"
 ],
-"alterado": "2026-11-10",
+"alterado": "2026-12-09",
 "codigo": "ALGARVE-2025-22",
 "decisao_dias": 60,
 "documentos": [
@@ -9612,7 +9612,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-08-10",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2024-15",
 "decisao_dias": 100,
 "documentos": [
@@ -9811,7 +9811,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-10-29",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2024-31",
 "decisao_dias": 100,
 "documentos": [
@@ -10107,7 +10107,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-10-29",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2024-34",
 "decisao_dias": 100,
 "documentos": [
@@ -10602,7 +10602,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-10-29",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2024-56",
 "decisao_dias": 100,
 "documentos": [
@@ -10704,7 +10704,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-10-29",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2024-57",
 "decisao_dias": 110,
 "documentos": [
@@ -11522,7 +11522,7 @@
 "acoes": [
 "Habitação social (RSO4.7)"
 ],
-"alterado": "2026-09-18",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2026-18",
 "decisao_dias": 100,
 "documentos": [
@@ -11599,7 +11599,7 @@
 "acoes": [
 "Habitação social (RSO5.3)"
 ],
-"alterado": "2026-10-29",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2026-19",
 "decisao_dias": 100,
 "documentos": [
@@ -11923,7 +11923,7 @@
 "acoes": [
 "Habitação a custos acessíveis (RSO5.3)"
 ],
-"alterado": "2026-10-08",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2026-24",
 "decisao_dias": 100,
 "documentos": [
@@ -11995,7 +11995,7 @@
 "acoes": [
 "Habitação a custos acessíveis (RSO4.7)"
 ],
-"alterado": "2026-09-22",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2026-25",
 "decisao_dias": 100,
 "documentos": [
@@ -12067,7 +12067,7 @@
 "acoes": [
 "Alojamento para estudantes do ensino superior (RSO4.7)"
 ],
-"alterado": "2026-09-22",
+"alterado": "2026-12-09",
 "codigo": "CENTRO2030-2026-26",
 "decisao_dias": 100,
 "documentos": [
@@ -14675,7 +14675,7 @@
 "acoes": [
 "Compensações para mitigar perturbações significativas de mercado"
 ],
-"alterado": "2026-11-23",
+"alterado": "2026-12-09",
 "codigo": "MAR2030-2026-31",
 "decisao_dias": 60,
 "documentos": [
@@ -14688,11 +14688,16 @@
 "nome": "MAR2030-2026-31 - 1ª Republicação.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F54ab2d5c-79c7-4662-9d20-bd719a20eb37%2F6605fa79-28aa-46e2-93c9-3be720bf7d4b&filename=MAR2030-2026-31+-+1%C2%AA+Republica%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "MAR2030-2026-31 2. Republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F54ab2d5c-79c7-4662-9d20-bd719a20eb37%2F73399b28-2f13-4622-973a-a608521670c1&filename=MAR2030-2026-31+2.+Republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 3000000,
 "estado_api": 7,
-"fim": "2026-12-10",
+"fim": "2026-12-18",
 "fundos": [
 "FEAMPA"
 ],
