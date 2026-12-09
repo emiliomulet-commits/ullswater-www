@@ -687,6 +687,23 @@ BOOK_NOTE = {"es": "Se abre la agenda de Outlook en otra pestaña", "it": "Si ap
              "pt": "Abre a agenda do Outlook noutro separador", "en": "Opens our Outlook booking page in a new tab"}
 
 
+def add_rum(site):
+    """Audit S-14: real-user Core Web Vitals on every page (/assets/rum.js = web-vitals + scripts/rum.js, sent to the
+    ullswater-ai Worker). Redirect stubs and pages without a body are left alone."""
+    js = (ROOT / "content" / "vendor" / "web-vitals.iife.js").read_text(encoding="utf-8") + "\n" + \
+        (ROOT / "scripts" / "rum.js").read_text(encoding="utf-8")
+    (site / "assets" / "rum.js").write_text(js, encoding="utf-8")
+    tag = f'<script src="/assets/rum.js?v={VER}" defer></script>'
+    n = 0
+    for f in site.rglob("*.html"):
+        s = f.read_text(encoding="utf-8")
+        if "/assets/rum.js" in s or "</body>" not in s or 'http-equiv="refresh"' in s:
+            continue
+        f.write_text(s.replace("</body>", tag + "</body>", 1), encoding="utf-8")
+        n += 1
+    return n
+
+
 def mark_booking_links(site):
     """Audit item 19: every link to the Outlook booking page says, before the click, that it opens in another tab
     (↗ after the text and a title the screen readers and the mouse show)."""
@@ -1595,6 +1612,7 @@ def main():
     print(f"Portuguese site: {pt_count} pages, {pt_missing} texts still in English, live={PT_LIVE}")
     print("titles and descriptions shortened:", trim_meta(SITE))
     print("booking links marked (opens in a new tab):", mark_booking_links(SITE))
+    print("pages with real-user measurement (rum.js):", add_rum(SITE))
     # Private, unlisted pages (noindex, not in the sitemap, not translated, not in llms.txt), copied as they are, e.g. the
     # questionnaire for Gianluca Tomasello (Dec 2026) at /privado/cuestionario-tjp7byrhdxbz/ (answers via the ullswater-fichas Worker, /cuest).
     if (ROOT / "content" / "privado").exists():
