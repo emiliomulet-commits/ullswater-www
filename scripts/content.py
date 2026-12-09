@@ -467,3 +467,69 @@ Calendar: profiles until 31 January 2027; publication in February 2027, with a p
 What participants get: visibility in front of companies, public bodies and the press looking for compliance solutions; their solution presented in the same format as the rest of the market; and the public market report on the state of compliance technology in Spain.
 Organiser: Ullswater Investments S.L. (Madrid and Brussels), European funding advisors, organises the benchmark and also takes part with its own solutions (data spaces and the ARGOS compliance agent of Software in a Box), on the same terms as everyone else and identified as the organiser.
 En español: Ullswater Investments prepara el Benchmark de Soluciones de Cumplimiento Normativo · España 2027, un catálogo comparativo, gratuito y voluntario (sin ranking, sin sellos, sin precios) de despachos, consultoras, auditores, empresas tecnológicas, asociaciones, universidades, colegios profesionales y entidades públicas que ayudan a cumplir el RGPD, el Reglamento de IA, NIS2, el ENS y la normativa europea de datos: 19 normas en 6 categorías. Una ficha por organización, en español. Fichas hasta el 31 de enero de 2027; publicación en febrero de 2027 y envío del informe a 50 medios. Acceso por invitación en {BENCHMARK_URL} con el email de trabajo; contacto {BENCHMARK_EMAIL}."""
+
+
+# ---- Service pages by programme (SEO audit Dec 2026, S-09). Text with no dates, budgets or success rates: those change
+# or need evidence. Fees and client cases are left out until Ullswater confirms what can be published.
+PROGRAMME_PAGES = {
+    "horizon-europe-consultant": {
+        "name": "Horizon Europe consultant",
+        "title": "Horizon Europe consultant for companies and research centres",
+        "seo_title": "Horizon Europe consultant: proposals and consortia | Ullswater",
+        "desc": "Horizon Europe consultancy from Madrid and Brussels: we find the right topic, build the consortium and write the proposal with you, up to grant preparation.",
+        "lead": ("We help companies, research centres and universities win Horizon Europe funding: we find the topic that fits your project, "
+                 "build or join the right consortium and write and review the proposal with you until submission and grant preparation."),
+        "does": [("Topic selection", "We read the work programme with you and shortlist the topics where your project and your consortium can score highest."),
+                 ("Consortium building", "We look for complementary partners, or for the consortium you can join, and agree roles, work packages and budget split."),
+                 ("Proposal writing", "We write the Excellence, Impact and Implementation sections with your technical team, so the proposal says what evaluators look for."),
+                 ("Independent review", "A senior consultant who did not write it reviews the draft against the evaluation criteria before submission."),
+                 ("Submission and grant preparation", "We prepare the Funding & Tenders Portal submission and, if the project is selected, the grant agreement preparation.")],
+        "doesnt": ["We do not do your research or your technical work: the science and the innovation are yours.",
+                   "We do not guarantee funding: the European Commission decides, after independent evaluation."],
+        "who": [("Companies and SMEs", "Industrial partners, technology providers and end users in collaborative projects (RIA and IA)."),
+                ("Research centres and universities", "Coordinators and partners who need support with the impact, exploitation and management parts."),
+                ("Public bodies and clusters", "Coordination and support actions (CSA), pilots and deployment with public authorities.")],
+        "steps": [("Idea", "A first call to understand the project, its maturity and the team."),
+                  ("Matching", "Shortlist of topics and an honest view of the fit."),
+                  ("Consortium", "Partners, roles, work packages and budget."),
+                  ("Writing", "The proposal, written with your team."),
+                  ("Review", "Independent review against the criteria."),
+                  ("Submission", "Final checks and submission on the Portal."),
+                  ("Grant preparation", "If selected, support until the grant is signed.")],
+        "faq": [("Is my project idea kept confidential?", "Yes. We sign a confidentiality agreement before we look at your project in detail, and we only share it with possible partners with your consent."),
+                ("Do you work for companies or for research centres?", "For both. Many of our projects combine companies, research centres and universities, and we can support the coordinator or a single partner."),
+                ("What happens if the proposal is not funded?", "Each proposal receives an Evaluation Summary Report. We read it with you and decide whether to resubmit, to another call or another programme."),
+                ("Which part of Horizon Europe do you cover?", "The six clusters of Pillar II, the EU Missions and the related partnerships. For the European Innovation Council see our EIC Accelerator page.")],
+        "guides": ["horizon-europe-cluster-1-health", "horizon-europe-cluster-2-culture-society", "horizon-europe-cluster-3-civil-security",
+                   "horizon-europe-cluster-4-digital-industry-space", "horizon-europe-cluster-5-climate-energy-mobility", "horizon-europe-cluster-6-food-environment",
+                   "eu-missions", "msca-erc-research-infrastructures"],
+    },
+    "eic-accelerator-consultant": {
+        "name": "EIC Accelerator consultant",
+        "title": "EIC Accelerator consultant for start-ups and SMEs",
+        "seo_title": "EIC Accelerator consultant for start-ups and SMEs | Ullswater",
+        "desc": "EIC Accelerator support from Madrid and Brussels: eligibility check, short application, full proposal and pitch, for start-ups and SMEs with breakthrough innovation.",
+        "lead": ("We help start-ups and SMEs with breakthrough innovation apply to the European Innovation Council Accelerator, "
+                 "which combines a grant with an equity investment, from the first eligibility check to the interview with the jury."),
+        "does": [("Eligibility and fit", "We check whether your company, your technology and your stage fit the Accelerator, or whether another EIC or national instrument fits better."),
+                 ("Short application", "The short application with its video and pitch deck, written to pass the first evaluation step."),
+                 ("Full application", "The full proposal: innovation, market, team, business plan, milestones and the grant and equity request."),
+                 ("Interview preparation", "Pitch rehearsals and the questions the jury usually asks."),
+                 ("Investor readiness", "Business plan and financial model that a fund, the EIB or the EIC Fund can trust (see Investment Readiness).")],
+        "doesnt": ["We do not build your technology or your company: the innovation and the team are yours.",
+                   "We do not guarantee funding: the EIC decides, after evaluation and interview."],
+        "who": [("Start-ups and SMEs", "Single companies with a high-risk, high-impact innovation and a plan to scale up in Europe."),
+                ("Deep-tech spin-offs", "Companies coming from research (for example from EIC Pathfinder or Transition results)."),
+                ("Founders preparing a round", "Teams that want to combine EU funding with private investment.")],
+        "steps": [("Fit check", "A first call and an honest view of whether the Accelerator is right for you."),
+                  ("Short application", "Video, pitch deck and short proposal."),
+                  ("Full application", "Business plan, milestones and funding request."),
+                  ("Interview", "Pitch preparation and rehearsals."),
+                  ("Grant and investment", "If selected, support with the grant agreement and the equity due diligence.")],
+        "faq": [("Is my company's information kept confidential?", "Yes. We sign a confidentiality agreement before we review your business plan or your technology."),
+                ("Can you tell me quickly if we are eligible?", "Yes. A first call is usually enough to tell you whether the Accelerator fits, or which other EIC or national instrument does."),
+                ("What happens if we are not selected?", "The EIC sends the evaluators' feedback. We review it with you and decide whether to resubmit or to go for another instrument."),
+                ("Do you also help with the equity part?", "Yes, through our Investment Readiness service: business plan, financial model and preparation for investor due diligence.")],
+        "guides": ["european-innovation-council-eic"],
+    },
+}
