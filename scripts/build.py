@@ -1224,6 +1224,7 @@ def programme_page(slug, themes):
 <section class="band"><div class="wrap"><h2>How we work</h2><div class="flow f4">{steps}</div></div></section>
 <section class="band alt"><div class="wrap"><h2>Who you work with</h2><p class="sub">{escape(C.TEAM)}</p>
 <p>The work is led by <a href="/about/#emilio-mulet">Emilio Mulet, Managing Partner</a>, from our offices in Madrid and Brussels.</p>
+<p><b>Our team:</b> {escape(", ".join(C.TEAM_MEMBERS))}.</p>
 <h3 style="margin-top:28px">European projects we take part in</h3><div class="grid g3">{projects}</div><p><a href="/projects/">All our European projects →</a></p></div></section>
 <section class="band"><div class="wrap"><h2>Open calls and deadlines</h2><p class="sub">Our data-driven guides list every open and forthcoming topic, updated daily from the European Commission.</p><ul>{glinks}</ul></div></section>
 <section class="band alt"><div class="wrap"><h2>Questions before you start</h2>{faq}</div></section>
