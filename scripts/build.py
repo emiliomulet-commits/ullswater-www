@@ -1376,11 +1376,17 @@ def _hold_untranslated(out, src, translate, t, lang):
     left, held = dict(t.missing), []
     for p, h in src.items():
         t.missing = {}
-        out[p] = translate(h, p)
+        translate(h, p)
         if t.missing:
-            out[p] = _set_noindex(out[p])
             held.append(p)
     t.missing = left
+    if len(held) > 0.2 * len(src):
+        # Untranslated text on most pages means a shared block (menu, footer) is new and the API did not run: taking the
+        # whole language out of the index for a day would hurt more than a few English words. Publish and say so.
+        print(f"{lang}: WARNING {len(held)} of {len(src)} pages have untranslated text (shared block?); not held out of the index")
+        return out
+    for p in held:
+        out[p] = _set_noindex(out[p])
     print(f"{lang}: {len(held)} pages with untranslated text held out of the index:", ", ".join(held[:8]) + (" …" if len(held) > 8 else ""))
     return out
 
