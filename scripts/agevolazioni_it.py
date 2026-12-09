@@ -281,7 +281,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
     def bc(its):
         return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": base + u} for i, (n, u) in enumerate(its)]}
 
-    def doc(path, title, desc, body, lds, extra=""):
+    def doc(path, title, desc, body, lds, extra="", noindex=False):
         hdr = chrome["header"].replace(' aria-current="page"', "")
         sw = ('<nav class="lang" aria-label="Lingua"><a href="/" hreflang="en" lang="en" data-lang="en">EN</a><a href="/es/" hreflang="es" lang="es" data-lang="es">ES</a>'
               f'<a href="{path}" hreflang="it" lang="it" data-lang="it" aria-current="true">IT</a>'
@@ -289,7 +289,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         hdr = re.sub(r'<nav[^>]*class="lang"[^>]*>.*?</nav>', sw, hdr, count=1, flags=re.S)
         ld = {"@context": "https://schema.org", "@graph": [org_ld] + lds}
         html = f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{base}{path}"><link rel="alternate" hreflang="it" href="{base}{path}">{robots}
+<title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{base}{path}"><link rel="alternate" hreflang="it" href="{base}{path}">{robots if staging or not noindex else '<meta name="robots" content="noindex,follow">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="Ullswater Investments · EU Funding Advisors"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{base}{path}"><meta property="og:locale" content="it_IT"><meta property="og:image" content="{base}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 {chrome["head"]}<style>{CSS}</style><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>{extra}</head><body>
 {hdr}<main id="main" class="ag">{body}</main>{chrome["footer"]}{chrome["tail"]}</body></html>"""
@@ -416,7 +416,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         first = re.sub(r"^Cos'è\s+", "", (x.get("descrizione") or "")).strip()
         desc = f"{v['titolo']}: {first[:180]}… {pz}. {', '.join(FORMA_SHORT.get(f, f) for f in v['forme'][:2])}."[:300]
         its = [("Home", "/it/"), ("Agevolazioni in Italia", "/it/agevolazioni/")] + ([(v["regione"], reg_link)] if v["regione"] in REGIONS else []) + [(v["titolo"][:60], v["url"])]
-        doc(v["url"], f"{v['titolo'][:80]} | Agevolazioni in Italia · Ullswater", desc, body, [bc(its), grant_ld(v, x, base)], ctx)
+        doc(v["url"], f"{v['titolo'][:80]} | Agevolazioni in Italia · Ullswater", desc, body, [bc(its), grant_ld(v, x, base)], ctx, noindex=closed)  # S-06
 
     out = site_dir / "it" / "agevolazioni" / "agevolazioni.json"
     out.write_text(json.dumps(

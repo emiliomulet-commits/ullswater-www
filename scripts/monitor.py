@@ -2,7 +2,7 @@
 """Daily health check of the Ullswater sites for search engines and AI assistants.
 Exit code 0 = all good. Writes reports/monitor.md and prints the problems.
 --repair-hint prints 'REBUILD' when a www rebuild should fix the problem."""
-import json, sys, urllib.request
+import json, re, sys, urllib.request
 from datetime import datetime, timezone, timedelta
 
 BOTS = ["Googlebot", "Google-Extended", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User",
@@ -67,6 +67,15 @@ def main():
         st, _, _ = get(host + "/sitemap.xml")
         if st != 200:
             problems.append(f"{host}/sitemap.xml responds {st}"); rebuild |= "www." in host
+    # S-04: every sitemap listed in the www index answers 200 and lists at least one URL
+    st, idx, _ = get("https://www.ullswaterinvestments.com/sitemap-index.xml")
+    if st != 200:
+        problems.append(f"www/sitemap-index.xml responds {st}"); rebuild = True
+    for sm in re.findall(r"<loc>([^<]+)</loc>", idx):
+        st, body, _ = get(sm)
+        if st != 200 or "<loc>" not in body:
+            problems.append(f"{sm} (listed in sitemap-index.xml) responds {st}" + (" with no URLs" if st == 200 else ""))
+            rebuild |= sm.startswith("https://www.")
     for host in ["https://www.ullswaterinvestments.com", "https://calls.ullswaterinvestments.com"]:
         st, _, _ = get(host + "/llms.txt")
         if st != 200:

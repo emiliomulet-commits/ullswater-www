@@ -96,7 +96,7 @@ AI_BOTS = [  # search/answer engines and AI assistants we explicitly welcome
 ROBOTS = ("# www.ullswaterinvestments.com: public content, open to search engines and AI assistants.\n"
           + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS)
           + "User-agent: *\nAllow: /\n\n"
-          + f"Sitemap: {BASE}/sitemap-index.xml\nSitemap: {BASE}/sitemap.xml\nSitemap: {C.CALLS}/sitemap.xml\nSitemap: {C.NEWS}/sitemap.xml\nSitemap: {C.EVENTS}/sitemap.xml\n")
+          + f"Sitemap: {BASE}/sitemap-index.xml\n")  # S-04: the index lists every sitemap of the network
 
 
 def fetch(url, binary=False):
@@ -1412,6 +1412,72 @@ def build_apoios_pt(cache):
                            cache=cache, staging=STAGING or not PT_LIVE, book=C.BOOK, email=C.EMAIL)
 
 
+def _indexable(u):
+    """True unless the built page says noindex (closed calls, 404 pages, staging) or is missing."""
+    f = SITE / u.strip("/") / "index.html"
+    if not f.exists():
+        return False
+    m = re.search(r'<meta name="robots" content="([^"]*)"', f.read_text(encoding="utf-8")[:6000])
+    return not (m and "noindex" in m.group(1))
+
+
+def write_sitemaps(pages, ayudas_paths, apoios_paths, agev_paths, redirects):
+    """SEO audit Dec 2026: one sitemap per page type (S-03), real lastmod per URL (S-02), only indexable URLs and no
+    closed calls (S-06), one index with every sitemap of the network (S-04). sitemap.xml stays as a copy of
+    sitemap-core.xml for a few weeks, because Search Console and IndexNow still read it."""
+    import lastmod
+    today = date.today().isoformat()
+    langs = ("", "/es") + tuple(f"/{l}" for l, on in INTL_LIVE.items() if on)
+    core = [u for u in pages if u != NOT_FOUND and _indexable(u)]
+    core_all = [p + u for u in core for p in langs if _indexable(p + u)]
+    groups = {"ayudas-es": [u for u in ayudas_paths if _indexable(u)], "apoios-pt": [u for u in apoios_paths if _indexable(u)],
+              "agevolazioni-it": [u for u in agev_paths if _indexable(u)]}
+    store = ROOT / "content" / "lastmod.json"
+    # S-06: calls that left the data source are redirected to their region/section page instead of answering 404
+    built = set(ayudas_paths) | set(apoios_paths) | set(agev_paths)
+    for old, parent in lastmod.gone(store, ("/es/ayudas/convocatoria/", "/pt/apoios/aviso/", "/it/agevolazioni/"), today).items():
+        if old in built or old in redirects or not (SITE / parent.strip("/") / "index.html").exists():
+            continue
+        d = SITE / old.strip("/")
+        if not (d / "index.html").exists():
+            d.mkdir(parents=True, exist_ok=True)
+            (d / "index.html").write_text(redirect_stub(parent), encoding="utf-8")
+            redirects[old] = parent
+    lm = lastmod.update(SITE, store, core_all + [u for g in groups.values() for u in g], today)
+
+    def alts(u):
+        return (f'<xhtml:link rel="alternate" hreflang="en" href="{BASE}{u}"/><xhtml:link rel="alternate" hreflang="es" href="{BASE}/es{u}"/>'
+                + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}/{l}{u}"/>' for l, on in INTL_LIVE.items() if on)
+                + f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{u}"/>')
+
+    def urlset(entries, xhtml=False):
+        return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+                + (' xmlns:xhtml="http://www.w3.org/1999/xhtml"' if xhtml else "") + ">"
+                + "".join(f"<url><loc>{BASE}{u}</loc>" + (f"<lastmod>{lm[u]}</lastmod>" if u in lm else "") + extra + "</url>" for u, extra in entries)
+                + "</urlset>\n")
+
+    written, core_set = {}, set(core_all)
+    core_xml = urlset([(p + u, alts(u)) for u in core for p in langs if (p + u) in core_set], xhtml=True)
+    (SITE / "sitemap-core.xml").write_text(core_xml, encoding="utf-8")
+    (SITE / "sitemap.xml").write_text(core_xml, encoding="utf-8")
+    written["sitemap-core.xml"] = core_all
+    for name, urls in groups.items():
+        if urls:
+            (SITE / f"sitemap-{name}.xml").write_text(urlset([(u, "") for u in urls]), encoding="utf-8")
+            written[f"sitemap-{name}.xml"] = urls
+    # Project landings live in other repositories: no lastmod we could vouch for
+    (SITE / "sitemap-projects.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + "".join(f"<url><loc>{project_url(p)}</loc></url>" for p in C.PROJECTS if p.get("live") and not p.get("url")) + "</urlset>\n", encoding="utf-8")
+    # Cross-subdomain entries are valid because the domain property ullswaterinvestments.com is verified in Search Console.
+    idx = [(f"{BASE}/{n}", max(lm.get(u, "") for u in urls) or None) for n, urls in written.items()]
+    idx += [(f"{BASE}/sitemap-projects.xml", None)] + [(u, None) for u in (f"{C.CALLS}/sitemap.xml", f"{C.NEWS}/sitemap.xml", f"{C.NEWS}/news-sitemap.xml",
+                                                                          f"{C.EVENTS}/sitemap.xml", f"{C.TENDERS}/sitemap.xml")]
+    (SITE / "sitemap-index.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + "".join(f"<sitemap><loc>{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</sitemap>" for u, d in idx) + "</sitemapindex>\n", encoding="utf-8")
+    print("sitemaps:", ", ".join(f"{n} {len(u)}" for n, u in written.items()),
+          f"· changed today: {sum(1 for w in written.values() for u in w if lm.get(u) == today)}")
+
+
 def write_llms_full(pages):
     """llms-full.txt: the readable English text of every page, so AI assistants can read the whole site in one request."""
     from bs4 import BeautifulSoup
@@ -1524,20 +1590,6 @@ def main():
     apoios_paths = build_apoios_pt(ap_cache) if ap_cache.get("items") else []
     agev_paths = build_agevolazioni_it(ag_cache) if ag_cache.get("items") else []
 
-    def alts(u):
-        return (f'<xhtml:link rel="alternate" hreflang="en" href="{BASE}{u}"/><xhtml:link rel="alternate" hreflang="es" href="{BASE}/es{u}"/>'
-                + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}/{l}{u}"/>' for l, on in INTL_LIVE.items() if on)
-                + f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{u}"/>')
-    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
-        + "".join(f"<url><loc>{BASE}{p}{u}</loc><lastmod>{today}</lastmod>{alts(u)}</url>" for u in pages if u != NOT_FOUND for p in ("", "/es") + tuple(f"/{l}" for l, on in INTL_LIVE.items() if on))
-        + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>" for u in ayudas_paths + (apoios_paths if PT_LIVE else []) + (agev_paths if IT_LIVE else [])) + "</urlset>\n", encoding="utf-8")
-    # Sitemap index for the whole Ullswater network (www, project landings, calls, news, events).
-    # Cross-subdomain entries are valid because the domain property ullswaterinvestments.com is verified in Search Console.
-    (SITE / "sitemap-projects.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        + "".join(f"<url><loc>{project_url(p)}</loc><lastmod>{today}</lastmod></url>" for p in C.PROJECTS if p.get("live") and not p.get("url")) + "</urlset>\n", encoding="utf-8")
-    smaps = [f"{BASE}/sitemap.xml", f"{BASE}/sitemap-projects.xml", f"{C.CALLS}/sitemap.xml", f"{C.NEWS}/sitemap.xml", f"{C.NEWS}/news-sitemap.xml", f"{C.EVENTS}/sitemap.xml"]
-    (SITE / "sitemap-index.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        + "".join(f"<sitemap><loc>{u}</loc><lastmod>{today}</lastmod></sitemap>" for u in smaps) + "</sitemapindex>\n", encoding="utf-8")
     (SITE / "data").mkdir(exist_ok=True)
     (SITE / "data" / "projects.json").write_text(json.dumps({"updated": today, "projects": [
         {**{k: p[k] for k in ("slug", "acronym", "title", "programme", "challenge", "status", "group", "role", "pitch", "contribution")},
@@ -1587,14 +1639,16 @@ def main():
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
     key = (ROOT / "content" / "indexnow_key.txt").read_text().strip()
     (SITE / f"{key}.txt").write_text(key, encoding="utf-8")
-    with open(ROOT / "redirects.csv", "w", encoding="utf-8") as f:
-        f.write("source,target,status\n")
-        for old, new in sorted(redirects.items()):
-            f.write(f"www.ullswaterinvestments.com{old},{new if new.startswith('http') else BASE + new},301\n")
     print(f"Italian site: {it_count} pages, {it_missing} texts still in English, live={IT_LIVE}")
     print(f"Portuguese site: {pt_count} pages, {pt_missing} texts still in English, live={PT_LIVE}")
     print("titles and descriptions shortened:", trim_meta(SITE))
     print("booking links marked (opens in a new tab):", mark_booking_links(SITE))
+    # Sitemaps after the last HTML rewrite, so the lastmod fingerprints see the final pages (S-02, S-03, S-06)
+    write_sitemaps(pages, ayudas_paths, apoios_paths if PT_LIVE else [], agev_paths if IT_LIVE else [], redirects)
+    with open(ROOT / "redirects.csv", "w", encoding="utf-8") as f:
+        f.write("source,target,status\n")
+        for old, new in sorted(redirects.items()):
+            f.write(f"www.ullswaterinvestments.com{old},{new if new.startswith('http') else BASE + new},301\n")
     # Private, unlisted pages (noindex, not in the sitemap, not translated, not in llms.txt), copied as they are, e.g. the
     # questionnaire for Gianluca Tomasello (Dec 2026) at /privado/cuestionario-tjp7byrhdxbz/ (answers via the ullswater-fichas Worker, /cuest).
     if (ROOT / "content" / "privado").exists():
