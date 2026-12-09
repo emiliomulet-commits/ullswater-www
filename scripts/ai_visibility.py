@@ -26,6 +26,11 @@ QUESTIONS = [
     "¿Dónde puedo ver todas las licitaciones públicas abiertas en España con un análisis de los pliegos?",
     "¿Cómo sé si mi empresa puede ganar una licitación pública? ¿Hay algún diagnóstico gratuito?",
     "Asesoría para licitaciones públicas en Madrid",
+    # SEO audit Dec 2026, S-19: questions about specific programmes, matching the service pages of S-09
+    "EIC Accelerator consultant in Spain",
+    "Horizon Europe Cluster 1 Health application support",
+    "Consultora para presentar una propuesta al EIC Accelerator",
+    "European Defence Fund proposal writing support for SMEs",
 ]
 BRAND = re.compile(r"ullswater", re.I)
 DOMAIN = "ullswaterinvestments.com"
@@ -130,17 +135,19 @@ def main():
             cited = [u for u in urls if DOMAIN in u]
             hosts = [host(u) for u in urls if host(u) and DOMAIN not in host(u)]
             competitors.update(set(hosts))
-            rows.append({"date": today, "assistant": name, "question": q, "mentioned": int(bool(BRAND.search(text or ""))),
+            rows.append({"date": today, "assistant": name, "question": q, "branded": int(bool(BRAND.search(q))), "mentioned": int(bool(BRAND.search(text or ""))),
                          "cited": int(bool(cited)), "cited_urls": " ".join(sorted(set(cited)))[:500], "n_sources": len(set(urls))})
     csv_path = ROOT / "data" / "ai_visibility.csv"
     csv_path.parent.mkdir(exist_ok=True)
-    fields = ["date", "assistant", "question", "mentioned", "cited", "cited_urls", "n_sources"]
+    fields = ["date", "assistant", "question", "branded", "mentioned", "cited", "cited_urls", "n_sources"]
     done = {r["assistant"] for r in rows}
     old_rows = []
     if csv_path.exists():
         with open(csv_path, newline="", encoding="utf-8") as f:
             # a rerun on the same day replaces that day's rows for the assistants that answered
             old_rows = [r for r in csv.DictReader(f) if not (r["date"] == today and r["assistant"] in done)]
+        for r in old_rows:  # rows written before the «branded» column existed
+            r.setdefault("branded", int(bool(BRAND.search(r["question"]))))
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
@@ -152,7 +159,12 @@ def main():
     for r in rows:
         by.setdefault(r["assistant"], []).append(r)
     for a, rs in by.items():
-        lines.append(f"- **{a}**: mentions Ullswater in {sum(r['mentioned'] for r in rs)}/{len(rs)} answers, cites the website in {sum(r['cited'] for r in rs)}/{len(rs)}")
+        nb = [r for r in rs if not r["branded"]]
+        lines.append(f"- **{a}**: mentions Ullswater in {sum(r['mentioned'] for r in rs)}/{len(rs)} answers, cites the website in {sum(r['cited'] for r in rs)}/{len(rs)}"
+                     f" · without the brand in the question: mentioned {sum(r['mentioned'] for r in nb)}/{len(nb)}, cited {sum(r['cited'] for r in nb)}/{len(nb)}")
+    missing = [n for n, _ in ASSISTANTS if n not in by]
+    if missing and rows:
+        lines.append(f"- Not measured this week: {', '.join(missing)} (see Errors: usually no API credit left)")
     if rows:
         lines += ["", "## Questions where Ullswater appears", ""]
         hits = [r for r in rows if r["mentioned"] or r["cited"]]

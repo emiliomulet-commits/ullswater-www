@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "ullswater-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ai_visibility.csv reports/ai-visibility.md reports/search-console.md
+          git add data/ai_visibility.csv $(ls -d data/gsc 2>/dev/null) reports/ai-visibility.md reports/search-console.md
           git diff --cached --quiet || (git commit -m "Weekly AI visibility and Search Console report [skip ci]" && git pull --rebase && git push)
       - name: Send the report (GitHub issue, notified by email)
         if: steps.skip.outputs.skip != '1'
