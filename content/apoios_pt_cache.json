@@ -12182,6 +12182,58 @@
 "titulo": "Cursos Técnicos Superiores Profissionais (TeSP) -  Entidades Públicas (Ciclo 2026-2028)",
 "titulo_en": "PROFESSIONAL HIGHER TECHNICAL COURSES (TeSP) Public Entities - Cycle 2026/2028"
 },
+"CENTRO2030-2026-29": {
+"acoes": [
+"Apoio e mitigação do impacto dos incêndios rurais"
+],
+"alterado": "2026-12-10",
+"codigo": "CENTRO2030-2026-29",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "CENTRO2030-2026-29 - RESTORE _Empresas.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fa357ac18-f084-40c5-b2d4-4e7f189254e2%2Fdb592774-fb0e-42e1-b64d-81979f5e3b30&filename=CENTRO2030-2026-29+-+RESTORE+_Empresas.pdf"
+},
+{
+"nome": "DOC2_Modelo_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fa357ac18-f084-40c5-b2d4-4e7f189254e2%2Ff494318b-69e6-406a-9307-947f1c7b65be&filename=DOC2_Modelo_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC3_Declaração_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fa357ac18-f084-40c5-b2d4-4e7f189254e2%2F725a35c9-73e7-4196-9319-d0f13e9a43ca&filename=DOC3_Declara%C3%A7%C3%A3o_Compromisso.docx"
+}
+],
+"dotacao": 8000000,
+"estado_api": 7,
+"fim": "2027-01-08",
+"fundos": [
+"FEDER"
+],
+"gid": 34363,
+"inicio": "2026-12-10",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Reconstrução em resposta a desastres naturais"
+],
+"prioridades": [
+"Apoio Regional de Emergência à Reconstrução (RESTORE) - Centro"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-10",
+"territorial": null,
+"tipologias": [
+"Reposição das capacidades produtivas"
+],
+"titulo": "Iniciativa RESTORE - Apoio da CCDR CENTRO à reposição das capacidades produtivas e da competitividade.",
+"titulo_en": "RESTORE Initiative - Support from CCDR CENTRO for restoring productive capacities and competitiveness."
+},
 "CENTRO2030-2026-3": {
 "acoes": [
 "Investimentos de base territorial (JSO8.1)"
@@ -13385,7 +13437,7 @@
 "acoes": [
 "(Re)Qualificação de adultos (ESO4.7)"
 ],
-"alterado": "2026-11-25",
+"alterado": "2026-12-10",
 "codigo": "M2030-2026-39",
 "decisao_dias": 60,
 "documentos": [
@@ -13403,11 +13455,16 @@
 "nome": "Aviso centros qualifica_V2.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F74a6cc31-90f6-4a38-8c52-92f59d04d551%2F0f8edfbb-ac13-4195-9246-0ff5371d5b46&filename=Aviso+centros+qualifica_V2.pdf"
+},
+{
+"nome": "Aviso centros qualifica - 1ª Alteração_V1.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F74a6cc31-90f6-4a38-8c52-92f59d04d551%2F2e01edd1-4c83-46f6-8baa-feb6e4b8b283&filename=Aviso+centros+qualifica+-+1%C2%AA+Altera%C3%A7%C3%A3o_V1.pdf"
 }
 ],
 "dotacao": 1500000,
 "estado_api": 7,
-"fim": "2026-12-17",
+"fim": "2027-01-15",
 "fundos": [
 "FSE+"
 ],
@@ -14818,7 +14875,7 @@
 "acoes": [
 "Execução da Estratégias de Desenvolvimento Local"
 ],
-"alterado": "2026-11-11",
+"alterado": "2026-12-10",
 "codigo": "MAR2030-2026-34",
 "decisao_dias": 60,
 "documentos": [
@@ -18331,11 +18388,93 @@
 "titulo": "RESTORE - Apoio a infraestruturas e equipamentos públicos municipais",
 "titulo_en": "RESTORE - Support for municipal public infrastructure and equipment"
 },
+"NORTE2030-2026-21": {
+"acoes": [
+"Apoio e mitigação do impacto dos incêndios rurais"
+],
+"alterado": "2026-12-10",
+"codigo": "NORTE2030-2026-21",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Anexo C-1. Declaração Complementar Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Ffba7dc17-53f9-4d4a-b6c3-fe013ec1b975%2Fcb57fe4a-b550-4696-93d6-e50cf8d0052a&filename=Anexo+C-1.+Declara%C3%A7%C3%A3o+Complementar+Compromisso.docx"
+},
+{
+"nome": "Anexo C-2. Ficha de Verificação do Cumprimento da Legislação Ambiental.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Ffba7dc17-53f9-4d4a-b6c3-fe013ec1b975%2Fc5b49511-27ca-4186-916d-7610258b6bbf&filename=Anexo+C-2.+Ficha+de+Verifica%C3%A7%C3%A3o+do+Cumprimento+da+Legisla%C3%A7%C3%A3o+Ambiental.docx"
+},
+{
+"nome": "Anexo C-3. Declaração de Compromisso do ROC _CC _Responsável Financeiro.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Ffba7dc17-53f9-4d4a-b6c3-fe013ec1b975%2F1e88b822-0f11-4370-baad-895185858483&filename=Anexo+C-3.+Declara%C3%A7%C3%A3o+de+Compromisso+do+ROC+_CC+_Respons%C3%A1vel+Financeiro.docx"
+},
+{
+"nome": "Anexo C-4a. Nota técnica clima e ambiente.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Ffba7dc17-53f9-4d4a-b6c3-fe013ec1b975%2F3f241b73-f16d-4f4b-aa10-8b9a5c0b0f8f&filename=Anexo+C-4a.+Nota+t%C3%A9cnica+clima+e+ambiente.pdf"
+},
+{
+"nome": "Anexo C-4b. Ficha demonstração DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Ffba7dc17-53f9-4d4a-b6c3-fe013ec1b975%2Fa9c59943-800d-4034-b5ea-0c352108159a&filename=Anexo+C-4b.+Ficha+demonstra%C3%A7%C3%A3o+DNSH.docx"
+},
+{
+"nome": "Anexo C-4c. Climate Proofing.zip",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Ffba7dc17-53f9-4d4a-b6c3-fe013ec1b975%2F4b992427-f0b2-4f37-b8be-0c7d8b01088d&filename=Anexo+C-4c.+Climate+Proofing.zip"
+},
+{
+"nome": "Anexo C-5. Instruções para Submissão de Ficheiros.pdf.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Ffba7dc17-53f9-4d4a-b6c3-fe013ec1b975%2Fbe183acd-d125-4bea-bcda-3f76581cd666&filename=Anexo+C-5.+Instru%C3%A7%C3%B5es+para+Submiss%C3%A3o+de+Ficheiros.pdf.pdf"
+},
+{
+"nome": "Anexo C-6. Shapefile georreferenciada.zip.zip",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Ffba7dc17-53f9-4d4a-b6c3-fe013ec1b975%2F1c7ec369-6f32-4bd4-a8bd-2d1adec82dd3&filename=Anexo+C-6.+Shapefile+georreferenciada.zip.zip"
+},
+{
+"nome": "Aviso NORTE2030-2026-21.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Ffba7dc17-53f9-4d4a-b6c3-fe013ec1b975%2F47f63367-e16a-4af9-90e7-5f3160247ccb&filename=Aviso+NORTE2030-2026-21.pdf"
+}
+],
+"dotacao": 665000,
+"estado_api": 7,
+"fim": "2027-01-29",
+"fundos": [
+"FEDER"
+],
+"gid": 34364,
+"inicio": "2026-12-10",
+"marcas": [
+"NORTE2030"
+],
+"objetivos": [
+"Reconstrução em resposta a desastres naturais"
+],
+"prioridades": [
+"Apoio Regional de Emergência à Reconstrução (RESTORE) - Norte"
+],
+"programas": [
+"Programa Regional do Norte 2021-2027"
+],
+"publicado": "2026-12-10",
+"territorial": null,
+"tipologias": [
+"Reposição das capacidades produtivas"
+],
+"titulo": "Iniciativa RESTORE - Apoio da CCDR NORTE à reposição das capacidades produtivas e da competitividade",
+"titulo_en": "RESTORE Initiative – Support from CCDR NORTE for the restoration of productive capacities and competitiveness"
+},
 "NORTE2030-2026-22": {
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-09-16",
+"alterado": "2026-12-10",
 "codigo": "NORTE2030-2026-22",
 "decisao_dias": 60,
 "documentos": [
@@ -18358,11 +18497,16 @@
 "nome": "Aviso_Overbooking_EnsinoPre-escolarBasicoSecundario(IT)_09-09-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F8f4eb701-517f-4d60-9912-62919d8008db%2F2755e644-4700-4f5e-bb1f-fef2ed3104dd&filename=Aviso_Overbooking_EnsinoPre-escolarBasicoSecundario%28IT%29_09-09-2026.pdf"
+},
+{
+"nome": "Alteração_ Aviso_NORTE2030-2026-22_Overbooking_EnsinoPre-escolarBasicoSecundario(IT)_09-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F8f4eb701-517f-4d60-9912-62919d8008db%2F686f2e1b-1a51-40b0-bb82-73d0201d25be&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2026-22_Overbooking_EnsinoPre-escolarBasicoSecundario%28IT%29_09-12-2026.pdf"
 }
 ],
 "dotacao": null,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -18392,7 +18536,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-09-16",
+"alterado": "2026-12-10",
 "codigo": "NORTE2030-2026-23",
 "decisao_dias": 60,
 "documentos": [
@@ -18415,11 +18559,16 @@
 "nome": "Aviso_Overbooking_SaudeCuidadesPrimarios(IT)_09-09-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F46a29684-f775-408e-9afe-3db54a29612a%2Fed354a69-ee26-40c9-8f98-be8826a05208&filename=Aviso_Overbooking_SaudeCuidadesPrimarios%28IT%29_09-09-2026.pdf"
+},
+{
+"nome": "Alteração_ Aviso_NORTE2030-2026-23_Overbooking_Saúde_cuidados_primários(IT)_09-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F46a29684-f775-408e-9afe-3db54a29612a%2F0287ce0a-8e1c-42dd-9a5c-e8cf41936e41&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2026-23_Overbooking_Sa%C3%BAde_cuidados_prim%C3%A1rios%28IT%29_09-12-2026.pdf"
 }
 ],
 "dotacao": null,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -18941,11 +19090,93 @@
 "titulo": "Iniciativa RESTORE - Apoio a infraestruturas de gestão e minimização de riscos: rede de novos pontos de água",
 "titulo_en": "RESTORE Initiative - Support for infrastructure management and risk minimization: network of new water points"
 },
+"NORTE2030-2026-36": {
+"acoes": [
+"Apoio e mitigação do impacto dos incêndios rurais"
+],
+"alterado": "2026-12-10",
+"codigo": "NORTE2030-2026-36",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Anexo C-1. Declaração Complementar Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc4ed63f1-9eb6-4398-9714-1a4410609ead%2Ff0c400e5-6bb0-4a69-af29-a7d4b69c898f&filename=Anexo+C-1.+Declara%C3%A7%C3%A3o+Complementar+Compromisso.docx"
+},
+{
+"nome": "Anexo C-2. Ficha de Verificação do Cumprimento da Legislação Ambiental.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc4ed63f1-9eb6-4398-9714-1a4410609ead%2F8d2fb55d-db5d-4179-b76a-1353eb6f4392&filename=Anexo+C-2.+Ficha+de+Verifica%C3%A7%C3%A3o+do+Cumprimento+da+Legisla%C3%A7%C3%A3o+Ambiental.docx"
+},
+{
+"nome": "Anexo C-3. Declaração de Compromisso do ROC _CC _Responsável Financeiro.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc4ed63f1-9eb6-4398-9714-1a4410609ead%2F189ec5fe-e818-418f-ba0e-7dba84785891&filename=Anexo+C-3.+Declara%C3%A7%C3%A3o+de+Compromisso+do+ROC+_CC+_Respons%C3%A1vel+Financeiro.docx"
+},
+{
+"nome": "Anexo C-4a. Nota técnica clima e ambiente.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc4ed63f1-9eb6-4398-9714-1a4410609ead%2F86772b98-d0ef-4729-b90d-3e58e39f8546&filename=Anexo+C-4a.+Nota+t%C3%A9cnica+clima+e+ambiente.pdf"
+},
+{
+"nome": "Anexo C-4b. Ficha demonstração DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc4ed63f1-9eb6-4398-9714-1a4410609ead%2F1eb7919f-0357-4ebd-86d3-a30643c116b8&filename=Anexo+C-4b.+Ficha+demonstra%C3%A7%C3%A3o+DNSH.docx"
+},
+{
+"nome": "Anexo C-4c. Climate Proofing.zip",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc4ed63f1-9eb6-4398-9714-1a4410609ead%2F6e467312-4ece-4b98-b2c8-edbc5c39bdc6&filename=Anexo+C-4c.+Climate+Proofing.zip"
+},
+{
+"nome": "Anexo C-5. Instruções para Submissão de Ficheiros.pdf.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc4ed63f1-9eb6-4398-9714-1a4410609ead%2Fabb71375-ad63-40f7-8594-2ead3de2d21b&filename=Anexo+C-5.+Instru%C3%A7%C3%B5es+para+Submiss%C3%A3o+de+Ficheiros.pdf.pdf"
+},
+{
+"nome": "Anexo C-6. Shapefile georreferenciada.zip.zip",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc4ed63f1-9eb6-4398-9714-1a4410609ead%2Ffd5f75d6-d770-4e44-bce1-8fa5f91088de&filename=Anexo+C-6.+Shapefile+georreferenciada.zip.zip"
+},
+{
+"nome": "Aviso NORTE2030-2026-36.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fc4ed63f1-9eb6-4398-9714-1a4410609ead%2Fbffb574e-5b3a-4ea4-abef-7ac0d4cde1d3&filename=Aviso+NORTE2030-2026-36.pdf"
+}
+],
+"dotacao": 1500000,
+"estado_api": 7,
+"fim": "2027-01-29",
+"fundos": [
+"FEDER"
+],
+"gid": 34365,
+"inicio": "2026-11-26",
+"marcas": [
+"NORTE2030"
+],
+"objetivos": [
+"Reconstrução em resposta a desastres naturais"
+],
+"prioridades": [
+"Apoio Regional de Emergência à Reconstrução (RESTORE) - Norte"
+],
+"programas": [
+"Programa Regional do Norte 2021-2027"
+],
+"publicado": "2026-11-26",
+"territorial": null,
+"tipologias": [
+"Habitação (plataforma de declaração de prejuízos nas habitações)"
+],
+"titulo": "Iniciativa RESTORE - Apoio da CCDR Norte em matéria de habitação (Plataforma de declaração de prejuízos nas habitações)",
+"titulo_en": "RESTORE Initiative – Support from CCDR Norte regarding housing (Platform for reporting housing damage)"
+},
 "NORTE2030-2026-37": {
 "acoes": [
 "Conservação da natureza, biodiversidade e património natural"
 ],
-"alterado": "2026-11-26",
+"alterado": "2026-12-10",
 "codigo": "NORTE2030-2026-37",
 "decisao_dias": 60,
 "documentos": [
@@ -19003,11 +19234,16 @@
 "nome": "Aviso NORTE2030-2026-37.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F28865a11-cfe2-4ee9-8194-2ecf60496a8f%2Fc568b265-a848-4b06-afa4-733029512aa7&filename=Aviso+NORTE2030-2026-37.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2026-37_1a. republicacao.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F28865a11-cfe2-4ee9-8194-2ecf60496a8f%2Fec1d71ba-07e5-472d-9ac5-07e910b81a65&filename=Aviso+NORTE2030-2026-37_1a.+republicacao.pdf"
 }
 ],
 "dotacao": 1500000,
 "estado_api": 7,
-"fim": "2026-12-18",
+"fim": "2027-01-15",
 "fundos": [
 "FEDER"
 ],
@@ -20711,7 +20947,7 @@
 }
 ],
 "dotacao": 500000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-10",
 "fundos": [
 "FEDER"
