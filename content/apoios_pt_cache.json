@@ -6240,7 +6240,7 @@
 "acoes": [
 "Infraestrutura tecnológica"
 ],
-"alterado": "2026-10-13",
+"alterado": "2026-12-11",
 "codigo": "ALT2030-2026-26",
 "decisao_dias": 60,
 "documentos": [
@@ -6273,11 +6273,16 @@
 "nome": "ALT2030-2026-26 Republicação_13.10.2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2Fb3a5ceea-b75a-411b-b727-3e7cd952f66f%2Fefb001fa-9e4c-444f-ad43-c006950db480&filename=ALT2030-2026-26+Republica%C3%A7%C3%A3o_13.10.2026.pdf"
+},
+{
+"nome": "ALT2030-2026-26 Republicação_11.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fb3a5ceea-b75a-411b-b727-3e7cd952f66f%2Fe751da4d-74f1-48b3-87d6-a26cc5256f9b&filename=ALT2030-2026-26+Republica%C3%A7%C3%A3o_11.12.2026.pdf"
 }
 ],
 "dotacao": 4000000,
 "estado_api": 7,
-"fim": "2027-01-15",
+"fim": "2027-03-30",
 "fundos": [
 "FTJ"
 ],
@@ -7037,7 +7042,7 @@
 "acoes": [
 "Investimento empresarial e valorização económica do conhecimento (JSO8.1)"
 ],
-"alterado": "2026-08-14",
+"alterado": "2026-12-11",
 "codigo": "ALT2030-2026-38",
 "decisao_dias": 60,
 "documentos": [
@@ -12186,7 +12191,7 @@
 "acoes": [
 "Apoio e mitigação do impacto dos incêndios rurais"
 ],
-"alterado": "2026-12-10",
+"alterado": "2026-12-11",
 "codigo": "CENTRO2030-2026-29",
 "decisao_dias": 60,
 "documentos": [
@@ -12554,7 +12559,7 @@
 }
 ],
 "dotacao": 180000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-11",
 "fundos": [
 "FEDER"
@@ -13406,7 +13411,7 @@
 }
 ],
 "dotacao": 20400000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-11",
 "fundos": [
 "FEDER"
@@ -15119,6 +15124,54 @@
 ],
 "titulo": "Execução da EDL do GAL ADREPES COSTEIRO",
 "titulo_en": "Implementation of ADREPES local action group Development Strategy"
+},
+"MAR2030-2026-39": {
+"acoes": [
+"Execução da Estratégias de Desenvolvimento Local"
+],
+"alterado": "2026-12-11",
+"codigo": "MAR2030-2026-39",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Aviso_Convite_MAR2030_2026_39.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fd8a0d038-acd4-4f6f-9abc-03f2039624c7%2F749454f4-0d7e-4162-b6b7-b30a79ca4482&filename=Aviso_Convite_MAR2030_2026_39.pdf"
+}
+],
+"dotacao": 1339984.6,
+"estado_api": 6,
+"fim": "2026-12-31",
+"fundos": [
+"FEAMPA"
+],
+"gid": 34367,
+"inicio": "2026-12-14",
+"marcas": [
+"MAR2030"
+],
+"objetivos": [
+"Desenvolvimento sustentável das comunidades piscatórias"
+],
+"prioridades": [
+"Promoção do desenvolvimento de uma economia azul sustentável nas regiões costeiras, insulares e interiores e fomento do desenvolvimento das comunidades piscatórias e de aquicultura"
+],
+"programas": [
+"Programa MAR2030"
+],
+"publicado": "2026-12-11",
+"territorial": null,
+"tipologias": [
+"Formação para melhorar as competências e desenvolver o capital humano",
+"Investimento em sistemas de energias renováveis",
+"Investimentos de apoio ao desenvolvimento de empresas (desenvolvimento de estratégias, administração, equipamento)",
+"Desenvolvimento da inovação comercial",
+"Desenvolvimento da inovação do produto",
+"Partilha de conhecimentos",
+"Desenvolvimento sociocultural"
+],
+"titulo": "Execução da EDL do GAL Douro Atlântico – Dinamização de Projetos Âncora\nEstratégias de Desenvolvimento Local de Base Comunitária Costeira (2021-2027)",
+"titulo_en": "Implementation of the Douro Atlântico LAG's Community-Led Local Development Strategy (CLLD) – Promotion of Flagship Projects\nCoastal Community-Led Local Development Strategies (2021–2027)"
 },
 "MPr-2026-1": {
 "acoes": [

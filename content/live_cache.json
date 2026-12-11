@@ -1,21 +1,14 @@
 {
  "stats": {
-  "updated": "2026-12-11T06:05:23+00:00",
+  "updated": "2026-12-11T21:54:28+00:00",
   "open": 277,
-  "forthcoming": 228,
-  "total": 505,
-  "closingIn30Days": 23,
+  "forthcoming": 229,
+  "total": 506,
+  "closingIn30Days": 22,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
  "soon": [
-  {
-   "id": "SoS2LearnDBS-46939903",
-   "title": "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)",
-   "deadline": "2026-12-11",
-   "programme": "HORIZON",
-   "budget": 1125000
-  },
   {
    "id": "ZMINA.Resilience-47365856",
    "title": "ZMINA:Resilience. Rolling call for International Showcasing of co-creation projects",
@@ -64,19 +57,16 @@
    "deadline": "2026-12-15",
    "programme": "HORIZON",
    "budget": 200000
+  },
+  {
+   "id": "LIFE25-CET-LIFE EUCF 3.0-48256791",
+   "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
+   "deadline": "2026-12-21",
+   "programme": "LIFE",
+   "budget": 3720000
   }
  ],
  "calls": [
-  {
-   "id": "SoS2LearnDBS-46939903",
-   "title": "SoS2LearnDBS 1st Open Call for Transition Agendas (OC-TAg1-SoS2LearnDBS-2026)",
-   "status": "open",
-   "deadline": "2026-12-11",
-   "programme": "HORIZON",
-   "kind": "cascade",
-   "budget": 1125000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46939903"
-  },
   {
    "id": "ZMINA.Resilience-47365856",
    "title": "ZMINA:Resilience. Rolling call for International Showcasing of co-creation projects",
@@ -2508,6 +2498,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01"
   },
   {
+   "id": "HORIZON-MSCA-2027-COFUND-02-01",
+   "title": "MSCA Choose Europe for Science 2027",
+   "status": "open",
+   "deadline": "2027-04-06",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 51320085,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-02-01"
+  },
+  {
    "id": "HORIZON-JU-EUROHPC-2026-AIFSW-15",
    "title": "Development of the Artificial Intelligence Factories software stack",
    "status": "open",
@@ -2886,16 +2886,6 @@
    "kind": "topic",
    "budget": 69243000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP"
-  },
-  {
-   "id": "HORIZON-MSCA-2027-COFUND-02-01",
-   "title": "MSCA Choose Europe for Science 2027",
-   "status": "forthcoming",
-   "deadline": "2027-04-06",
-   "programme": "HORIZON",
-   "kind": "topic",
-   "budget": 51320085,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-02-01"
   },
   {
    "id": "HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
@@ -3476,6 +3466,26 @@
    "kind": "topic",
    "budget": 20000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-CINNET"
+  },
+  {
+   "id": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
+   "title": "European Higher Education Area (EHEA)",
+   "status": "forthcoming",
+   "deadline": "2027-07-15",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 6000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA"
+  },
+  {
+   "id": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
+   "title": "National Academic Recognition Information Centres (NARIC)",
+   "status": "forthcoming",
+   "deadline": "2027-07-15",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 3000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC"
   },
   {
    "id": "HORIZON-CL4-2027-SPACE-03-12",
@@ -5865,16 +5875,16 @@
    "title": "EU calls closing before the end of the year",
    "short": "Closing this year",
    "old": "/calls/calls-2026",
-   "count": 13,
-   "open": 13
+   "count": 12,
+   "open": 12
   },
   {
    "slug": "cascade-funding",
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 58,
-   "open": 56
+   "count": 57,
+   "open": 55
   },
   {
    "slug": "health",
@@ -5938,7 +5948,7 @@
    "short": "Science & Widening",
    "old": "/calls/horizon-science-widening",
    "count": 35,
-   "open": 13
+   "open": 14
   },
   {
    "slug": "digital-europe-defence",
@@ -5953,7 +5963,7 @@
    "title": "Other EU programmes: Creative Europe, CERV, Erasmus+, CEF and more",
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
-   "count": 131,
+   "count": 133,
    "open": 112
   },
   {
