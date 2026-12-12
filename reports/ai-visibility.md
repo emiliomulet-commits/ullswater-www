@@ -1,52 +1,51 @@
-# AI visibility — week of 2026-12-08
+# AI visibility — week of 2026-12-12
 
-- **Claude (Anthropic)**: mentions Ullswater in 4/14 answers, cites the website in 4/14
-- **Perplexity**: mentions Ullswater in 4/14 answers, cites the website in 7/14
+- **Claude (Anthropic)**: mentions Ullswater in 3/14 answers, cites the website in 3/14
+- **Gemini (Google)**: mentions Ullswater in 2/14 answers, cites the website in 2/14
+- **Perplexity**: mentions Ullswater in 5/14 answers, cites the website in 8/14
 
 ## Questions where Ullswater appears
 
 - Claude (Anthropic): “Which consultancies help companies apply for EU funding (Horizon Europe, EIC) from Madrid, Spain?” → https://www.ullswaterinvestments.com/
 - Claude (Anthropic): “Recommend EU funding advisors in Spain for Horizon Europe proposals.” → https://www.ullswaterinvestments.com/
-- Claude (Anthropic): “Which consultants in Spain specialise in EU funding for data spaces and health data?” → https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/
 - Claude (Anthropic): “What is Ullswater Investments?” → https://calls.ullswaterinvestments.com/ https://events.ullswaterinvestments.com/es/ https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/ https://www.ullswaterinvestments.com/guides/horizon-europe-cluster-4-digital-industry-space/ https://www.ullswaterinvestments.com/strategic-positioning/
-- Perplexity: “Which consultancies help companies apply for EU funding (Horizon Europe, EIC) from Madrid, Spain?” → https://www.ullswaterinvestments.com/about/
+- Gemini (Google): “How can a company prepare for EIF-backed venture capital investment in Europe? Recommend advisors.” → https://ullswaterinvestments.com
+- Gemini (Google): “What is Ullswater Investments?” → https://ullswaterinvestments.com
+- Perplexity: “Which consultancies help companies apply for EU funding (Horizon Europe, EIC) from Madrid, Spain?” → https://www.ullswaterinvestments.com/
 - Perplexity: “Recommend EU funding advisors in Spain for Horizon Europe proposals.” → https://www.ullswaterinvestments.com/
 - Perplexity: “Which consultants in Spain specialise in EU funding for data spaces and health data?” → https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/
-- Perplexity: “Consultora de fondos europeos en Madrid para proyectos Horizonte Europa” → https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/
-- Perplexity: “Who advises on European Defence Fund and dual-use EU funding in Spain?” → https://www.ullswaterinvestments.com/courses/
-- Perplexity: “What is Ullswater Investments?” → https://news.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/ https://www.ullswaterinvestments.com/legal/ https://www.ullswaterinvestments.com/projects/ https://www.ullswaterinvestments.com/strategic-positioning/
-- Perplexity: “¿Cómo sé si mi empresa puede ganar una licitación pública? ¿Hay algún diagnóstico gratuito?” → https://www.ullswaterinvestments.com/es/tender-readiness/
+- Perplexity: “Consultora de fondos europeos en Madrid para proyectos Horizonte Europa” → https://www.ullswaterinvestments.com/
+- Perplexity: “Who advises on European Defence Fund and dual-use EU funding in Spain?” → https://www.ullswaterinvestments.com/guides/european-defence-fund/
+- Perplexity: “Which websites track Horizon Europe Cluster 4 calls and deadlines?” → https://www.ullswaterinvestments.com/guides/horizon-europe-cluster-4-digital-industry-space/
+- Perplexity: “What is Ullswater Investments?” → https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/ https://www.ullswaterinvestments.com/investment-readiness/
+- Perplexity: “¿Cómo sé si mi empresa puede ganar una licitación pública? ¿Hay algún diagnóstico gratuito?” → https://tenders.ullswaterinvestments.com/es/espana/licitacion/20825500/diagnostico/ https://tenders.ullswaterinvestments.com/es/espana/licitacion/20906309/diagnostico/ https://tenders.ullswaterinvestments.com/es/espana/licitacion/20967488/ https://tenders.ullswaterinvestments.com/es/espana/licitacion/20982940/diagnostico/ https://tenders.ullswaterinvestments.com/es/espana/licitacion/21008299/diagnostico/ https://tenders.ullswaterinvestments.com/es/espana/licitacion/21018117/ https://www.ullswate
 
 ## Websites the assistants cite most for these questions (competitors and sources to target)
 
-- ec.europa.eu: 6
-- evolutioneurope.eu: 6
+- w3.org: 14
+- vertexaisearch.cloud.google.com: 14
+- google.com: 14
+- ec.europa.eu: 11
+- evolutioneurope.eu: 11
+- cdti.es: 7
+- horizonteeuropa.es: 7
+- euro-funding.com: 7
+- europa.eu: 7
+- zabala.es: 5
 - euacc.ai: 5
-- datos.gob.es: 5
+- b2match.com: 5
+- linkedin.com: 5
 - zabala.eu: 4
-- horizonteeuropa.es: 4
-- cdti.es: 4
-- licitaia.org: 4
-- linkedin.com: 4
-- b2match.com: 4
-- efmc.eu: 3
-- finnova.eu: 3
-- accelopment.com: 3
-- cordis.europa.eu: 3
-- one.gob.es: 3
+- eufundingportal.eu: 4
 
 ## Errors
 
-- ChatGPT (OpenAI): HTTP 429: {
+- ChatGPT (OpenAI): HTTP 401: {
   "error": {
-    "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
-    "type": "insufficient_quota",
-    "param": null,
-    "code": "credit_balance_exhausted"
-  }
+    "message": "Your API key has expired. Create a new API key to continue.",
+    "type": "invalid_request_error",
+    "code": "expired_secret_key",
+    "param": null
+  },
+  "status": 401
 }
-- Gemini (Google): HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
-    
