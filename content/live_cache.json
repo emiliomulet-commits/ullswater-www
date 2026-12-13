@@ -1,10 +1,10 @@
 {
  "stats": {
-  "updated": "2026-12-12T20:40:03+00:00",
+  "updated": "2026-12-13T04:49:50+00:00",
   "open": 277,
   "forthcoming": 229,
   "total": 506,
-  "closingIn30Days": 23,
+  "closingIn30Days": 28,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
@@ -5129,7 +5129,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-12T21:04:27+00:00",
+  "updated": "2026-12-12T23:15:40+00:00",
   "total": 31751,
   "eu": 226,
   "ted": 31525,
@@ -5186,7 +5186,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-12T21:12:37+00:00",
+  "updated": "2026-12-12T23:22:41+00:00",
   "total": 6271,
   "levels": {
    "nacional": 1356,
@@ -5411,7 +5411,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-12T21:13:13+00:00",
+  "updated": "2026-12-12T23:22:46+00:00",
   "total": 2280,
   "levels": {
    "nacional": 152,
@@ -5711,7 +5711,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-12T21:13:30+00:00",
+  "updated": "2026-12-12T23:23:02+00:00",
   "total": 1054,
   "levels": {
    "nacional": 479,
@@ -6184,6 +6184,27 @@
    "location_es": "En línea"
   },
   {
+   "slug": "agroecology-partnership-call-4-spain-webinar",
+   "title": "Agroecology Partnership 4th call: national funding conditions in Spain",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "type": "webinar",
+   "programme": "cluster-6",
+   "mode": "online",
+   "location": "Online",
+   "organiser": "CDTI",
+   "summary": "A two-hour online session where the Spanish funders taking part in the European Agroecology Partnership explain how Spanish organisations can get funding under its fourth call for research and innovation projects.",
+   "registration_url": "https://eventos.cdti.es/agenda/AgroecologyCall4",
+   "status": "scheduled",
+   "url": "https://events.ullswaterinvestments.com/events/agroecology-partnership-call-4-spain-webinar/",
+   "url_es": "https://events.ullswaterinvestments.com/es/events/agroecology-partnership-call-4-spain-webinar/",
+   "theme": "food-environment",
+   "calls": [],
+   "title_es": "4ª convocatoria del partenariado Agroecology: condiciones nacionales de financiación en España",
+   "summary_es": "Sesión en línea de dos horas en la que los financiadores españoles del partenariado europeo Agroecology explican cómo pueden obtener financiación las entidades españolas en su cuarta convocatoria de proyectos de I+I.",
+   "location_es": "En línea"
+  },
+  {
    "slug": "andalusia-info-day-2027-cluster-5-energy-cities-mission",
    "title": "Andalusia info day: 2027 Horizon Europe calls in Cluster 5 Energy, the Cities Mission and the Clean Industrial Deal",
    "start": "2026-12-16",
@@ -6289,67 +6310,46 @@
    "location_es": "Auditorio, Edificio BAOBAB II, Polígono Industrial Tecnocórdoba, Córdoba"
   },
   {
-   "slug": "edf-info-day-austria-2027",
-   "title": "EDF Info Day AT 2027: International Information and Networking Event on the European Defence Fund",
-   "start": "2027-01-13",
-   "end": "2027-01-13",
+   "slug": "ibsal-info-day-cluster-1-health-proposals-2027",
+   "title": "IBSAL info day: keys to preparing Horizon Europe Cluster 1 Health proposals",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
    "type": "info-day",
-   "programme": "other",
+   "programme": "cluster-1",
    "mode": "onsite",
-   "location": "Vienna",
-   "organiser": "FFG, the Austrian Federal Ministry of Defence (BMLV) and ARGE Sicherheit & Wirtschaft",
-   "summary": "A one-day information and matchmaking event in Vienna on the 2027 work programme of the European Defence Fund, its seventh and final round.",
-   "registration_url": "https://www.ffg.at/en/europe/events/edf-info-day_2027-01-13",
+   "location": "Complejo Asistencial Universitario de Salamanca, Salamanca",
+   "organiser": "Institute for Biomedical Research of Salamanca (IBSAL)",
+   "summary": "An info day organised by the Salamanca biomedical research institute on European funding opportunities for 2027 in the Horizon Europe health cluster.",
+   "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSeUSKNqKTZi4Wa-qB_AnzJyjs6vY2COLjQDawfmdx1DJfJe2A/viewform",
    "status": "scheduled",
-   "url": "https://events.ullswaterinvestments.com/events/edf-info-day-austria-2027/",
-   "url_es": "https://events.ullswaterinvestments.com/es/events/edf-info-day-austria-2027/",
-   "theme": "other-eu-programmes",
+   "url": "https://events.ullswaterinvestments.com/events/ibsal-info-day-cluster-1-health-proposals-2027/",
+   "url_es": "https://events.ullswaterinvestments.com/es/events/ibsal-info-day-cluster-1-health-proposals-2027/",
+   "theme": "health",
    "calls": [],
-   "title_es": "EDF Info Day AT 2027: jornada internacional de información y networking sobre el Fondo Europeo de Defensa",
-   "summary_es": "Jornada de información y matchmaking en Viena sobre el programa de trabajo 2027 del Fondo Europeo de Defensa, su séptima y última ronda.",
-   "location_es": "Viena"
+   "title_es": "Infoday IBSAL: claves para preparar propuestas del Clúster 1 Salud de Horizonte Europa",
+   "summary_es": "Jornada informativa del Instituto de Investigación Biomédica de Salamanca sobre las oportunidades de financiación europea de 2027 en el clúster de salud de Horizonte Europa.",
+   "location_es": "Complejo Asistencial Universitario de Salamanca, Salamanca"
   },
   {
-   "slug": "horizon-europe-cluster-6-info-day",
-   "title": "Horizon Europe Cluster 6 Info Day: 2027 call",
-   "start": "2027-01-13",
-   "end": "2027-01-14",
-   "type": "info-day",
-   "programme": "cluster-6",
+   "slug": "data-union-conference-2027",
+   "title": "Data Union Conference",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "type": "conference",
+   "programme": "digital-europe",
    "mode": "hybrid",
-   "location": "Brussels and online",
+   "location": "Charlemagne building, Brussels",
    "organiser": "European Commission",
-   "summary": "Commission experts present the topics of the 2027 Cluster 6 call and the key points for preparing proposals on food, bioeconomy, natural resources, agriculture and environment.",
-   "registration_url": "https://ufukavrupa.org.tr/en/news/horizon-europe-cluster-6-2027-call-infoday-and-brokerage-event",
+   "summary": "A high-level Commission conference in Brussels on turning EU data policy into more data for AI, growth and competitiveness, also streamed live.",
+   "registration_url": "https://register.event-works.europa.eu/dgcnect/data_union_conference_27/e/lk/k/",
    "status": "scheduled",
-   "url": "https://events.ullswaterinvestments.com/events/horizon-europe-cluster-6-info-day/",
-   "url_es": "https://events.ullswaterinvestments.com/es/events/horizon-europe-cluster-6-info-day/",
-   "theme": "food-environment",
+   "url": "https://events.ullswaterinvestments.com/events/data-union-conference-2027/",
+   "url_es": "https://events.ullswaterinvestments.com/es/events/data-union-conference-2027/",
+   "theme": "digital-europe-defence",
    "calls": [],
-   "title_es": "Jornada informativa del Clúster 6 de Horizonte Europa: convocatoria 2027",
-   "summary_es": "Expertos de la Comisión presentan los temas de la convocatoria 2027 del Clúster 6 y las claves para preparar propuestas sobre alimentación, bioeconomía, recursos naturales, agricultura y medio ambiente.",
-   "location_es": "Bruselas y en línea"
-  },
-  {
-   "slug": "care4bio-cluster-6-brokerage",
-   "title": "CARE4BIO brokerage event: Horizon Europe Cluster 6 2027 calls",
-   "start": "2027-01-15",
-   "end": "2027-01-15",
-   "type": "brokerage",
-   "programme": "cluster-6",
-   "mode": "onsite",
-   "location": "Brussels",
-   "organiser": "CARE4BIO project",
-   "summary": "A free brokerage event with short pitches of project ideas followed by pre-scheduled bilateral meetings.",
-   "registration_url": "https://www.b2match.com/e/horizon-europe-on-site-matchmaking",
-   "status": "applications-closed",
-   "url": "https://events.ullswaterinvestments.com/events/care4bio-cluster-6-brokerage/",
-   "url_es": "https://events.ullswaterinvestments.com/es/events/care4bio-cluster-6-brokerage/",
-   "theme": "food-environment",
-   "calls": [],
-   "title_es": "Evento de brokerage CARE4BIO: convocatorias 2027 del Clúster 6 de Horizonte Europa",
-   "summary_es": "Evento de brokerage gratuito con presentaciones breves de ideas de proyecto seguidas de reuniones bilaterales programadas.",
-   "location_es": "Bruselas"
+   "title_es": "Conferencia sobre la Unión de Datos (Data Union Conference)",
+   "summary_es": "Conferencia de alto nivel de la Comisión en Bruselas sobre cómo convertir la política de datos de la UE en más datos para la IA, el crecimiento y la competitividad, retransmitida también en directo.",
+   "location_es": "Edificio Charlemagne, Bruselas"
   }
  ]
 }
