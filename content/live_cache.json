@@ -5129,7 +5129,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-13T06:08:14+00:00",
+  "updated": "2026-12-13T20:23:39+00:00",
   "total": 31720,
   "eu": 226,
   "ted": 31494,
@@ -5186,44 +5186,44 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-13T06:15:59+00:00",
-  "total": 6256,
+  "updated": "2026-12-13T20:30:45+00:00",
+  "total": 6315,
   "levels": {
-   "nacional": 1355,
-   "autonomico": 1272,
-   "diputacion": 362,
+   "nacional": 1378,
+   "autonomico": 1280,
+   "diputacion": 363,
    "comarca": 81,
-   "ayuntamiento": 2745,
-   "otros": 441
+   "ayuntamiento": 2768,
+   "otros": 445
   },
   "closingIn7Days": 2636,
-  "closingIn30Days": 5677,
+  "closingIn30Days": 5706,
   "regions": {
-   "Andalucía": 902,
+   "Andalucía": 909,
    "Aragón": 198,
    "Asturias": 105,
-   "Canarias": 262,
-   "Cantabria": 80,
-   "Castilla y León": 304,
-   "Castilla-La Mancha": 197,
+   "Canarias": 265,
+   "Cantabria": 81,
+   "Castilla y León": 307,
+   "Castilla-La Mancha": 198,
    "Cataluña": 780,
    "Ceuta": 5,
-   "Comunidad de Madrid": 386,
-   "Comunitat Valenciana": 540,
-   "Extremadura": 197,
+   "Comunidad de Madrid": 396,
+   "Comunitat Valenciana": 546,
+   "Extremadura": 200,
    "Galicia": 258,
    "Illes Balears": 159,
    "La Rioja": 50,
    "Melilla": 13,
    "Navarra": 59,
    "País Vasco": 281,
-   "Región de Murcia": 124
+   "Región de Murcia": 126
   },
   "regionLevels": {
    "Andalucía": {
-    "ayuntamiento": 596,
-    "autonomico": 134,
-    "otros": 86,
+    "ayuntamiento": 599,
+    "autonomico": 135,
+    "otros": 89,
     "diputacion": 76,
     "comarca": 10
    },
@@ -5242,26 +5242,26 @@
    },
    "Canarias": {
     "diputacion": 58,
-    "ayuntamiento": 119,
+    "ayuntamiento": 122,
     "autonomico": 67,
     "comarca": 1,
     "otros": 17
    },
    "Cantabria": {
-    "autonomico": 30,
+    "autonomico": 31,
     "ayuntamiento": 47,
     "otros": 2,
     "comarca": 1
    },
    "Castilla y León": {
-    "ayuntamiento": 160,
+    "ayuntamiento": 161,
     "comarca": 5,
-    "autonomico": 82,
-    "diputacion": 42,
+    "autonomico": 83,
+    "diputacion": 43,
     "otros": 15
    },
    "Castilla-La Mancha": {
-    "ayuntamiento": 134,
+    "ayuntamiento": 135,
     "diputacion": 27,
     "autonomico": 33,
     "otros": 1,
@@ -5279,21 +5279,21 @@
     "ayuntamiento": 2
    },
    "Comunidad de Madrid": {
-    "ayuntamiento": 197,
-    "autonomico": 161,
-    "otros": 15,
+    "ayuntamiento": 205,
+    "autonomico": 162,
+    "otros": 16,
     "comarca": 13
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 367,
+    "ayuntamiento": 372,
     "otros": 54,
-    "autonomico": 91,
+    "autonomico": 92,
     "diputacion": 26,
     "comarca": 2
    },
    "Extremadura": {
     "diputacion": 32,
-    "autonomico": 60,
+    "autonomico": 63,
     "ayuntamiento": 99,
     "otros": 3,
     "comarca": 3
@@ -5333,85 +5333,85 @@
    },
    "Región de Murcia": {
     "autonomico": 37,
-    "ayuntamiento": 74,
+    "ayuntamiento": 76,
     "comarca": 13
    }
   },
   "provinces": {
    "A Coruña": 74,
-   "Albacete": 35,
-   "Alicante": 161,
-   "Almería": 89,
+   "Albacete": 36,
+   "Alicante": 162,
+   "Almería": 91,
    "Asturias": 123,
-   "Badajoz": 146,
-   "Barcelona": 106,
+   "Badajoz": 149,
+   "Barcelona": 109,
    "Bizkaia": 19,
    "Burgos": 55,
-   "Cantabria": 115,
-   "Castellón": 64,
+   "Cantabria": 116,
+   "Castellón": 65,
    "Ceuta": 16,
    "Ciudad Real": 60,
    "Cuenca": 24,
    "Cáceres": 56,
    "Cádiz": 144,
-   "Córdoba": 100,
+   "Córdoba": 102,
    "Gipuzkoa": 4,
    "Girona": 3,
    "Granada": 86,
    "Guadalajara": 38,
    "Huelva": 54,
    "Huesca": 57,
-   "Illes Balears": 189,
+   "Illes Balears": 190,
    "Jaén": 65,
    "La Rioja": 30,
-   "Las Palmas": 159,
+   "Las Palmas": 161,
    "León": 54,
    "Lugo": 29,
-   "Madrid": 1139,
+   "Madrid": 1165,
    "Melilla": 19,
-   "Murcia": 139,
-   "Málaga": 129,
+   "Murcia": 141,
+   "Málaga": 130,
    "Navarra": 2,
    "Ourense": 20,
    "Palencia": 12,
    "Pontevedra": 62,
-   "Salamanca": 54,
-   "Santa Cruz de Tenerife": 134,
+   "Salamanca": 55,
+   "Santa Cruz de Tenerife": 135,
    "Segovia": 14,
-   "Sevilla": 216,
+   "Sevilla": 219,
    "Soria": 28,
    "Tarragona": 6,
    "Teruel": 19,
-   "Toledo": 62,
-   "Valencia": 345,
-   "Valladolid": 77,
-   "Zamora": 20,
+   "Toledo": 63,
+   "Valencia": 349,
+   "Valladolid": 79,
+   "Zamora": 21,
    "Zaragoza": 142,
    "Ávila": 12
   },
   "nature": {
-   "works": 1562,
-   "services": 2960,
+   "works": 1570,
+   "services": 2993,
    "other": 170,
-   "supplies": 1564
+   "supplies": 1582
   },
   "funds": {
-   "none": 5933,
-   "eu": 288,
+   "none": 5988,
+   "eu": 292,
    "ngeu": 35
   },
   "award": {
-   "quality": 3703,
+   "quality": 3758,
    "unknown": 1597,
-   "price": 956
+   "price": 960
   },
-  "splitIntoLots": 1041,
-  "concessions": 108,
+  "splitIntoLots": 1061,
+  "concessions": 109,
   "duplicatesDropped": 1,
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-13T06:16:23+00:00",
+  "updated": "2026-12-13T20:31:06+00:00",
   "total": 2261,
   "levels": {
    "nacional": 151,
@@ -5711,7 +5711,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-13T06:16:44+00:00",
+  "updated": "2026-12-13T20:31:23+00:00",
   "total": 1027,
   "levels": {
    "nacional": 472,
