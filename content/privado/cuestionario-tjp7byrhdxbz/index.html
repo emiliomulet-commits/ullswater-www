@@ -272,7 +272,7 @@ function build() {
   app.innerHTML = "";
   app.appendChild(el("h1", {}, "Propuesta de colaboración y cuestionario previo"));
   app.appendChild(el("p", {class:"lead"}, "Hola, Gianluca. Lee la propuesta y contesta al cuestionario: con tus respuestas ajustaremos los cálculos a tu situación. Puedes hacerlo desde el ordenador, el móvil o la tableta."));
-  if (PREVIEW) app.appendChild(el("div", {class:"prev"}, "<b>Vista previa.</b> Así verá Gianluca la página. En esta vista no se guarda ni se envía nada."));
+  if (PREVIEW) app.appendChild(el("div", {class:"prev"}, "<b>Vista previa, solo lectura.</b> En esta vista no se puede escribir ni se guarda nada. Para rellenar el cuestionario, usa el enlace personal que termina en <b>#k=</b>…"));
   app.appendChild(el("nav", {class:"nav"}, '<a href="#propuesta">1. La propuesta</a><a href="#cuestionario">2. El cuestionario</a>'));
   app.appendChild(document.getElementById("prop").content.cloneNode(true));
   var hq = el("section", {class:"card", id:"cuestionario"}, "<h2>Cuestionario previo</h2>");
@@ -468,7 +468,7 @@ document.getElementById("bSend").onclick = askSend;
 document.getElementById("mNo").onclick = function(){ document.getElementById("modal").className = "modal"; };
 document.getElementById("mYes").onclick = function(){ document.getElementById("modal").className = "modal"; send(); };
 window.addEventListener("beforeunload", function(){ if (dirty) local(); });
-if (PREVIEW) { build(); } else if (!key && !sess) login(); else start();
+if (PREVIEW) { build(); app.querySelectorAll("input,textarea").forEach(function(x){ x.disabled = true; }); } else if (!key && !sess) login(); else start();
 })();
 </script>
 </body>
