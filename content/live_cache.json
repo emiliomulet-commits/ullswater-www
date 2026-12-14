@@ -1,10 +1,10 @@
 {
  "stats": {
-  "updated": "2026-12-14T03:57:11+00:00",
-  "open": 277,
-  "forthcoming": 229,
-  "total": 506,
-  "closingIn30Days": 47,
+  "updated": "2026-12-14T22:24:23+00:00",
+  "open": 275,
+  "forthcoming": 230,
+  "total": 505,
+  "closingIn30Days": 45,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
@@ -15,20 +15,6 @@
    "deadline": "2026-12-14",
    "programme": "CREA",
    "budget": 950000
-  },
-  {
-   "id": "Valleys-48351491",
-   "title": "VALLEYS Open Call #1",
-   "deadline": "2026-12-14",
-   "programme": "HORIZON",
-   "budget": 210000
-  },
-  {
-   "id": "26-28 EntrEduSkills-48939712",
-   "title": "EIT STEM Tech Talent Induction Call: Building Future-Ready STEM Talent",
-   "deadline": "2026-12-14",
-   "programme": "HORIZON",
-   "budget": 2000000
   },
   {
    "id": "ISF-2026-TF2-AG-CYBER-DIGITAL",
@@ -64,6 +50,20 @@
    "deadline": "2026-12-21",
    "programme": "LIFE",
    "budget": 3720000
+  },
+  {
+   "id": "EUBA-EFSA-2026-PLANTS-02",
+   "title": "Database on alternatives to pesticides (emergency authorisations)",
+   "deadline": "2026-12-22",
+   "programme": "EUBA",
+   "budget": 500000
+  },
+  {
+   "id": "Cultural Horizons-47365875",
+   "title": "Cultural Horizons: Artistic Mobility",
+   "deadline": "2026-12-28",
+   "programme": "CREA",
+   "budget": 220000
   }
  ],
  "calls": [
@@ -76,26 +76,6 @@
    "kind": "cascade",
    "budget": 950000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365856"
-  },
-  {
-   "id": "Valleys-48351491",
-   "title": "VALLEYS Open Call #1",
-   "status": "open",
-   "deadline": "2026-12-14",
-   "programme": "HORIZON",
-   "kind": "cascade",
-   "budget": 210000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48351491"
-  },
-  {
-   "id": "26-28 EntrEduSkills-48939712",
-   "title": "EIT STEM Tech Talent Induction Call: Building Future-Ready STEM Talent",
-   "status": "open",
-   "deadline": "2026-12-14",
-   "programme": "HORIZON",
-   "kind": "cascade",
-   "budget": 2000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939712"
   },
   {
    "id": "ISF-2026-TF2-AG-CYBER-DIGITAL",
@@ -2886,6 +2866,16 @@
    "kind": "topic",
    "budget": 69243000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP"
+  },
+  {
+   "id": "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION",
+   "title": "Coordination and collaboration for deployment of  proof of age attestations for minors across the EU",
+   "status": "forthcoming",
+   "deadline": "2027-03-16",
+   "programme": "DIGITAL",
+   "kind": "topic",
+   "budget": 2500000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION"
   },
   {
    "id": "HORIZON-CL6-2027-01-CIRCBIO-01-two-stage",
@@ -5875,16 +5865,16 @@
    "title": "EU calls closing before the end of the year",
    "short": "Closing this year",
    "old": "/calls/calls-2026",
-   "count": 12,
-   "open": 12
+   "count": 10,
+   "open": 10
   },
   {
    "slug": "cascade-funding",
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 57,
-   "open": 55
+   "count": 55,
+   "open": 53
   },
   {
    "slug": "health",
@@ -5955,7 +5945,7 @@
    "title": "Digital Europe and European Defence Fund calls",
    "short": "Digital Europe & Defence",
    "old": "/calls/digital-europe-defence",
-   "count": 28,
+   "count": 29,
    "open": 27
   },
   {

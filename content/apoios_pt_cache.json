@@ -5871,7 +5871,7 @@
 "acoes": [
 "Gestão de Recursos Hídricos"
 ],
-"alterado": "2026-04-24",
+"alterado": "2026-12-14",
 "codigo": "ALT2030-2026-11",
 "decisao_dias": 60,
 "documentos": [
@@ -13494,6 +13494,73 @@
 ],
 "titulo": "Centros Especializados em qualificação de adultos e processos RVCC – Centros Qualifica",
 "titulo_en": "Centros Especializados em qualificação de adultos e processos RVCC – Centros Qualifica"
+},
+"M2030-2026-40": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-14",
+"codigo": "M2030-2026-40",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Checklist_BASE.xlsx",
+"tipo": "Outros",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F611ecead-d5e4-4c05-ab5f-0ae6ce6fa9ac%2F00fdad3a-8f60-4b84-a41d-f92f353a83e7&filename=Checklist_BASE.xlsx"
+},
+{
+"nome": "Anexo_Empresa em Dificuldade.xlsx",
+"tipo": "Outros",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F611ecead-d5e4-4c05-ab5f-0ae6ce6fa9ac%2F658da4b9-f9f4-4e52-9eed-5be683f1aafe&filename=Anexo_Empresa+em+Dificuldade.xlsx"
+},
+{
+"nome": "DECLARACOES_Base_Territorial.docx",
+"tipo": "Outros",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F611ecead-d5e4-4c05-ab5f-0ae6ce6fa9ac%2Fcc863e85-a24f-4297-9f4b-fd9856898c34&filename=DECLARACOES_Base_Territorial.docx"
+},
+{
+"nome": "DNSH.docx",
+"tipo": "Outros",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F611ecead-d5e4-4c05-ab5f-0ae6ce6fa9ac%2F15389fcd-7028-49d9-8f63-28fdaf8fe059&filename=DNSH.docx"
+},
+{
+"nome": "Enquadramento-RIS-3-Regional.xlsx",
+"tipo": "Outros",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F611ecead-d5e4-4c05-ab5f-0ae6ce6fa9ac%2Fc7b68963-1d84-4eb4-8036-e48d160819ea&filename=Enquadramento-RIS-3-Regional.xlsx"
+},
+{
+"nome": "Aviso M2030-2026-40_Base_Territorial_V3.2_14.12.26.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F611ecead-d5e4-4c05-ab5f-0ae6ce6fa9ac%2Fd79b9e9b-72f6-4a8e-8733-c22c63a9f8a8&filename=Aviso+M2030-2026-40_Base_Territorial_V3.2_14.12.26.pdf"
+}
+],
+"dotacao": 11764705.879999999,
+"estado_api": 7,
+"fim": "2027-02-19",
+"fundos": [
+"FEDER"
+],
+"gid": 34368,
+"inicio": "2026-12-14",
+"marcas": [
+"MADEIRA2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Madeira + Inteligente e Competitiva: Conhecimento e Inovação"
+],
+"programas": [
+"Programa Regional da Madeira 2021-2027"
+],
+"publicado": "2026-12-14",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Base territorial 2030",
+"titulo_en": "Territorial Base 2030"
 },
 "MAR2030-2023-11": {
 "acoes": [
