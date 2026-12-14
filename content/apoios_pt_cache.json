@@ -14789,19 +14789,24 @@
 "acoes": [
 "Execução da Estratégias de Desenvolvimento Local"
 ],
-"alterado": "2026-11-02",
+"alterado": "2026-12-14",
 "codigo": "MAR2030-2026-32",
 "decisao_dias": 60,
 "documentos": [
 {
-"nome": "MAR2030-2026-32  -  GAL GRATER.pdf",
+"nome": "MAR2030-2026-32 - 1a alteração.pdf",
 "tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F28e04301-2c32-4d17-93b1-b4280aa7b100%2F76fc38f3-abca-4320-a91b-c88fb5c9175a&filename=MAR2030-2026-32++-++GAL+GRATER.pdf"
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F28e04301-2c32-4d17-93b1-b4280aa7b100%2F88fa8c67-76ee-4d85-a388-bc961ba88f23&filename=MAR2030-2026-32+-+1a+altera%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "MAR2030-2026-32.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F28e04301-2c32-4d17-93b1-b4280aa7b100%2F0cdf8b04-12bd-469b-9d51-9c20dfdcc443&filename=MAR2030-2026-32.pdf"
 }
 ],
 "dotacao": 309535.1,
 "estado_api": 7,
-"fim": "2026-12-17",
+"fim": "2026-12-30",
 "fundos": [
 "FEAMPA"
 ],
@@ -19937,7 +19942,7 @@
 "acoes": [
 "Eficiência energética na AP Central"
 ],
-"alterado": "2026-09-06",
+"alterado": "2026-12-14",
 "codigo": "PACS-2026-18",
 "decisao_dias": 60,
 "documentos": [
@@ -20820,7 +20825,7 @@
 "acoes": [
 "Resiliência hídrica dos territórios"
 ],
-"alterado": "2026-10-15",
+"alterado": "2026-12-14",
 "codigo": "PACS-2026-9",
 "decisao_dias": 60,
 "documentos": [
