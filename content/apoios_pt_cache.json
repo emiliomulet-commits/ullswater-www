@@ -15129,7 +15129,7 @@
 "acoes": [
 "Execução da Estratégias de Desenvolvimento Local"
 ],
-"alterado": "2026-12-11",
+"alterado": "2026-12-14",
 "codigo": "MAR2030-2026-39",
 "decisao_dias": 60,
 "documentos": [
@@ -15140,7 +15140,7 @@
 }
 ],
 "dotacao": 1339984.6,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2026-12-31",
 "fundos": [
 "FEAMPA"
