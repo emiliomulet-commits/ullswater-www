@@ -13343,7 +13343,7 @@
 "acoes": [
 "Transferência de conhecimento e tecnologia"
 ],
-"alterado": "2026-11-20",
+"alterado": "2026-12-15",
 "codigo": "LISBOA2030-2026-5",
 "decisao_dias": 60,
 "documentos": [
@@ -13351,6 +13351,11 @@
 "nome": "Aviso_Ações Coletivas - Transferência de Tecnologia e Conhecimento_CoLab e CTI_LX2030.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F24d2083d-d77e-492b-b48f-65e30b1f9e83%2F8905ffc9-0597-4e48-b317-dcc7343723f0&filename=Aviso_A%C3%A7%C3%B5es+Coletivas+-+Transfer%C3%AAncia+de+Tecnologia+e+Conhecimento_CoLab+e+CTI_LX2030.pdf"
+},
+{
+"nome": "Indicadores_caracterizacao_2023_2024_2025.xlsx",
+"tipo": "Doc. Complementar ao Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F24d2083d-d77e-492b-b48f-65e30b1f9e83%2Fb17b464e-739e-465d-8285-a300bbc06cc1&filename=Indicadores_caracterizacao_2023_2024_2025.xlsx"
 }
 ],
 "dotacao": 3000000,
