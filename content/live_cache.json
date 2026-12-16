@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated": "2026-12-16T01:04:43+00:00",
+  "updated": "2026-12-16T06:05:02+00:00",
   "open": 288,
   "forthcoming": 214,
   "total": 502,
@@ -5089,7 +5089,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-16T01:34:48+00:00",
+  "updated": "2026-12-16T03:02:18+00:00",
   "total": 32114,
   "eu": 214,
   "ted": 31900,
@@ -5146,7 +5146,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-16T01:41:50+00:00",
+  "updated": "2026-12-16T03:10:43+00:00",
   "total": 5290,
   "levels": {
    "nacional": 1211,
@@ -5368,7 +5368,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-16T01:42:16+00:00",
+  "updated": "2026-12-16T03:11:22+00:00",
   "total": 2228,
   "levels": {
    "nacional": 155,
@@ -5669,44 +5669,44 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-16T01:42:31+00:00",
-  "total": 875,
+  "updated": "2026-12-16T03:11:40+00:00",
+  "total": 1013,
   "levels": {
-   "nacional": 401,
-   "autonomico": 33,
-   "diputacion": 34,
-   "comarca": 4,
-   "ayuntamiento": 307,
-   "otros": 96
+   "nacional": 470,
+   "autonomico": 36,
+   "diputacion": 39,
+   "comarca": 5,
+   "ayuntamiento": 351,
+   "otros": 112
   },
-  "closingIn7Days": 396,
-  "closingIn30Days": 826,
+  "closingIn7Days": 440,
+  "closingIn30Days": 959,
   "regions": {
-   "Aveiro": 23,
+   "Aveiro": 26,
    "Açores": 10,
    "Beja": 4,
-   "Braga": 23,
-   "Bragança": 5,
-   "Castelo Branco": 9,
-   "Coimbra": 16,
-   "Faro": 18,
-   "Guarda": 6,
-   "Leiria": 31,
-   "Lisboa": 104,
-   "Madeira": 20,
-   "Portalegre": 6,
-   "Porto": 46,
-   "Santarém": 19,
-   "Setúbal": 16,
-   "Viana do Castelo": 12,
-   "Vila Real": 7,
-   "Viseu": 13,
+   "Braga": 24,
+   "Bragança": 7,
+   "Castelo Branco": 10,
+   "Coimbra": 20,
+   "Faro": 20,
+   "Guarda": 8,
+   "Leiria": 33,
+   "Lisboa": 118,
+   "Madeira": 23,
+   "Portalegre": 8,
+   "Porto": 54,
+   "Santarém": 21,
+   "Setúbal": 21,
+   "Viana do Castelo": 14,
+   "Vila Real": 9,
+   "Viseu": 15,
    "Évora": 2
   },
   "regionLevels": {
    "Aveiro": {
     "otros": 5,
-    "ayuntamiento": 18
+    "ayuntamiento": 21
    },
    "Açores": {
     "ayuntamiento": 5,
@@ -5718,71 +5718,73 @@
    },
    "Braga": {
     "otros": 8,
-    "ayuntamiento": 14,
+    "ayuntamiento": 15,
     "diputacion": 1
    },
    "Bragança": {
-    "ayuntamiento": 5
+    "ayuntamiento": 7
    },
    "Castelo Branco": {
-    "ayuntamiento": 8,
+    "ayuntamiento": 9,
     "otros": 1
    },
    "Coimbra": {
-    "ayuntamiento": 10,
-    "diputacion": 1,
-    "otros": 5
+    "ayuntamiento": 11,
+    "otros": 7,
+    "diputacion": 2
    },
    "Faro": {
-    "ayuntamiento": 16,
+    "ayuntamiento": 17,
+    "comarca": 1,
     "otros": 1,
     "diputacion": 1
    },
    "Guarda": {
-    "ayuntamiento": 6
+    "ayuntamiento": 8
    },
    "Leiria": {
-    "ayuntamiento": 29,
+    "ayuntamiento": 31,
     "otros": 2
    },
    "Lisboa": {
     "comarca": 4,
-    "ayuntamiento": 77,
-    "otros": 11,
-    "diputacion": 12
+    "ayuntamiento": 86,
+    "otros": 14,
+    "diputacion": 14
    },
    "Madeira": {
-    "autonomico": 15,
+    "autonomico": 16,
     "otros": 3,
-    "ayuntamiento": 2
+    "ayuntamiento": 4
    },
    "Portalegre": {
-    "ayuntamiento": 6
+    "ayuntamiento": 8
    },
    "Porto": {
-    "ayuntamiento": 38,
+    "ayuntamiento": 45,
     "otros": 6,
-    "diputacion": 2
+    "diputacion": 3
    },
    "Santarém": {
-    "ayuntamiento": 18,
+    "ayuntamiento": 20,
     "otros": 1
    },
    "Setúbal": {
-    "ayuntamiento": 15,
-    "otros": 1
+    "ayuntamiento": 19,
+    "otros": 2
    },
    "Viana do Castelo": {
-    "ayuntamiento": 12
+    "ayuntamiento": 13,
+    "otros": 1
    },
    "Vila Real": {
-    "ayuntamiento": 6,
+    "ayuntamiento": 8,
     "otros": 1
    },
    "Viseu": {
     "diputacion": 1,
-    "ayuntamiento": 11,
-    "otros": 1
+    "ayuntamiento": 12,
+    "otros": 2
    },
    "Évora": {
     "ayuntamiento": 2
@@ -5790,22 +5792,22 @@
   },
   "provinces": {},
   "nature": {
-   "supplies": 353,
-   "services": 274,
-   "works": 204,
-   "other": 44
+   "other": 62,
+   "supplies": 408,
+   "services": 321,
+   "works": 222
   },
   "funds": {
-   "unknown": 871,
-   "eu": 4
+   "unknown": 1007,
+   "eu": 6
   },
   "value": {
-   "250k": 538,
-   "500k": 306,
-   "1M": 177
+   "250k": 581,
+   "500k": 329,
+   "1M": 188
   },
-  "ti": 71,
-  "noCpvCode": 22,
+  "ti": 86,
+  "noCpvCode": 36,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [
