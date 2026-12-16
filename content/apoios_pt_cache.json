@@ -9724,7 +9724,7 @@
 "acoes": [
 "Eficiência energética na AP Regional e Local"
 ],
-"alterado": "2026-11-09",
+"alterado": "2026-12-16",
 "codigo": "CENTRO2030-2024-28",
 "decisao_dias": 60,
 "documentos": [
@@ -9782,11 +9782,16 @@
 "nome": "Anexo06_Orçamento Global.v3_20261109.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fd60dbf99-e6cb-4ea5-a3b2-f3624a2f113f%2Fa32cff74-d042-4129-9ea3-c5478e16b9fc&filename=Anexo06_Or%C3%A7amento+Global.v3_20261109.xlsx"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-28_2.1_EEAdmLocal_v5_Alt04.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fd60dbf99-e6cb-4ea5-a3b2-f3624a2f113f%2Fb42c8f93-98ed-4f86-aad0-f01a86c26396&filename=Aviso_CENTRO2030-2024-28_2.1_EEAdmLocal_v5_Alt04.pdf"
 }
 ],
 "dotacao": 101432864,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-06-30",
 "fundos": [
 "FEDER"
 ],

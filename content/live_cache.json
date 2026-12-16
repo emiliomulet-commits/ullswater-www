@@ -5089,9 +5089,9 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-16T03:02:18+00:00",
-  "total": 32114,
-  "eu": 214,
+  "updated": "2026-12-16T07:44:10+00:00",
+  "total": 32120,
+  "eu": 220,
   "ted": 31900,
   "closingIn30Days": 22362,
   "closingIn7Days": 7939,
@@ -5146,7 +5146,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-16T03:10:43+00:00",
+  "updated": "2026-12-16T07:52:18+00:00",
   "total": 5290,
   "levels": {
    "nacional": 1211,
@@ -5368,47 +5368,47 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-16T03:11:22+00:00",
-  "total": 2228,
+  "updated": "2026-12-16T07:55:47+00:00",
+  "total": 2338,
   "levels": {
-   "nacional": 155,
-   "autonomico": 403,
-   "diputacion": 142,
-   "comarca": 100,
-   "ayuntamiento": 689,
-   "otros": 739
+   "nacional": 157,
+   "autonomico": 416,
+   "diputacion": 149,
+   "comarca": 111,
+   "ayuntamiento": 738,
+   "otros": 767
   },
-  "closingIn7Days": 816,
-  "closingIn30Days": 1685,
+  "closingIn7Days": 830,
+  "closingIn30Days": 1737,
   "regions": {
-   "Abruzzo": 59,
+   "Abruzzo": 61,
    "Basilicata": 11,
-   "Calabria": 75,
-   "Campania": 143,
-   "Emilia-Romagna": 80,
-   "Friuli-Venezia Giulia": 51,
-   "Lazio": 235,
-   "Liguria": 40,
-   "Lombardia": 212,
-   "Marche": 62,
-   "Molise": 14,
-   "Piemonte": 112,
-   "Puglia": 131,
-   "Sardegna": 53,
-   "Sicilia": 125,
-   "Toscana": 108,
-   "Trentino-Alto Adige": 61,
+   "Calabria": 78,
+   "Campania": 156,
+   "Emilia-Romagna": 85,
+   "Friuli-Venezia Giulia": 52,
+   "Lazio": 246,
+   "Liguria": 42,
+   "Lombardia": 221,
+   "Marche": 64,
+   "Molise": 15,
+   "Piemonte": 115,
+   "Puglia": 140,
+   "Sardegna": 55,
+   "Sicilia": 134,
+   "Toscana": 115,
+   "Trentino-Alto Adige": 62,
    "Umbria": 26,
    "Valle d'Aosta": 7,
-   "Veneto": 102
+   "Veneto": 106
   },
   "regionLevels": {
    "Abruzzo": {
     "otros": 19,
     "autonomico": 17,
-    "ayuntamiento": 14,
+    "ayuntamiento": 15,
     "comarca": 5,
-    "diputacion": 4
+    "diputacion": 5
    },
    "Basilicata": {
     "ayuntamiento": 9,
@@ -5416,56 +5416,57 @@
     "autonomico": 1
    },
    "Calabria": {
-    "ayuntamiento": 36,
+    "ayuntamiento": 39,
     "diputacion": 6,
     "autonomico": 19,
     "otros": 10,
     "comarca": 4
    },
    "Campania": {
-    "otros": 30,
+    "otros": 31,
     "diputacion": 15,
-    "autonomico": 26,
-    "ayuntamiento": 64,
-    "comarca": 8
+    "autonomico": 29,
+    "ayuntamiento": 71,
+    "comarca": 10
    },
    "Emilia-Romagna": {
-    "otros": 36,
-    "autonomico": 16,
+    "otros": 37,
+    "autonomico": 18,
     "comarca": 8,
-    "ayuntamiento": 13,
+    "ayuntamiento": 15,
     "diputacion": 7
    },
    "Friuli-Venezia Giulia": {
     "otros": 21,
     "autonomico": 20,
-    "ayuntamiento": 9,
+    "ayuntamiento": 10,
     "diputacion": 1
    },
    "Lazio": {
-    "otros": 140,
-    "ayuntamiento": 46,
+    "otros": 146,
+    "ayuntamiento": 49,
     "autonomico": 37,
-    "diputacion": 7,
-    "comarca": 5
+    "diputacion": 8,
+    "comarca": 6
    },
    "Liguria": {
     "ayuntamiento": 17,
     "otros": 20,
-    "autonomico": 3
+    "autonomico": 3,
+    "diputacion": 2
    },
    "Lombardia": {
-    "ayuntamiento": 81,
-    "otros": 87,
+    "ayuntamiento": 88,
+    "otros": 88,
     "autonomico": 26,
     "diputacion": 12,
-    "comarca": 6
+    "comarca": 7
    },
    "Marche": {
-    "autonomico": 16,
+    "autonomico": 17,
     "otros": 15,
     "comarca": 1,
-    "ayuntamiento": 29,
+    "ayuntamiento": 30,
     "diputacion": 1
    },
    "Molise": {
@@ -5473,45 +5474,45 @@
     "diputacion": 2,
     "ayuntamiento": 6,
     "autonomico": 2,
-    "otros": 2
+    "otros": 3
    },
    "Piemonte": {
-    "otros": 47,
-    "ayuntamiento": 27,
+    "otros": 48,
+    "ayuntamiento": 28,
     "comarca": 5,
-    "autonomico": 17,
+    "autonomico": 18,
     "diputacion": 16
    },
    "Puglia": {
-    "otros": 27,
+    "otros": 30,
     "autonomico": 27,
-    "ayuntamiento": 59,
-    "comarca": 16,
+    "ayuntamiento": 61,
+    "comarca": 20,
     "diputacion": 2
    },
    "Sardegna": {
     "diputacion": 6,
     "comarca": 6,
-    "autonomico": 14,
+    "autonomico": 15,
     "otros": 6,
-    "ayuntamiento": 21
+    "ayuntamiento": 22
    },
    "Sicilia": {
-    "ayuntamiento": 36,
-    "otros": 44,
-    "diputacion": 14,
-    "autonomico": 29,
+    "ayuntamiento": 39,
+    "otros": 47,
+    "diputacion": 16,
+    "autonomico": 30,
     "comarca": 2
    },
    "Toscana": {
     "autonomico": 18,
-    "ayuntamiento": 54,
-    "otros": 27,
-    "comarca": 1,
-    "diputacion": 8
+    "ayuntamiento": 57,
+    "otros": 29,
+    "comarca": 2,
+    "diputacion": 9
    },
    "Trentino-Alto Adige": {
-    "otros": 29,
+    "otros": 30,
     "autonomico": 26,
     "ayuntamiento": 6
    },
@@ -5527,149 +5528,149 @@
    },
    "Veneto": {
     "otros": 53,
-    "ayuntamiento": 31,
-    "autonomico": 14,
-    "comarca": 3,
+    "ayuntamiento": 33,
+    "autonomico": 15,
+    "comarca": 4,
     "diputacion": 1
    }
   },
   "provinces": {
    "Agrigento": 9,
    "Alessandria": 17,
-   "Ancona": 23,
+   "Ancona": 24,
    "Arezzo": 7,
    "Ascoli Piceno": 4,
    "Asti": 5,
    "Avellino": 14,
-   "Bari": 36,
-   "Barletta-Andria-Trani": 16,
+   "Bari": 40,
+   "Barletta-Andria-Trani": 18,
    "Belluno": 4,
-   "Benevento": 10,
+   "Benevento": 16,
    "Bergamo": 14,
    "Biella": 3,
-   "Bologna": 21,
+   "Bologna": 23,
    "Bolzano/Bozen": 41,
-   "Brescia": 21,
-   "Brindisi": 11,
-   "Cagliari": 25,
+   "Brescia": 25,
+   "Brindisi": 12,
+   "Cagliari": 26,
    "Caltanissetta": 1,
    "Campobasso": 10,
    "Caserta": 20,
-   "Catania": 17,
+   "Catania": 18,
    "Catanzaro": 19,
    "Chieti": 7,
    "Como": 20,
-   "Cosenza": 23,
-   "Cremona": 4,
+   "Cosenza": 24,
+   "Cremona": 5,
    "Crotone": 4,
-   "Cuneo": 13,
+   "Cuneo": 15,
    "Enna": 5,
    "Fermo": 2,
    "Ferrara": 6,
-   "Firenze": 39,
-   "Foggia": 28,
-   "Forlì-Cesena": 8,
+   "Firenze": 40,
+   "Foggia": 29,
+   "Forlì-Cesena": 9,
    "Frosinone": 9,
-   "Genova": 26,
+   "Genova": 27,
    "Gorizia": 3,
    "Grosseto": 10,
    "Imperia": 2,
-   "Isernia": 5,
+   "Isernia": 6,
    "L'Aquila": 20,
    "La Spezia": 8,
    "Latina": 14,
    "Lecce": 21,
    "Lecco": 14,
-   "Livorno": 9,
-   "Lodi": 3,
-   "Lucca": 15,
-   "Macerata": 17,
+   "Livorno": 10,
+   "Lodi": 4,
+   "Lucca": 17,
+   "Macerata": 18,
    "Mantova": 4,
    "Massa-Carrara": 4,
    "Matera": 6,
-   "Messina": 28,
-   "Milano": 70,
-   "Modena": 8,
+   "Messina": 31,
+   "Milano": 73,
+   "Modena": 9,
    "Monza e della Brianza": 11,
-   "Napoli": 76,
+   "Napoli": 82,
    "Novara": 7,
    "Nuoro": 7,
    "Oristano": 3,
-   "Padova": 18,
-   "Palermo": 35,
-   "Parma": 6,
+   "Padova": 20,
+   "Palermo": 36,
+   "Parma": 7,
    "Pavia": 21,
    "Perugia": 22,
    "Pesaro e Urbino": 15,
-   "Pescara": 20,
+   "Pescara": 22,
    "Piacenza": 7,
-   "Pisa": 12,
+   "Pisa": 13,
    "Pistoia": 1,
    "Pordenone": 10,
    "Potenza": 5,
    "Prato": 5,
-   "Ragusa": 11,
+   "Ragusa": 14,
    "Ravenna": 9,
-   "Reggio Calabria": 16,
+   "Reggio Calabria": 17,
    "Reggio nell'Emilia": 9,
-   "Rieti": 6,
+   "Rieti": 8,
    "Rimini": 10,
-   "Roma": 227,
+   "Roma": 235,
    "Rovigo": 3,
-   "Salerno": 27,
+   "Salerno": 28,
    "Sassari": 15,
-   "Savona": 4,
-   "Siena": 8,
-   "Siracusa": 9,
+   "Savona": 5,
+   "Siena": 9,
+   "Siracusa": 10,
    "Sondrio": 10,
-   "Sud Sardegna": 7,
-   "Taranto": 21,
+   "Sud Sardegna": 8,
+   "Taranto": 22,
    "Teramo": 13,
    "Terni": 5,
-   "Torino": 63,
+   "Torino": 64,
    "Trapani": 17,
-   "Trento": 20,
+   "Trento": 21,
    "Treviso": 14,
    "Trieste": 20,
-   "Udine": 16,
+   "Udine": 17,
    "Valle d'Aosta/Vallée d'Aoste": 7,
    "Varese": 23,
-   "Venezia": 27,
+   "Venezia": 28,
    "Verbano-Cusio-Ossola": 4,
    "Vercelli": 3,
-   "Verona": 16,
+   "Verona": 17,
    "Vibo Valentia": 13,
    "Vicenza": 27,
    "Viterbo": 11
   },
   "nature": {
-   "services": 1227,
-   "supplies": 520,
-   "works": 481
+   "services": 1285,
+   "supplies": 532,
+   "works": 521
   },
   "funds": {
-   "unknown": 2170,
-   "eu": 43,
-   "ngeu": 15
+   "unknown": 2275,
+   "eu": 46,
+   "ngeu": 17
   },
   "award": {
-   "quality": 1063,
-   "price": 489,
-   "unknown": 676
+   "quality": 1097,
+   "price": 510,
+   "unknown": 731
   },
   "value": {
-   "250k": 1770,
-   "500k": 1434,
-   "1M": 974
+   "250k": 1839,
+   "500k": 1483,
+   "1M": 1004
   },
-  "ti": 128,
-  "onTED": 1282,
-  "marketConsultations": 264,
-  "noCpvCode": 48,
+  "ti": 132,
+  "onTED": 1309,
+  "marketConsultations": 296,
+  "noCpvCode": 50,
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-16T03:11:40+00:00",
+  "updated": "2026-12-16T07:56:03+00:00",
   "total": 1013,
   "levels": {
    "nacional": 470,
@@ -5792,10 +5793,10 @@
   },
   "provinces": {},
   "nature": {
-   "other": 62,
-   "supplies": 408,
-   "services": 321,
-   "works": 222
+   "supplies": 417,
+   "services": 328,
+   "works": 224,
+   "other": 44
   },
   "funds": {
    "unknown": 1007,
@@ -5807,7 +5808,7 @@
    "1M": 188
   },
   "ti": 86,
-  "noCpvCode": 36,
+  "noCpvCode": 18,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [
@@ -5934,6 +5935,26 @@
  ],
  "news": [
   {
+   "title": "SAFE pays over €2.1bn to Latvia, Lithuania and Romania",
+   "url": "https://news.ullswaterinvestments.com/2026/12/safe-2-1-billion-payments-latvia-lithuania-romania/",
+   "summary": "The Commission made new SAFE defence loan payments on 15 December 2026: almost €995 million to Romania, €876.5 million to Lithuania and €232.4 million to Latvia.",
+   "category": "EIC, Defence & Equity",
+   "date": "2026-12-15",
+   "title_es": "SAFE paga más de 2.100 millones a Letonia, Lituania y Rumanía",
+   "summary_es": "La Comisión hizo nuevos pagos de los préstamos de defensa SAFE el 15 de diciembre de 2026: casi 995 millones de euros a Rumanía, 876,5 millones a Lituania y 232,4 millones a Letonia.",
+   "category_es": "EIC, defensa y capital"
+  },
+  {
+   "title": "Horizon Europe opens €184m for clean transport and battery research",
+   "url": "https://news.ullswaterinvestments.com/2026/12/horizon-europe-cluster-5-184-million-transport-batteries-calls/",
+   "summary": "Two Cluster 5 calls with 13 topics on aviation, shipping, road transport and next-generation batteries are open; the first deadline is 14 April 2027.",
+   "category": "Horizon Europe",
+   "date": "2026-12-15",
+   "title_es": "Horizonte Europa abre 184 millones para transporte limpio y baterías",
+   "summary_es": "Ya están abiertas dos convocatorias del Clúster 5 con 13 temas sobre aviación, transporte marítimo, carretera y baterías de nueva generación; el primer plazo termina el 14 de abril de 2027.",
+   "category_es": "Horizonte Europa"
+  },
+  {
    "title": "RENEWFM selects eight solar projects with €38.2m in EU grants",
    "url": "https://news.ullswaterinvestments.com/2026/12/renewfm-eight-solar-projects-38-million-finland-bulgaria/",
    "summary": "The 2026 call of the EU Renewable Energy Financing Mechanism funds 500 MW of solar PV in Finland and Bulgaria, including its first project co-located with storage.",
@@ -6032,26 +6053,6 @@
    "title_es": "EuroHPC: 20 millones para el software abierto de las fábricas de IA",
    "summary_es": "La convocatoria de Horizonte Europa busca una plataforma de software de IA soberana e interoperable para las fábricas de IA europeas. Plazo: 6 de abril de 2027.",
    "category_es": "Digital e IA"
-  },
-  {
-   "title": "Spain sets grant rules for Spanish Space Agency R&D calls",
-   "url": "https://news.ullswaterinvestments.com/2026/12/spain-space-agency-rd-grant-rules-peicti/",
-   "summary": "A new order sets the rules for State R&D Plan aid managed by the Spanish Space Agency: space R&D projects, industrial cooperation and PhD grants, with ERDF-backed advances.",
-   "category": "Spain",
-   "date": "2026-12-07",
-   "title_es": "España fija las bases de las ayudas de I+D de la Agencia Espacial Española",
-   "summary_es": "Una nueva orden fija las bases de las ayudas del Plan Estatal de I+D+I que gestiona la Agencia Espacial Española: proyectos de I+D espacial, cooperación industrial y ayudas predoctorales, con anticipos FEDER.",
-   "category_es": "España"
-  },
-  {
-   "title": "Cluster 5 info day replays online: 2027 climate, energy and mobility topics",
-   "url": "https://news.ullswaterinvestments.com/2026/12/horizon-europe-cluster-5-info-day-recordings-2027-topics/",
-   "summary": "Recordings of the 19 November Horizon Europe Cluster 5 info day are available, covering the 2027 call topics, with an estimated budget of €873 million.",
-   "category": "Climate & Energy",
-   "date": "2026-12-07",
-   "title_es": "Ya se pueden ver las grabaciones de la jornada del Clúster 5: temas de 2027",
-   "summary_es": "Están disponibles las grabaciones de la jornada informativa del Clúster 5 de Horizonte Europa del 19 de noviembre, sobre los temas de 2027, con un presupuesto estimado de 873 millones de euros.",
-   "category_es": "Clima y energía"
   }
  ],
  "events": [
