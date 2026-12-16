@@ -5170,7 +5170,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-04",
+"alterado": "2026-12-15",
 "codigo": "ALGARVE-2026-27",
 "decisao_dias": 60,
 "documentos": [
@@ -12820,7 +12820,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-06-24",
+"alterado": "2026-12-15",
 "codigo": "LISBOA2030-2023-12",
 "decisao_dias": 60,
 "documentos": [
@@ -12868,11 +12868,16 @@
 "nome": "Prorrogação prazo conclusão avisos FEDER ITI AML_jun 26_signed.pdf",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F2abe319d-9aa5-4ac8-b92d-7fb18e7ae3b6%2F041d9a64-5bf0-4dec-af18-9f65ea5e690d&filename=Prorroga%C3%A7%C3%A3o+prazo+conclus%C3%A3o+avisos+FEDER+ITI+AML_jun+26_signed.pdf"
+},
+{
+"nome": "Alteração do Prazo de Fecho Avisos FEDER ITI AML.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2abe319d-9aa5-4ac8-b92d-7fb18e7ae3b6%2F6e7d1e50-c2ac-491d-a804-317e7e5d745e&filename=Altera%C3%A7%C3%A3o+do+Prazo+de+Fecho+Avisos+FEDER+ITI+AML.pdf"
 }
 ],
 "dotacao": 28000000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -12903,7 +12908,7 @@
 "acoes": [
 "Conservação da natureza, biodiversidade e património natural"
 ],
-"alterado": "2026-06-23",
+"alterado": "2026-12-15",
 "codigo": "LISBOA2030-2023-13",
 "decisao_dias": 60,
 "documentos": [
@@ -12931,11 +12936,16 @@
 "nome": "Prorrogação prazo conclusão avisos FEDER ITI AML_jun 26_signed.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F1adf4426-faa8-46c2-8db4-e05ce57974e6%2Fd2ae0e61-d37b-4017-976b-6f27b2cf4c87&filename=Prorroga%C3%A7%C3%A3o+prazo+conclus%C3%A3o+avisos+FEDER+ITI+AML_jun+26_signed.pdf"
+},
+{
+"nome": "Alteração do Prazo de Fecho Avisos FEDER ITI AML.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F1adf4426-faa8-46c2-8db4-e05ce57974e6%2F9e8c3fef-4c7d-4d83-b67f-d5f28051ef53&filename=Altera%C3%A7%C3%A3o+do+Prazo+de+Fecho+Avisos+FEDER+ITI+AML.pdf"
 }
 ],
 "dotacao": 9800000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -12967,7 +12977,7 @@
 "acoes": [
 "Eficiência energética na AP Regional e Local"
 ],
-"alterado": "2026-06-23",
+"alterado": "2026-12-15",
 "codigo": "LISBOA2030-2024-19",
 "decisao_dias": 60,
 "documentos": [
@@ -13010,11 +13020,16 @@
 "nome": "Prorrogação prazo conclusão avisos FEDER ITI AML_jun 26_signed.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F11d02edb-bcff-4ad1-81e2-f65a8d1c0a91%2F4fcc0420-84a8-4feb-9ed1-249aed6203d0&filename=Prorroga%C3%A7%C3%A3o+prazo+conclus%C3%A3o+avisos+FEDER+ITI+AML_jun+26_signed.pdf"
+},
+{
+"nome": "Alteração do Prazo de Fecho Avisos FEDER ITI AML.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F11d02edb-bcff-4ad1-81e2-f65a8d1c0a91%2F9b5a51aa-a120-4930-b080-af1bcaaa0a7a&filename=Altera%C3%A7%C3%A3o+do+Prazo+de+Fecho+Avisos+FEDER+ITI+AML.pdf"
 }
 ],
 "dotacao": 3500000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -13044,7 +13059,7 @@
 "acoes": [
 "Adaptação às alterações climáticas"
 ],
-"alterado": "2026-06-23",
+"alterado": "2026-12-15",
 "codigo": "LISBOA2030-2024-20",
 "decisao_dias": 60,
 "documentos": [
@@ -13087,11 +13102,16 @@
 "nome": "Prorrogação prazo conclusão avisos FEDER ITI AML_jun 26_signed.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F842a6c06-244c-4a64-aba8-742dba5dba2a%2F9a91963d-a729-4f35-8157-bbe1bda94127&filename=Prorroga%C3%A7%C3%A3o+prazo+conclus%C3%A3o+avisos+FEDER+ITI+AML_jun+26_signed.pdf"
+},
+{
+"nome": "Alteração do Prazo de Fecho Avisos FEDER ITI AML.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F842a6c06-244c-4a64-aba8-742dba5dba2a%2F28bdd85b-86ea-4c76-9a2c-1dc2c81c440c&filename=Altera%C3%A7%C3%A3o+do+Prazo+de+Fecho+Avisos+FEDER+ITI+AML.pdf"
 }
 ],
 "dotacao": 12500000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -13123,7 +13143,7 @@
 "acoes": [
 "Proteção civil e gestão integrada de riscos"
 ],
-"alterado": "2026-06-23",
+"alterado": "2026-12-15",
 "codigo": "LISBOA2030-2024-21",
 "decisao_dias": 58,
 "documentos": [
@@ -13146,11 +13166,16 @@
 "nome": "Prorrogação prazo conclusão avisos FEDER ITI AML_jun 26_signed.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2Faab48376-98ad-41ac-b56a-2b3a8719769b%2F50d4402b-5bfd-47f5-806b-aa73f74a7235&filename=Prorroga%C3%A7%C3%A3o+prazo+conclus%C3%A3o+avisos+FEDER+ITI+AML_jun+26_signed.pdf"
+},
+{
+"nome": "Alteração do Prazo de Fecho Avisos FEDER ITI AML.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Faab48376-98ad-41ac-b56a-2b3a8719769b%2F62dcd2e7-a77d-4d87-9a79-4b920349e179&filename=Altera%C3%A7%C3%A3o+do+Prazo+de+Fecho+Avisos+FEDER+ITI+AML.pdf"
 }
 ],
 "dotacao": 2000000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -13182,7 +13207,7 @@
 "acoes": [
 "Mobilidade Sustentável (RSO2.8)"
 ],
-"alterado": "2026-06-23",
+"alterado": "2026-12-15",
 "codigo": "LISBOA2030-2024-22",
 "decisao_dias": 60,
 "documentos": [
@@ -13230,11 +13255,16 @@
 "nome": "Prorrogação prazo conclusão avisos FEDER ITI AML_jun 26_signed.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2Fc53d2b18-c412-4410-a8d2-17501e195c3f%2F5be09f8a-0f1b-433e-aaa6-d69042ef1aa0&filename=Prorroga%C3%A7%C3%A3o+prazo+conclus%C3%A3o+avisos+FEDER+ITI+AML_jun+26_signed.pdf"
+},
+{
+"nome": "Alteração do Prazo de Fecho Avisos FEDER ITI AML.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fc53d2b18-c412-4410-a8d2-17501e195c3f%2F008dcce8-c6bf-4fb3-8461-21c86c9cfcc0&filename=Altera%C3%A7%C3%A3o+do+Prazo+de+Fecho+Avisos+FEDER+ITI+AML.pdf"
 }
 ],
 "dotacao": 36600000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -13266,7 +13296,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-08-07",
+"alterado": "2026-12-15",
 "codigo": "LISBOA2030-2024-23",
 "decisao_dias": 59,
 "documentos": [
@@ -13309,11 +13339,16 @@
 "nome": "Prorrogação prazo conclusão avisos FEDER ITI AML_jun 26_signed.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2Fe5b2c406-4002-4d7c-82b0-d1b810a17fad%2Fd987a947-1188-404c-b272-208be959bf9e&filename=Prorroga%C3%A7%C3%A3o+prazo+conclus%C3%A3o+avisos+FEDER+ITI+AML_jun+26_signed.pdf"
+},
+{
+"nome": "Alteração do Prazo de Fecho Avisos FEDER ITI AML.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fe5b2c406-4002-4d7c-82b0-d1b810a17fad%2F53807da3-81e7-4318-9905-f161dc64b9c1&filename=Altera%C3%A7%C3%A3o+do+Prazo+de+Fecho+Avisos+FEDER+ITI+AML.pdf"
 }
 ],
 "dotacao": 12000000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -21242,5 +21277,5 @@
 }
 },
 "source": "https://portugal2030.pt/avisos/",
-"updated": "2026-12-15"
+"updated": "2026-12-16"
 }
