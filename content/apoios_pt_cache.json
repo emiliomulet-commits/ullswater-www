@@ -10886,39 +10886,9 @@
 "decisao_dias": 60,
 "documentos": [
 {
-"nome": "Aviso_CENTRO2030-2024-69_2.6_GResiBaixav3_Alt02.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Fb5c87791-0c7e-4db6-9164-9074d984e36b&filename=Aviso_CENTRO2030-2024-69_2.6_GResiBaixav3_Alt02.pdf"
-},
-{
-"nome": "Anexo05_Orçamento Global.v3_20261109.xlsx",
+"nome": "Anexo 01_Declaração de Compromisso_Beneficiário_v1.3_20241015.docx",
 "tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Ffe0ed390-8d19-4d59-8ad0-bb7b46edc4c8&filename=Anexo05_Or%C3%A7amento+Global.v3_20261109.xlsx"
-},
-{
-"nome": "Anexo_06_Orientação Técnica n.º1_2026 da ADC.zip",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Fe85903c9-2f7e-4f93-9bf2-38b6afb757b9&filename=Anexo_06_Orienta%C3%A7%C3%A3o+T%C3%A9cnica+n.%C2%BA1_2026+da+ADC.zip"
-},
-{
-"nome": "Aviso_CENTRO2030-2024-69_2.6_GResiBaixav2_Alt01_v02102026.pdf",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2F68afc163-a913-4cfe-bc31-38ee64b5a67b&filename=Aviso_CENTRO2030-2024-69_2.6_GResiBaixav2_Alt01_v02102026.pdf"
-},
-{
-"nome": "Anexo 03_OG 1_2026_C2030_OGReceitas e Sustentabilidade.zip",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F8%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2F2a5941d1-d799-4a26-afaa-b99257e973c5&filename=Anexo+03_OG+1_2026_C2030_OGReceitas+e+Sustentabilidade.zip"
-},
-{
-"nome": "Aviso_CENTRO2030-2024-69_2.6_GResiduosBaixa.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2F19cd4d13-045f-481a-812d-e9016a28f060&filename=Aviso_CENTRO2030-2024-69_2.6_GResiduosBaixa.pdf"
-},
-{
-"nome": "Anexo04_Declaracao Auxilios Estado.docx",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2F2438af91-0244-4ab7-8d9f-dc6db4a87d00&filename=Anexo04_Declaracao+Auxilios+Estado.docx"
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Facd4c84a-6918-4050-9c81-6a3fddb9d3c9&filename=Anexo+01_Declara%C3%A7%C3%A3o+de+Compromisso_Benefici%C3%A1rio_v1.3_20241015.docx"
 },
 {
 "nome": "Anexo 02_Enquadramento Regras Ambientais_OT_Licenciamento_v20240528.docx",
@@ -10926,9 +10896,39 @@
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2F67cbcaab-56dc-4db8-89ed-f7deed93129c&filename=Anexo+02_Enquadramento+Regras+Ambientais_OT_Licenciamento_v20240528.docx"
 },
 {
-"nome": "Anexo 01_Declaração de Compromisso_Beneficiário_v1.3_20241015.docx",
+"nome": "Anexo04_Declaracao Auxilios Estado.docx",
 "tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Facd4c84a-6918-4050-9c81-6a3fddb9d3c9&filename=Anexo+01_Declara%C3%A7%C3%A3o+de+Compromisso_Benefici%C3%A1rio_v1.3_20241015.docx"
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2F2438af91-0244-4ab7-8d9f-dc6db4a87d00&filename=Anexo04_Declaracao+Auxilios+Estado.docx"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-69_2.6_GResiduosBaixa.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2F19cd4d13-045f-481a-812d-e9016a28f060&filename=Aviso_CENTRO2030-2024-69_2.6_GResiduosBaixa.pdf"
+},
+{
+"nome": "Anexo 03_OG 1_2026_C2030_OGReceitas e Sustentabilidade.zip",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F8%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2F2a5941d1-d799-4a26-afaa-b99257e973c5&filename=Anexo+03_OG+1_2026_C2030_OGReceitas+e+Sustentabilidade.zip"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-69_2.6_GResiBaixav2_Alt01_v02102026.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2F68afc163-a913-4cfe-bc31-38ee64b5a67b&filename=Aviso_CENTRO2030-2024-69_2.6_GResiBaixav2_Alt01_v02102026.pdf"
+},
+{
+"nome": "Anexo_06_Orientação Técnica n.º1_2026 da ADC.zip",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Fe85903c9-2f7e-4f93-9bf2-38b6afb757b9&filename=Anexo_06_Orienta%C3%A7%C3%A3o+T%C3%A9cnica+n.%C2%BA1_2026+da+ADC.zip"
+},
+{
+"nome": "Anexo05_Orçamento Global.v3_20261109.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Ffe0ed390-8d19-4d59-8ad0-bb7b46edc4c8&filename=Anexo05_Or%C3%A7amento+Global.v3_20261109.xlsx"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-69_2.6_GResiBaixav3_Alt02.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Fb5c87791-0c7e-4db6-9164-9074d984e36b&filename=Aviso_CENTRO2030-2024-69_2.6_GResiBaixav3_Alt02.pdf"
 }
 ],
 "dotacao": 11093666.0,
@@ -10969,39 +10969,9 @@
 "decisao_dias": 60,
 "documentos": [
 {
-"nome": "Aviso_CENTRO2030-2024-74_CNB_v4_Alt03.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F16ae11ca-6e57-40c5-a58a-505b3daf22b9&filename=Aviso_CENTRO2030-2024-74_CNB_v4_Alt03.pdf"
-},
-{
-"nome": "Anexo04_Orçamento Global.v3_20261109.xlsx",
+"nome": "Anexo 01_Declaração de Compromisso_Beneficiário_v1.3_20241015.docx",
 "tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2Ff64b40ea-4306-4da5-beb9-8ae472219cd2&filename=Anexo04_Or%C3%A7amento+Global.v3_20261109.xlsx"
-},
-{
-"nome": "Anexo_05_Orientação Técnica n.º1_2026 da ADC.zip",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2Fec6fdcb0-b8fb-4d1e-a166-0a4aa933f9ab&filename=Anexo_05_Orienta%C3%A7%C3%A3o+T%C3%A9cnica+n.%C2%BA1_2026+da+ADC.zip"
-},
-{
-"nome": "Aviso_CENTRO2030-2024-74_CNB_v3_Alt02_v02102026.pdf",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2Fe53bb4c1-bccd-45db-a97d-88f82f900f5c&filename=Aviso_CENTRO2030-2024-74_CNB_v3_Alt02_v02102026.pdf"
-},
-{
-"nome": "Anexo 03_OG 1_2026_C2030_OGReceitas e Sustentabilidade.zip",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F8%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F777f95b7-1ab7-49c0-8248-fa54bd63b6bb&filename=Anexo+03_OG+1_2026_C2030_OGReceitas+e+Sustentabilidade.zip"
-},
-{
-"nome": "Aviso_CENTRO2030-2024-74_CNB_v2_Alt01.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F5%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F8094ff33-a53a-440b-b5cb-85a194e9e8b3&filename=Aviso_CENTRO2030-2024-74_CNB_v2_Alt01.pdf"
-},
-{
-"nome": "Aviso_CENTRO2030-2024-74_CNBiodiversidade_v1.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F11%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F21cf7d9b-6ed4-4058-bc02-3c65cce6086e&filename=Aviso_CENTRO2030-2024-74_CNBiodiversidade_v1.pdf"
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2Fcdc82dcd-a091-4236-9259-6285e7877c4c&filename=Anexo+01_Declara%C3%A7%C3%A3o+de+Compromisso_Benefici%C3%A1rio_v1.3_20241015.docx"
 },
 {
 "nome": "Anexo 02_Enquadramento Regras Ambientais_OT_Licenciamento_v20240528.docx",
@@ -11009,9 +10979,39 @@
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F9aff4555-ab4d-4ce7-8cc9-8be9d2683500&filename=Anexo+02_Enquadramento+Regras+Ambientais_OT_Licenciamento_v20240528.docx"
 },
 {
-"nome": "Anexo 01_Declaração de Compromisso_Beneficiário_v1.3_20241015.docx",
+"nome": "Aviso_CENTRO2030-2024-74_CNBiodiversidade_v1.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F11%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F21cf7d9b-6ed4-4058-bc02-3c65cce6086e&filename=Aviso_CENTRO2030-2024-74_CNBiodiversidade_v1.pdf"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-74_CNB_v2_Alt01.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F5%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F8094ff33-a53a-440b-b5cb-85a194e9e8b3&filename=Aviso_CENTRO2030-2024-74_CNB_v2_Alt01.pdf"
+},
+{
+"nome": "Anexo 03_OG 1_2026_C2030_OGReceitas e Sustentabilidade.zip",
 "tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F10%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2Fcdc82dcd-a091-4236-9259-6285e7877c4c&filename=Anexo+01_Declara%C3%A7%C3%A3o+de+Compromisso_Benefici%C3%A1rio_v1.3_20241015.docx"
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F8%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F777f95b7-1ab7-49c0-8248-fa54bd63b6bb&filename=Anexo+03_OG+1_2026_C2030_OGReceitas+e+Sustentabilidade.zip"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-74_CNB_v3_Alt02_v02102026.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2Fe53bb4c1-bccd-45db-a97d-88f82f900f5c&filename=Aviso_CENTRO2030-2024-74_CNB_v3_Alt02_v02102026.pdf"
+},
+{
+"nome": "Anexo_05_Orientação Técnica n.º1_2026 da ADC.zip",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2Fec6fdcb0-b8fb-4d1e-a166-0a4aa933f9ab&filename=Anexo_05_Orienta%C3%A7%C3%A3o+T%C3%A9cnica+n.%C2%BA1_2026+da+ADC.zip"
+},
+{
+"nome": "Anexo04_Orçamento Global.v3_20261109.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2Ff64b40ea-4306-4da5-beb9-8ae472219cd2&filename=Anexo04_Or%C3%A7amento+Global.v3_20261109.xlsx"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-74_CNB_v4_Alt03.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F16ae11ca-6e57-40c5-a58a-505b3daf22b9&filename=Aviso_CENTRO2030-2024-74_CNB_v4_Alt03.pdf"
 }
 ],
 "dotacao": 7730606.82,
@@ -17559,74 +17559,9 @@
 "decisao_dias": 60,
 "documentos": [
 {
-"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_junho2026.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F487d1942-bb15-4df9-a9c2-2f66759db2e3&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_junho2026.pdf"
-},
-{
-"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_mar2026.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F3%2F53c9e176-f2ff-4023-b883-4c403997eb61%2Fc492b21f-0a3d-47b8-b36f-3abe9390778f&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_mar2026.pdf"
-},
-{
-"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_dez2025.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2Ff8298701-01ec-4730-9fd7-ab34a986637b&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_dez2025.pdf"
-},
-{
-"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_set2025.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F10%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F0d672fb2-f074-4d4f-b9a9-f587cb351440&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_set2025.pdf"
-},
-{
-"nome": "Aviso - Competências e qualificações na administração local (IT)_Rep_junho2025.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F6%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F910988b3-73f8-4efa-923f-53f52b53e294&filename=Aviso+-+Compet%C3%AAncias+e+qualifica%C3%A7%C3%B5es+na+administra%C3%A7%C3%A3o+local+%28IT%29_Rep_junho2025.pdf"
-},
-{
-"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_abril2025.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F4%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F0f0973bd-a3c3-4523-af1b-8b0e94bae20a&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_abril2025.pdf"
-},
-{
-"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_18março2025.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F3%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F86295934-fbd3-4bd4-870b-1fd417598002&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_18mar%C3%A7o2025.pdf"
-},
-{
-"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_março2025.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F3%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F11920b63-0f63-405e-8d8f-1c78a5f081c0&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_mar%C3%A7o2025.pdf"
-},
-{
-"nome": "Anexo D.3_OrçamentoAnual_LOCAL_V2.xlsx",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F3%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F8887a2ac-9152-4ea9-8806-2121dc228abf&filename=Anexo+D.3_Or%C3%A7amentoAnual_LOCAL_V2.xlsx"
-},
-{
-"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_fev25.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F2%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F495b9f78-fe2b-4bce-b529-7e9fe5fa08b2&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_fev25.pdf"
-},
-{
-"nome": "N2030_Competências qualificações ad. local (IT)_jan25.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F1%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F38f3021f-eff1-4282-a9dd-7e3d52cd3b4f&filename=N2030_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_jan25.pdf"
-},
-{
-"nome": "Anexo D4_Modelo para o calculo do CT.xlsx",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2Fb2f5df76-73a0-416d-9c67-d6d3ce168d44&filename=Anexo+D4_Modelo+para+o+calculo+do+CT.xlsx"
-},
-{
-"nome": "Aviso_Competências qualificações ad. local (IT)_Dez.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2Fbee78680-b25d-47ee-9a13-7faf96294971&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Dez.pdf"
-},
-{
-"nome": "Anexo D.3_OrçamentoAnual_LOCAL.xlsx",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F15c252eb-cd4d-4fd7-8039-f2b0760daa0d&filename=Anexo+D.3_Or%C3%A7amentoAnual_LOCAL.xlsx"
+"nome": "Anexo D.1_Modelo_DeclaraçãoComplementar_VF.docx",
+"tipo": "Doc. Complementar ao Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F6915e996-d1a7-4b3e-b03b-5c60e3401cb1&filename=Anexo+D.1_Modelo_Declara%C3%A7%C3%A3oComplementar_VF.docx"
 },
 {
 "nome": "Modelo_Acordo entre Copromotores_local.docx",
@@ -17634,9 +17569,74 @@
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F825e0141-c9a8-4572-a1b7-fec1678399ce&filename=Modelo_Acordo+entre+Copromotores_local.docx"
 },
 {
-"nome": "Anexo D.1_Modelo_DeclaraçãoComplementar_VF.docx",
-"tipo": "Doc. Complementar ao Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F6915e996-d1a7-4b3e-b03b-5c60e3401cb1&filename=Anexo+D.1_Modelo_Declara%C3%A7%C3%A3oComplementar_VF.docx"
+"nome": "Anexo D.3_OrçamentoAnual_LOCAL.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F15c252eb-cd4d-4fd7-8039-f2b0760daa0d&filename=Anexo+D.3_Or%C3%A7amentoAnual_LOCAL.xlsx"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Dez.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2Fbee78680-b25d-47ee-9a13-7faf96294971&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Dez.pdf"
+},
+{
+"nome": "Anexo D4_Modelo para o calculo do CT.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2024%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2Fb2f5df76-73a0-416d-9c67-d6d3ce168d44&filename=Anexo+D4_Modelo+para+o+calculo+do+CT.xlsx"
+},
+{
+"nome": "N2030_Competências qualificações ad. local (IT)_jan25.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F1%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F38f3021f-eff1-4282-a9dd-7e3d52cd3b4f&filename=N2030_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_jan25.pdf"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_fev25.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F2%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F495b9f78-fe2b-4bce-b529-7e9fe5fa08b2&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_fev25.pdf"
+},
+{
+"nome": "Anexo D.3_OrçamentoAnual_LOCAL_V2.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F3%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F8887a2ac-9152-4ea9-8806-2121dc228abf&filename=Anexo+D.3_Or%C3%A7amentoAnual_LOCAL_V2.xlsx"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_março2025.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F3%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F11920b63-0f63-405e-8d8f-1c78a5f081c0&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_mar%C3%A7o2025.pdf"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_18março2025.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F3%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F86295934-fbd3-4bd4-870b-1fd417598002&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_18mar%C3%A7o2025.pdf"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_abril2025.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F4%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F0f0973bd-a3c3-4523-af1b-8b0e94bae20a&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_abril2025.pdf"
+},
+{
+"nome": "Aviso - Competências e qualificações na administração local (IT)_Rep_junho2025.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F6%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F910988b3-73f8-4efa-923f-53f52b53e294&filename=Aviso+-+Compet%C3%AAncias+e+qualifica%C3%A7%C3%B5es+na+administra%C3%A7%C3%A3o+local+%28IT%29_Rep_junho2025.pdf"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_set2025.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F10%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F0d672fb2-f074-4d4f-b9a9-f587cb351440&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_set2025.pdf"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_dez2025.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2Ff8298701-01ec-4730-9fd7-ab34a986637b&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_dez2025.pdf"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_mar2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F3%2F53c9e176-f2ff-4023-b883-4c403997eb61%2Fc492b21f-0a3d-47b8-b36f-3abe9390778f&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_mar2026.pdf"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_junho2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F487d1942-bb15-4df9-a9c2-2f66759db2e3&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_junho2026.pdf"
 }
 ],
 "dotacao": 10000000,

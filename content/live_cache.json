@@ -1,11 +1,11 @@
 {
  "stats": {
-  "updated": "2026-12-16T06:05:02+00:00",
-  "open": 288,
+  "updated": "2026-12-16T21:20:30+00:00",
+  "open": 292,
   "forthcoming": 214,
-  "total": 502,
-  "closingIn30Days": 40,
-  "programmes": 23,
+  "total": 506,
+  "closingIn30Days": 41,
+  "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
  "soon": [
@@ -146,6 +146,16 @@
    "kind": "topic",
    "budget": 40000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIE-2027-02-CONNECT-01"
+  },
+  {
+   "id": "UCPM-2027-RESPONSE-IBA",
+   "title": "UCPM response emergency actions",
+   "status": "open",
+   "deadline": "2027-01-05",
+   "programme": "UCPM",
+   "kind": "topic",
+   "budget": 29680000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/UCPM-2027-RESPONSE-IBA"
   },
   {
    "id": "EITFood BP26-28-48939719",
@@ -2146,6 +2156,36 @@
    "kind": "topic",
    "budget": 11000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-FEST"
+  },
+  {
+   "id": "ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+   "title": "Developing a European quality assurance framework for educational technology (EdTech)",
+   "status": "open",
+   "deadline": "2027-03-11",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 5000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T01-EdTech"
+  },
+  {
+   "id": "ERASMUS-EDU-2027-POL-EXP-T02-AI",
+   "title": "ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education",
+   "status": "open",
+   "deadline": "2027-03-11",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 5000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T02-AI"
+  },
+  {
+   "id": "ERASMUS-EDU-2027-POL-EXP-CB",
+   "title": "Capacity building for advisory and support services on evidence-based school improvement",
+   "status": "open",
+   "deadline": "2027-03-11",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 30000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-CB"
   },
   {
    "id": "ZMINA.Resilience-47365856",
@@ -5089,7 +5129,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-16T16:19:46+00:00",
+  "updated": "2026-12-16T18:10:22+00:00",
   "total": 32121,
   "eu": 221,
   "ted": 31900,
@@ -5146,7 +5186,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-16T16:26:48+00:00",
+  "updated": "2026-12-16T18:17:46+00:00",
   "total": 5290,
   "levels": {
    "nacional": 1211,
@@ -5368,7 +5408,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-16T16:48:30+00:00",
+  "updated": "2026-12-16T18:17:49+00:00",
   "total": 2338,
   "levels": {
    "nacional": 157,
@@ -5670,7 +5710,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-16T16:48:41+00:00",
+  "updated": "2026-12-16T18:18:06+00:00",
   "total": 1027,
   "levels": {
    "nacional": 475,
@@ -5817,8 +5857,8 @@
    "title": "AI and generative AI calls",
    "short": "AI & GenAI",
    "old": "/calls/calls-for-genai",
-   "count": 54,
-   "open": 33
+   "count": 55,
+   "open": 34
   },
   {
    "slug": "eic",
@@ -5921,8 +5961,8 @@
    "title": "Other EU programmes: Creative Europe, CERV, Erasmus+, CEF and more",
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
-   "count": 131,
-   "open": 112
+   "count": 135,
+   "open": 116
   },
   {
    "slug": "international-cooperation",
