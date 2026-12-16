@@ -1,0 +1,43 @@
+name: CSP en Cloudflare
+
+# Copies security/csp.json into the zone's content security rule (Cloudflare client-side security).
+# Manual only. "revisar" just reads; the two "aplicar" modes change production.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "revisar = solo leer · aplicar-log = copiar la política sin bloquear · aplicar-allow = hacerla obligatoria"
+        type: choice
+        options: [revisar, aplicar-log, aplicar-allow]
+        default: revisar
+      regla:
+        description: "Id de la regla (solo si la zona tiene más de una)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  csp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Policy
+        run: python scripts/csp.py print
+      - name: Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_CSP_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          MODO: ${{ inputs.modo }}
+          REGLA: ${{ inputs.regla }}
+        run: |
+          args=()
+          [ -n "$REGLA" ] && args+=(--rule "$REGLA")
+          case "$MODO" in
+            aplicar-log)   args+=(--apply --action log) ;;
+            aplicar-allow) args+=(--apply --action allow) ;;
+          esac
+          python scripts/csp.py cloudflare "${args[@]}"
