@@ -2281,7 +2281,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-09-29",
+"alterado": "2026-12-16",
 "codigo": "ALGARVE-2024-26",
 "decisao_dias": 60,
 "documentos": [
@@ -2344,11 +2344,16 @@
 "nome": "5ª RepublicaçãoAAC -ALGARVE-2024-26 -  Infraestruturas Escolares_IT.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F0b3ba3a2-9112-4040-bb58-95c90640b7d8%2Fdc652490-5e13-48d0-880b-3787f8b716f1&filename=5%C2%AA+Republica%C3%A7%C3%A3oAAC+-ALGARVE-2024-26+-++Infraestruturas+Escolares_IT.pdf"
+},
+{
+"nome": "6ª RepublicaçãoAAC -ALGARVE-2024-26 -  Infraestruturas Escolares_IT.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F0b3ba3a2-9112-4040-bb58-95c90640b7d8%2Fda1f732d-a764-4491-b9e4-460ed10d5774&filename=6%C2%AA+Republica%C3%A7%C3%A3oAAC+-ALGARVE-2024-26+-++Infraestruturas+Escolares_IT.pdf"
 }
 ],
 "dotacao": 13000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -10337,7 +10342,7 @@
 "acoes": [
 "Proteção civil e gestão integrada de riscos"
 ],
-"alterado": "2026-11-09",
+"alterado": "2026-12-16",
 "codigo": "CENTRO2030-2024-37",
 "decisao_dias": 60,
 "documentos": [
@@ -10395,11 +10400,16 @@
 "nome": "Anexo04_Orçamento Global.v3_20261109.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F38a3d7e0-6de6-4ad0-a222-e8addbed4e44%2F3f15bce4-4773-42d7-9e50-9812f5d4564d&filename=Anexo04_Or%C3%A7amento+Global.v3_20261109.xlsx"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-37_ProtCivil_v6_Alt05.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F38a3d7e0-6de6-4ad0-a222-e8addbed4e44%2F67b0adef-5d58-4032-b6d0-af6bff8c7ebf&filename=Aviso_CENTRO2030-2024-37_ProtCivil_v6_Alt05.pdf"
 }
 ],
 "dotacao": 57531997.51,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-06-30",
 "fundos": [
 "FEDER"
 ],
@@ -10430,7 +10440,7 @@
 "acoes": [
 "Gestão de Recursos Hídricos"
 ],
-"alterado": "2026-11-09",
+"alterado": "2026-12-16",
 "codigo": "CENTRO2030-2024-38",
 "decisao_dias": 60,
 "documentos": [
@@ -10478,11 +10488,16 @@
 "nome": "Anexo 04_Orçamento Global.v3_20261109.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F3564c3d9-e410-4e34-aeaa-6290fb2760d2%2F9a4d71a4-0c72-432a-b2eb-047a1be7afbd&filename=Anexo+04_Or%C3%A7amento+Global.v3_20261109.xlsx"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-38_GRHidricos_v4_Alt03.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F3564c3d9-e410-4e34-aeaa-6290fb2760d2%2F4ecbfc9e-3d6c-4243-be94-de884c5260af&filename=Aviso_CENTRO2030-2024-38_GRHidricos_v4_Alt03.pdf"
 }
 ],
 "dotacao": 30000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -10816,7 +10831,7 @@
 "acoes": [
 "Gestão de resíduos urbanos: Subinvestimentos em baixa"
 ],
-"alterado": "2026-11-09",
+"alterado": "2026-12-16",
 "codigo": "CENTRO2030-2024-69",
 "decisao_dias": 60,
 "documentos": [
@@ -10859,11 +10874,16 @@
 "nome": "Anexo05_Orçamento Global.v3_20261109.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Ffe0ed390-8d19-4d59-8ad0-bb7b46edc4c8&filename=Anexo05_Or%C3%A7amento+Global.v3_20261109.xlsx"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-69_2.6_GResiBaixav3_Alt02.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2ee2b939-3324-400e-b96a-4d116694a5d9%2Fb5c87791-0c7e-4db6-9164-9074d984e36b&filename=Aviso_CENTRO2030-2024-69_2.6_GResiBaixav3_Alt02.pdf"
 }
 ],
 "dotacao": 11093666.0,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-06-30",
 "fundos": [
 "FEDER"
 ],
@@ -10894,7 +10914,7 @@
 "acoes": [
 "Conservação da natureza, biodiversidade e património natural"
 ],
-"alterado": "2026-11-09",
+"alterado": "2026-12-16",
 "codigo": "CENTRO2030-2024-74",
 "decisao_dias": 60,
 "documentos": [
@@ -10937,11 +10957,16 @@
 "nome": "Anexo04_Orçamento Global.v3_20261109.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2Ff64b40ea-4306-4da5-beb9-8ae472219cd2&filename=Anexo04_Or%C3%A7amento+Global.v3_20261109.xlsx"
+},
+{
+"nome": "Aviso_CENTRO2030-2024-74_CNB_v4_Alt03.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fcfe0df7e-ad42-4d6c-8feb-d2b8159fa936%2F16ae11ca-6e57-40c5-a58a-505b3daf22b9&filename=Aviso_CENTRO2030-2024-74_CNB_v4_Alt03.pdf"
 }
 ],
 "dotacao": 7730606.82,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-06-30",
 "fundos": [
 "FEDER"
 ],
@@ -11212,7 +11237,7 @@
 "acoes": [
 "Mobilidade Sustentável (RSO2.8)"
 ],
-"alterado": "2026-11-13",
+"alterado": "2026-12-16",
 "codigo": "CENTRO2030-2026-10",
 "decisao_dias": 60,
 "documentos": [
@@ -11255,11 +11280,16 @@
 "nome": "Anexo04_Orçamento Global.v3_20261109.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fb255eeb4-cfaf-434c-94e9-243cabd7d784%2Fc729e43d-4a54-47ea-87b6-8962a3cc5360&filename=Anexo04_Or%C3%A7amento+Global.v3_20261109.xlsx"
+},
+{
+"nome": "Aviso_CENTRO2030-2026-10_2.8_MobActiva_v3_Alt02.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fb255eeb4-cfaf-434c-94e9-243cabd7d784%2Fa0ca8a6c-996f-4289-b66c-813208a07228&filename=Aviso_CENTRO2030-2026-10_2.8_MobActiva_v3_Alt02.pdf"
 }
 ],
 "dotacao": 23703745.33,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-03-24",
 "fundos": [
 "FEDER"
 ],
@@ -11289,7 +11319,7 @@
 "acoes": [
 "Conservação da natureza, biodiversidade e património natural"
 ],
-"alterado": "2026-11-09",
+"alterado": "2026-12-16",
 "codigo": "CENTRO2030-2026-11",
 "decisao_dias": 60,
 "documentos": [
@@ -11327,11 +11357,16 @@
 "nome": "Anexo04_Orçamento Global.v3_20261109.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fbac60b45-aaf4-41a6-a406-6488a9550be2%2Fd1d4b226-1953-42c8-b2a1-59408c4146a9&filename=Anexo04_Or%C3%A7amento+Global.v3_20261109.xlsx"
+},
+{
+"nome": "Aviso_CENTRO2030-2026-11_2.7_InfVerdes_v3_Alt02.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fbac60b45-aaf4-41a6-a406-6488a9550be2%2Fd01ddf65-9d24-4721-a8f6-9fbe2ccc2ff2&filename=Aviso_CENTRO2030-2026-11_2.7_InfVerdes_v3_Alt02.pdf"
 }
 ],
 "dotacao": 28754042.27,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-03-24",
 "fundos": [
 "FEDER"
 ],
