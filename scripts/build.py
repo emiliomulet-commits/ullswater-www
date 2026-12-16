@@ -1595,10 +1595,11 @@ def main():
     print(f"Portuguese site: {pt_count} pages, {pt_missing} texts still in English, live={PT_LIVE}")
     print("titles and descriptions shortened:", trim_meta(SITE))
     print("booking links marked (opens in a new tab):", mark_booking_links(SITE))
-    # Private, unlisted pages (noindex, not in the sitemap, not translated, not in llms.txt), copied as they are, e.g. the
-    # questionnaire for Gianluca Tomasello (Dec 2026) at /privado/cuestionario-tjp7byrhdxbz/ (answers via the ullswater-fichas Worker, /cuest).
+    # Private, unlisted pages (noindex, not in the sitemap, not translated, not in llms.txt), copied as they are to /privado/.
+    # Their source is NOT in this public repo (weekly audit A10-6, Dec 2026): it lives in the private repo
+    # ullswater-privado, which the build workflow checks out into content/privado (git-ignored) with the PRIVADO_TOKEN secret.
     if (ROOT / "content" / "privado").exists():
-        shutil.copytree(ROOT / "content" / "privado", SITE / "privado")
+        shutil.copytree(ROOT / "content" / "privado", SITE / "privado", ignore=shutil.ignore_patterns(".git", ".github", "README.md"))
     print(f"Built {len(pages)} pages + {es_count} Spanish pages ({missing} texts still in English) and {len(redirects)} redirects (staging={STAGING})")
 
 

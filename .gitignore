@@ -5,3 +5,6 @@ content/i18n_es_missing.json
 content/i18n_it_missing.json
 node_modules/
 mobile-check/
+
+# Private pages: source in the private repo ullswater-privado (checked out here by build.yml), never commit them here
+content/privado/
