@@ -1,9 +1,9 @@
 {
  "stats": {
-  "updated": "2026-12-16T21:20:30+00:00",
-  "open": 292,
-  "forthcoming": 214,
-  "total": 506,
+  "updated": "2026-12-17T11:38:20+00:00",
+  "open": 297,
+  "forthcoming": 215,
+  "total": 512,
   "closingIn30Days": 41,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
@@ -2058,6 +2058,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-EUR-UNIV"
   },
   {
+   "id": "InnovativeSMEs-44087099",
+   "title": "European Partnership on Innovative SMEs/Eurostars: joint transnational call for proposals (CALL 12 of Eurostars-3)",
+   "status": "open",
+   "deadline": "2027-03-04",
+   "programme": "HORIZON",
+   "kind": "cascade",
+   "budget": 86439583,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44087099"
+  },
+  {
    "id": "ERASMUS-YOUTH-2027-PCOOP-ENGO",
    "title": "Partnerships for Cooperation - Cooperation Partnerships in the field of Youth submitted by European NGOs 2027",
    "status": "open",
@@ -2076,6 +2086,36 @@
    "kind": "topic",
    "budget": 5000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PCOOP-ENGO"
+  },
+  {
+   "id": "ERASMUS-SPORT-2027-CB",
+   "title": "ERASMUS-SPORT-2027-CB - Capacity Building in the Field of Sport",
+   "status": "open",
+   "deadline": "2027-03-09",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 2620000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-CB"
+  },
+  {
+   "id": "ERASMUS-SPORT-2027-SCP",
+   "title": "Cooperation Partnerships",
+   "status": "open",
+   "deadline": "2027-03-09",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 69243000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SCP"
+  },
+  {
+   "id": "ERASMUS-SPORT-2027-SSCP",
+   "title": "Small-scale Partnerships",
+   "status": "open",
+   "deadline": "2027-03-09",
+   "programme": "ERASMUS",
+   "kind": "topic",
+   "budget": 69243000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP"
   },
   {
    "id": "ERC-2027-POC",
@@ -2226,6 +2266,16 @@
    "kind": "topic",
    "budget": 2000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH"
+  },
+  {
+   "id": "CERV-2027-CITIZENS-TOWN-NT",
+   "title": "Networks of Towns",
+   "status": "open",
+   "deadline": "2027-03-17",
+   "programme": "CERV",
+   "kind": "topic",
+   "budget": 13000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT"
   },
   {
    "id": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-06",
@@ -2998,46 +3048,6 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46236562"
   },
   {
-   "id": "InnovativeSMEs-44087099",
-   "title": "European Partnership on Innovative SMEs/Eurostars: joint transnational call for proposals (CALL 12 of Eurostars-3)",
-   "status": "forthcoming",
-   "deadline": "2027-03-04",
-   "programme": "HORIZON",
-   "kind": "cascade",
-   "budget": 86439583,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44087099"
-  },
-  {
-   "id": "ERASMUS-SPORT-2027-CB",
-   "title": "ERASMUS-SPORT-2027-CB - Capacity Building in the Field of Sport",
-   "status": "forthcoming",
-   "deadline": "2027-03-09",
-   "programme": "ERASMUS",
-   "kind": "topic",
-   "budget": 2620000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-CB"
-  },
-  {
-   "id": "ERASMUS-SPORT-2027-SCP",
-   "title": "Cooperation Partnerships",
-   "status": "forthcoming",
-   "deadline": "2027-03-09",
-   "programme": "ERASMUS",
-   "kind": "topic",
-   "budget": 69243000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SCP"
-  },
-  {
-   "id": "ERASMUS-SPORT-2027-SSCP",
-   "title": "Small-scale Partnerships",
-   "status": "forthcoming",
-   "deadline": "2027-03-09",
-   "programme": "ERASMUS",
-   "kind": "topic",
-   "budget": 69243000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP"
-  },
-  {
    "id": "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION",
    "title": "Coordination and collaboration for deployment of  proof of age attestations for minors across the EU",
    "status": "forthcoming",
@@ -3326,6 +3336,56 @@
    "kind": "topic",
    "budget": 5750000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CB-VET-WB"
+  },
+  {
+   "id": "CERV-2027-EQUAL-LGBTIQ",
+   "title": "Fighting discrimination against LGBTIQ people, promoting LGBTIQ equality and increasing the protection and safety of LGBTIQ people.",
+   "status": "forthcoming",
+   "deadline": "2027-05-20",
+   "programme": "CERV",
+   "kind": "topic",
+   "budget": 18200000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-LGBTIQ"
+  },
+  {
+   "id": "CERV-2027-EQUAL-DISA",
+   "title": "Promoting the rights of persons with disabilities.",
+   "status": "forthcoming",
+   "deadline": "2027-05-20",
+   "programme": "CERV",
+   "kind": "topic",
+   "budget": 18200000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DISA"
+  },
+  {
+   "id": "CERV-2027-EQUAL-RESTRICTED",
+   "title": "Supporting public authorities in promoting equality and combating racism, xenophobia, antigypsyism, LGBTIQ-phobia and all other forms of intolerance and discrimination, including intersectional discrimination.",
+   "status": "forthcoming",
+   "deadline": "2027-05-20",
+   "programme": "CERV",
+   "kind": "topic",
+   "budget": 18200000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RESTRICTED"
+  },
+  {
+   "id": "CERV-2027-EQUAL-RACI-DISC",
+   "title": "Fighting racism, xenophobia and other forms of intolerance, including antigypsyism and anti-Black and anti-Asian racism, and promoting equality for racialised people.",
+   "status": "forthcoming",
+   "deadline": "2027-05-20",
+   "programme": "CERV",
+   "kind": "topic",
+   "budget": 18200000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RACI-DISC"
+  },
+  {
+   "id": "CERV-2027-EQUAL-DIVERSITYMGT",
+   "title": "Promoting diversity management and inclusion in public and private sector workplaces.",
+   "status": "forthcoming",
+   "deadline": "2027-05-20",
+   "programme": "CERV",
+   "kind": "topic",
+   "budget": 18200000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DIVERSITYMGT"
   },
   {
    "id": "HORIZON-MSCA-2027-CITIZENS-01-01",
@@ -5129,12 +5189,12 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-17T00:09:43+00:00",
-  "total": 33119,
-  "eu": 215,
+  "updated": "2026-12-17T11:55:43+00:00",
+  "total": 33128,
+  "eu": 224,
   "ted": 32904,
-  "closingIn30Days": 21910,
-  "closingIn7Days": 7083,
+  "closingIn30Days": 21907,
+  "closingIn7Days": 7082,
   "countries": {
    "DEU": 7883,
    "FRA": 4038,
@@ -5187,7 +5247,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-17T00:18:10+00:00",
+  "updated": "2026-12-17T12:05:20+00:00",
   "total": 4885,
   "levels": {
    "nacional": 1144,
@@ -5409,157 +5469,157 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-17T00:19:29+00:00",
-  "total": 2225,
+  "updated": "2026-12-17T12:13:59+00:00",
+  "total": 2376,
   "levels": {
-   "nacional": 152,
-   "autonomico": 397,
-   "diputacion": 138,
-   "comarca": 107,
-   "ayuntamiento": 703,
-   "otros": 728
+   "nacional": 163,
+   "autonomico": 422,
+   "diputacion": 139,
+   "comarca": 118,
+   "ayuntamiento": 759,
+   "otros": 775
   },
-  "closingIn7Days": 744,
-  "closingIn30Days": 1628,
+  "closingIn7Days": 751,
+  "closingIn30Days": 1677,
   "regions": {
-   "Abruzzo": 60,
-   "Basilicata": 11,
-   "Calabria": 74,
-   "Campania": 150,
-   "Emilia-Romagna": 81,
-   "Friuli-Venezia Giulia": 51,
-   "Lazio": 239,
-   "Liguria": 42,
-   "Lombardia": 209,
-   "Marche": 60,
-   "Molise": 13,
-   "Piemonte": 109,
-   "Puglia": 136,
-   "Sardegna": 51,
-   "Sicilia": 125,
-   "Toscana": 113,
-   "Trentino-Alto Adige": 58,
-   "Umbria": 26,
+   "Abruzzo": 65,
+   "Basilicata": 12,
+   "Calabria": 81,
+   "Campania": 162,
+   "Emilia-Romagna": 89,
+   "Friuli-Venezia Giulia": 55,
+   "Lazio": 248,
+   "Liguria": 44,
+   "Lombardia": 222,
+   "Marche": 64,
+   "Molise": 14,
+   "Piemonte": 117,
+   "Puglia": 144,
+   "Sardegna": 56,
+   "Sicilia": 136,
+   "Toscana": 119,
+   "Trentino-Alto Adige": 59,
+   "Umbria": 29,
    "Valle d'Aosta": 7,
-   "Veneto": 100
+   "Veneto": 111
   },
   "regionLevels": {
    "Abruzzo": {
-    "otros": 18,
+    "otros": 20,
     "autonomico": 17,
-    "ayuntamiento": 15,
-    "comarca": 5,
+    "ayuntamiento": 17,
+    "comarca": 6,
     "diputacion": 5
    },
    "Basilicata": {
     "ayuntamiento": 9,
-    "otros": 1,
+    "otros": 2,
     "autonomico": 1
    },
    "Calabria": {
-    "ayuntamiento": 36,
-    "autonomico": 19,
-    "otros": 10,
+    "ayuntamiento": 39,
+    "autonomico": 20,
+    "otros": 12,
     "diputacion": 5,
-    "comarca": 4
+    "comarca": 5
    },
    "Campania": {
-    "ayuntamiento": 71,
-    "autonomico": 28,
+    "ayuntamiento": 76,
+    "autonomico": 33,
     "diputacion": 14,
-    "otros": 27,
-    "comarca": 10
+    "otros": 28,
+    "comarca": 11
    },
    "Emilia-Romagna": {
-    "comarca": 8,
+    "comarca": 11,
     "autonomico": 16,
-    "ayuntamiento": 15,
-    "otros": 35,
+    "ayuntamiento": 18,
+    "otros": 37,
     "diputacion": 7
    },
    "Friuli-Venezia Giulia": {
     "autonomico": 20,
-    "ayuntamiento": 10,
-    "otros": 20,
+    "ayuntamiento": 12,
+    "otros": 22,
     "diputacion": 1
    },
    "Lazio": {
-    "otros": 143,
-    "ayuntamiento": 47,
-    "autonomico": 35,
+    "otros": 147,
+    "ayuntamiento": 49,
+    "autonomico": 37,
     "diputacion": 8,
-    "comarca": 6
+    "comarca": 7
    },
    "Liguria": {
-    "ayuntamiento": 17,
-    "otros": 20,
+    "otros": 21,
+    "ayuntamiento": 18,
     "autonomico": 3,
     "diputacion": 2
    },
    "Lombardia": {
-    "ayuntamiento": 81,
-    "otros": 85,
+    "ayuntamiento": 88,
+    "otros": 89,
     "diputacion": 12,
     "comarca": 7,
-    "autonomico": 24
+    "autonomico": 26
    },
    "Marche": {
-    "autonomico": 16,
+    "autonomico": 17,
     "comarca": 1,
-    "otros": 12,
-    "ayuntamiento": 30,
+    "otros": 14,
+    "ayuntamiento": 31,
     "diputacion": 1
    },
    "Molise": {
     "diputacion": 2,
     "ayuntamiento": 6,
-    "autonomico": 2,
+    "autonomico": 3,
     "otros": 3
    },
    "Piemonte": {
-    "ayuntamiento": 27,
-    "otros": 44,
+    "ayuntamiento": 30,
+    "otros": 48,
     "comarca": 4,
-    "autonomico": 18,
+    "autonomico": 19,
     "diputacion": 16
    },
    "Puglia": {
-    "otros": 28,
-    "ayuntamiento": 60,
-    "autonomico": 26,
-    "comarca": 20,
+    "otros": 30,
+    "ayuntamiento": 61,
+    "autonomico": 27,
+    "comarca": 24,
     "diputacion": 2
    },
    "Sardegna": {
-    "otros": 6,
-    "ayuntamiento": 22,
+    "otros": 7,
+    "ayuntamiento": 26,
     "comarca": 5,
     "autonomico": 14,
     "diputacion": 4
    },
    "Sicilia": {
-    "otros": 45,
-    "autonomico": 28,
-    "ayuntamiento": 37,
+    "otros": 48,
+    "autonomico": 34,
+    "ayuntamiento": 39,
     "diputacion": 13,
     "comarca": 2
    },
    "Toscana": {
-    "ayuntamiento": 57,
-    "otros": 29,
+    "ayuntamiento": 61,
+    "otros": 30,
     "comarca": 2,
     "diputacion": 9,
-    "autonomico": 16
+    "autonomico": 17
    },
    "Trentino-Alto Adige": {
-    "otros": 28,
+    "otros": 29,
     "autonomico": 24,
     "ayuntamiento": 6
    },
    "Umbria": {
     "autonomico": 13,
-    "otros": 9,
-    "ayuntamiento": 3,
+    "otros": 10,
+    "ayuntamiento": 5,
     "comarca": 1
    },
    "Valle d'Aosta": {
@@ -5567,186 +5627,186 @@
     "ayuntamiento": 1
    },
    "Veneto": {
-    "otros": 50,
-    "autonomico": 15,
-    "ayuntamiento": 30,
+    "otros": 55,
+    "autonomico": 16,
+    "ayuntamiento": 35,
     "comarca": 4,
     "diputacion": 1
    }
   },
   "provinces": {
-   "Agrigento": 9,
+   "Agrigento": 10,
    "Alessandria": 15,
-   "Ancona": 21,
+   "Ancona": 24,
    "Arezzo": 7,
    "Ascoli Piceno": 3,
    "Asti": 5,
    "Avellino": 14,
-   "Bari": 38,
+   "Bari": 39,
    "Barletta-Andria-Trani": 17,
    "Belluno": 4,
-   "Benevento": 16,
+   "Benevento": 18,
    "Bergamo": 12,
    "Biella": 3,
    "Bologna": 21,
-   "Bolzano/Bozen": 39,
-   "Brescia": 24,
-   "Brindisi": 12,
-   "Cagliari": 25,
+   "Bolzano/Bozen": 40,
+   "Brescia": 25,
+   "Brindisi": 13,
+   "Cagliari": 28,
    "Caltanissetta": 1,
-   "Campobasso": 8,
-   "Caserta": 18,
-   "Catania": 18,
-   "Catanzaro": 18,
-   "Chieti": 7,
+   "Campobasso": 9,
+   "Caserta": 20,
+   "Catania": 21,
+   "Catanzaro": 19,
+   "Chieti": 9,
    "Como": 19,
-   "Cosenza": 23,
+   "Cosenza": 26,
    "Cremona": 4,
    "Crotone": 4,
    "Cuneo": 15,
    "Enna": 5,
-   "Fermo": 2,
+   "Fermo": 3,
    "Ferrara": 6,
-   "Firenze": 38,
-   "Foggia": 29,
-   "Forlì-Cesena": 9,
+   "Firenze": 40,
+   "Foggia": 31,
+   "Forlì-Cesena": 11,
    "Frosinone": 9,
-   "Genova": 27,
-   "Gorizia": 3,
-   "Grosseto": 10,
+   "Genova": 29,
+   "Gorizia": 4,
+   "Grosseto": 11,
    "Imperia": 2,
    "Isernia": 6,
-   "L'Aquila": 19,
+   "L'Aquila": 20,
    "La Spezia": 8,
-   "Latina": 13,
-   "Lecce": 20,
+   "Latina": 14,
+   "Lecce": 22,
    "Lecco": 14,
    "Livorno": 10,
-   "Lodi": 4,
+   "Lodi": 5,
    "Lucca": 17,
    "Macerata": 17,
-   "Mantova": 4,
-   "Massa-Carrara": 4,
+   "Mantova": 5,
+   "Massa-Carrara": 5,
    "Matera": 6,
-   "Messina": 27,
-   "Milano": 71,
-   "Modena": 9,
-   "Monza e della Brianza": 10,
-   "Napoli": 79,
-   "Novara": 7,
+   "Messina": 28,
+   "Milano": 76,
+   "Modena": 10,
+   "Monza e della Brianza": 12,
+   "Napoli": 85,
+   "Novara": 8,
    "Nuoro": 7,
    "Oristano": 2,
-   "Padova": 18,
-   "Palermo": 32,
-   "Parma": 7,
-   "Pavia": 20,
-   "Perugia": 22,
+   "Padova": 24,
+   "Palermo": 38,
+   "Parma": 11,
+   "Pavia": 22,
+   "Perugia": 25,
    "Pesaro e Urbino": 15,
-   "Pescara": 22,
-   "Piacenza": 6,
-   "Pisa": 13,
+   "Pescara": 24,
+   "Piacenza": 7,
+   "Pisa": 14,
    "Pistoia": 1,
-   "Pordenone": 10,
-   "Potenza": 5,
-   "Prato": 5,
-   "Ragusa": 14,
+   "Pordenone": 11,
+   "Potenza": 6,
+   "Prato": 6,
+   "Ragusa": 17,
    "Ravenna": 8,
-   "Reggio Calabria": 17,
+   "Reggio Calabria": 21,
    "Reggio nell'Emilia": 9,
-   "Rieti": 8,
+   "Rieti": 9,
    "Rimini": 10,
-   "Roma": 228,
+   "Roma": 236,
    "Rovigo": 3,
-   "Salerno": 27,
-   "Sassari": 13,
+   "Salerno": 29,
+   "Sassari": 15,
    "Savona": 5,
    "Siena": 9,
    "Siracusa": 10,
    "Sondrio": 10,
-   "Sud Sardegna": 8,
-   "Taranto": 22,
+   "Sud Sardegna": 9,
+   "Taranto": 24,
    "Teramo": 13,
    "Terni": 5,
-   "Torino": 61,
+   "Torino": 68,
    "Trapani": 16,
    "Trento": 19,
    "Treviso": 14,
-   "Trieste": 19,
-   "Udine": 17,
+   "Trieste": 21,
+   "Udine": 18,
    "Valle d'Aosta/Vallée d'Aoste": 7,
-   "Varese": 20,
-   "Venezia": 26,
+   "Varese": 21,
+   "Venezia": 27,
    "Verbano-Cusio-Ossola": 4,
    "Vercelli": 2,
-   "Verona": 16,
+   "Verona": 19,
    "Vibo Valentia": 11,
-   "Vicenza": 26,
+   "Vicenza": 27,
    "Viterbo": 11
   },
   "nature": {
-   "services": 1223,
-   "supplies": 508,
-   "works": 494
+   "services": 1312,
+   "supplies": 541,
+   "works": 523
   },
   "funds": {
-   "unknown": 2163,
-   "eu": 45,
+   "unknown": 2313,
+   "eu": 46,
    "ngeu": 17
   },
   "award": {
-   "quality": 1057,
-   "price": 479,
-   "unknown": 689
+   "quality": 1119,
+   "price": 514,
+   "unknown": 743
   },
   "value": {
-   "250k": 1765,
-   "500k": 1430,
-   "1M": 972
+   "250k": 1879,
+   "500k": 1524,
+   "1M": 1036
   },
-  "ti": 130,
-  "onTED": 1260,
-  "marketConsultations": 276,
-  "noCpvCode": 48,
+  "ti": 138,
+  "onTED": 1338,
+  "marketConsultations": 308,
+  "noCpvCode": 50,
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-17T00:19:44+00:00",
-  "total": 986,
+  "updated": "2026-12-17T12:14:27+00:00",
+  "total": 1056,
   "levels": {
-   "nacional": 459,
-   "autonomico": 35,
+   "nacional": 505,
+   "autonomico": 40,
    "diputacion": 37,
-   "comarca": 4,
-   "ayuntamiento": 337,
-   "otros": 114
+   "comarca": 5,
+   "ayuntamiento": 351,
+   "otros": 118
   },
-  "closingIn7Days": 431,
-  "closingIn30Days": 933,
+  "closingIn7Days": 432,
+  "closingIn30Days": 982,
   "regions": {
-   "Aveiro": 24,
+   "Aveiro": 26,
    "Açores": 10,
    "Beja": 4,
-   "Braga": 20,
-   "Bragança": 7,
+   "Braga": 21,
+   "Bragança": 8,
    "Castelo Branco": 10,
-   "Coimbra": 19,
-   "Faro": 21,
+   "Coimbra": 20,
+   "Faro": 23,
    "Guarda": 10,
    "Leiria": 29,
-   "Lisboa": 114,
-   "Madeira": 21,
+   "Lisboa": 118,
+   "Madeira": 26,
    "Portalegre": 8,
-   "Porto": 52,
+   "Porto": 53,
    "Santarém": 21,
-   "Setúbal": 20,
-   "Viana do Castelo": 14,
-   "Vila Real": 9,
+   "Setúbal": 22,
+   "Viana do Castelo": 15,
+   "Vila Real": 10,
    "Viseu": 16,
    "Évora": 2
   },
   "regionLevels": {
    "Aveiro": {
-    "ayuntamiento": 20,
+    "ayuntamiento": 22,
     "otros": 4
    },
    "Açores": {
@@ -5758,12 +5818,12 @@
     "ayuntamiento": 4
    },
    "Braga": {
-    "ayuntamiento": 12,
+    "ayuntamiento": 13,
     "otros": 7,
     "diputacion": 1
    },
    "Bragança": {
-    "ayuntamiento": 7
+    "ayuntamiento": 8
    },
    "Castelo Branco": {
     "ayuntamiento": 9,
@@ -5772,10 +5832,10 @@
    "Coimbra": {
     "otros": 7,
     "diputacion": 2,
-    "ayuntamiento": 10
+    "ayuntamiento": 11
    },
    "Faro": {
-    "ayuntamiento": 17,
+    "ayuntamiento": 19,
     "otros": 2,
     "comarca": 1,
     "diputacion": 1
@@ -5788,21 +5848,21 @@
     "otros": 2
    },
    "Lisboa": {
-    "ayuntamiento": 80,
+    "ayuntamiento": 83,
     "otros": 17,
-    "comarca": 3,
+    "comarca": 4,
     "diputacion": 14
    },
    "Madeira": {
-    "autonomico": 15,
-    "otros": 2,
-    "ayuntamiento": 4
+    "autonomico": 20,
+    "ayuntamiento": 4,
+    "otros": 2
    },
    "Portalegre": {
     "ayuntamiento": 8
    },
    "Porto": {
-    "otros": 6,
+    "otros": 7,
     "ayuntamiento": 43,
     "diputacion": 3
    },
@@ -5811,15 +5871,15 @@
     "otros": 1
    },
    "Setúbal": {
-    "ayuntamiento": 18,
+    "ayuntamiento": 20,
     "otros": 2
    },
    "Viana do Castelo": {
-    "ayuntamiento": 13,
+    "ayuntamiento": 14,
     "otros": 1
    },
    "Vila Real": {
-    "ayuntamiento": 8,
+    "ayuntamiento": 9,
     "otros": 1
    },
    "Viseu": {
@@ -5833,22 +5893,23 @@
   },
   "provinces": {},
   "nature": {
-   "services": 315,
-   "supplies": 404,
-   "works": 222,
-   "other": 45
+   "services": 342,
+   "supplies": 442,
+   "works": 224,
+   "other": 48
   },
   "funds": {
-   "unknown": 980,
-   "eu": 6
+   "unknown": 1046,
+   "eu": 7,
+   "ngeu": 3
   },
   "value": {
-   "250k": 552,
-   "500k": 317,
-   "1M": 182
+   "250k": 601,
+   "500k": 340,
+   "1M": 195
   },
-  "ti": 87,
-  "noCpvCode": 19,
+  "ti": 100,
+  "noCpvCode": 22,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [
@@ -5882,7 +5943,7 @@
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
    "count": 54,
-   "open": 52
+   "open": 53
   },
   {
    "slug": "health",
@@ -5961,8 +6022,8 @@
    "title": "Other EU programmes: Creative Europe, CERV, Erasmus+, CEF and more",
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
-   "count": 135,
-   "open": 116
+   "count": 141,
+   "open": 120
   },
   {
    "slug": "international-cooperation",
