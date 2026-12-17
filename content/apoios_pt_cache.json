@@ -2372,7 +2372,7 @@
 }
 ],
 "dotacao": 935000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -2504,7 +2504,7 @@
 }
 ],
 "dotacao": 17000000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-05-31",
 "fundos": [
 "FEDER"
@@ -12661,7 +12661,7 @@
 "acoes": [
 "Investimento empresarial integrado em Investigação e Inovação (RSO1.6) STEP"
 ],
-"alterado": "2026-11-27",
+"alterado": "2026-12-17",
 "codigo": "COMPETE2030-2026-11",
 "decisao_dias": 60,
 "documentos": [
@@ -12714,11 +12714,16 @@
 "nome": "AAC_COMPETE2030-2026-11_IDI_STEP_Energia republicação novembro 2026 vpublicação.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc98a42e6-b992-4031-9dc0-8393e808efe0%2F2ea28b72-afd3-444c-a526-15740906a7ff&filename=AAC_COMPETE2030-2026-11_IDI_STEP_Energia+republica%C3%A7%C3%A3o+novembro+2026+vpublica%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "AAC_COMPETE2030-2026-11_IDI_STEP_Energia republicação dezembro 2026 vrepublicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fc98a42e6-b992-4031-9dc0-8393e808efe0%2F9f0915f1-d328-4e77-95f8-43bf6f28f334&filename=AAC_COMPETE2030-2026-11_IDI_STEP_Energia+republica%C3%A7%C3%A3o+dezembro+2026+vrepublica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 75000000,
 "estado_api": 7,
-"fim": "2027-01-04",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
@@ -12748,7 +12753,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO2.9) STEP"
 ],
-"alterado": "2026-09-30",
+"alterado": "2026-12-17",
 "codigo": "COMPETE2030-2026-12",
 "decisao_dias": 90,
 "documentos": [
@@ -12761,11 +12766,16 @@
 "nome": "Anexo-Tecnico_-STEP_Inovação _Energia _ 30-09_2026 - English.pdf",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F4230cb6d-4269-490d-8d9c-53cb44c74cb6%2F5b38c98a-c453-43fb-b79b-a4e87a6b0a04&filename=Anexo-Tecnico_-STEP_Inova%C3%A7%C3%A3o+_Energia+_+30-09_2026+-+English.pdf"
+},
+{
+"nome": "Aviso COMPETE_2026_12 Inovação Produtiva_STEP Energia 17Dez2026 vrepublicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F4230cb6d-4269-490d-8d9c-53cb44c74cb6%2F3f0966b4-eae6-4b11-994f-861eecca8708&filename=Aviso+COMPETE_2026_12+Inova%C3%A7%C3%A3o+Produtiva_STEP+Energia+17Dez2026+vrepublica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 100000000,
 "estado_api": 7,
-"fim": "2027-01-04",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
@@ -13828,7 +13838,7 @@
 "acoes": [
 "(Re)Qualificação de adultos (ESO4.7)"
 ],
-"alterado": "2026-12-10",
+"alterado": "2026-12-17",
 "codigo": "M2030-2026-39",
 "decisao_dias": 60,
 "documentos": [
@@ -13836,11 +13846,6 @@
 "nome": "Declaração de Compromisso.pdf",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F74a6cc31-90f6-4a38-8c52-92f59d04d551%2Fb0013033-5683-4d7d-9686-56fd6f5c62e1&filename=Declara%C3%A7%C3%A3o+de+Compromisso.pdf"
-},
-{
-"nome": "Anexo_D_Grelha_CQ_Beneficiário.XLSX",
-"tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F74a6cc31-90f6-4a38-8c52-92f59d04d551%2F4feee0ee-c77c-462e-8799-7da0020a3685&filename=Anexo_D_Grelha_CQ_Benefici%C3%A1rio.XLSX"
 },
 {
 "nome": "Aviso centros qualifica_V2.pdf",
@@ -13851,6 +13856,11 @@
 "nome": "Aviso centros qualifica - 1ª Alteração_V1.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F74a6cc31-90f6-4a38-8c52-92f59d04d551%2F2e01edd1-4c83-46f6-8baa-feb6e4b8b283&filename=Aviso+centros+qualifica+-+1%C2%AA+Altera%C3%A7%C3%A3o_V1.pdf"
+},
+{
+"nome": "Anexo_D_Grelha_CQ_Beneficiário.xlsx",
+"tipo": "Doc. Complementar ao Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F74a6cc31-90f6-4a38-8c52-92f59d04d551%2Fa4f58626-3e98-4d53-84fb-f04e0e519f2e&filename=Anexo_D_Grelha_CQ_Benefici%C3%A1rio.xlsx"
 }
 ],
 "dotacao": 1500000,
@@ -15492,7 +15502,7 @@
 "acoes": [
 "Planos de produção e de comercialização das OP"
 ],
-"alterado": "2026-11-25",
+"alterado": "2026-12-17",
 "codigo": "MAR2030-2026-37",
 "decisao_dias": 60,
 "documentos": [
@@ -15691,7 +15701,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.6) STEP"
 ],
-"alterado": "2026-11-08",
+"alterado": "2026-12-17",
 "codigo": "MPr-2026-10",
 "decisao_dias": 90,
 "documentos": [
@@ -15704,11 +15714,16 @@
 "nome": "Anexo-Tecnico_-STEP_Inovação _Digi__Bio_30-09-2026  English.pdf",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F28d0a71e-7ac5-44a4-a18f-76d130e8ef04%2F3ae94d45-fc3f-45ae-bc05-7b15b64561d0&filename=Anexo-Tecnico_-STEP_Inova%C3%A7%C3%A3o+_Digi__Bio_30-09-2026++English.pdf"
+},
+{
+"nome": "Aviso_MPR_2026_10_TD+BIO 17.12.2026 v republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F28d0a71e-7ac5-44a4-a18f-76d130e8ef04%2F1f704767-cbf0-4e04-a971-6e83220e1cb4&filename=Aviso_MPR_2026_10_TD%2BBIO+17.12.2026+v+republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 107950000,
 "estado_api": 7,
-"fim": "2027-01-04",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
@@ -16019,7 +16034,7 @@
 "acoes": [
 "Investimento empresarial integrado em Investigação e Inovação (RSO1.6) STEP"
 ],
-"alterado": "2026-11-27",
+"alterado": "2026-12-17",
 "codigo": "MPr-2026-9",
 "decisao_dias": 60,
 "documentos": [
@@ -16067,11 +16082,16 @@
 "nome": "AAC MPr-2026-9_IDI_STEP_Digital_Biotecnologia republicação novembro 2026 vpublicação.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Ff0281e57-09aa-4e97-86d4-5626c4dbb3c1%2F08cd70fc-eb98-490b-ae60-139a82847a52&filename=AAC+MPr-2026-9_IDI_STEP_Digital_Biotecnologia+republica%C3%A7%C3%A3o+novembro+2026+vpublica%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "AAC MPr-2026-9_IDI_STEP_Digital_Biotecnologia republicação dezembro 2026 vrepublicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Ff0281e57-09aa-4e97-86d4-5626c4dbb3c1%2Ffd7c0c45-f1e7-4268-9b4b-230643c88d45&filename=AAC+MPr-2026-9_IDI_STEP_Digital_Biotecnologia+republica%C3%A7%C3%A3o+dezembro+2026+vrepublica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 76000000,
 "estado_api": 7,
-"fim": "2027-01-04",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],

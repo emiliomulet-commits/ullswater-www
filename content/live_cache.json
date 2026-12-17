@@ -1,9 +1,9 @@
 {
  "stats": {
-  "updated": "2026-12-17T11:38:20+00:00",
+  "updated": "2026-12-17T18:00:34+00:00",
   "open": 297,
-  "forthcoming": 215,
-  "total": 512,
+  "forthcoming": 234,
+  "total": 531,
   "closingIn30Days": 41,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
@@ -3178,6 +3178,196 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2026-03-DISEASE-13"
   },
   {
+   "id": "HORIZON-JU-SNS-2027-STREAM-B-01",
+   "title": "Future Networks and Services Flagship",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 20000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-01"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-B-02",
+   "title": "Neuromorphic Communications",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 5000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-B-03",
+   "title": "Quantum Internet",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 5000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-03"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-B-04",
+   "title": "Electromagnetic Continuum innovations",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 5000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-04"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-B-05",
+   "title": "Wireless Communications",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 12000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-05"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-B-06",
+   "title": "Optical Connectivity for Massive AI",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 12000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-B-07",
+   "title": "Security and Resilience by Design for Sovereign Next-Generation Connected Digital Fabrics",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 12000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-07"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-B-08",
+   "title": "End-to-end AI-native Smart Networks and Services",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 13000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-08"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-B-09",
+   "title": "EU-Taiwan Cooperation on architectures and technologies for AI enhanced RAN",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 7000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-09"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-C-01",
+   "title": "Front End Module (FEM) for 6G – Phase 3",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 15000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-01"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-C-02",
+   "title": "Quantum Enhanced Connectivity",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 15000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-02"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-CSA-01",
+   "title": "SNS Operational CSA",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 5000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-01"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-CSA-02",
+   "title": "ITU-R IMT-2030 European Evaluation",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 1000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-02"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-D-01",
+   "title": "Network-Native Media Services: Enabling Real-Time Immersive Communications in 6G",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 15000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-01"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-D-02",
+   "title": "Smart Industry",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 15000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-02"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-D-03",
+   "title": "Non-Terrestrial Networks (NTN)",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 18000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-03"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-D-04",
+   "title": "Telco AI Platform. A sovereign and vendor-agnostic European telco edge platform",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 20000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-04"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-D-05",
+   "title": "ISAC for public policies",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 15000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-05"
+  },
+  {
+   "id": "HORIZON-JU-SNS-2027-STREAM-D-06",
+   "title": "Quantum Safe Security Project",
+   "status": "forthcoming",
+   "deadline": "2027-04-15",
+   "programme": "HORIZON",
+   "kind": "topic",
+   "budget": 15000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-06"
+  },
+  {
    "id": "HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage",
    "title": "Open topic on reinvigorating and shielding European democracy",
    "status": "forthcoming",
@@ -5189,9 +5379,9 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-17T11:55:43+00:00",
-  "total": 33128,
-  "eu": 224,
+  "updated": "2026-12-17T14:36:59+00:00",
+  "total": 33127,
+  "eu": 223,
   "ted": 32904,
   "closingIn30Days": 21907,
   "closingIn7Days": 7082,
@@ -5247,7 +5437,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-17T12:05:20+00:00",
+  "updated": "2026-12-17T14:45:30+00:00",
   "total": 4885,
   "levels": {
    "nacional": 1144,
@@ -5469,7 +5659,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-17T12:13:59+00:00",
+  "updated": "2026-12-17T14:49:06+00:00",
   "total": 2376,
   "levels": {
    "nacional": 163,
@@ -5770,7 +5960,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-17T12:14:27+00:00",
+  "updated": "2026-12-17T14:49:29+00:00",
   "total": 1056,
   "levels": {
    "nacional": 505,
@@ -5918,7 +6108,7 @@
    "title": "AI and generative AI calls",
    "short": "AI & GenAI",
    "old": "/calls/calls-for-genai",
-   "count": 55,
+   "count": 63,
    "open": 34
   },
   {
@@ -5974,7 +6164,7 @@
    "title": "Digital, industry and space calls (Cluster 4)",
    "short": "Digital, Industry & Space",
    "old": "/calls/horizon-digital",
-   "count": 38,
+   "count": 57,
    "open": 31
   },
   {
