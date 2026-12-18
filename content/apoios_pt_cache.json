@@ -5835,7 +5835,7 @@
 "acoes": [
 "Gestão de resíduos urbanos: Subinvestimentos em baixa"
 ],
-"alterado": "2026-10-01",
+"alterado": "2026-12-18",
 "codigo": "ALT2030-2024-27",
 "decisao_dias": 60,
 "documentos": [
@@ -5888,11 +5888,16 @@
 "nome": "ALT2030-2024-27_Republicação_01.10.2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F30244ce1-0dbb-422f-ad43-16cdd68c96b6%2F922cd904-03fe-4b3d-9fc1-a916e49d1180&filename=ALT2030-2024-27_Republica%C3%A7%C3%A3o_01.10.2026.pdf"
+},
+{
+"nome": "ALT2030-2024-27 Republicação_18.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F30244ce1-0dbb-422f-ad43-16cdd68c96b6%2Fabca3806-c213-45df-8f24-35e7c447b120&filename=ALT2030-2024-27+Republica%C3%A7%C3%A3o_18.12.2026.pdf"
 }
 ],
 "dotacao": 25000000.0,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -5923,7 +5928,7 @@
 "acoes": [
 "CUA - Ciclo Urbano da Água em baixa"
 ],
-"alterado": "2026-07-16",
+"alterado": "2026-12-18",
 "codigo": "ALT2030-2024-33",
 "decisao_dias": 60,
 "documentos": [
@@ -5971,11 +5976,16 @@
 "nome": "ALT2030-2024-33_11.11.2025.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2025%2F11%2Fe602aae3-2880-4667-bb0f-e53560ad26b5%2Fdb789d7d-6bf5-4877-8b34-83e0e02ec2a8&filename=ALT2030-2024-33_11.11.2025.pdf"
+},
+{
+"nome": "ALT2030-2024-33 Republicação_18.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fe602aae3-2880-4667-bb0f-e53560ad26b5%2F2a809b37-5f06-4800-9581-26ff84505d3c&filename=ALT2030-2024-33+Republica%C3%A7%C3%A3o_18.12.2026.pdf"
 }
 ],
 "dotacao": 52081772.0,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -6182,7 +6192,7 @@
 "acoes": [
 "Gestão de Recursos Hídricos"
 ],
-"alterado": "2026-12-14",
+"alterado": "2026-12-18",
 "codigo": "ALT2030-2026-11",
 "decisao_dias": 60,
 "documentos": [
@@ -6235,11 +6245,16 @@
 "nome": "ALT2030-2026-11.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F2%2F83e53539-1015-4e03-ba4f-aaf00e6263db%2F215c7152-1910-44d4-ab22-9480ce7b9200&filename=ALT2030-2026-11.pdf"
+},
+{
+"nome": "ALT2030-2026-11 Republicação_18.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F83e53539-1015-4e03-ba4f-aaf00e6263db%2F470d2fe5-71a0-493a-8389-9a0f84277f03&filename=ALT2030-2026-11+Republica%C3%A7%C3%A3o_18.12.2026.pdf"
 }
 ],
 "dotacao": 3340900,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-09-30",
 "fundos": [
 "FEDER"
 ],
@@ -6270,7 +6285,7 @@
 "acoes": [
 "CUA: Reutilização, resiliência, modernização e descarbonização"
 ],
-"alterado": "2026-11-06",
+"alterado": "2026-12-18",
 "codigo": "ALT2030-2026-14",
 "decisao_dias": 60,
 "documentos": [
@@ -6318,11 +6333,16 @@
 "nome": "Projetos Geradores de Receitas.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F437f0ab2-0e42-4ded-961b-a5a987df3293%2F04501e61-6674-4b61-8d91-438dcab80441&filename=Projetos+Geradores+de+Receitas.xlsx"
+},
+{
+"nome": "ALT2030-2026-14 Republicação_18.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F437f0ab2-0e42-4ded-961b-a5a987df3293%2Fe16ae5f8-8963-4dc4-a1af-b6df02095862&filename=ALT2030-2026-14+Republica%C3%A7%C3%A3o_18.12.2026.pdf"
 }
 ],
 "dotacao": 8997000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-09-30",
 "fundos": [
 "FEDER"
 ],
@@ -18270,7 +18290,7 @@
 "acoes": [
 "Cultura"
 ],
-"alterado": "2026-10-26",
+"alterado": "2026-12-18",
 "codigo": "NORTE2030-2025-15",
 "decisao_dias": 60,
 "documentos": [
@@ -18318,11 +18338,16 @@
 "nome": "Alt_Aviso_NORTE2030-2025-15_Rede de Polos Arq.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F820d0795-3090-411e-aad8-c1ae5eb5717c%2Fc2d14e24-e198-4651-a355-198ac9533600&filename=Alt_Aviso_NORTE2030-2025-15_Rede+de+Polos+Arq.pdf"
+},
+{
+"nome": "Alt_Aviso_NORTE2030-2025-15_Rede de Polos Arq _17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F820d0795-3090-411e-aad8-c1ae5eb5717c%2Fa3f4dbac-6ea2-44a8-9356-bf961cc24a7d&filename=Alt_Aviso_NORTE2030-2025-15_Rede+de+Polos+Arq+_17-12-2026.pdf"
 }
 ],
 "dotacao": 4800000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
@@ -18353,7 +18378,7 @@
 "acoes": [
 "Cultura"
 ],
-"alterado": "2026-11-27",
+"alterado": "2026-12-18",
 "codigo": "NORTE2030-2025-16",
 "decisao_dias": 60,
 "documentos": [
@@ -18406,11 +18431,16 @@
 "nome": "Alteração Aviso NORTE2030-2025-16_Rede Regional de Centros de Criação_21-10-2026_vf.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fa39406d4-6547-4eb2-b8c1-6e62654ef066%2F04715ac8-3f14-40bc-9997-8e04a69ff5e1&filename=Altera%C3%A7%C3%A3o+Aviso+NORTE2030-2025-16_Rede+Regional+de+Centros+de+Cria%C3%A7%C3%A3o_21-10-2026_vf.pdf"
+},
+{
+"nome": "Alteração Aviso NORTE2030-2025-16_Rede Regional de Centros de Criação_17-12-2026_vf.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fa39406d4-6547-4eb2-b8c1-6e62654ef066%2F339d2ba1-5036-432e-8ea7-c5232db65a19&filename=Altera%C3%A7%C3%A3o+Aviso+NORTE2030-2025-16_Rede+Regional+de+Centros+de+Cria%C3%A7%C3%A3o_17-12-2026_vf.pdf"
 }
 ],
 "dotacao": 4800000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
@@ -19141,7 +19171,7 @@
 "acoes": [
 "Cultura"
 ],
-"alterado": "2026-11-20",
+"alterado": "2026-12-18",
 "codigo": "NORTE2030-2026-24",
 "decisao_dias": 60,
 "documentos": [
@@ -19159,11 +19189,16 @@
 "nome": "Alteração_NORTE2030-2026-24- Aviso_Gestao_Rotasdo Norte_19112026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F05f78b8e-d021-4b59-9ed9-b937ef62e4c1%2F2028c5b6-b004-4ae2-98c3-f129fc203dcf&filename=Altera%C3%A7%C3%A3o_NORTE2030-2026-24-+Aviso_Gestao_Rotasdo+Norte_19112026.pdf"
+},
+{
+"nome": "Alteração_NORTE2030-2026-24- Aviso_Gestao_Rotasdo Norte_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F05f78b8e-d021-4b59-9ed9-b937ef62e4c1%2Fdbfce1a5-a532-42cd-b92d-7fecabc22e2f&filename=Altera%C3%A7%C3%A3o_NORTE2030-2026-24-+Aviso_Gestao_Rotasdo+Norte_17-12-2026.pdf"
 }
 ],
 "dotacao": 1000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
@@ -19491,7 +19526,7 @@
 "acoes": [
 "Cultura"
 ],
-"alterado": "2026-11-10",
+"alterado": "2026-12-18",
 "codigo": "NORTE2030-2026-34",
 "decisao_dias": 60,
 "documentos": [
@@ -19509,11 +19544,16 @@
 "nome": "NORTE2030-2026_ AvisoAlto Douro Vinhateiro_08-10-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2Fdd6da96f-d94a-4bd6-837c-867f5b99d114%2F955bf471-ea6b-4e9b-aa5b-c381cc631d6b&filename=NORTE2030-2026_+AvisoAlto+Douro+Vinhateiro_08-10-2026.pdf"
+},
+{
+"nome": "Alteração_NORTE2030-2026-34- Aviso_Alt_Alto Douro Vinhateiro_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fdd6da96f-d94a-4bd6-837c-867f5b99d114%2F9f8d124d-70f5-4a90-a2ef-03cdae88dedf&filename=Altera%C3%A7%C3%A3o_NORTE2030-2026-34-+Aviso_Alt_Alto+Douro+Vinhateiro_17-12-2026.pdf"
 }
 ],
 "dotacao": 1000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
