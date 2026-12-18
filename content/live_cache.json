@@ -1,10 +1,10 @@
 {
  "stats": {
-  "updated": "2026-12-18T11:13:01+00:00",
-  "open": 297,
+  "updated": "2026-12-18T12:58:19+00:00",
+  "open": 333,
   "forthcoming": 234,
-  "total": 531,
-  "closingIn30Days": 43,
+  "total": 567,
+  "closingIn30Days": 53,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
@@ -24,6 +24,13 @@
    "budget": 500000
   },
   {
+   "id": "SPLOT wartosci 2.0-46357639",
+   "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
+   "deadline": "2026-12-28",
+   "programme": "CERV",
+   "budget": 587926
+  },
+  {
    "id": "Cultural Horizons-47365875",
    "title": "Cultural Horizons: Artistic Mobility",
    "deadline": "2026-12-28",
@@ -31,39 +38,32 @@
    "budget": 220000
   },
   {
+   "id": "GreenChips-EDU-45114064-17001",
+   "title": "UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
+   "deadline": "2026-12-29",
+   "programme": "DIGITAL",
+   "budget": 20000
+  },
+  {
    "id": "EUROfusion-43549596",
+   "title": "FuseNet Support of Master Students in attending Educational Events",
+   "deadline": "2026-12-31",
+   "programme": "EURATOM",
+   "budget": 25000
+  },
+  {
+   "id": "EUROfusion-43549596-13327",
+   "title": "FuseNet Support of Master Students going on an internship abroad",
+   "deadline": "2026-12-31",
+   "programme": "EURATOM",
+   "budget": 100000
+  },
+  {
+   "id": "EUROfusion-43549596-13328",
    "title": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
    "deadline": "2026-12-31",
    "programme": "EURATOM",
    "budget": 10000
-  },
-  {
-   "id": "BIOECONOMY GIANTS-46908840",
-   "title": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
-   "deadline": "2026-12-31",
-   "programme": "HORIZON",
-   "budget": 280000
-  },
-  {
-   "id": "SUSA-46214053",
-   "title": "METU Internships Offer",
-   "deadline": "2027-01-03",
-   "programme": "DIGITAL",
-   "budget": 30500
-  },
-  {
-   "id": "Restack-48400841",
-   "title": "Restack Open Call (2027-01R)",
-   "deadline": "2027-01-03",
-   "programme": "HORIZON",
-   "budget": 7000000
-  },
-  {
-   "id": "HORIZON-EIE-2027-02-CONNECT-01",
-   "title": "European Startup and Scaleup Hubs pilot",
-   "deadline": "2027-01-05",
-   "programme": "HORIZON",
-   "budget": 40000000
   }
  ],
  "calls": [
@@ -75,7 +75,7 @@
    "programme": "LIFE",
    "kind": "cascade",
    "budget": 3720000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48256791"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16821"
   },
   {
    "id": "EUBA-EFSA-2026-PLANTS-02",
@@ -88,6 +88,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EUBA-EFSA-2026-PLANTS-02"
   },
   {
+   "id": "SPLOT wartosci 2.0-46357639",
+   "title": "Call for proposals for large grants No. 4/SPLOT/GD/2026",
+   "status": "open",
+   "deadline": "2026-12-28",
+   "programme": "CERV",
+   "kind": "cascade",
+   "budget": 587926,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16801"
+  },
+  {
    "id": "Cultural Horizons-47365875",
    "title": "Cultural Horizons: Artistic Mobility",
    "status": "open",
@@ -95,17 +105,57 @@
    "programme": "CREA",
    "kind": "cascade",
    "budget": 220000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365875"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16842"
+  },
+  {
+   "id": "GreenChips-EDU-45114064-17001",
+   "title": "UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
+   "status": "open",
+   "deadline": "2026-12-29",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 20000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17001"
   },
   {
    "id": "EUROfusion-43549596",
+   "title": "FuseNet Support of Master Students in attending Educational Events",
+   "status": "open",
+   "deadline": "2026-12-31",
+   "programme": "EURATOM",
+   "kind": "cascade",
+   "budget": 25000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13326"
+  },
+  {
+   "id": "EUROfusion-43549596-13327",
+   "title": "FuseNet Support of Master Students going on an internship abroad",
+   "status": "open",
+   "deadline": "2026-12-31",
+   "programme": "EURATOM",
+   "kind": "cascade",
+   "budget": 100000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13327"
+  },
+  {
+   "id": "EUROfusion-43549596-13328",
    "title": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
    "status": "open",
    "deadline": "2026-12-31",
    "programme": "EURATOM",
    "kind": "cascade",
    "budget": 10000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13328"
+  },
+  {
+   "id": "AI4GOV-X-46214053",
+   "title": "AI4Gov-X Cascade Funding Call - first edition [AI4Gov-X-FSTP-CALL-01-2026]",
+   "status": "open",
+   "deadline": "2026-12-31",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 980774,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13381"
   },
   {
    "id": "BIOECONOMY GIANTS-46908840",
@@ -115,7 +165,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 280000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16861"
   },
   {
    "id": "SUSA-46214053",
@@ -125,7 +175,17 @@
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 30500,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46214053"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11143"
+  },
+  {
+   "id": "SUSA-46214053-11145",
+   "title": "Gnomon Internships Offer",
+   "status": "open",
+   "deadline": "2027-01-03",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 120000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11145"
   },
   {
    "id": "Restack-48400841",
@@ -135,7 +195,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 7000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400841"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17043"
   },
   {
    "id": "HORIZON-EIE-2027-02-CONNECT-01",
@@ -158,6 +218,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/UCPM-2027-RESPONSE-IBA"
   },
   {
+   "id": "VIC-46813062",
+   "title": "VIC FSTP – ISTEC Lisboa Master's Degree Scholarships 2026 – 2027",
+   "status": "open",
+   "deadline": "2027-01-05",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17121"
+  },
+  {
    "id": "EITFood BP26-28-48939719",
    "title": "Open Call for Implementing Participants of the Empowering Women in Agrifood (EWA) Programme 2027-2028",
    "status": "open",
@@ -165,7 +235,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 1556000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17237"
   },
   {
    "id": "CIPHER-47039365",
@@ -175,7 +245,7 @@
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 4320000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47039365"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16761"
   },
   {
    "id": "PPPA-SPORT-2026-EMERGENCY-YOUTH",
@@ -205,7 +275,17 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 650000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46950864"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17243"
+  },
+  {
+   "id": "Skills4Deca-45114064",
+   "title": "Skills4Deca –  RTU 1st Scholarship Call",
+   "status": "open",
+   "deadline": "2027-01-10",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 80000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16621"
   },
   {
    "id": "D-STORM-47790029",
@@ -215,7 +295,7 @@
    "programme": "EDF",
    "kind": "cascade",
    "budget": 90000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47790029"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17241"
   },
   {
    "id": "RCH-47942210",
@@ -225,7 +305,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 36512611,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47942210"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17181"
   },
   {
    "id": "ERC-2027-COG",
@@ -258,6 +338,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/IMREG-2026-INFOME"
   },
   {
+   "id": "EURIDICE-45114064",
+   "title": "DIGISOC Scholarship Programme - Call for Application - Academic Year 2026/2027 - Issued by the Palacky University in Olomouc (UPOL)",
+   "status": "open",
+   "deadline": "2027-01-13",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 50000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17061"
+  },
+  {
    "id": "FutureFoodS-45652931",
    "title": "GETS - Getting Everyone Together for Sustainable food systems: empowered consumers, innovative sustainable products and trusted value chains",
    "status": "open",
@@ -265,7 +355,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 44000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45652931"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16841"
   },
   {
    "id": "EIT Health 26-28-48939726",
@@ -275,7 +365,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 5100000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939726"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16641"
   },
   {
    "id": "EIT HEI-48939733",
@@ -285,7 +375,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 40000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939733"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16741"
   },
   {
    "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
@@ -455,7 +545,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 29573700,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43971674"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16261"
   },
   {
    "id": "O-CEI-45703720",
@@ -465,7 +555,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 1600000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45703720"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15741"
   },
   {
    "id": "Women TechEU 2 EIC-48106227",
@@ -475,7 +565,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 12000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14402"
   },
   {
    "id": "NASCHA-46827222",
@@ -485,7 +575,17 @@
    "programme": "I3",
    "kind": "cascade",
    "budget": 600000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17281"
+  },
+  {
+   "id": "EITFood BP26-28-48939719-17238",
+   "title": "Proof of Concept & Technology Validation Call",
+   "status": "open",
+   "deadline": "2027-01-18",
+   "programme": "HORIZON",
+   "kind": "cascade",
+   "budget": 930000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17238"
   },
   {
    "id": "EIT INNOBC-48939740",
@@ -495,7 +595,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 1800000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939740"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17563"
   },
   {
    "id": "EU4H-2027-SANTE-OG",
@@ -528,6 +628,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-LSSNCESE"
   },
   {
+   "id": "ERA4Health-43971674-17101",
+   "title": "Nano and advanced technologies for developing Diagnostic tools to improve the detection and the clinical management of non-communicable diseases - NanoDiagNCD",
+   "status": "open",
+   "deadline": "2027-01-19",
+   "programme": "HORIZON",
+   "kind": "cascade",
+   "budget": 15220000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17101"
+  },
+  {
    "id": "PhotonQBoost-45705096",
    "title": "PhotonQBoost Open Call 2-2026 for Solutions, Pilots, Missions, Trainings and Services",
    "status": "open",
@@ -535,7 +645,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 1438300,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45705096"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17261"
   },
   {
    "id": "CREA-CROSS-2027-MEDIALITERACY",
@@ -555,7 +665,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 37000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700894"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17044"
   },
   {
    "id": "EUJCIC 2026-2028-50563577",
@@ -565,7 +675,7 @@
    "programme": "SMP",
    "kind": "cascade",
    "budget": 257600,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/50563577"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17021"
   },
   {
    "id": "CREA-MEDIA-2027-FILMOVE",
@@ -588,6 +698,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/IMCAP-2027-INFOME"
   },
   {
+   "id": "COP-PILOT-45703720",
+   "title": "COP-PILOT Open Call 2",
+   "status": "open",
+   "deadline": "2027-01-24",
+   "programme": "HORIZON",
+   "kind": "cascade",
+   "budget": 2400000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17562"
+  },
+  {
    "id": "AGROBOOST-45658229",
    "title": "AGROBOOST Open Call 1 (AGROBOOST-OC1)",
    "status": "open",
@@ -595,7 +715,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 240000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45658229"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17481"
   },
   {
    "id": "LDT4SSC-47038104",
@@ -605,7 +725,7 @@
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 1200000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47038104"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17522"
   },
   {
    "id": "ERASMUS-EDU-2022-ECHE-CERT-FP",
@@ -645,7 +765,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 2500000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45704318"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16881"
   },
   {
    "id": "COLOURS-46906387",
@@ -655,7 +775,17 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 600000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46906387"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17463"
+  },
+  {
+   "id": "EITFood BP26-28-48939719-17239",
+   "title": "Seedbed Venture Catalyst Call for Startups",
+   "status": "open",
+   "deadline": "2027-01-27",
+   "programme": "HORIZON",
+   "kind": "cascade",
+   "budget": 480000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17239"
   },
   {
    "id": "HORIZON-JU-EUROHPC-2026-QML-07-01",
@@ -688,6 +818,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-BRIDGING-2027-02-05"
   },
   {
+   "id": "EITUM-BP26-28-48939761-16061",
+   "title": "Strategic Innovation Open Call",
+   "status": "open",
+   "deadline": "2027-01-28",
+   "programme": "HORIZON",
+   "kind": "cascade",
+   "budget": 18000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16061"
+  },
+  {
    "id": "SECURE-46695847",
    "title": "SECURE-CALL #2 - SECURE Second Open Call For Proposals",
    "status": "open",
@@ -695,7 +835,17 @@
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 11500000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46695847"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16321"
+  },
+  {
+   "id": "FARM360TECH-46827222",
+   "title": "FARM360TECH Open Call for Innovative Agritech SMEs",
+   "status": "open",
+   "deadline": "2027-01-29",
+   "programme": "I3",
+   "kind": "cascade",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17461"
   },
   {
    "id": "EDITO 2-47374969",
@@ -705,7 +855,17 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 700000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47374969"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16941"
+  },
+  {
+   "id": "AI-SECRETT-46813062",
+   "title": "Financial support for participation in AI SECRETT master programme’s extracurricular educational activities (First edition). Call identifier: AI SECRETT-FSTP-CALL-01-2026.",
+   "status": "open",
+   "deadline": "2027-01-31",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 600000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15386"
   },
   {
    "id": "OHAMR-45700455",
@@ -715,7 +875,17 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 30900000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700455"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17002"
+  },
+  {
+   "id": "CERV 2024-46357639",
+   "title": "A running call No. 5 for bilateral cooperation project proposals",
+   "status": "open",
+   "deadline": "2027-02-01",
+   "programme": "CERV",
+   "kind": "cascade",
+   "budget": 100000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12743"
   },
   {
    "id": "HORIZON-CL4-2027-01-MAT-PROD-17",
@@ -1035,7 +1205,27 @@
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 91800,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12902"
+  },
+  {
+   "id": "PHORTIFY-46813062-12904",
+   "title": "Phortify Mobility Grants - Pilot Call",
+   "status": "open",
+   "deadline": "2027-02-03",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 18200,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12904"
+  },
+  {
+   "id": "PHORTIFY-46813062-12905",
+   "title": "Phortify Grants for Master Thesis Project - Pilot Call",
+   "status": "open",
+   "deadline": "2027-02-03",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": null,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12905"
   },
   {
    "id": "CodeSupply-48401785",
@@ -1045,7 +1235,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 300000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48401785"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17041"
   },
   {
    "id": "CREA-CROSS-2027-JOURPART-COLLABORATIONS",
@@ -1066,6 +1256,16 @@
    "kind": "topic",
    "budget": 7000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2027-JOURPART-PLURALISM"
+  },
+  {
+   "id": "AI4CI-45114064",
+   "title": "UPC-AI4CI 1st Scholarship Call",
+   "status": "open",
+   "deadline": "2027-02-05",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 167500,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14962"
   },
   {
    "id": "ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
@@ -1215,17 +1415,57 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 1000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48401116"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16542"
+  },
+  {
+   "id": "CLD-46357639",
+   "title": "Low threshold - Elérhető",
+   "status": "open",
+   "deadline": "2027-02-12",
+   "programme": "CERV",
+   "kind": "cascade",
+   "budget": 265000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16721"
   },
   {
    "id": "GreenChips-EDU-45114064",
+   "title": "UPC-GREENCHIPS-EDU Scholarship",
+   "status": "open",
+   "deadline": "2027-02-14",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 40000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11265"
+  },
+  {
+   "id": "GreenChips-EDU-45114064-12447",
    "title": "TU Graz GreenChips-EDU Scholarship",
    "status": "open",
    "deadline": "2027-02-14",
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 40000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12447"
+  },
+  {
+   "id": "GreenChips-EDU-45114064-12621",
+   "title": "G INP-UGA GreenChips-EDU Scholarship",
+   "status": "open",
+   "deadline": "2027-02-14",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 40000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12621"
+  },
+  {
+   "id": "GreenChips-EDU-45114064-13985",
+   "title": "TUDa GreenChips-EDU Scholarship",
+   "status": "open",
+   "deadline": "2027-02-14",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 40000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13985"
   },
   {
    "id": "RAMP-48400564",
@@ -1235,7 +1475,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 41000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400564"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14704"
   },
   {
    "id": "EDF-EDIP-P-2027-FNLC-CPA-AMDS",
@@ -1828,6 +2068,26 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-PATHFINDEROPEN-two-stage"
   },
   {
+   "id": "DigiWind-45114064",
+   "title": "DigiWind NTNU Open Call 2 – Spring & Autumn 2027",
+   "status": "open",
+   "deadline": "2027-03-01",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 104100,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15522"
+  },
+  {
+   "id": "DigiWind-45114064-16781",
+   "title": "DigiWind TUS Open Call Summer Internship",
+   "status": "open",
+   "deadline": "2027-03-01",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 86400,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16781"
+  },
+  {
    "id": "CoPower-47589185",
    "title": "Comprehensive and inclusive support for women and girls' victims of GBV",
    "status": "open",
@@ -1835,7 +2095,7 @@
    "programme": "CERV",
    "kind": "cascade",
    "budget": 900000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47589185"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15982"
   },
   {
    "id": "ERASMUS-YOUTH-2027-YOUTH-TOG",
@@ -2065,7 +2325,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 86439583,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44087099"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15342"
   },
   {
    "id": "ERASMUS-YOUTH-2027-PCOOP-ENGO",
@@ -2235,7 +2495,7 @@
    "programme": "CREA",
    "kind": "cascade",
    "budget": 950000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47365856"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14601"
   },
   {
    "id": "BP26-28 EITCC-48939704",
@@ -2245,7 +2505,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 10500000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939704"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16143"
   },
   {
    "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH",
@@ -2565,7 +2825,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 34488619,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44093037"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15581"
   },
   {
    "id": "CREA-MEDIA-2027-FILMDIST",
@@ -2725,7 +2985,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 80000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44121492"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15122"
   },
   {
    "id": "Biodiversa-plus-43966258",
@@ -2735,7 +2995,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 40000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43966258"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15441"
   },
   {
    "id": "JUST-2027-JCOO-CIVIL-EJN",
@@ -2835,7 +3095,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 90000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939761"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13726"
   },
   {
    "id": "EIT Digital 2026-27-49197485",
@@ -2845,7 +3105,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 3200000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/49197485"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14841"
   },
   {
    "id": "POLICY ENLARGE-48351428",
@@ -2855,7 +3115,17 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 300000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48351428"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15261"
+  },
+  {
+   "id": "AI4GreenDeal-46813062",
+   "title": "InnoEnergy Masters+ Scholarship — MSc in Advanced Energy Systems and AI (AI4GreenDeal)",
+   "status": "open",
+   "deadline": "2027-05-30",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 1000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13301"
   },
   {
    "id": "HORIZON-EIC-2027-DEFENCE-01",
@@ -2875,7 +3145,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 40000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48213468"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15661"
   },
   {
    "id": "SBEP-44092120",
@@ -2885,7 +3155,7 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 37723260,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44092120"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15721"
   },
   {
    "id": "EEN2EIC-43849514",
@@ -2895,7 +3165,27 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 3671480,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43849514"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14943"
+  },
+  {
+   "id": "SPECTRO-45114064",
+   "title": "Recruitment Cycle Cohort 2027",
+   "status": "open",
+   "deadline": "2027-06-30",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 510000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16961"
+  },
+  {
+   "id": "EMAI4EU-45114064",
+   "title": "Recruitment cycle Cohort 2027",
+   "status": "open",
+   "deadline": "2027-06-30",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 588000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16981"
   },
   {
    "id": "RESCHIP4EU-46014314",
@@ -2905,7 +3195,17 @@
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 360000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46014314"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16962"
+  },
+  {
+   "id": "NCCEE2-46786367",
+   "title": "Financial support for start-ups registered in Estonia for developing new cybersecurity tools or services (Cyber Accelerator)",
+   "status": "open",
+   "deadline": "2027-07-02",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 1080000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/10941"
   },
   {
    "id": "AI and Health-43977648",
@@ -2915,17 +3215,27 @@
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 210000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43977648"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11268"
   },
   {
    "id": "RESIST II-47108154",
+   "title": "RESIST II PRODUCT INNOVATION OPEN CALL",
+   "status": "open",
+   "deadline": "2027-07-13",
+   "programme": "SMP",
+   "kind": "cascade",
+   "budget": 800000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14062"
+  },
+  {
+   "id": "RESIST II-47108154-14063",
    "title": "RESIST II PROCESS INNOVATION OPEN CALL",
    "status": "open",
    "deadline": "2027-07-13",
    "programme": "SMP",
    "kind": "cascade",
    "budget": 800000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47108154"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14063"
   },
   {
    "id": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
@@ -2955,7 +3265,27 @@
    "programme": "HORIZON",
    "kind": "cascade",
    "budget": 15900,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46110887"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17236"
+  },
+  {
+   "id": "EITUM-BP26-28-48939761-14865",
+   "title": "Techstars x EIT Urban Mobility Founder Catalyst programme",
+   "status": "open",
+   "deadline": "2027-08-25",
+   "programme": "HORIZON",
+   "kind": "cascade",
+   "budget": 2400000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/14865"
+  },
+  {
+   "id": "Green Grid-47108154",
+   "title": "PowerBoost – unlock energy related challenges",
+   "status": "open",
+   "deadline": "2027-08-31",
+   "programme": "SMP",
+   "kind": "cascade",
+   "budget": 100000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13161"
   },
   {
    "id": "ESC-HUMAID-2027-QUAL-LABEL",
@@ -3015,7 +3345,17 @@
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 450000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48165818"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15082"
+  },
+  {
+   "id": "IMPACT4VALUES 2.0-46357639",
+   "title": "Call for proposal for support to Slovenian and Croatian SCOs to “Go out and vote!” campaigns",
+   "status": "open",
+   "deadline": "2028-01-01",
+   "programme": "CERV",
+   "kind": "cascade",
+   "budget": 100000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11674"
   },
   {
    "id": "BIRDS in BG - 2-46357639",
@@ -3025,7 +3365,27 @@
    "programme": "CERV",
    "kind": "cascade",
    "budget": 300000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46357639"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11702"
+  },
+  {
+   "id": "FACTEUR-48165818-15083",
+   "title": "Emergency Response - Microgrants for Ecosystem Development",
+   "status": "open",
+   "deadline": "2028-04-30",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 50000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15083"
+  },
+  {
+   "id": "FACTEUR-48165818-15569",
+   "title": "EFCSN Permanent Call for Protection Grants",
+   "status": "open",
+   "deadline": "2028-05-31",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 340169,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/15569"
   },
   {
    "id": "HUMA-2028-2034-PARTNERSHIP-CERT",
@@ -3045,7 +3405,7 @@
    "programme": "DIGITAL",
    "kind": "cascade",
    "budget": 4000000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46236562"
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17141"
   },
   {
    "id": "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION",
@@ -5379,47 +5739,47 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-17T20:04:34+00:00",
-  "total": 33127,
-  "eu": 223,
-  "ted": 32904,
-  "closingIn30Days": 21907,
-  "closingIn7Days": 7082,
+  "updated": "2026-12-18T11:38:04+00:00",
+  "total": 33625,
+  "eu": 225,
+  "ted": 33400,
+  "closingIn30Days": 20965,
+  "closingIn7Days": 5751,
   "countries": {
-   "DEU": 7883,
-   "FRA": 4038,
-   "POL": 3616,
-   "ESP": 2184,
-   "ITA": 1527,
-   "CZE": 1357,
-   "NLD": 1296,
-   "SWE": 1104,
-   "ROU": 962,
-   "BEL": 892,
-   "BGR": 743,
-   "CHE": 651,
-   "FIN": 623,
-   "HRV": 605,
-   "PRT": 601,
-   "NOR": 598,
-   "GRC": 554,
-   "LTU": 515,
-   "LVA": 396,
-   "IRL": 385,
-   "SVN": 378,
-   "HUN": 335,
-   "AUT": 302,
+   "DEU": 7921,
+   "FRA": 4157,
+   "POL": 3667,
+   "ESP": 2221,
+   "ITA": 1573,
+   "CZE": 1370,
+   "NLD": 1301,
+   "SWE": 1107,
+   "ROU": 994,
+   "BEL": 917,
+   "BGR": 747,
+   "CHE": 697,
+   "FIN": 638,
+   "HRV": 612,
+   "PRT": 606,
+   "NOR": 599,
+   "GRC": 577,
+   "LTU": 517,
+   "LVA": 400,
+   "IRL": 391,
+   "SVN": 374,
+   "HUN": 333,
+   "AUT": 322,
    "DNK": 282,
-   "SVK": 254,
-   "EST": 218,
+   "SVK": 250,
+   "EST": 216,
    "LUX": 162,
-   "MLT": 145,
-   "MKD": 77,
-   "CYP": 73,
-   "ISL": 52,
-   "MDA": 44,
+   "MLT": 143,
+   "MKD": 79,
+   "CYP": 77,
+   "ISL": 50,
+   "MDA": 47,
    "ALB": 13,
-   "UKR": 9,
+   "UKR": 10,
    "MNE": 7,
    "LIE": 5,
    "SRB": 4,
@@ -5437,268 +5797,268 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-17T20:12:01+00:00",
-  "total": 4885,
+  "updated": "2026-12-18T11:46:53+00:00",
+  "total": 4503,
   "levels": {
-   "nacional": 1144,
-   "autonomico": 967,
-   "diputacion": 287,
-   "comarca": 62,
-   "ayuntamiento": 2100,
-   "otros": 325
+   "nacional": 1072,
+   "autonomico": 890,
+   "diputacion": 263,
+   "comarca": 57,
+   "ayuntamiento": 1925,
+   "otros": 296
   },
-  "closingIn7Days": 2180,
-  "closingIn30Days": 4419,
+  "closingIn7Days": 1809,
+  "closingIn30Days": 4037,
   "regions": {
-   "Andalucía": 698,
-   "Aragón": 145,
-   "Asturias": 88,
-   "Canarias": 229,
-   "Cantabria": 65,
-   "Castilla y León": 233,
-   "Castilla-La Mancha": 181,
-   "Cataluña": 496,
+   "Andalucía": 653,
+   "Aragón": 135,
+   "Asturias": 81,
+   "Canarias": 207,
+   "Cantabria": 63,
+   "Castilla y León": 217,
+   "Castilla-La Mancha": 160,
+   "Cataluña": 434,
    "Ceuta": 2,
-   "Comunidad de Madrid": 295,
-   "Comunitat Valenciana": 462,
-   "Extremadura": 153,
-   "Galicia": 190,
-   "Illes Balears": 132,
-   "La Rioja": 36,
-   "Melilla": 7,
-   "Navarra": 38,
-   "País Vasco": 187,
-   "Región de Murcia": 104
+   "Comunidad de Madrid": 279,
+   "Comunitat Valenciana": 426,
+   "Extremadura": 141,
+   "Galicia": 175,
+   "Illes Balears": 128,
+   "La Rioja": 33,
+   "Melilla": 6,
+   "Navarra": 29,
+   "País Vasco": 161,
+   "Región de Murcia": 101
   },
   "regionLevels": {
    "Andalucía": {
-    "diputacion": 52,
-    "ayuntamiento": 476,
-    "otros": 69,
-    "autonomico": 92,
+    "ayuntamiento": 451,
+    "otros": 67,
+    "autonomico": 81,
+    "diputacion": 45,
     "comarca": 9
    },
    "Aragón": {
-    "autonomico": 39,
-    "ayuntamiento": 92,
-    "diputacion": 4,
+    "ayuntamiento": 85,
+    "autonomico": 37,
     "comarca": 8,
-    "otros": 2
+    "otros": 2,
+    "diputacion": 3
    },
    "Asturias": {
-    "ayuntamiento": 50,
-    "autonomico": 33,
+    "ayuntamiento": 47,
     "comarca": 1,
+    "autonomico": 29,
     "otros": 4
    },
    "Canarias": {
-    "autonomico": 54,
-    "ayuntamiento": 107,
-    "otros": 17,
-    "diputacion": 51
+    "autonomico": 48,
+    "ayuntamiento": 96,
+    "diputacion": 49,
+    "otros": 14
    },
    "Cantabria": {
-    "autonomico": 28,
     "ayuntamiento": 34,
+    "autonomico": 26,
     "otros": 2,
     "comarca": 1
    },
    "Castilla y León": {
-    "autonomico": 55,
-    "ayuntamiento": 127,
-    "diputacion": 32,
+    "ayuntamiento": 118,
+    "autonomico": 49,
+    "diputacion": 31,
     "otros": 17,
     "comarca": 2
    },
    "Castilla-La Mancha": {
-    "ayuntamiento": 125,
-    "autonomico": 33,
-    "diputacion": 22,
+    "ayuntamiento": 109,
+    "autonomico": 29,
+    "diputacion": 21,
     "comarca": 1
    },
    "Cataluña": {
-    "diputacion": 21,
-    "ayuntamiento": 208,
-    "autonomico": 201,
-    "comarca": 11,
-    "otros": 55
+    "autonomico": 187,
+    "otros": 48,
+    "diputacion": 16,
+    "ayuntamiento": 175,
+    "comarca": 8
    },
    "Ceuta": {
     "ayuntamiento": 2
    },
    "Comunidad de Madrid": {
-    "autonomico": 111,
-    "ayuntamiento": 159,
     "comarca": 11,
+    "autonomico": 106,
+    "ayuntamiento": 148,
     "otros": 14
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 316,
-    "otros": 38,
-    "autonomico": 81,
+    "ayuntamiento": 287,
+    "autonomico": 76,
+    "otros": 36,
     "diputacion": 25,
     "comarca": 2
    },
    "Extremadura": {
-    "autonomico": 60,
-    "ayuntamiento": 67,
-    "diputacion": 22,
-    "comarca": 2,
-    "otros": 2
+    "autonomico": 56,
+    "ayuntamiento": 63,
+    "diputacion": 19,
+    "otros": 2,
+    "comarca": 1
    },
    "Galicia": {
-    "autonomico": 33,
-    "ayuntamiento": 108,
-    "otros": 28,
-    "diputacion": 20,
+    "autonomico": 28,
+    "otros": 25,
+    "ayuntamiento": 103,
+    "diputacion": 18,
     "comarca": 1
    },
    "Illes Balears": {
-    "autonomico": 37,
-    "diputacion": 28,
     "ayuntamiento": 59,
+    "diputacion": 27,
+    "autonomico": 34,
     "otros": 8
    },
    "La Rioja": {
-    "ayuntamiento": 23,
-    "otros": 3,
+    "ayuntamiento": 21,
+    "otros": 2,
     "autonomico": 10
    },
    "Melilla": {
-    "autonomico": 7
+    "autonomico": 6
    },
    "Navarra": {
-    "autonomico": 14,
-    "ayuntamiento": 12,
-    "otros": 12
+    "autonomico": 12,
+    "ayuntamiento": 8,
+    "otros": 9
    },
    "País Vasco": {
-    "diputacion": 10,
-    "otros": 54,
-    "ayuntamiento": 71,
-    "autonomico": 49,
-    "comarca": 3
+    "autonomico": 46,
+    "otros": 46,
+    "ayuntamiento": 58,
+    "comarca": 2,
+    "diputacion": 9
    },
    "Región de Murcia": {
-    "ayuntamiento": 64,
+    "ayuntamiento": 61,
     "autonomico": 30,
     "comarca": 10
    }
   },
   "provinces": {
-   "A Coruña": 60,
-   "Albacete": 39,
-   "Alicante": 127,
-   "Almería": 75,
-   "Asturias": 103,
-   "Badajoz": 113,
-   "Barcelona": 91,
-   "Bizkaia": 14,
-   "Burgos": 47,
-   "Cantabria": 96,
-   "Castellón": 58,
-   "Ceuta": 14,
-   "Ciudad Real": 55,
-   "Cuenca": 18,
-   "Cáceres": 40,
-   "Cádiz": 110,
-   "Córdoba": 82,
-   "Gipuzkoa": 3,
-   "Girona": 3,
-   "Granada": 65,
-   "Guadalajara": 29,
-   "Huelva": 41,
-   "Huesca": 43,
-   "Illes Balears": 161,
-   "Jaén": 46,
-   "La Rioja": 24,
-   "Las Palmas": 134,
-   "León": 41,
+   "A Coruña": 57,
+   "Albacete": 38,
+   "Alicante": 119,
+   "Almería": 72,
+   "Asturias": 96,
+   "Badajoz": 102,
+   "Barcelona": 88,
+   "Bizkaia": 12,
+   "Burgos": 42,
+   "Cantabria": 91,
+   "Castellón": 51,
+   "Ceuta": 13,
+   "Ciudad Real": 50,
+   "Cuenca": 16,
+   "Cáceres": 39,
+   "Cádiz": 107,
+   "Córdoba": 77,
+   "Gipuzkoa": 2,
+   "Girona": 2,
+   "Granada": 60,
+   "Guadalajara": 20,
+   "Huelva": 37,
+   "Huesca": 42,
+   "Illes Balears": 153,
+   "Jaén": 43,
+   "La Rioja": 22,
+   "Las Palmas": 122,
+   "León": 39,
    "Lugo": 22,
-   "Madrid": 966,
-   "Melilla": 9,
-   "Murcia": 114,
-   "Málaga": 101,
-   "Navarra": 2,
-   "Ourense": 16,
-   "Palencia": 6,
-   "Pontevedra": 50,
-   "Salamanca": 35,
-   "Santa Cruz de Tenerife": 120,
+   "Madrid": 921,
+   "Melilla": 7,
+   "Murcia": 110,
+   "Málaga": 94,
+   "Navarra": 1,
+   "Ourense": 14,
+   "Palencia": 5,
+   "Pontevedra": 46,
+   "Salamanca": 33,
+   "Santa Cruz de Tenerife": 103,
    "Segovia": 9,
-   "Sevilla": 180,
+   "Sevilla": 167,
    "Soria": 16,
    "Tarragona": 2,
-   "Teruel": 13,
-   "Toledo": 62,
-   "Valencia": 298,
-   "Valladolid": 66,
-   "Zamora": 21,
-   "Zaragoza": 105,
+   "Teruel": 12,
+   "Toledo": 55,
+   "Valencia": 275,
+   "Valladolid": 61,
+   "Zamora": 19,
+   "Zaragoza": 97,
    "Ávila": 9
   },
   "nature": {
-   "services": 2314,
-   "works": 1166,
-   "other": 137,
-   "supplies": 1268
+   "services": 2125,
+   "supplies": 1171,
+   "works": 1075,
+   "other": 132
   },
   "funds": {
-   "none": 4623,
-   "eu": 235,
-   "ngeu": 27
+   "none": 4262,
+   "eu": 216,
+   "ngeu": 25
   },
   "award": {
-   "quality": 3088,
-   "unknown": 1050,
-   "price": 747
+   "price": 702,
+   "quality": 2875,
+   "unknown": 926
   },
-  "splitIntoLots": 840,
-  "concessions": 81,
+  "splitIntoLots": 773,
+  "concessions": 80,
   "duplicatesDropped": 1,
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-17T20:12:38+00:00",
-  "total": 2376,
+  "updated": "2026-12-18T11:52:24+00:00",
+  "total": 2454,
   "levels": {
-   "nacional": 163,
-   "autonomico": 422,
-   "diputacion": 139,
-   "comarca": 118,
-   "ayuntamiento": 759,
-   "otros": 775
+   "nacional": 175,
+   "autonomico": 433,
+   "diputacion": 142,
+   "comarca": 121,
+   "ayuntamiento": 791,
+   "otros": 792
   },
-  "closingIn7Days": 751,
-  "closingIn30Days": 1677,
+  "closingIn7Days": 627,
+  "closingIn30Days": 1602,
   "regions": {
-   "Abruzzo": 65,
+   "Abruzzo": 66,
    "Basilicata": 12,
-   "Calabria": 81,
-   "Campania": 162,
-   "Emilia-Romagna": 89,
-   "Friuli-Venezia Giulia": 55,
-   "Lazio": 248,
-   "Liguria": 44,
-   "Lombardia": 222,
-   "Marche": 64,
-   "Molise": 14,
-   "Piemonte": 117,
+   "Calabria": 84,
+   "Campania": 168,
+   "Emilia-Romagna": 93,
+   "Friuli-Venezia Giulia": 58,
+   "Lazio": 252,
+   "Liguria": 42,
+   "Lombardia": 229,
+   "Marche": 65,
+   "Molise": 19,
+   "Piemonte": 115,
    "Puglia": 144,
-   "Sardegna": 56,
-   "Sicilia": 136,
-   "Toscana": 119,
-   "Trentino-Alto Adige": 59,
-   "Umbria": 29,
-   "Valle d'Aosta": 7,
-   "Veneto": 111
+   "Sardegna": 58,
+   "Sicilia": 140,
+   "Toscana": 128,
+   "Trentino-Alto Adige": 60,
+   "Umbria": 33,
+   "Valle d'Aosta": 8,
+   "Veneto": 118
   },
   "regionLevels": {
    "Abruzzo": {
-    "otros": 20,
+    "otros": 19,
     "autonomico": 17,
-    "ayuntamiento": 17,
-    "comarca": 6,
+    "comarca": 9,
+    "ayuntamiento": 16,
     "diputacion": 5
    },
    "Basilicata": {
@@ -5707,322 +6067,322 @@
     "autonomico": 1
    },
    "Calabria": {
-    "ayuntamiento": 39,
-    "autonomico": 20,
+    "ayuntamiento": 40,
+    "autonomico": 22,
     "otros": 12,
     "diputacion": 5,
     "comarca": 5
    },
    "Campania": {
-    "ayuntamiento": 76,
-    "autonomico": 33,
-    "diputacion": 14,
-    "otros": 28,
-    "comarca": 11
+    "ayuntamiento": 81,
+    "comarca": 13,
+    "diputacion": 10,
+    "autonomico": 34,
+    "otros": 30
    },
    "Emilia-Romagna": {
-    "comarca": 11,
-    "autonomico": 16,
+    "diputacion": 7,
+    "otros": 38,
     "ayuntamiento": 18,
-    "otros": 37,
-    "diputacion": 7
+    "autonomico": 19,
+    "comarca": 11
    },
    "Friuli-Venezia Giulia": {
-    "autonomico": 20,
-    "ayuntamiento": 12,
+    "autonomico": 21,
+    "ayuntamiento": 14,
     "otros": 22,
     "diputacion": 1
    },
    "Lazio": {
-    "otros": 147,
-    "ayuntamiento": 49,
+    "otros": 154,
+    "ayuntamiento": 47,
     "autonomico": 37,
-    "diputacion": 8,
-    "comarca": 7
+    "comarca": 7,
+    "diputacion": 7
    },
    "Liguria": {
-    "otros": 21,
     "ayuntamiento": 18,
     "autonomico": 3,
-    "diputacion": 2
+    "diputacion": 2,
+    "otros": 19
    },
    "Lombardia": {
-    "ayuntamiento": 88,
-    "otros": 89,
-    "diputacion": 12,
+    "otros": 93,
+    "diputacion": 13,
+    "ayuntamiento": 90,
     "comarca": 7,
     "autonomico": 26
    },
    "Marche": {
-    "autonomico": 17,
-    "comarca": 1,
-    "otros": 14,
-    "ayuntamiento": 31,
-    "diputacion": 1
+    "otros": 15,
+    "ayuntamiento": 32,
+    "autonomico": 16,
+    "diputacion": 1,
+    "comarca": 1
    },
    "Molise": {
     "diputacion": 2,
-    "ayuntamiento": 6,
-    "autonomico": 3,
+    "ayuntamiento": 10,
+    "autonomico": 4,
     "otros": 3
    },
    "Piemonte": {
     "ayuntamiento": 30,
-    "otros": 48,
-    "comarca": 4,
-    "autonomico": 19,
-    "diputacion": 16
+    "otros": 47,
+    "autonomico": 18,
+    "diputacion": 16,
+    "comarca": 4
    },
    "Puglia": {
+    "comarca": 23,
+    "ayuntamiento": 64,
     "otros": 30,
-    "ayuntamiento": 61,
-    "autonomico": 27,
-    "comarca": 24,
-    "diputacion": 2
+    "diputacion": 2,
+    "autonomico": 25
    },
    "Sardegna": {
-    "otros": 7,
-    "ayuntamiento": 26,
+    "ayuntamiento": 28,
     "comarca": 5,
-    "autonomico": 14,
+    "otros": 6,
+    "autonomico": 15,
     "diputacion": 4
    },
    "Sicilia": {
-    "otros": 48,
-    "autonomico": 34,
-    "ayuntamiento": 39,
-    "diputacion": 13,
+    "ayuntamiento": 42,
+    "otros": 47,
+    "autonomico": 33,
+    "diputacion": 16,
     "comarca": 2
    },
    "Toscana": {
-    "ayuntamiento": 61,
+    "ayuntamiento": 64,
     "otros": 30,
     "comarca": 2,
-    "diputacion": 9,
-    "autonomico": 17
+    "diputacion": 13,
+    "autonomico": 19
    },
    "Trentino-Alto Adige": {
     "otros": 29,
-    "autonomico": 24,
+    "autonomico": 25,
     "ayuntamiento": 6
    },
    "Umbria": {
     "autonomico": 13,
-    "otros": 10,
-    "ayuntamiento": 5,
+    "otros": 11,
+    "ayuntamiento": 8,
     "comarca": 1
    },
    "Valle d'Aosta": {
-    "otros": 6,
+    "otros": 7,
     "ayuntamiento": 1
    },
    "Veneto": {
-    "otros": 55,
-    "autonomico": 16,
-    "ayuntamiento": 35,
+    "otros": 56,
+    "autonomico": 18,
+    "ayuntamiento": 39,
     "comarca": 4,
     "diputacion": 1
    }
   },
   "provinces": {
    "Agrigento": 10,
-   "Alessandria": 15,
-   "Ancona": 24,
-   "Arezzo": 7,
+   "Alessandria": 13,
+   "Ancona": 25,
+   "Arezzo": 5,
    "Ascoli Piceno": 3,
    "Asti": 5,
-   "Avellino": 14,
-   "Bari": 39,
-   "Barletta-Andria-Trani": 17,
+   "Avellino": 10,
+   "Bari": 45,
+   "Barletta-Andria-Trani": 15,
    "Belluno": 4,
    "Benevento": 18,
    "Bergamo": 12,
    "Biella": 3,
-   "Bologna": 21,
+   "Bologna": 23,
    "Bolzano/Bozen": 40,
-   "Brescia": 25,
-   "Brindisi": 13,
-   "Cagliari": 28,
-   "Caltanissetta": 1,
-   "Campobasso": 9,
-   "Caserta": 20,
-   "Catania": 21,
+   "Brescia": 23,
+   "Brindisi": 12,
+   "Cagliari": 29,
+   "Caltanissetta": 2,
+   "Campobasso": 13,
+   "Caserta": 21,
+   "Catania": 25,
    "Catanzaro": 19,
-   "Chieti": 9,
-   "Como": 19,
-   "Cosenza": 26,
-   "Cremona": 4,
-   "Crotone": 4,
-   "Cuneo": 15,
-   "Enna": 5,
+   "Chieti": 11,
+   "Como": 21,
+   "Cosenza": 29,
+   "Cremona": 3,
+   "Crotone": 5,
+   "Cuneo": 14,
+   "Enna": 4,
    "Fermo": 3,
-   "Ferrara": 6,
-   "Firenze": 40,
-   "Foggia": 31,
+   "Ferrara": 5,
+   "Firenze": 47,
+   "Foggia": 28,
    "Forlì-Cesena": 11,
-   "Frosinone": 9,
-   "Genova": 29,
+   "Frosinone": 8,
+   "Genova": 28,
    "Gorizia": 4,
-   "Grosseto": 11,
+   "Grosseto": 13,
    "Imperia": 2,
-   "Isernia": 6,
-   "L'Aquila": 20,
-   "La Spezia": 8,
-   "Latina": 14,
+   "Isernia": 7,
+   "L'Aquila": 21,
+   "La Spezia": 7,
+   "Latina": 16,
    "Lecce": 22,
    "Lecco": 14,
-   "Livorno": 10,
+   "Livorno": 9,
    "Lodi": 5,
    "Lucca": 17,
-   "Macerata": 17,
-   "Mantova": 5,
-   "Massa-Carrara": 5,
+   "Macerata": 19,
+   "Mantova": 6,
+   "Massa-Carrara": 6,
    "Matera": 6,
    "Messina": 28,
-   "Milano": 76,
-   "Modena": 10,
-   "Monza e della Brianza": 12,
-   "Napoli": 85,
-   "Novara": 8,
+   "Milano": 80,
+   "Modena": 11,
+   "Monza e della Brianza": 15,
+   "Napoli": 93,
+   "Novara": 9,
    "Nuoro": 7,
    "Oristano": 2,
-   "Padova": 24,
-   "Palermo": 38,
-   "Parma": 11,
-   "Pavia": 22,
-   "Perugia": 25,
-   "Pesaro e Urbino": 15,
-   "Pescara": 24,
+   "Padova": 27,
+   "Palermo": 37,
+   "Parma": 14,
+   "Pavia": 23,
+   "Perugia": 28,
+   "Pesaro e Urbino": 14,
+   "Pescara": 23,
    "Piacenza": 7,
    "Pisa": 14,
    "Pistoia": 1,
-   "Pordenone": 11,
+   "Pordenone": 12,
    "Potenza": 6,
-   "Prato": 6,
-   "Ragusa": 17,
-   "Ravenna": 8,
+   "Prato": 8,
+   "Ragusa": 19,
+   "Ravenna": 9,
    "Reggio Calabria": 21,
-   "Reggio nell'Emilia": 9,
+   "Reggio nell'Emilia": 8,
    "Rieti": 9,
-   "Rimini": 10,
-   "Roma": 236,
+   "Rimini": 9,
+   "Roma": 243,
    "Rovigo": 3,
-   "Salerno": 29,
-   "Sassari": 15,
+   "Salerno": 31,
+   "Sassari": 16,
    "Savona": 5,
-   "Siena": 9,
-   "Siracusa": 10,
-   "Sondrio": 10,
+   "Siena": 10,
+   "Siracusa": 9,
+   "Sondrio": 9,
    "Sud Sardegna": 9,
-   "Taranto": 24,
+   "Taranto": 25,
    "Teramo": 13,
-   "Terni": 5,
+   "Terni": 6,
    "Torino": 68,
    "Trapani": 16,
-   "Trento": 19,
-   "Treviso": 14,
-   "Trieste": 21,
+   "Trento": 20,
+   "Treviso": 15,
+   "Trieste": 23,
    "Udine": 18,
-   "Valle d'Aosta/Vallée d'Aoste": 7,
+   "Valle d'Aosta/Vallée d'Aoste": 8,
    "Varese": 21,
-   "Venezia": 27,
+   "Venezia": 30,
    "Verbano-Cusio-Ossola": 4,
-   "Vercelli": 2,
-   "Verona": 19,
-   "Vibo Valentia": 11,
-   "Vicenza": 27,
-   "Viterbo": 11
+   "Vercelli": 3,
+   "Verona": 20,
+   "Vibo Valentia": 10,
+   "Vicenza": 26,
+   "Viterbo": 10
   },
   "nature": {
-   "services": 1312,
-   "supplies": 541,
-   "works": 523
+   "supplies": 558,
+   "services": 1354,
+   "works": 542
   },
   "funds": {
-   "unknown": 2313,
-   "eu": 46,
+   "unknown": 2394,
+   "eu": 43,
    "ngeu": 17
   },
   "award": {
-   "quality": 1119,
-   "price": 514,
-   "unknown": 743
+   "price": 520,
+   "unknown": 754,
+   "quality": 1180
   },
   "value": {
-   "250k": 1879,
-   "500k": 1524,
-   "1M": 1036
+   "250k": 1963,
+   "500k": 1594,
+   "1M": 1090
   },
-  "ti": 138,
-  "onTED": 1338,
-  "marketConsultations": 308,
-  "noCpvCode": 50,
+  "ti": 141,
+  "onTED": 1403,
+  "marketConsultations": 307,
+  "noCpvCode": 54,
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-17T20:12:53+00:00",
-  "total": 1107,
+  "updated": "2026-12-18T11:53:02+00:00",
+  "total": 1083,
   "levels": {
-   "nacional": 532,
+   "nacional": 530,
    "autonomico": 40,
-   "diputacion": 39,
+   "diputacion": 38,
    "comarca": 5,
-   "ayuntamiento": 365,
-   "otros": 126
+   "ayuntamiento": 347,
+   "otros": 123
   },
-  "closingIn7Days": 444,
-  "closingIn30Days": 1025,
+  "closingIn7Days": 392,
+  "closingIn30Days": 994,
   "regions": {
-   "Aveiro": 28,
-   "Açores": 10,
+   "Aveiro": 29,
+   "Açores": 9,
    "Beja": 4,
-   "Braga": 23,
+   "Braga": 25,
    "Bragança": 9,
-   "Castelo Branco": 10,
-   "Coimbra": 20,
+   "Castelo Branco": 7,
+   "Coimbra": 17,
    "Faro": 23,
    "Guarda": 10,
-   "Leiria": 32,
-   "Lisboa": 122,
-   "Madeira": 26,
+   "Leiria": 28,
+   "Lisboa": 117,
+   "Madeira": 25,
    "Portalegre": 10,
-   "Porto": 55,
-   "Santarém": 21,
-   "Setúbal": 25,
-   "Viana do Castelo": 15,
+   "Porto": 54,
+   "Santarém": 19,
+   "Setúbal": 22,
+   "Viana do Castelo": 13,
    "Vila Real": 10,
-   "Viseu": 17,
+   "Viseu": 15,
    "Évora": 2
   },
   "regionLevels": {
    "Aveiro": {
-    "ayuntamiento": 23,
+    "ayuntamiento": 24,
     "otros": 5
    },
    "Açores": {
-    "ayuntamiento": 5,
     "autonomico": 4,
-    "otros": 1
+    "otros": 1,
+    "ayuntamiento": 4
    },
    "Beja": {
     "ayuntamiento": 4
    },
    "Braga": {
-    "ayuntamiento": 14,
-    "otros": 8,
+    "ayuntamiento": 15,
+    "otros": 9,
     "diputacion": 1
    },
    "Bragança": {
     "ayuntamiento": 9
    },
    "Castelo Branco": {
-    "ayuntamiento": 9,
+    "ayuntamiento": 6,
     "otros": 1
    },
    "Coimbra": {
-    "otros": 7,
-    "diputacion": 2,
-    "ayuntamiento": 11
+    "ayuntamiento": 11,
+    "otros": 5,
+    "diputacion": 1
    },
    "Faro": {
     "ayuntamiento": 19,
@@ -6034,17 +6394,17 @@
     "ayuntamiento": 10
    },
    "Leiria": {
-    "ayuntamiento": 30,
+    "ayuntamiento": 26,
     "otros": 2
    },
    "Lisboa": {
-    "ayuntamiento": 85,
+    "ayuntamiento": 80,
     "otros": 18,
     "comarca": 4,
     "diputacion": 15
    },
    "Madeira": {
-    "autonomico": 20,
+    "autonomico": 19,
     "ayuntamiento": 4,
     "otros": 2
    },
@@ -6052,20 +6412,19 @@
     "ayuntamiento": 10
    },
    "Porto": {
-    "otros": 8,
-    "ayuntamiento": 44,
+    "ayuntamiento": 45,
+    "otros": 6,
     "diputacion": 3
    },
    "Santarém": {
-    "ayuntamiento": 20,
-    "otros": 1
+    "ayuntamiento": 19
    },
    "Setúbal": {
-    "ayuntamiento": 22,
+    "ayuntamiento": 19,
     "otros": 3
    },
    "Viana do Castelo": {
-    "ayuntamiento": 14,
+    "ayuntamiento": 12,
     "otros": 1
    },
    "Vila Real": {
@@ -6073,7 +6432,7 @@
     "otros": 1
    },
    "Viseu": {
-    "ayuntamiento": 15,
+    "ayuntamiento": 13,
     "otros": 2
    },
    "Évora": {
@@ -6083,23 +6442,23 @@
   },
   "provinces": {},
   "nature": {
-   "services": 363,
-   "supplies": 467,
-   "works": 229,
-   "other": 48
+   "supplies": 462,
+   "services": 350,
+   "other": 49,
+   "works": 222
   },
   "funds": {
-   "unknown": 1097,
-   "eu": 7,
-   "ngeu": 3
+   "unknown": 1074,
+   "ngeu": 3,
+   "eu": 6
   },
   "value": {
    "250k": 612,
-   "500k": 347,
-   "1M": 197
+   "500k": 350,
+   "1M": 200
   },
-  "ti": 105,
-  "noCpvCode": 22,
+  "ti": 102,
+  "noCpvCode": 23,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [
@@ -6108,8 +6467,8 @@
    "title": "AI and generative AI calls",
    "short": "AI & GenAI",
    "old": "/calls/calls-for-genai",
-   "count": 63,
-   "open": 34
+   "count": 66,
+   "open": 37
   },
   {
    "slug": "eic",
@@ -6124,16 +6483,16 @@
    "title": "EU calls closing before the end of the year",
    "short": "Closing this year",
    "old": "/calls/calls-2026",
-   "count": 5,
-   "open": 5
+   "count": 10,
+   "open": 10
   },
   {
    "slug": "cascade-funding",
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 54,
-   "open": 53
+   "count": 90,
+   "open": 89
   },
   {
    "slug": "health",
@@ -6204,16 +6563,16 @@
    "title": "Digital Europe and European Defence Fund calls",
    "short": "Digital Europe & Defence",
    "old": "/calls/digital-europe-defence",
-   "count": 29,
-   "open": 27
+   "count": 50,
+   "open": 48
   },
   {
    "slug": "other-eu-programmes",
    "title": "Other EU programmes: Creative Europe, CERV, Erasmus+, CEF and more",
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
-   "count": 141,
-   "open": 120
+   "count": 150,
+   "open": 129
   },
   {
    "slug": "international-cooperation",

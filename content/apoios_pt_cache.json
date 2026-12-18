@@ -8057,7 +8057,7 @@
 "acoes": [
 "Saúde - Hospitais"
 ],
-"alterado": "2026-10-15",
+"alterado": "2026-12-18",
 "codigo": "ALT2030-2026-51",
 "decisao_dias": 60,
 "documentos": [
@@ -8095,11 +8095,16 @@
 "nome": "Checklist Contratação Pública.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2Fee6b978c-4fd9-48d4-a03f-8d2f15f168b4%2F38f5e3bd-569a-4f7c-8384-7e345d054567&filename=Checklist+Contrata%C3%A7%C3%A3o+P%C3%BAblica.xlsx"
+},
+{
+"nome": "ALT2030-2026-51 Republicação_18.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fee6b978c-4fd9-48d4-a03f-8d2f15f168b4%2F14572c62-36f7-40eb-a7bb-493ee77b3961&filename=ALT2030-2026-51+Republica%C3%A7%C3%A3o_18.12.2026.pdf"
 }
 ],
 "dotacao": 1096424,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
