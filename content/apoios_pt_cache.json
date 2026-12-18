@@ -12847,9 +12847,9 @@
 "acoes": [
 "Descarbonização do setor industrial e empresarial"
 ],
-"alterado": "2026-12-07",
+"alterado": "2026-12-17",
 "codigo": "COMPETE2030-2026-15",
-"decisao_dias": 59,
+"decisao_dias": 60,
 "documentos": [
 {
 "nome": "AAC_SIAC_DESCARBONIZAÇÃO-2026-15_VF_20261030.pdf",
@@ -12860,11 +12860,16 @@
 "nome": "AAC_SIAC_DESCARBONIZAÇÃO-2026-15_REPUBLICAÇÃO_20261125.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F33e13948-d488-42e7-aa74-01b655e536cd%2Fe09a4b3a-d291-4fae-be19-a974c7d5ee95&filename=AAC_SIAC_DESCARBONIZA%C3%87%C3%83O-2026-15_REPUBLICA%C3%87%C3%83O_20261125.pdf"
+},
+{
+"nome": "AAC_SIAC_DESCARBONIZAÇÃO-2026-15_REPUBLICAÇÃO_20261218.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F33e13948-d488-42e7-aa74-01b655e536cd%2Fea4de4f0-3196-4b61-a8f5-a0b795d1216f&filename=AAC_SIAC_DESCARBONIZA%C3%87%C3%83O-2026-15_REPUBLICA%C3%87%C3%83O_20261218.pdf"
 }
 ],
 "dotacao": 25000000,
 "estado_api": 7,
-"fim": "2027-01-08",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
@@ -12988,7 +12993,7 @@
 "acoes": [
 "Promoção do emprego qualificado"
 ],
-"alterado": "2026-11-02",
+"alterado": "2026-12-17",
 "codigo": "COMPETE2030-2026-9",
 "decisao_dias": 60,
 "documentos": [
@@ -12996,11 +13001,16 @@
 "nome": "Aviso PEPAC Missões_COMPETE2030-2026-9_VF_20261102.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F07daaf94-c619-4e75-b254-430f033a1bfd%2F06759cd1-404c-473f-b23a-073f7bb9c223&filename=Aviso+PEPAC+Miss%C3%B5es_COMPETE2030-2026-9_VF_20261102.pdf"
+},
+{
+"nome": "Aviso PEPAC Missões_COMPETE2030-2026-9_REPUBLICAÇÃO_20261218.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F07daaf94-c619-4e75-b254-430f033a1bfd%2Fc0ae45e9-8a28-4a6c-972b-ab2ac7225960&filename=Aviso+PEPAC+Miss%C3%B5es_COMPETE2030-2026-9_REPUBLICA%C3%87%C3%83O_20261218.pdf"
 }
 ],
 "dotacao": 3500000,
 "estado_api": 7,
-"fim": "2027-01-07",
+"fim": "2027-02-05",
 "fundos": [
 "FSE+"
 ],
@@ -21643,5 +21653,5 @@
 }
 },
 "source": "https://portugal2030.pt/avisos/",
-"updated": "2026-12-17"
+"updated": "2026-12-18"
 }

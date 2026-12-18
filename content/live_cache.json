@@ -5379,7 +5379,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-17T14:36:59+00:00",
+  "updated": "2026-12-17T20:04:34+00:00",
   "total": 33127,
   "eu": 223,
   "ted": 32904,
@@ -5437,7 +5437,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-17T14:45:30+00:00",
+  "updated": "2026-12-17T20:12:01+00:00",
   "total": 4885,
   "levels": {
    "nacional": 1144,
@@ -5659,7 +5659,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-17T14:49:06+00:00",
+  "updated": "2026-12-17T20:12:38+00:00",
   "total": 2376,
   "levels": {
    "nacional": 163,
@@ -5960,44 +5960,44 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-17T14:49:29+00:00",
-  "total": 1056,
+  "updated": "2026-12-17T20:12:53+00:00",
+  "total": 1107,
   "levels": {
-   "nacional": 505,
+   "nacional": 532,
    "autonomico": 40,
-   "diputacion": 37,
+   "diputacion": 39,
    "comarca": 5,
-   "ayuntamiento": 351,
-   "otros": 118
+   "ayuntamiento": 365,
+   "otros": 126
   },
-  "closingIn7Days": 432,
-  "closingIn30Days": 982,
+  "closingIn7Days": 444,
+  "closingIn30Days": 1025,
   "regions": {
-   "Aveiro": 26,
+   "Aveiro": 28,
    "Açores": 10,
    "Beja": 4,
-   "Braga": 21,
-   "Bragança": 8,
+   "Braga": 23,
+   "Bragança": 9,
    "Castelo Branco": 10,
    "Coimbra": 20,
    "Faro": 23,
    "Guarda": 10,
-   "Leiria": 29,
-   "Lisboa": 118,
+   "Leiria": 32,
+   "Lisboa": 122,
    "Madeira": 26,
-   "Portalegre": 8,
-   "Porto": 53,
+   "Portalegre": 10,
+   "Porto": 55,
    "Santarém": 21,
-   "Setúbal": 22,
+   "Setúbal": 25,
    "Viana do Castelo": 15,
    "Vila Real": 10,
-   "Viseu": 16,
+   "Viseu": 17,
    "Évora": 2
   },
   "regionLevels": {
    "Aveiro": {
-    "ayuntamiento": 22,
-    "otros": 4
+    "ayuntamiento": 23,
+    "otros": 5
    },
    "Açores": {
     "ayuntamiento": 5,
@@ -6008,12 +6008,12 @@
     "ayuntamiento": 4
    },
    "Braga": {
-    "ayuntamiento": 13,
-    "otros": 7,
+    "ayuntamiento": 14,
+    "otros": 8,
     "diputacion": 1
    },
    "Bragança": {
-    "ayuntamiento": 8
+    "ayuntamiento": 9
    },
    "Castelo Branco": {
     "ayuntamiento": 9,
@@ -6034,14 +6034,14 @@
     "ayuntamiento": 10
    },
    "Leiria": {
-    "ayuntamiento": 27,
+    "ayuntamiento": 30,
     "otros": 2
    },
    "Lisboa": {
-    "ayuntamiento": 83,
-    "otros": 17,
+    "ayuntamiento": 85,
+    "otros": 18,
     "comarca": 4,
-    "diputacion": 14
+    "diputacion": 15
    },
    "Madeira": {
     "autonomico": 20,
@@ -6049,11 +6049,11 @@
     "otros": 2
    },
    "Portalegre": {
-    "ayuntamiento": 8
+    "ayuntamiento": 10
    },
    "Porto": {
-    "otros": 7,
-    "ayuntamiento": 43,
+    "otros": 8,
+    "ayuntamiento": 44,
     "diputacion": 3
    },
    "Santarém": {
@@ -6061,8 +6061,8 @@
     "otros": 1
    },
    "Setúbal": {
-    "ayuntamiento": 20,
-    "otros": 2
+    "ayuntamiento": 22,
+    "otros": 3
    },
    "Viana do Castelo": {
     "ayuntamiento": 14,
@@ -6073,7 +6073,7 @@
     "otros": 1
    },
    "Viseu": {
-    "ayuntamiento": 14,
+    "ayuntamiento": 15,
     "otros": 2
    },
    "Évora": {
@@ -6083,22 +6083,22 @@
   },
   "provinces": {},
   "nature": {
-   "services": 342,
-   "supplies": 442,
-   "works": 224,
+   "services": 363,
+   "supplies": 467,
+   "works": 229,
    "other": 48
   },
   "funds": {
-   "unknown": 1046,
+   "unknown": 1097,
    "eu": 7,
    "ngeu": 3
   },
   "value": {
-   "250k": 601,
-   "500k": 340,
-   "1M": 195
+   "250k": 612,
+   "500k": 347,
+   "1M": 197
   },
-  "ti": 100,
+  "ti": 105,
   "noCpvCode": 22,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
@@ -6226,6 +6226,16 @@
  ],
  "news": [
   {
+   "title": "SAFE second round: €12.7bn tentatively allocated to ten countries",
+   "url": "https://news.ullswaterinvestments.com/2026/12/safe-second-call-12-7-billion-ten-member-states/",
+   "summary": "The Commission has set out how almost €12.7 billion in SAFE defence loans could be shared among ten Member States, with national plans due by 15 February 2027.",
+   "category": "EIC, Defence & Equity",
+   "date": "2026-12-17",
+   "title_es": "Segunda ronda de SAFE: 12.700 millones asignados a diez países",
+   "summary_es": "La Comisión ha presentado cómo se repartirían casi 12.700 millones de euros en préstamos de defensa SAFE entre diez Estados miembros, con planes nacionales antes del 15 de febrero de 2027.",
+   "category_es": "EIC, defensa y capital"
+  },
+  {
    "title": "European Defence Fund 2027: €1bn for 29 collaborative R&D topics",
    "url": "https://news.ullswaterinvestments.com/2026/12/european-defence-fund-2027-work-programme-1-billion-29-topics/",
    "summary": "The Commission has adopted the final annual EDF work programme, with 29 topics, a higher SME bonus and up to 100% funding for testing and certification.",
@@ -6334,61 +6344,9 @@
    "title_es": "El ERC suma 530 millones a sus convocatorias Plus, Starting y Consolidator 2027",
    "summary_es": "El Consejo Científico del ERC ha asignado 530 millones de euros de los nuevos 700 millones de Choose Europe a tres convocatorias de 2027; quedan 170 millones por asignar.",
    "category_es": "Horizonte Europa"
-  },
-  {
-   "title": "CDTI's Innvierte commits €237.4m to 19 co-investments and 5 funds",
-   "url": "https://news.ullswaterinvestments.com/2026/12/cdti-innvierte-237-million-19-co-investments-5-funds/",
-   "summary": "The October and November commitments put €81.4m into companies and up to €156m into venture vehicles, taking Innvierte's total for the year to €1,285.9m.",
-   "category": "Spain",
-   "date": "2026-12-09",
-   "title_es": "Innvierte compromete 237,4 millones en 19 coinversiones y 5 fondos",
-   "summary_es": "Los compromisos de octubre y noviembre destinan 81,4 millones a empresas y hasta 156 millones a vehículos de inversión, y elevan el total del año a 1.285,9 millones.",
-   "category_es": "España"
   }
  ],
  "events": [
-  {
-   "slug": "andalusia-info-day-2027-cluster-6-cluster-5-climate",
-   "title": "Andalusia info day: 2027 Horizon Europe calls in Cluster 6, Cluster 5-Climate, Nature and Bridging",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "type": "info-day",
-   "programme": "cluster-6",
-   "mode": "onsite",
-   "location": "Auditorium, BAOBAB II building, Tecnocórdoba Industrial Estate, Córdoba",
-   "organiser": "Andalucía TRADE, Andalucía Agrotech DIH and Enterprise Europe Network, with CDTI",
-   "summary": "A session in Córdoba on the 2027 Horizon Europe calls in Cluster 6 and the climate area of Cluster 5, the related partnerships and Missions, and the new horizontal Nature and Bridging actions.",
-   "registration_url": "https://een-andalucia.es/event/jornada-informativa-horizonte-europa-convocatorias-2027-cluster-6-y-clima-cluster-5-nature-y-bridging/",
-   "status": "scheduled",
-   "url": "https://events.ullswaterinvestments.com/events/andalusia-info-day-2027-cluster-6-cluster-5-climate/",
-   "url_es": "https://events.ullswaterinvestments.com/es/events/andalusia-info-day-2027-cluster-6-cluster-5-climate/",
-   "theme": "food-environment",
-   "calls": [],
-   "title_es": "Jornada informativa Andalucía: convocatorias 2027 de Horizonte Europa del Clúster 6, Clúster 5-Clima, Nature y Bridging",
-   "summary_es": "Jornada en Córdoba sobre las convocatorias 2027 de Horizonte Europa del Clúster 6 y del área de clima del Clúster 5, los partenariados y Misiones relacionados, y las nuevas acciones horizontales Nature y Bridging.",
-   "location_es": "Auditorio, Edificio BAOBAB II, Polígono Industrial Tecnocórdoba, Córdoba"
-  },
-  {
-   "slug": "ibsal-info-day-cluster-1-health-proposals-2027",
-   "title": "IBSAL info day: keys to preparing Horizon Europe Cluster 1 Health proposals",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "type": "info-day",
-   "programme": "cluster-1",
-   "mode": "onsite",
-   "location": "Complejo Asistencial Universitario de Salamanca, Salamanca",
-   "organiser": "Institute for Biomedical Research of Salamanca (IBSAL)",
-   "summary": "An info day organised by the Salamanca biomedical research institute on European funding opportunities for 2027 in the Horizon Europe health cluster.",
-   "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSeUSKNqKTZi4Wa-qB_AnzJyjs6vY2COLjQDawfmdx1DJfJe2A/viewform",
-   "status": "scheduled",
-   "url": "https://events.ullswaterinvestments.com/events/ibsal-info-day-cluster-1-health-proposals-2027/",
-   "url_es": "https://events.ullswaterinvestments.com/es/events/ibsal-info-day-cluster-1-health-proposals-2027/",
-   "theme": "health",
-   "calls": [],
-   "title_es": "Infoday IBSAL: claves para preparar propuestas del Clúster 1 Salud de Horizonte Europa",
-   "summary_es": "Jornada informativa del Instituto de Investigación Biomédica de Salamanca sobre las oportunidades de financiación europea de 2027 en el clúster de salud de Horizonte Europa.",
-   "location_es": "Complejo Asistencial Universitario de Salamanca, Salamanca"
-  },
   {
    "slug": "data-union-conference-2027",
    "title": "Data Union Conference",
@@ -6598,6 +6556,48 @@
    "title_es": "Taller y búsqueda de socios de Horizonte Europa: Sociedades Resilientes e Infraestructuras Resilientes",
    "summary_es": "Taller en línea en dos partes para formar consorcios y preparar propuestas a los temas 2027 del Clúster 3 de Horizonte Europa sobre sociedades resilientes e infraestructuras críticas.",
    "location_es": "En línea"
+  },
+  {
+   "slug": "ecs-brokerage-event-2027-chips-ju",
+   "title": "ECS Brokerage Event 2027 (Chips JU calls)",
+   "start": "2027-02-17",
+   "end": "2027-02-18",
+   "type": "brokerage",
+   "programme": "other",
+   "mode": "onsite",
+   "location": "The Egg, Rue Bara 175, Brussels",
+   "organiser": "AENEAS, EPoSS and INSIDE Industry Association",
+   "summary": "A two-day networking event in Brussels for building project proposals for the 2027 calls of the Chips Joint Undertaking, run jointly by the three electronic components and systems industry associations.",
+   "registration_url": "https://ecs-brokerage-event.eu/",
+   "status": "scheduled",
+   "url": "https://events.ullswaterinvestments.com/events/ecs-brokerage-event-2027-chips-ju/",
+   "url_es": "https://events.ullswaterinvestments.com/es/events/ecs-brokerage-event-2027-chips-ju/",
+   "theme": "other-eu-programmes",
+   "calls": [],
+   "title_es": "ECS Brokerage Event 2027 (convocatorias de Chips JU)",
+   "summary_es": "Evento de dos días en Bruselas para formar propuestas de proyecto a las convocatorias 2027 de la Empresa Común Chips (Chips JU), organizado conjuntamente por las tres asociaciones industriales de componentes y sistemas electrónicos.",
+   "location_es": "The Egg, Rue Bara 175, Bruselas"
+  },
+  {
+   "slug": "cdti-sost-peg-39-managers-specialisation-programme-2027",
+   "title": "CDTI-SOST 39th Specialisation Programme for EU R&I managers (PEG): latest Horizon Europe calls and FP10",
+   "start": "2027-02-22",
+   "end": "2027-03-12",
+   "type": "training",
+   "programme": "horizon-europe",
+   "mode": "onsite",
+   "location": "CSIC, Room 3, Brussels",
+   "organiser": "CDTI-SOST Brussels office",
+   "summary": "A three-week stay in Brussels for experienced European R&I managers from Spanish organisations, focused on the 2027 work programme calls and the debate on the next Framework Programme (FP10).",
+   "registration_url": "https://eventos.cdti.es/agenda/pegmarzo27",
+   "status": "scheduled",
+   "url": "https://events.ullswaterinvestments.com/events/cdti-sost-peg-39-managers-specialisation-programme-2027/",
+   "url_es": "https://events.ullswaterinvestments.com/es/events/cdti-sost-peg-39-managers-specialisation-programme-2027/",
+   "theme": null,
+   "calls": [],
+   "title_es": "39ª edición del Programa de Especialización de Gestores (PEG) de CDTI-SOST: últimas convocatorias de Horizonte Europa y FP10",
+   "summary_es": "Estancia de tres semanas en Bruselas para gestores con experiencia en programas europeos de I+I de entidades españolas, centrada en las convocatorias del programa de trabajo 2027 y en el debate sobre el próximo Programa Marco (FP10).",
+   "location_es": "CSIC, Sala 3, Bruselas"
   }
  ]
 }
