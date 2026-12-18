@@ -3280,7 +3280,7 @@
 "acoes": [
 "Eficiência energética na AP Regional e Local"
 ],
-"alterado": "2026-11-25",
+"alterado": "2026-12-18",
 "codigo": "ALGARVE-2024-49",
 "decisao_dias": 60,
 "documentos": [
@@ -3348,11 +3348,16 @@
 "nome": "5ª Republicação AVISO ALGARVE -2024-49  Eficiência Energética na ADM LOCAL ITI AMAL .pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F15c38b21-31e9-4ac2-8f01-c9a5235c5766%2F16e9e3bb-ee72-4fd1-9d5f-c4878174b1a1&filename=5%C2%AA+Republica%C3%A7%C3%A3o+AVISO+ALGARVE+-2024-49++Efici%C3%AAncia+Energ%C3%A9tica+na+ADM+LOCAL+ITI+AMAL+.pdf"
+},
+{
+"nome": "6ª Republicação AVISO ALGARVE -2024-49  Eficiência Energética na ADM LOCAL ITI AMAL .pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F15c38b21-31e9-4ac2-8f01-c9a5235c5766%2F6dc1b812-be5c-4740-8f27-cf50f536234c&filename=6%C2%AA+Republica%C3%A7%C3%A3o+AVISO+ALGARVE+-2024-49++Efici%C3%AAncia+Energ%C3%A9tica+na+ADM+LOCAL+ITI+AMAL+.pdf"
 }
 ],
 "dotacao": 4000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -6374,7 +6379,7 @@
 "acoes": [
 "Eficiência energética na habitação"
 ],
-"alterado": "2026-05-11",
+"alterado": "2026-12-18",
 "codigo": "ALT2030-2026-17",
 "decisao_dias": 60,
 "documentos": [
@@ -6417,11 +6422,16 @@
 "nome": "Ferramenta de cálculo de Poupança.xlsx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F5%2F5a81b97c-d20f-4435-8405-6e4a3c6f831d%2F1f68161c-8b80-4242-bcaa-4b75a166c2e0&filename=Ferramenta+de+c%C3%A1lculo+de+Poupan%C3%A7a.xlsx"
+},
+{
+"nome": "ALT2030-2026-17 Republicação_18.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F5a81b97c-d20f-4435-8405-6e4a3c6f831d%2Fd77e068a-3855-4edf-9962-76be25a4188b&filename=ALT2030-2026-17+Republica%C3%A7%C3%A3o_18.12.2026.pdf"
 }
 ],
 "dotacao": 2000000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-08-31",
 "fundos": [
 "FEDER"
 ],
@@ -13128,7 +13138,7 @@
 }
 ],
 "dotacao": 4000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-18",
 "fundos": [
 "FAMI"
@@ -15256,7 +15266,7 @@
 }
 ],
 "dotacao": 3000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-18",
 "fundos": [
 "FEAMPA"
@@ -16301,7 +16311,7 @@
 "acoes": [
 "Eficiência energética na AP Regional e Local"
 ],
-"alterado": "2026-06-18",
+"alterado": "2026-12-18",
 "codigo": "NORTE2030-2024-15",
 "decisao_dias": 60,
 "documentos": [
@@ -16394,11 +16404,16 @@
 "nome": "Aviso NORTE2030-2024-15 9a. Republicação.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2Fe344f173-fdfa-42c3-8776-0f551412e72a%2F62b805c8-df33-4673-ba64-ddc055a0c9b9&filename=Aviso+NORTE2030-2024-15+9a.+Republica%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2024-15 10a. Republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fe344f173-fdfa-42c3-8776-0f551412e72a%2Fe64411db-40b8-4f8c-9fac-efb2d6bddb89&filename=Aviso+NORTE2030-2024-15+10a.+Republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 5340000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-02-26",
 "fundos": [
 "FEDER"
 ],
@@ -17982,7 +17997,7 @@
 "acoes": [
 "Proteção civil e gestão integrada de riscos"
 ],
-"alterado": "2026-11-20",
+"alterado": "2026-12-18",
 "codigo": "NORTE2030-2024-81",
 "decisao_dias": 60,
 "documentos": [
@@ -18075,11 +18090,16 @@
 "nome": "Aviso NORTE2030-2024-81 10a. Republicação.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F6d32e37e-47e6-488a-b0e8-eb004ebbd815%2F65acee68-107e-43e1-a231-a056b5f2ed7e&filename=Aviso+NORTE2030-2024-81+10a.+Republica%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2024-81 11a. Republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F6d32e37e-47e6-488a-b0e8-eb004ebbd815%2F6e07acfb-b2b5-461b-828c-4aba15ca4834&filename=Aviso+NORTE2030-2024-81+11a.+Republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 3000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-02-15",
 "fundos": [
 "FEDER"
 ],
@@ -18774,7 +18794,7 @@
 "acoes": [
 "Gestão de Recursos Hídricos (RSO2.5)"
 ],
-"alterado": "2026-10-16",
+"alterado": "2026-12-18",
 "codigo": "NORTE2030-2026-19",
 "decisao_dias": 60,
 "documentos": [
@@ -18832,11 +18852,16 @@
 "nome": "Aviso NORTE2030-2026-19_1a. republicacao.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F51c5be04-3610-40f8-b6b8-ce208aeda447%2F85fa2096-54b6-4a3f-a0fb-34d1477a89f4&filename=Aviso+NORTE2030-2026-19_1a.+republicacao.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2026-19 2a. Republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F51c5be04-3610-40f8-b6b8-ce208aeda447%2F1adf89aa-ea0b-459d-88ad-823251a2e0f7&filename=Aviso+NORTE2030-2026-19+2a.+Republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 10000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-02-15",
 "fundos": [
 "FEDER"
 ],
@@ -18866,7 +18891,7 @@
 "acoes": [
 "Apoio e mitigação do impacto dos incêndios rurais"
 ],
-"alterado": "2026-11-20",
+"alterado": "2026-12-18",
 "codigo": "NORTE2030-2026-20",
 "decisao_dias": 60,
 "documentos": [
@@ -18934,11 +18959,16 @@
 "nome": "Aviso NORTE2030-2026-20_3a. republicacao.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fa8b9a233-35d3-4eca-925b-b15dd437cb30%2Ff263bdfb-87aa-4e77-8e1b-6033ffaf0da0&filename=Aviso+NORTE2030-2026-20_3a.+republicacao.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2026-20_4a. republicacao.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fa8b9a233-35d3-4eca-925b-b15dd437cb30%2Fd185a724-06a7-47b9-9914-60d657f94566&filename=Aviso+NORTE2030-2026-20_4a.+republicacao.pdf"
 }
 ],
 "dotacao": 2250000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],

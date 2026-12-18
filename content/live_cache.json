@@ -1,9 +1,9 @@
 {
  "stats": {
-  "updated": "2026-12-18T12:58:19+00:00",
-  "open": 333,
+  "updated": "2026-12-18T17:50:24+00:00",
+  "open": 334,
   "forthcoming": 234,
-  "total": 567,
+  "total": 568,
   "closingIn30Days": 53,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
@@ -1466,6 +1466,16 @@
    "kind": "cascade",
    "budget": 40000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13985"
+  },
+  {
+   "id": "ProUnionValuesAT-46357639",
+   "title": "ProEuropeanValuesAT ReGranting 2027",
+   "status": "open",
+   "deadline": "2027-02-14",
+   "programme": "CERV",
+   "kind": "cascade",
+   "budget": 850000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17884"
   },
   {
    "id": "RAMP-48400564",
@@ -5739,12 +5749,12 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-18T11:38:04+00:00",
-  "total": 33625,
-  "eu": 225,
+  "updated": "2026-12-18T14:07:11+00:00",
+  "total": 33623,
+  "eu": 223,
   "ted": 33400,
-  "closingIn30Days": 20965,
-  "closingIn7Days": 5751,
+  "closingIn30Days": 20964,
+  "closingIn7Days": 5750,
   "countries": {
    "DEU": 7921,
    "FRA": 4157,
@@ -5797,7 +5807,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-18T11:46:53+00:00",
+  "updated": "2026-12-18T14:15:43+00:00",
   "total": 4503,
   "levels": {
    "nacional": 1072,
@@ -6019,7 +6029,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-18T11:52:24+00:00",
+  "updated": "2026-12-18T14:37:25+00:00",
   "total": 2454,
   "levels": {
    "nacional": 175,
@@ -6320,7 +6330,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-18T11:53:02+00:00",
+  "updated": "2026-12-18T14:37:43+00:00",
   "total": 1083,
   "levels": {
    "nacional": 530,
@@ -6491,8 +6501,8 @@
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 90,
-   "open": 89
+   "count": 91,
+   "open": 90
   },
   {
    "slug": "health",
@@ -6571,8 +6581,8 @@
    "title": "Other EU programmes: Creative Europe, CERV, Erasmus+, CEF and more",
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
-   "count": 150,
-   "open": 129
+   "count": 151,
+   "open": 130
   },
   {
    "slug": "international-cooperation",
