@@ -18131,7 +18131,7 @@
 "acoes": [
 "Turismo"
 ],
-"alterado": "2026-04-27",
+"alterado": "2026-12-19",
 "codigo": "NORTE2030-2024-83",
 "decisao_dias": 60,
 "documentos": [
@@ -18184,11 +18184,16 @@
 "nome": "Aviso Produtos turísticos - Iniciativas Âncora Regionais_Rep. 25.02.2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F2%2F4cde2d12-4a7e-4c38-8518-7cc5abb7da8b%2Fd7f9309e-6943-4b89-b049-ca3c48558f02&filename=Aviso+Produtos+tur%C3%ADsticos+-+Iniciativas+%C3%82ncora+Regionais_Rep.+25.02.2026.pdf"
+},
+{
+"nome": "Aviso Produtos turísticos - Iniciativas Âncora Regionais_Rep. 19.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F4cde2d12-4a7e-4c38-8518-7cc5abb7da8b%2F2c2aa119-b538-463e-af51-77ca8080e361&filename=Aviso+Produtos+tur%C3%ADsticos+-+Iniciativas+%C3%82ncora+Regionais_Rep.+19.12.2026.pdf"
 }
 ],
 "dotacao": 10000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-06-30",
 "fundos": [
 "FEDER"
 ],
