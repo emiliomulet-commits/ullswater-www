@@ -5749,7 +5749,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-18T14:07:11+00:00",
+  "updated": "2026-12-18T20:12:11+00:00",
   "total": 33623,
   "eu": 223,
   "ted": 33400,
@@ -5807,7 +5807,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-18T14:15:43+00:00",
+  "updated": "2026-12-18T20:19:51+00:00",
   "total": 4503,
   "levels": {
    "nacional": 1072,
@@ -6029,7 +6029,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-18T14:37:25+00:00",
+  "updated": "2026-12-18T20:21:03+00:00",
   "total": 2454,
   "levels": {
    "nacional": 175,
@@ -6330,55 +6330,55 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-18T14:37:43+00:00",
-  "total": 1083,
+  "updated": "2026-12-18T20:21:23+00:00",
+  "total": 1129,
   "levels": {
-   "nacional": 530,
-   "autonomico": 40,
-   "diputacion": 38,
-   "comarca": 5,
-   "ayuntamiento": 347,
-   "otros": 123
+   "nacional": 550,
+   "autonomico": 41,
+   "diputacion": 41,
+   "comarca": 6,
+   "ayuntamiento": 364,
+   "otros": 127
   },
-  "closingIn7Days": 392,
-  "closingIn30Days": 994,
+  "closingIn7Days": 398,
+  "closingIn30Days": 1037,
   "regions": {
-   "Aveiro": 29,
-   "Açores": 9,
+   "Aveiro": 31,
+   "Açores": 10,
    "Beja": 4,
-   "Braga": 25,
+   "Braga": 27,
    "Bragança": 9,
    "Castelo Branco": 7,
-   "Coimbra": 17,
+   "Coimbra": 19,
    "Faro": 23,
    "Guarda": 10,
    "Leiria": 28,
-   "Lisboa": 117,
+   "Lisboa": 126,
    "Madeira": 25,
    "Portalegre": 10,
-   "Porto": 54,
+   "Porto": 56,
    "Santarém": 19,
    "Setúbal": 22,
    "Viana do Castelo": 13,
-   "Vila Real": 10,
+   "Vila Real": 12,
    "Viseu": 15,
    "Évora": 2
   },
   "regionLevels": {
    "Aveiro": {
-    "ayuntamiento": 24,
-    "otros": 5
+    "ayuntamiento": 25,
+    "otros": 6
    },
    "Açores": {
     "autonomico": 4,
     "otros": 1,
-    "ayuntamiento": 4
+    "ayuntamiento": 5
    },
    "Beja": {
     "ayuntamiento": 4
    },
    "Braga": {
-    "ayuntamiento": 15,
+    "ayuntamiento": 17,
     "otros": 9,
     "diputacion": 1
    },
@@ -6390,7 +6390,7 @@
     "otros": 1
    },
    "Coimbra": {
-    "ayuntamiento": 11,
+    "ayuntamiento": 13,
     "otros": 5,
     "diputacion": 1
    },
@@ -6408,10 +6408,10 @@
     "otros": 2
    },
    "Lisboa": {
-    "ayuntamiento": 80,
+    "ayuntamiento": 86,
     "otros": 18,
-    "comarca": 4,
-    "diputacion": 15
+    "comarca": 5,
+    "diputacion": 17
    },
    "Madeira": {
     "autonomico": 19,
@@ -6422,7 +6422,7 @@
     "ayuntamiento": 10
    },
    "Porto": {
-    "ayuntamiento": 45,
+    "ayuntamiento": 47,
     "otros": 6,
     "diputacion": 3
    },
@@ -6438,7 +6438,7 @@
     "otros": 1
    },
    "Vila Real": {
-    "ayuntamiento": 9,
+    "ayuntamiento": 11,
     "otros": 1
    },
    "Viseu": {
@@ -6452,23 +6452,23 @@
   },
   "provinces": {},
   "nature": {
-   "supplies": 462,
-   "services": 350,
-   "other": 49,
-   "works": 222
+   "supplies": 473,
+   "services": 364,
+   "other": 63,
+   "works": 229
   },
   "funds": {
-   "unknown": 1074,
+   "unknown": 1120,
    "ngeu": 3,
    "eu": 6
   },
   "value": {
-   "250k": 612,
-   "500k": 350,
-   "1M": 200
+   "250k": 620,
+   "500k": 355,
+   "1M": 201
   },
-  "ti": 102,
-  "noCpvCode": 23,
+  "ti": 104,
+  "noCpvCode": 36,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [

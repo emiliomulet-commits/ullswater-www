@@ -18496,7 +18496,7 @@
 "acoes": [
 "Infraestruturas e equipamentos (de base não tecnológica) de apoio à Competitividade"
 ],
-"alterado": "2026-09-21",
+"alterado": "2026-12-18",
 "codigo": "NORTE2030-2026-1",
 "decisao_dias": 60,
 "documentos": [
@@ -18539,11 +18539,16 @@
 "nome": "Aviso NORTE2030-2026-01_Republicação_21.09.2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F7a7555fd-2844-42f6-b6d2-e17c571b958a%2F0f689b08-1d25-4cc4-a959-3e8ba5f5d6b1&filename=Aviso+NORTE2030-2026-01_Republica%C3%A7%C3%A3o_21.09.2026.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2026-01_Republicação_10.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7a7555fd-2844-42f6-b6d2-e17c571b958a%2Fc25e71d1-0168-4e90-82c2-3862244ecc04&filename=Aviso+NORTE2030-2026-01_Republica%C3%A7%C3%A3o_10.12.2026.pdf"
 }
 ],
 "dotacao": 35000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-03-31",
 "fundos": [
 "FEDER"
 ],
@@ -19941,6 +19946,100 @@
 ],
 "titulo": "Habitação para arrendamento a custos acessíveis na Região Norte – Prioridade 5H (IT)",
 "titulo_en": "Affordable rental housing in the Northern Region – Priority 5H (IT)"
+},
+"NORTE2030-2026-41": {
+"acoes": [
+"Assistência Técnica (FSE+)"
+],
+"alterado": "2026-12-18",
+"codigo": "NORTE2030-2026-41",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "NORTE2030-2026-41_Aviso AT_OI_TP+IAPMEI.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7c0d636c-53a6-4120-859a-bb3f2e23bedc%2Fbb1da50a-4d05-48ae-9683-10065a3f3005&filename=NORTE2030-2026-41_Aviso+AT_OI_TP%2BIAPMEI.pdf"
+},
+{
+"nome": "NORTE2030-2026-41_ANEXO_D_TEMPLATES_NORTE2030-2026-4_Aviso AT_OI_TP+IAPMEI_VF.docx",
+"tipo": "Doc. Complementar ao Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7c0d636c-53a6-4120-859a-bb3f2e23bedc%2F0f4d870c-70f5-4402-a367-6ee7852854bc&filename=NORTE2030-2026-41_ANEXO_D_TEMPLATES_NORTE2030-2026-4_Aviso+AT_OI_TP%2BIAPMEI_VF.docx"
+},
+{
+"nome": "NORTE2030-2026-41_Anexo_D_7_Modelo_Orçamento_AT.xlsx",
+"tipo": "Doc. Complementar ao Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7c0d636c-53a6-4120-859a-bb3f2e23bedc%2Fd7649fc4-60f9-41c2-8135-d5ad851f5b4c&filename=NORTE2030-2026-41_Anexo_D_7_Modelo_Or%C3%A7amento_AT.xlsx"
+}
+],
+"dotacao": 700000,
+"estado_api": 7,
+"fim": "2027-02-26",
+"fundos": [
+"FSE+"
+],
+"gid": 34372,
+"inicio": "2026-12-18",
+"marcas": [
+"NORTE2030"
+],
+"objetivos": [
+"Assistência técnica"
+],
+"prioridades": [
+"Assistência Técnica"
+],
+"programas": [
+"Programa Regional do Norte 2021-2027"
+],
+"publicado": "2026-12-18",
+"territorial": null,
+"tipologias": [
+"Funcionamento dos sistemas e estruturas de coordenação, gestão e monitorização (FSE+)"
+],
+"titulo": "Assistência Técnica NORTE2030 2027/2028 - OI Sistema de Incentivos",
+"titulo_en": "Technical Assistance NORTE2030 2024/2026 - OI Incentive System"
+},
+"NORTE2030-2026-42": {
+"acoes": [
+"Assistência Técnica (FSE+)"
+],
+"alterado": "2026-12-18",
+"codigo": "NORTE2030-2026-42",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "NORTE2030-2026-42_Aviso AT_CCDRN.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fe58f34c9-1963-49c2-a77c-ebdfaad43f1d%2F88879939-fc17-45c6-baab-617e532738d2&filename=NORTE2030-2026-42_Aviso+AT_CCDRN.pdf"
+}
+],
+"dotacao": 6700000,
+"estado_api": 7,
+"fim": "2027-02-26",
+"fundos": [
+"FSE+"
+],
+"gid": 34373,
+"inicio": "2026-12-18",
+"marcas": [
+"NORTE2030"
+],
+"objetivos": [
+"Assistência técnica"
+],
+"prioridades": [
+"Assistência Técnica"
+],
+"programas": [
+"Programa Regional do Norte 2021-2027"
+],
+"publicado": "2026-12-18",
+"territorial": null,
+"tipologias": [
+"Funcionamento dos sistemas e estruturas de coordenação, gestão e monitorização (FSE+)"
+],
+"titulo": "Assistência Técnica NORTE2030 – 2027 – Autoridade de Gestão",
+"titulo_en": "NORTE 2030–2027 Technical Assistance – Managing Authority"
 },
 "NORTE2030-2026-6": {
 "acoes": [
@@ -21728,5 +21827,5 @@
 }
 },
 "source": "https://portugal2030.pt/avisos/",
-"updated": "2026-12-18"
+"updated": "2026-12-19"
 }
