@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated": "2026-12-20T10:45:43+00:00",
+  "updated": "2026-12-20T17:29:12+00:00",
   "open": 334,
   "forthcoming": 234,
   "total": 568,
@@ -5749,7 +5749,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-20T11:10:53+00:00",
+  "updated": "2026-12-20T13:35:03+00:00",
   "total": 31984,
   "eu": 222,
   "ted": 31762,
@@ -5807,7 +5807,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-20T11:18:25+00:00",
+  "updated": "2026-12-20T13:42:06+00:00",
   "total": 4423,
   "levels": {
    "nacional": 984,
@@ -6028,7 +6028,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-20T11:21:01+00:00",
+  "updated": "2026-12-20T13:43:10+00:00",
   "total": 2282,
   "levels": {
    "nacional": 162,
@@ -6329,7 +6329,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-20T11:21:19+00:00",
+  "updated": "2026-12-20T13:43:28+00:00",
   "total": 1043,
   "levels": {
    "nacional": 509,
