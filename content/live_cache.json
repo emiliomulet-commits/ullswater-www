@@ -1,21 +1,14 @@
 {
  "stats": {
-  "updated": "2026-12-21T12:54:01+00:00",
+  "updated": "2026-12-21T21:15:32+00:00",
   "open": 336,
-  "forthcoming": 233,
-  "total": 569,
-  "closingIn30Days": 64,
+  "forthcoming": 234,
+  "total": 570,
+  "closingIn30Days": 63,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
  "soon": [
-  {
-   "id": "LIFE25-CET-LIFE EUCF 3.0-48256791",
-   "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
-   "deadline": "2026-12-21",
-   "programme": "LIFE",
-   "budget": 3720000
-  },
   {
    "id": "EUBA-EFSA-2026-PLANTS-02",
    "title": "Database on alternatives to pesticides (emergency authorisations)",
@@ -64,19 +57,16 @@
    "deadline": "2026-12-31",
    "programme": "EURATOM",
    "budget": 10000
+  },
+  {
+   "id": "AI4GOV-X-46214053",
+   "title": "AI4Gov-X Cascade Funding Call - first edition [AI4Gov-X-FSTP-CALL-01-2026]",
+   "deadline": "2026-12-31",
+   "programme": "DIGITAL",
+   "budget": 980774
   }
  ],
  "calls": [
-  {
-   "id": "LIFE25-CET-LIFE EUCF 3.0-48256791",
-   "title": "European City Facility – Eighth Call for Applications: Support local authorities in developing investment concepts for sustainable energy",
-   "status": "open",
-   "deadline": "2026-12-21",
-   "programme": "LIFE",
-   "kind": "cascade",
-   "budget": 3720000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16821"
-  },
   {
    "id": "EUBA-EFSA-2026-PLANTS-02",
    "title": "Database on alternatives to pesticides (emergency authorisations)",
@@ -1496,6 +1486,16 @@
    "kind": "cascade",
    "budget": 850000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17884"
+  },
+  {
+   "id": "MAT4EU-47108154",
+   "title": "Advanced Materials 2nd Innovation Open Call",
+   "status": "open",
+   "deadline": "2027-02-15",
+   "programme": "SMP",
+   "kind": "cascade",
+   "budget": 731250,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17824"
   },
   {
    "id": "RAMP-48400564",
@@ -3436,6 +3436,16 @@
    "kind": "cascade",
    "budget": 4000000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17141"
+  },
+  {
+   "id": "MANUFACTergy-47108154",
+   "title": "MANUFACTergy FACTORY TRANSITION - Open Call",
+   "status": "forthcoming",
+   "deadline": "2027-03-12",
+   "programme": "SMP",
+   "kind": "cascade",
+   "budget": 1604600,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17949"
   },
   {
    "id": "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION",
@@ -5759,12 +5769,12 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-21T13:33:41+00:00",
-  "total": 34175,
-  "eu": 231,
+  "updated": "2026-12-21T16:59:07+00:00",
+  "total": 34176,
+  "eu": 232,
   "ted": 33944,
-  "closingIn30Days": 23532,
-  "closingIn7Days": 5341,
+  "closingIn30Days": 23533,
+  "closingIn7Days": 5340,
   "countries": {
    "DEU": 8136,
    "FRA": 4211,
@@ -5818,7 +5828,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-21T13:42:02+00:00",
+  "updated": "2026-12-21T17:07:18+00:00",
   "total": 4410,
   "levels": {
    "nacional": 983,
@@ -6039,7 +6049,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-21T13:44:59+00:00",
+  "updated": "2026-12-21T17:08:51+00:00",
   "total": 2408,
   "levels": {
    "nacional": 170,
@@ -6342,7 +6352,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-21T13:45:18+00:00",
+  "updated": "2026-12-21T17:09:05+00:00",
   "total": 1014,
   "levels": {
    "nacional": 500,
@@ -6504,15 +6514,15 @@
    "title": "EU calls closing before the end of the year",
    "short": "Closing this year",
    "old": "/calls/calls-2026",
-   "count": 10,
-   "open": 10
+   "count": 9,
+   "open": 9
   },
   {
    "slug": "cascade-funding",
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 93,
+   "count": 94,
    "open": 92
   },
   {
@@ -6560,8 +6570,8 @@
    "title": "Food, bioeconomy, natural resources and environment calls (Cluster 6)",
    "short": "Food & Environment",
    "old": "/calls/horizon-food-environment",
-   "count": 62,
-   "open": 11
+   "count": 61,
+   "open": 10
   },
   {
    "slug": "missions-bridging",
@@ -6592,7 +6602,7 @@
    "title": "Other EU programmes: Creative Europe, CERV, Erasmus+, CEF and more",
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
-   "count": 151,
+   "count": 152,
    "open": 130
   },
   {

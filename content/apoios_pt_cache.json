@@ -7404,7 +7404,7 @@
 }
 ],
 "dotacao": 5000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-21",
 "fundos": [
 "FTJ"
@@ -7446,7 +7446,7 @@
 }
 ],
 "dotacao": 1000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-21",
 "fundos": [
 "FEDER"
@@ -7828,7 +7828,7 @@
 "acoes": [
 "Proteção civil e gestão integrada de riscos"
 ],
-"alterado": "2026-09-24",
+"alterado": "2026-12-21",
 "codigo": "ALT2030-2026-47",
 "decisao_dias": 60,
 "documentos": [
@@ -13950,7 +13950,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-14",
+"alterado": "2026-12-21",
 "codigo": "M2030-2026-40",
 "decisao_dias": 60,
 "documentos": [
@@ -13983,6 +13983,11 @@
 "nome": "Aviso M2030-2026-40_Base_Territorial_V3.2_14.12.26.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F611ecead-d5e4-4c05-ab5f-0ae6ce6fa9ac%2Fd79b9e9b-72f6-4a8e-8733-c22c63a9f8a8&filename=Aviso+M2030-2026-40_Base_Territorial_V3.2_14.12.26.pdf"
+},
+{
+"nome": "Aviso M2030-2026-40_Base_Territorial_V3.2_21.12.26.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F611ecead-d5e4-4c05-ab5f-0ae6ce6fa9ac%2F8ca9c13b-2fad-43d1-86a0-cb10eced9c07&filename=Aviso+M2030-2026-40_Base_Territorial_V3.2_21.12.26.pdf"
 }
 ],
 "dotacao": 11764705.879999999,
@@ -15468,7 +15473,7 @@
 }
 ],
 "dotacao": 1249958.59,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-21",
 "fundos": [
 "FEAMPA"
@@ -19339,7 +19344,7 @@
 }
 ],
 "dotacao": 2669845.83,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-21",
 "fundos": [
 "FEDER"
@@ -21287,7 +21292,7 @@
 }
 ],
 "dotacao": 12000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-21",
 "fundos": [
 "Fundo de Coesão"
@@ -21359,7 +21364,7 @@
 }
 ],
 "dotacao": 3000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-21",
 "fundos": [
 "Fundo de Coesão"
