@@ -4468,7 +4468,7 @@
 "acoes": [
 "Eficiência energética na habitação"
 ],
-"alterado": "2026-09-29",
+"alterado": "2026-12-21",
 "codigo": "ALGARVE-2025-4",
 "decisao_dias": 60,
 "documentos": [
@@ -4541,11 +4541,16 @@
 "nome": "5ª Republicação AVISO ALGARVE -2025-4 Eficiência Energética na Habitação Social.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F5c933621-653e-4182-8b39-69e03be3cd14%2Fbba19bf2-7026-4b3b-a922-9b044eb44ea1&filename=5%C2%AA+Republica%C3%A7%C3%A3o+AVISO+ALGARVE+-2025-4+Efici%C3%AAncia+Energ%C3%A9tica+na+Habita%C3%A7%C3%A3o+Social.pdf"
+},
+{
+"nome": "6ª Republicação AVISO ALGARVE -2025-4 Eficiência Energética na Habitação Social.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F5c933621-653e-4182-8b39-69e03be3cd14%2Fb2ba02bc-f407-4047-b988-0c868fb32520&filename=6%C2%AA+Republica%C3%A7%C3%A3o+AVISO+ALGARVE+-2025-4+Efici%C3%AAncia+Energ%C3%A9tica+na+Habita%C3%A7%C3%A3o+Social.pdf"
 }
 ],
 "dotacao": 5000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-06-30",
 "fundos": [
 "FEDER"
 ],
