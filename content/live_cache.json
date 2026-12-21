@@ -5749,12 +5749,12 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-20T13:35:03+00:00",
-  "total": 31984,
-  "eu": 222,
+  "updated": "2026-12-20T19:38:58+00:00",
+  "total": 31985,
+  "eu": 223,
   "ted": 31762,
-  "closingIn30Days": 21919,
-  "closingIn7Days": 4148,
+  "closingIn30Days": 21920,
+  "closingIn7Days": 4149,
   "countries": {
    "DEU": 7705,
    "FRA": 3928,
@@ -5807,7 +5807,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-20T13:42:06+00:00",
+  "updated": "2026-12-20T19:46:15+00:00",
   "total": 4423,
   "levels": {
    "nacional": 984,
@@ -6028,7 +6028,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-20T13:43:10+00:00",
+  "updated": "2026-12-20T19:47:17+00:00",
   "total": 2282,
   "levels": {
    "nacional": 162,
@@ -6329,7 +6329,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-20T13:43:28+00:00",
+  "updated": "2026-12-20T19:47:36+00:00",
   "total": 1043,
   "levels": {
    "nacional": 509,
@@ -6604,6 +6604,16 @@
    "category_es": "EIC, defensa y capital"
   },
   {
+   "title": "SNS JU's last call: €225m for 6G and smart networks in 2027",
+   "url": "https://news.ullswaterinvestments.com/2026/12/sns-ju-2027-work-programme-225-million-6g/",
+   "summary": "The Smart Networks and Services Joint Undertaking has published its 2027 work programme, with €225 million for 6G and €53 million earmarked for AI-related actions.",
+   "category": "Digital & AI",
+   "date": "2026-12-16",
+   "title_es": "Última convocatoria de SNS JU: 225 millones de euros para 6G",
+   "summary_es": "La Empresa Común de Redes y Servicios Inteligentes ha publicado su programa de trabajo 2027, con 225 millones de euros para 6G y 53 millones reservados a acciones de IA.",
+   "category_es": "Digital e IA"
+  },
+  {
    "title": "European Defence Fund 2027: €1bn for 29 collaborative R&D topics",
    "url": "https://news.ullswaterinvestments.com/2026/12/european-defence-fund-2027-work-programme-1-billion-29-topics/",
    "summary": "The Commission has adopted the final annual EDF work programme, with 29 topics, a higher SME bonus and up to 100% funding for testing and certification.",
@@ -6622,6 +6632,16 @@
    "title_es": "El BEI y BBVA movilizarán hasta 300 millones para pymes de defensa",
    "summary_es": "Una garantía del BEI de 150 millones de euros compartirá el riesgo de las líneas de crédito de BBVA y facilitará circulante a proveedores de seguridad y defensa de la UE.",
    "category_es": "EIC, defensa y capital"
+  },
+  {
+   "title": "CBE JU's last call: €117.7m for bio-based solutions from April 2027",
+   "url": "https://news.ullswaterinvestments.com/2026/12/cbe-ju-2027-call-117-million-bio-based/",
+   "summary": "The Circular Bio-based Europe Joint Undertaking's 2027 work programme offers €117.7 million across nine topics, with the call opening on 15 April 2027.",
+   "category": "Horizon Europe",
+   "date": "2026-12-16",
+   "title_es": "CBE JU: 117,7 millones en su última convocatoria para la bioeconomía",
+   "summary_es": "El programa de trabajo 2027 de la Empresa Común Europa de Base Biológica Circular ofrece 117,7 millones de euros en nueve temas; la convocatoria se abre el 15 de abril de 2027.",
+   "category_es": "Horizonte Europa"
   },
   {
    "title": "SAFE pays over €2.1bn to Latvia, Lithuania and Romania",
@@ -6692,26 +6712,6 @@
    "title_es": "El BEI aprueba 12.500 millones, con hasta 300 para el Scaleup Europe Fund",
    "summary_es": "El paquete de diciembre del Grupo BEI destina 4.000 millones a TechEU, suma 1.500 millones de deuda venture respaldada por InvestEU y hace la primera inversión de la ampliada Tech Champions.",
    "category_es": "Digital e IA"
-  },
-  {
-   "title": "Spain clears CETEDEX contracts: €70.7m test field, €50m AI centre",
-   "url": "https://news.ullswaterinvestments.com/2026/12/spain-cetedex-70-7-million-test-field-50-million-ai-data-centre/",
-   "summary": "The Council of Ministers authorised two defence contracts at the CETEDEX technology centre, covering dual-use testing of autonomous vehicles, counter-drone systems and AI.",
-   "category": "Spain",
-   "date": "2026-12-09",
-   "title_es": "CETEDEX: 70,7 millones para su campo de pruebas y 50 para IA",
-   "summary_es": "El Consejo de Ministros autoriza dos contratos de Defensa para el CETEDEX, centrados en ensayos de doble uso con vehículos autónomos, sistemas antidron e IA.",
-   "category_es": "España"
-  },
-  {
-   "title": "ERC adds €530m to its 2027 Plus, Starting and Consolidator calls",
-   "url": "https://news.ullswaterinvestments.com/2026/12/erc-530-million-plus-starting-consolidator-2027/",
-   "summary": "The ERC Scientific Council has assigned €530 million of the new €700 million Choose Europe top-up to three 2027 grant competitions; €170 million is still to be allocated.",
-   "category": "Horizon Europe",
-   "date": "2026-12-09",
-   "title_es": "El ERC suma 530 millones a sus convocatorias Plus, Starting y Consolidator 2027",
-   "summary_es": "El Consejo Científico del ERC ha asignado 530 millones de euros de los nuevos 700 millones de Choose Europe a tres convocatorias de 2027; quedan 170 millones por asignar.",
-   "category_es": "Horizonte Europa"
   }
  ],
  "events": [
