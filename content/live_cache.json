@@ -1,10 +1,10 @@
 {
  "stats": {
-  "updated": "2026-12-20T17:29:12+00:00",
-  "open": 334,
-  "forthcoming": 234,
-  "total": 568,
-  "closingIn30Days": 61,
+  "updated": "2026-12-21T12:54:01+00:00",
+  "open": 336,
+  "forthcoming": 233,
+  "total": 569,
+  "closingIn30Days": 64,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
@@ -286,6 +286,16 @@
    "kind": "cascade",
    "budget": 80000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16621"
+  },
+  {
+   "id": "UPRAISE-46813062",
+   "title": "UPRAISE: Financial Support to Third Parties (FSTP) call for International Mobility, Type of financial support: Students Outgoing, Cycle 1 – Academic Year 2026/2027 – Universidad Rey Juan Carlos (URJC)",
+   "status": "open",
+   "deadline": "2027-01-11",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 15000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16202"
   },
   {
    "id": "D-STORM-47790029",
@@ -886,6 +896,16 @@
    "kind": "cascade",
    "budget": 100000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/12743"
+  },
+  {
+   "id": "NCC-RO-46786367",
+   "title": "NCC-RO Open Call 1 – Financial Support for Initial Cyber Resilience Act Compliance Assessments",
+   "status": "open",
+   "deadline": "2027-02-01",
+   "programme": "DIGITAL",
+   "kind": "cascade",
+   "budget": 2000000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17606"
   },
   {
    "id": "HORIZON-CL4-2027-01-MAT-PROD-17",
@@ -5298,16 +5318,6 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-CCRI-04"
   },
   {
-   "id": "HORIZON-MISS-2027-04-CIT-05",
-   "title": "Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)",
-   "status": "forthcoming",
-   "deadline": "2027-10-07",
-   "programme": "HORIZON",
-   "kind": "topic",
-   "budget": 26823812,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-04-CIT-05"
-  },
-  {
    "id": "ERASMUS-EDU-2027-VIRT-EXCH-NE",
    "title": "Erasmus+ Virtual Exchanges in Neighborhood East",
    "status": "forthcoming",
@@ -6500,8 +6510,8 @@
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 91,
-   "open": 90
+   "count": 93,
+   "open": 92
   },
   {
    "slug": "health",
@@ -6556,7 +6566,7 @@
    "title": "EU Missions, New European Bauhaus and bridging calls",
    "short": "Missions & Bridging",
    "old": "/calls/horizon-missions",
-   "count": 54,
+   "count": 53,
    "open": 11
   },
   {
@@ -6572,8 +6582,8 @@
    "title": "Digital Europe and European Defence Fund calls",
    "short": "Digital Europe & Defence",
    "old": "/calls/digital-europe-defence",
-   "count": 50,
-   "open": 48
+   "count": 52,
+   "open": 50
   },
   {
    "slug": "other-eu-programmes",

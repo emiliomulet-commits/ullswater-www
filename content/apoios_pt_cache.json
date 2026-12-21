@@ -3387,7 +3387,7 @@
 "acoes": [
 "Eficiência energética na AP Regional e Local"
 ],
-"alterado": "2026-09-22",
+"alterado": "2026-12-21",
 "codigo": "ALGARVE-2024-54",
 "decisao_dias": 60,
 "documentos": [
@@ -3470,11 +3470,16 @@
 "nome": "7ª Republicação AVISO ALGARVE -2024-54 Eficiência Energética na ADM LOCAL.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F46f0c1b6-2b65-46ed-b1f7-fa938954c86f%2Fa27e4bce-32a3-4995-8c76-986d541e013b&filename=7%C2%AA+Republica%C3%A7%C3%A3o+AVISO+ALGARVE+-2024-54+Efici%C3%AAncia+Energ%C3%A9tica+na+ADM+LOCAL.pdf"
+},
+{
+"nome": "8ª Republicação AVISO ALGARVE -2024-54 Eficiência Energética na ADM LOCAL.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F46f0c1b6-2b65-46ed-b1f7-fa938954c86f%2Fec759af6-da53-4e59-b3ab-2fb1fa0b60b5&filename=8%C2%AA+Republica%C3%A7%C3%A3o+AVISO+ALGARVE+-2024-54+Efici%C3%AAncia+Energ%C3%A9tica+na+ADM+LOCAL.pdf"
 }
 ],
 "dotacao": 6000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -19956,15 +19961,10 @@
 "acoes": [
 "Assistência Técnica (FSE+)"
 ],
-"alterado": "2026-12-18",
+"alterado": "2026-12-21",
 "codigo": "NORTE2030-2026-41",
 "decisao_dias": 60,
 "documentos": [
-{
-"nome": "NORTE2030-2026-41_Aviso AT_OI_TP+IAPMEI.pdf",
-"tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7c0d636c-53a6-4120-859a-bb3f2e23bedc%2Fbb1da50a-4d05-48ae-9683-10065a3f3005&filename=NORTE2030-2026-41_Aviso+AT_OI_TP%2BIAPMEI.pdf"
-},
 {
 "nome": "NORTE2030-2026-41_ANEXO_D_TEMPLATES_NORTE2030-2026-4_Aviso AT_OI_TP+IAPMEI_VF.docx",
 "tipo": "Doc. Complementar ao Aviso",
@@ -19974,6 +19974,11 @@
 "nome": "NORTE2030-2026-41_Anexo_D_7_Modelo_Orçamento_AT.xlsx",
 "tipo": "Doc. Complementar ao Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7c0d636c-53a6-4120-859a-bb3f2e23bedc%2Fd7649fc4-60f9-41c2-8135-d5ad851f5b4c&filename=NORTE2030-2026-41_Anexo_D_7_Modelo_Or%C3%A7amento_AT.xlsx"
+},
+{
+"nome": "NORTE2030-2026-41_Aviso AT_OI_TP+IAPMEI_VF.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7c0d636c-53a6-4120-859a-bb3f2e23bedc%2Ff31e131d-6a78-40ab-96ba-42314dc17f01&filename=NORTE2030-2026-41_Aviso+AT_OI_TP%2BIAPMEI_VF.pdf"
 }
 ],
 "dotacao": 700000,
@@ -20008,7 +20013,7 @@
 "acoes": [
 "Assistência Técnica (FSE+)"
 ],
-"alterado": "2026-12-18",
+"alterado": "2026-12-21",
 "codigo": "NORTE2030-2026-42",
 "decisao_dias": 60,
 "documentos": [
