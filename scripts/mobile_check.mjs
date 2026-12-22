@@ -12,11 +12,20 @@ const PAGES = [
   "https://www.ullswaterinvestments.com/pt/",
   "https://www.ullswaterinvestments.com/es/eu-fund-matching/",
   "https://www.ullswaterinvestments.com/es/ayudas/",
+  "https://www.ullswaterinvestments.com/es/strategic-positioning/",
   "https://calls.ullswaterinvestments.com/",
   "https://calls.ullswaterinvestments.com/spain/",
   "https://tenders.ullswaterinvestments.com/es/",
   "https://tenders.ullswaterinvestments.com/es/espana/",
 ];
+// Plus some call pages of each country, taken from the listings on every run: they come and go, so their addresses cannot be fixed here.
+// Long file names and tables overflowed on half of the Italian and Portuguese ones without any check opening them (weekly audit A05-1, A05-6).
+const LISTINGS = [
+  ["https://www.ullswaterinvestments.com/it/agevolazioni/", /href="(\/it\/agevolazioni\/incentivo\/[^"]+\/)"/g],
+  ["https://www.ullswaterinvestments.com/pt/apoios/", /href="(\/pt\/apoios\/aviso\/[^"]+\/)"/g],
+  ["https://www.ullswaterinvestments.com/es/ayudas/", /href="(\/es\/ayudas\/convocatoria\/[^"]+\/)"/g],
+];
+const PER_LISTING = 4;
 const DEVICES = [
   { name: "android-360", viewport: { width: 360, height: 740 }, isMobile: true, hasTouch: true },
   { name: "iphone-390", viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -28,6 +37,15 @@ const only = process.env.ONLY_HOST || "";
 const local = (u) => Object.entries(map).reduce((x, [a, b]) => x.replace(a, b), u);
 const out = "mobile-check";
 fs.mkdirSync(out, { recursive: true });
+
+for (const [url, re] of LISTINGS.filter(([u]) => u.includes(only))) {
+  try {
+    const html = await (await fetch(local(url), { signal: AbortSignal.timeout(30000) })).text();
+    const found = [...new Set([...html.matchAll(re)].map((m) => m[1]))];
+    const step = Math.max(1, Math.floor(found.length / PER_LISTING));
+    PAGES.push(...found.filter((_, i) => i % step === 0).slice(0, PER_LISTING).map((p) => new URL(p, url).href));
+  } catch (e) { console.log(`listing ${url} not read: ${e.message}`); }
+}
 
 const browser = await chromium.launch();
 const rows = [];
@@ -43,8 +61,9 @@ for (const d of DEVICES) {
       const r = await page.goto(local(url), { waitUntil: "load", timeout: 45000 });
       status = r ? r.status() : 0;
       await page.waitForTimeout(1500);
-      info = await page.evaluate(() => {
-        const sw = document.documentElement.scrollWidth, w = window.innerWidth;
+      // The width asked for, not window.innerWidth: on a mobile device the browser widens innerWidth to fit an overflowing page
+      info = await page.evaluate((w) => {
+        const sw = document.documentElement.scrollWidth;
         const wide = [];
         if (sw > w + 1) document.querySelectorAll("body *").forEach((el) => {
           const r = el.getBoundingClientRect();
@@ -52,7 +71,7 @@ for (const d of DEVICES) {
             wide.push(el.tagName.toLowerCase() + (el.className && typeof el.className === "string" ? "." + el.className.trim().split(/\s+/).join(".") : ""));
         });
         return { sw, w, h1: !!document.querySelector("h1"), wide };
-      });
+      }, d.viewport.width);
     } catch (e) {
       errors.push("load: " + e.message.split("\n")[0].slice(0, 120));
     }

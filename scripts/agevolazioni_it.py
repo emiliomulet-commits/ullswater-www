@@ -204,7 +204,7 @@ CSS = """.ag-hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 
 .ag-regs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}.ag-regs a{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none;color:var(--navy);font-size:14px;background:#fff}
 .ag-regs a span{font-weight:700;color:var(--gold2)}.ag-regs a[aria-current]{background:var(--navy);color:#fff;border-color:var(--navy)}.ag-regs a[aria-current] span{color:var(--gold)}
 .ag-doc{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start}.ag-doc h2{font-size:24px;margin:26px 0 10px}.ag-doc p{max-width:75ch}
-.ag-kv{width:100%;border-collapse:collapse;font-size:15px}.ag-kv th{text-align:left;font-weight:600;color:var(--muted);padding:9px 12px 9px 0;vertical-align:top;width:36%;border-bottom:1px solid var(--line)}.ag-kv td{padding:9px 0;border-bottom:1px solid var(--line)}
+.ag-kv{width:100%;border-collapse:collapse;font-size:15px;table-layout:fixed;overflow-wrap:anywhere}.ag-kv th{text-align:left;font-weight:600;color:var(--muted);padding:9px 12px 9px 0;vertical-align:top;width:36%;border-bottom:1px solid var(--line)}.ag-kv td{padding:9px 0;border-bottom:1px solid var(--line)}
 .ag-side{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:10px;position:sticky;top:86px}
 .ag-side .big{font-size:28px;font-weight:800;color:var(--navy);line-height:1.1}.ag-closed{background:#fdecea;color:#8a1c13;border-radius:8px;padding:10px 12px;font-weight:600}
 .ag-soon{background:#eef1fa;color:var(--navy);border-radius:8px;padding:10px 12px;font-weight:600}

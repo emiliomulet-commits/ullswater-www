@@ -3,7 +3,8 @@
 Exit code 0 = all good. Writes reports/monitor.md and prints the problems.
 --repair-hint prints 'REBUILD' when a www rebuild should fix the problem."""
 import json, sys, urllib.request
-from datetime import datetime, timezone, timedelta
+from datetime import date, datetime, timezone, timedelta
+from pathlib import Path
 
 BOTS = ["Googlebot", "Google-Extended", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User",
         "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot"]
@@ -85,6 +86,21 @@ def main():
             problems.append(f"calls data is stale (updated {upd:%Y-%m-%d %H:%M} UTC): check the ullswater-calls workflow")
     except Exception:
         problems.append("calls stats.json unreadable")
+    # A source can answer 200 and be stopped: the jobs stay green while new tenders and grants are missing (weekly audit A07-2)
+    st, body, _ = get("https://tenders.ullswaterinvestments.com/data/es/stats.json")
+    try:
+        for feed, newest in (json.loads(body).get("newestEntry") or {}).items():
+            if newest and datetime.now(timezone.utc) - datetime.fromisoformat(newest) > timedelta(days=5):
+                problems.append(f"Spanish tenders: the feed «{feed}» has had no new entries since {newest[:10]} (the source is stopped or has moved)")
+    except Exception:
+        problems.append("tenders stats.json unreadable")
+    for name, f in [("Italian incentives (incentivi.gov.it)", "agevolazioni_it_cache.json"), ("Portugal 2030 notices", "apoios_pt_cache.json"), ("Spanish grants (BDNS)", "ayudas_cache.json")]:
+        try:
+            upd = json.loads((Path(__file__).resolve().parent.parent / "content" / f).read_text(encoding="utf-8")).get("updated") or ""
+            if datetime.now(timezone.utc).date() - date.fromisoformat(upd[:10]) > timedelta(days=7):
+                problems.append(f"{name}: catalogue not refreshed since {upd[:10]}")
+        except Exception as e:
+            problems.append(f"{name}: cache unreadable ({e})")
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     with open("reports/monitor.md", "w", encoding="utf-8") as f:
         f.write(f"# Site health check — {now}\n\n" + ("All checks passed ✅\n" if not problems else "\n".join(f"- ⚠️ {p}" for p in problems) + "\n"))

@@ -141,6 +141,35 @@ def reduce(d):
     }
 
 
+def web_url(s):
+    """The BDNS form takes free text where an address is expected ("PROCESA www.procesa.es", "INDUSTRIA.CAIB.ES", "pendent
+    publicació"). Return a working address, or None: used as it came, it linked to a page of our own site that does not exist."""
+    s = re.sub(r"\s+", " ", str(s or "")).strip()
+    m = re.search(r"https?://[^\s,;]+", s, re.I)
+    if m:
+        return m.group(0)
+    m = re.search(r"(?<![@\w.])((?:[a-z0-9-]+\.)+(?:es|eus|cat|gal|com|org|net|eu|info))(/[^\s,;]*)?(?![\w@])", s, re.I)
+    return f"https://{m.group(1).lower()}{m.group(2) or ''}" if m else None
+
+
+MESES_TXT = {m: i % 12 + 1 for i, m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre "
+                                                 "gener febrer març abril maig juny juliol agost setembre octubre novembre desembre".split())}
+
+
+def text_date(s):
+    """Closing date written as text in the BDNS record ("30.09.2026", "hasta el 9 de octubre de 2026 o hasta agotamiento de
+    crédito"), as ISO. None when there is no date or more than one."""
+    s = (s or "").lower()
+    ds = [(y, m, d) for d, m, y in re.findall(r"\b(\d{1,2})[./-](\d{1,2})[./-](20\d\d)\b", s)]
+    ds += [(y, MESES_TXT[m], d) for d, m, y in re.findall(r"\b(\d{1,2}) (?:de |d')(\w+) (?:de |del )(20\d\d)\b", s) if m in MESES_TXT]
+    if len(ds) != 1:
+        return None
+    try:
+        return date(*map(int, ds[0])).isoformat()
+    except ValueError:
+        return None
+
+
 def load_cache():
     if CACHE.exists():
         try:
@@ -331,14 +360,14 @@ def view(x, today):
     ben = (["Pyme / autónomo"] if any("PYME" in s for s in b) else []) + (["Gran empresa"] if any("GRAN EMPRESA" in s for s in b) else []) \
         + (["Entidad sin actividad económica"] if any("NO DESARROLLAN" in s and "JURÍDICAS" in s for s in b) else [])
     pres = x.get("presupuesto")
-    fin = x.get("fin")
+    fin = x.get("fin") or text_date(x.get("textFin"))
     estado = "cerrada" if (fin and fin < today) or (not fin and not x.get("abierto")) else "abierta"
     return {"id": x["id"], "titulo": x.get("titulo_claro") or heuristic_title(x["descripcion"]), "resumen": x.get("resumen") or "",
             "original": x["descripcion"], "organismo": org, "region": region, "ambito": "Estatal" if region == STATE else "Autonómica",
             "presupuesto": round(pres) if pres and pres >= 1000 else None, "inicio": x.get("inicio"), "fin": fin, "estado": estado,
             "finalidad": x.get("finalidad"), "categorias": categories(x), "tipo": tipo,
             "concurrencia": "Competitiva" if "competitiva" in (x.get("tipoConvocatoria") or "") else "Por orden de solicitud",
-            "fondos": funds(x), "beneficiarios": ben, "sede": x.get("sede"), "bases": x.get("bases"), "recibida": x.get("recibida"),
+            "fondos": funds(x), "beneficiarios": ben, "sede": web_url(x.get("sede")), "bases": web_url(x.get("bases")), "recibida": x.get("recibida"),
             "url": f"/es/ayudas/convocatoria/{x['id']}/", "bdns": BDNS_URL + x["id"]}
 
 
@@ -428,7 +457,7 @@ CSS = """.ay-hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 
 .aia-n{font-size:12.5px;color:var(--muted);margin:10px 0 0}.aia-br{background:var(--bg);border-left:4px solid var(--gold);padding:12px 16px;margin:0 0 6px;font-size:16px}
 .ay-doc details{border-bottom:1px solid var(--line);padding:4px 0}.ay-doc summary{cursor:pointer;font-weight:700;color:var(--navy);padding:10px 0;font-size:16.5px;list-style-position:outside}
 .ay-doc summary::marker{color:var(--gold)}.ay-doc details ul{margin:0 0 12px;padding-left:20px}.ay-doc details li{margin:6px 0}.ay-ref{display:block;font-size:12.5px;color:var(--muted)}
-.ay-faq p{margin:0 0 8px}.ay-faq .more{font:inherit;font-size:14px;background:none;border:0;color:var(--navy);text-decoration:underline;cursor:pointer;padding:0;margin:0 0 12px}
+.ay-faq p{margin:0 0 8px}.ay-faq .more{font:inherit;font-size:14px;background:none;border:0;color:var(--navy);text-decoration:underline;cursor:pointer;padding:4px 0;min-height:32px;margin:0 0 8px}
 @media(max-width:900px){.ay-grid,.ay-doc{grid-template-columns:minmax(0,1fr)}.ay-side{position:static}.ay-hero h1{font-size:34px}}
 @media(max-width:600px){.aia-q button:nth-child(n+5){display:none}.aia{padding:16px}.ay-t .lg{display:none}.ay-t .ab{display:block}.ay-t span{font-size:17px}.ay-map{gap:4px;grid-auto-rows:56px}.ay-fx{grid-template-columns:repeat(2,minmax(0,1fr))}.ay-kv th{width:44%}}
 @media(prefers-reduced-motion:reduce){.ay-t{transition:none}.ay-t:hover{transform:none}}"""
@@ -680,8 +709,8 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         if v["bases"]:
             links.append(f'<a class="ay-b" href="{escape(v["bases"])}" target="_blank" rel="noopener">Bases reguladoras ↗</a>')
         for a in x.get("anuncios") or []:
-            if a.get("url") and a["url"] != v["bases"]:
-                links.append(f'<a class="ay-b" href="{escape(a["url"])}" target="_blank" rel="noopener">{escape((a.get("diario") or "Diario oficial").split(".")[0])} ↗</a>')
+            if web_url(a.get("url")) and web_url(a["url"]) != v["bases"]:
+                links.append(f'<a class="ay-b" href="{escape(web_url(a["url"]))}" target="_blank" rel="noopener">{escape((a.get("diario") or "Diario oficial").split(".")[0])} ↗</a>')
                 break
         tags = "".join(f'<span class="ay-tag eu">{escape(f)}</span>' for f in v["fondos"]) + "".join(f'<span class="ay-tag">{escape(c)}</span>' for c in v["categorias"] if c != "Otras")
         body = (f'<section class="ay-hero"><div class="wrap"><div class="crumbs"><a href="/es/">Inicio</a> › <a href="/es/ayudas/">Ayudas en España</a> › <a href="{rlink}">{escape(TILE_LABEL.get(v["region"], v["region"]) if v["region"] != STATE else "Estatales")}</a></div>'
