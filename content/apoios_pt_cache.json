@@ -13950,7 +13950,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-21",
+"alterado": "2026-12-22",
 "codigo": "M2030-2026-40",
 "decisao_dias": 60,
 "documentos": [
@@ -14015,7 +14015,7 @@
 "tipologias": [
 "Criação, expansão ou modernização de micro e pequenas empresas (SI)"
 ],
-"titulo": "Base territorial 2030",
+"titulo": "Base territorial 2030.",
 "titulo_en": "Territorial Base 2030"
 },
 "MAR2030-2023-11": {
@@ -21847,5 +21847,5 @@
 }
 },
 "source": "https://portugal2030.pt/avisos/",
-"updated": "2026-12-21"
+"updated": "2026-12-22"
 }

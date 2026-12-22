@@ -5769,11 +5769,11 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-21T16:59:07+00:00",
-  "total": 34176,
-  "eu": 232,
+  "updated": "2026-12-21T22:46:55+00:00",
+  "total": 34177,
+  "eu": 233,
   "ted": 33944,
-  "closingIn30Days": 23533,
+  "closingIn30Days": 23534,
   "closingIn7Days": 5340,
   "countries": {
    "DEU": 8136,
@@ -5828,7 +5828,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-21T17:07:18+00:00",
+  "updated": "2026-12-21T22:54:37+00:00",
   "total": 4410,
   "levels": {
    "nacional": 983,
@@ -6049,7 +6049,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-21T17:08:51+00:00",
+  "updated": "2026-12-21T22:55:16+00:00",
   "total": 2408,
   "levels": {
    "nacional": 170,
@@ -6352,7 +6352,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-21T17:09:05+00:00",
+  "updated": "2026-12-21T22:55:34+00:00",
   "total": 1014,
   "levels": {
    "nacional": 500,
@@ -6616,6 +6616,26 @@
  ],
  "news": [
   {
+   "title": "Spain clears ISCIII's 2027 health research call: up to €206.8m",
+   "url": "https://news.ullswaterinvestments.com/2026/12/isciii-health-research-call-2027-206-million/",
+   "summary": "The Spanish Council of Ministers has authorised the Instituto de Salud Carlos III to launch the 2027 Strategic Action in Health call, with a ceiling of €206,814,440.",
+   "category": "Health & Health Data",
+   "date": "2026-12-21",
+   "title_es": "Luz verde a la convocatoria AES 2027 del ISCIII: hasta 206,8 millones",
+   "summary_es": "El Consejo de Ministros ha autorizado al Instituto de Salud Carlos III a lanzar la convocatoria 2027 de la Acción Estratégica en Salud, con un máximo de 206.814.440 euros.",
+   "category_es": "Salud y datos sanitarios"
+  },
+  {
+   "title": "LIFE programme draws a record 1,430 applications in 2026",
+   "url": "https://news.ullswaterinvestments.com/2026/12/life-2026-record-1430-applications/",
+   "summary": "CINEA's review of the year shows LIFE applications up 30% on 2025, after more than €390 million went to 135 new projects from the 2025 calls.",
+   "category": "Climate & Energy",
+   "date": "2026-12-18",
+   "title_es": "El programa LIFE recibe un récord de 1.430 solicitudes en 2026",
+   "summary_es": "El balance anual de CINEA muestra un aumento del 30 % de las solicitudes a LIFE frente a 2025, tras adjudicarse más de 390 millones de euros a 135 nuevos proyectos.",
+   "category_es": "Clima y energía"
+  },
+  {
    "title": "SAFE second round: €12.7bn tentatively allocated to ten countries",
    "url": "https://news.ullswaterinvestments.com/2026/12/safe-second-call-12-7-billion-ten-member-states/",
    "summary": "The Commission has set out how almost €12.7 billion in SAFE defence loans could be shared among ten Member States, with national plans due by 15 February 2027.",
@@ -6714,26 +6734,6 @@
    "title_es": "El Grupo BEI y CaixaBank movilizan 1.340 millones para pymes y midcaps",
    "summary_es": "El BEI y el FEI invierten 691 millones de euros en una titulización de CaixaBank que permitirá al banco prestar unos 1.340 millones a pymes y midcaps, la mitad en regiones de cohesión.",
    "category_es": "España"
-  },
-  {
-   "title": "EIB brings its €500m Space TechEU envelope to Spanish banks",
-   "url": "https://news.ullswaterinvestments.com/2026/12/eib-space-techeu-500-million-envelope-spanish-banks/",
-   "summary": "At a Madrid session with the Commission, ESA, the Spanish Space Agency and five banks, the EIB presented its first dedicated space financing line, aimed at SMEs and mid-caps.",
-   "category": "Spain",
-   "date": "2026-12-10",
-   "title_es": "El BEI presenta a la banca española su línea espacial de 500 millones",
-   "summary_es": "En una sesión en Madrid con la Comisión, la ESA, la Agencia Espacial Española y cinco bancos, el BEI presentó su primera línea de financiación específica para el espacio, dirigida a pymes y midcaps.",
-   "category_es": "España"
-  },
-  {
-   "title": "EIB approves €12.5bn, with up to €300m for the Scaleup Europe Fund",
-   "url": "https://news.ullswaterinvestments.com/2026/12/eib-12-5-billion-scaleup-europe-fund-venture-debt-tech-champions/",
-   "summary": "The EIB Group's December package puts €4 billion under TechEU, adds €1.5 billion of InvestEU-backed venture debt and makes the first investment of the expanded Tech Champions initiative.",
-   "category": "Digital & AI",
-   "date": "2026-12-10",
-   "title_es": "El BEI aprueba 12.500 millones, con hasta 300 para el Scaleup Europe Fund",
-   "summary_es": "El paquete de diciembre del Grupo BEI destina 4.000 millones a TechEU, suma 1.500 millones de deuda venture respaldada por InvestEU y hace la primera inversión de la ampliada Tech Champions.",
-   "category_es": "Digital e IA"
   }
  ],
  "events": [
