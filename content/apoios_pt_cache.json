@@ -15816,7 +15816,7 @@
 "acoes": [
 "Investimento empresarial e valorização económica do conhecimento"
 ],
-"alterado": "2026-12-10",
+"alterado": "2026-12-22",
 "codigo": "MPr-2026-11",
 "decisao_dias": 60,
 "documentos": [
@@ -15839,11 +15839,16 @@
 "nome": "Documento_Metodologico_OCS_ID_Copromocao_individuais_MPr-2026-11.pdf",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F4a8f9fae-6c8e-40e2-96c8-b45d7471bec4%2F52cf89d1-cd7d-43c5-b38e-6ca07c3bba8b&filename=Documento_Metodologico_OCS_ID_Copromocao_individuais_MPr-2026-11.pdf"
+},
+{
+"nome": "MPR-2026-11_SIID ID_Final_Adenda_22_12_2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F4a8f9fae-6c8e-40e2-96c8-b45d7471bec4%2F5784d34b-06fa-4f48-bbab-8f2212b11f81&filename=MPR-2026-11_SIID+ID_Final_Adenda_22_12_2026.pdf"
 }
 ],
 "dotacao": 13000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-01-15",
 "fundos": [
 "FEDER"
 ],
@@ -15960,7 +15965,7 @@
 "acoes": [
 "Investimento empresarial e valorização económica do conhecimento"
 ],
-"alterado": "2026-09-22",
+"alterado": "2026-12-22",
 "codigo": "MPr-2026-7",
 "decisao_dias": 60,
 "documentos": [
@@ -15998,11 +16003,16 @@
 "nome": "Anexo_Tecnico_Projetos Demonstradores_set26.docx",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F87f0adcc-a404-4a72-940b-6b883dd86036%2Fc79480ed-cc31-42b6-91a3-7fa60bd705e9&filename=Anexo_Tecnico_Projetos+Demonstradores_set26.docx"
+},
+{
+"nome": "MPR-2026-7_SIID  Demonstradores Individuais e Copromoção_22dezembro26_republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F87f0adcc-a404-4a72-940b-6b883dd86036%2F849a91a7-f734-4dfc-86ae-a6316b42301f&filename=MPR-2026-7_SIID++Demonstradores+Individuais+e+Copromo%C3%A7%C3%A3o_22dezembro26_republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 12500000,
 "estado_api": 7,
-"fim": "2026-12-29",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
@@ -16186,7 +16196,7 @@
 "Eficiência energética na AP Regional e Local",
 "Eficiência energética na habitação"
 ],
-"alterado": "2026-06-18",
+"alterado": "2026-12-22",
 "codigo": "NORTE2030-2024-14",
 "decisao_dias": 60,
 "documentos": [
@@ -16289,11 +16299,16 @@
 "nome": "Aviso NORTE2030-2024-14 12a. Republicação.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2Fff33912c-0e39-43e8-9301-fac264505b9e%2F43d89013-5c6a-4b1f-b536-e338405152c7&filename=Aviso+NORTE2030-2024-14+12a.+Republica%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2024-14 13a. Republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fff33912c-0e39-43e8-9301-fac264505b9e%2F6adad9b9-1aa0-4f6a-a952-815751eeb40f&filename=Aviso+NORTE2030-2024-14+13a.+Republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 85000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -16567,7 +16582,7 @@
 "acoes": [
 "Gestão de resíduos urbanos: Subinvestimentos em baixa"
 ],
-"alterado": "2026-06-18",
+"alterado": "2026-12-22",
 "codigo": "NORTE2030-2024-27",
 "decisao_dias": 60,
 "documentos": [
@@ -16675,11 +16690,16 @@
 "nome": "Aviso NORTE2030-2024-27 14a. Republicação.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F5ee131bb-e816-487f-bfa6-21c145572665%2F789e1f75-cdb6-479d-8e86-3eea06e536bd&filename=Aviso+NORTE2030-2024-27+14a.+Republica%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2024-27 15a. Republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F5ee131bb-e816-487f-bfa6-21c145572665%2F32e68509-238d-40b6-9e39-e204fdc46609&filename=Aviso+NORTE2030-2024-27+15a.+Republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 67780000.0,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -17037,7 +17057,7 @@
 "acoes": [
 "Proteção civil e gestão integrada de riscos"
 ],
-"alterado": "2026-06-18",
+"alterado": "2026-12-22",
 "codigo": "NORTE2030-2024-41",
 "decisao_dias": 60,
 "documentos": [
@@ -17140,11 +17160,16 @@
 "nome": "Aviso NORTE2030-2024-41 12a. Republicação.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F8e05c50a-76a4-46be-b093-9443b416b165%2Fe8be0f48-8215-4118-9d3f-afd5567ccf1e&filename=Aviso+NORTE2030-2024-41+12a.+Republica%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2024-41 13a. Republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F8e05c50a-76a4-46be-b093-9443b416b165%2Fada64a5d-c63f-467f-b872-212bf0861b7c&filename=Aviso+NORTE2030-2024-41+13a.+Republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 35000000.0,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -17513,7 +17538,7 @@
 "acoes": [
 "CUA - Ciclo Urbano da Água em baixa"
 ],
-"alterado": "2026-06-18",
+"alterado": "2026-12-22",
 "codigo": "NORTE2030-2024-59",
 "decisao_dias": 60,
 "documentos": [
@@ -17611,11 +17636,16 @@
 "nome": "Aviso NORTE2030-2024-59 12a. Republicação.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F020d29de-030e-4b64-a64a-d4a20a4fec7f%2F14b1aea3-12cd-4736-9e55-3fd25a32e432&filename=Aviso+NORTE2030-2024-59+12a.+Republica%C3%A7%C3%A3o.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2024-59 13a. Republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F020d29de-030e-4b64-a64a-d4a20a4fec7f%2F5288fbb1-9f6f-4248-ba94-bdbd04df9e15&filename=Aviso+NORTE2030-2024-59+13a.+Republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 184554373.0,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -18238,7 +18268,7 @@
 "acoes": [
 "Qualificação e internacionalização das empresas"
 ],
-"alterado": "2026-07-16",
+"alterado": "2026-12-22",
 "codigo": "NORTE2030-2025-12",
 "decisao_dias": 60,
 "documentos": [
@@ -18301,11 +18331,16 @@
 "nome": "Aviso NORTE2030-2025-12_Rep. 16.07.2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F7%2F907a04ea-d1b8-438a-b50a-79df7f0cddc3%2Fe6582c9e-ab00-4059-a005-6f82d310e2d7&filename=Aviso+NORTE2030-2025-12_Rep.+16.07.2026.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2025-12_Republicação 22.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F907a04ea-d1b8-438a-b50a-79df7f0cddc3%2Fc0c7a300-5cf1-4e66-844f-2902b0e70569&filename=Aviso+NORTE2030-2025-12_Republica%C3%A7%C3%A3o+22.12.2026.pdf"
 }
 ],
 "dotacao": 4950000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -18598,7 +18633,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-06-29",
+"alterado": "2026-12-22",
 "codigo": "NORTE2030-2026-11",
 "decisao_dias": 60,
 "documentos": [
@@ -18626,11 +18661,16 @@
 "nome": "Aviso NORTE2030-2026-11_republicação 29.06.2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2Fcc8da121-da82-495b-88e0-deef99fd709c%2Fa4ec9c6d-2fd6-46f7-a309-a148a2ebce65&filename=Aviso+NORTE2030-2026-11_republica%C3%A7%C3%A3o+29.06.2026.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2026-11_republicação 22.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fcc8da121-da82-495b-88e0-deef99fd709c%2F4c4f77de-e64e-498b-a6f5-621dc93f3be0&filename=Aviso+NORTE2030-2026-11_republica%C3%A7%C3%A3o+22.12.2026.pdf"
 }
 ],
 "dotacao": 5000000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -20243,7 +20283,7 @@
 "acoes": [
 "Gestão de resíduos urbanos: Subinvestimentos em alta"
 ],
-"alterado": "2026-09-09",
+"alterado": "2026-12-22",
 "codigo": "PACS-2026-12",
 "decisao_dias": 60,
 "documentos": [
