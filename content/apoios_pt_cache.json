@@ -21884,6 +21884,48 @@
 ],
 "titulo": "Reforço dos Serviços de Psicologia e Orientação",
 "titulo_en": "Strengthening of Psychology and Guidance Services"
+},
+"PESSOAS-2026-19": {
+"acoes": [
+"Formação superior e avançada (ESO4.6)"
+],
+"alterado": "2026-12-23",
+"codigo": "PESSOAS-2026-19",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "AAC_FA_PESSOAS-2026-19.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fda8d9d4e-6ac7-4fc5-884e-c7b831890803%2F67247a6e-4b7a-475a-b98f-b96bfa9c4ed3&filename=AAC_FA_PESSOAS-2026-19.pdf"
+}
+],
+"dotacao": 74133087.22,
+"estado_api": 6,
+"fim": "2027-02-23",
+"fundos": [
+"FSE+"
+],
+"gid": 34374,
+"inicio": "2026-12-28",
+"marcas": [
+"PESSOAS2030"
+],
+"objetivos": [
+"Acesso à educação e formação"
+],
+"prioridades": [
+"Mais e melhor qualificação inicial para crescer - Pessoas"
+],
+"programas": [
+"Programa Temático Demografia, Qualificações e Inclusão"
+],
+"publicado": "2026-12-23",
+"territorial": null,
+"tipologias": [
+"Formação Avançada"
+],
+"titulo": "Formação Avançada",
+"titulo_en": "Advanced Training"
 }
 },
 "source": "https://portugal2030.pt/avisos/",
