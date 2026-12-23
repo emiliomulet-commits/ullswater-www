@@ -8358,7 +8358,7 @@
 "acoes": [
 "Redes e capacitação institucional RIS3"
 ],
-"alterado": "2026-10-20",
+"alterado": "2026-12-23",
 "codigo": "ALT2030-2026-56",
 "decisao_dias": 60,
 "documentos": [
@@ -8366,11 +8366,16 @@
 "nome": "ALT2030-2026-56.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2Fa64f026a-c03f-4feb-a070-3d2a9355ba7b%2F851af21b-1382-49d5-8450-e95f71e6c546&filename=ALT2030-2026-56.pdf"
+},
+{
+"nome": "ALT2030-2026-56 Republicação_23.12.2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fa64f026a-c03f-4feb-a070-3d2a9355ba7b%2Ff22ecba2-7cbe-4091-9b34-3279b8ef20d0&filename=ALT2030-2026-56+Republica%C3%A7%C3%A3o_23.12.2026.pdf"
 }
 ],
 "dotacao": 400000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],

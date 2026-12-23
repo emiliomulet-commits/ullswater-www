@@ -1,9 +1,9 @@
 {
  "stats": {
-  "updated": "2026-12-23T12:13:23+00:00",
+  "updated": "2026-12-23T19:15:08+00:00",
   "open": 341,
-  "forthcoming": 229,
-  "total": 570,
+  "forthcoming": 230,
+  "total": 571,
   "closingIn30Days": 63,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
@@ -3488,6 +3488,16 @@
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17141"
   },
   {
+   "id": "GeoCommons-50134652",
+   "title": "GeoCommons open call (2027-03G)",
+   "status": "forthcoming",
+   "deadline": "2027-03-03",
+   "programme": "HORIZON",
+   "kind": "cascade",
+   "budget": 3600000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17042"
+  },
+  {
    "id": "MANUFACTergy-47108154",
    "title": "MANUFACTergy FACTORY TRANSITION - Open Call",
    "status": "forthcoming",
@@ -5769,7 +5779,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-23T06:46:42+00:00",
+  "updated": "2026-12-23T15:02:29+00:00",
   "total": 34698,
   "eu": 242,
   "ted": 34456,
@@ -5828,7 +5838,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-23T06:55:40+00:00",
+  "updated": "2026-12-23T15:10:02+00:00",
   "total": 5383,
   "levels": {
    "nacional": 1195,
@@ -6055,7 +6065,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-23T08:11:16+00:00",
+  "updated": "2026-12-23T15:38:27+00:00",
   "total": 2497,
   "levels": {
    "nacional": 182,
@@ -6359,55 +6369,55 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-23T08:11:40+00:00",
-  "total": 1036,
+  "updated": "2026-12-23T15:38:43+00:00",
+  "total": 1076,
   "levels": {
-   "nacional": 535,
-   "autonomico": 49,
-   "diputacion": 34,
+   "nacional": 552,
+   "autonomico": 51,
+   "diputacion": 39,
    "comarca": 7,
-   "ayuntamiento": 306,
-   "otros": 105
+   "ayuntamiento": 319,
+   "otros": 108
   },
-  "closingIn7Days": 382,
-  "closingIn30Days": 984,
+  "closingIn7Days": 381,
+  "closingIn30Days": 1012,
   "regions": {
-   "Aveiro": 28,
-   "Açores": 17,
+   "Aveiro": 33,
+   "Açores": 20,
    "Beja": 2,
    "Braga": 20,
    "Bragança": 8,
    "Castelo Branco": 4,
-   "Coimbra": 19,
-   "Faro": 14,
+   "Coimbra": 20,
+   "Faro": 16,
    "Guarda": 7,
    "Leiria": 20,
-   "Lisboa": 108,
-   "Madeira": 29,
+   "Lisboa": 112,
+   "Madeira": 30,
    "Portalegre": 9,
-   "Porto": 53,
+   "Porto": 54,
    "Santarém": 16,
-   "Setúbal": 20,
-   "Viana do Castelo": 11,
+   "Setúbal": 21,
+   "Viana do Castelo": 12,
    "Vila Real": 8,
    "Viseu": 12
   },
   "regionLevels": {
    "Aveiro": {
-    "ayuntamiento": 22,
-    "otros": 6
+    "ayuntamiento": 25,
+    "otros": 8
    },
    "Açores": {
-    "autonomico": 5,
+    "autonomico": 6,
     "otros": 2,
-    "ayuntamiento": 10
+    "ayuntamiento": 12
    },
    "Beja": {
     "ayuntamiento": 2
    },
    "Braga": {
-    "ayuntamiento": 12,
-    "otros": 7,
+    "ayuntamiento": 15,
+    "otros": 4,
     "diputacion": 1
    },
    "Bragança": {
@@ -6418,14 +6428,15 @@
     "otros": 1
    },
    "Coimbra": {
-    "ayuntamiento": 11,
+    "ayuntamiento": 12,
     "otros": 7,
     "diputacion": 1
    },
    "Faro": {
-    "ayuntamiento": 12,
+    "ayuntamiento": 13,
     "comarca": 1,
-    "otros": 1
+    "otros": 1,
+    "diputacion": 1
    },
    "Guarda": {
     "ayuntamiento": 7
@@ -6435,32 +6446,33 @@
     "otros": 1
    },
    "Lisboa": {
-    "diputacion": 12,
-    "ayuntamiento": 77,
+    "diputacion": 15,
+    "ayuntamiento": 78,
     "otros": 13,
     "comarca": 6
    },
    "Madeira": {
     "ayuntamiento": 4,
-    "autonomico": 25
+    "autonomico": 26
    },
    "Portalegre": {
     "ayuntamiento": 9
    },
    "Porto": {
     "ayuntamiento": 41,
-    "otros": 9,
+    "otros": 10,
     "diputacion": 3
    },
    "Santarém": {
     "ayuntamiento": 16
    },
    "Setúbal": {
-    "ayuntamiento": 17,
+    "ayuntamiento": 18,
     "otros": 3
    },
    "Viana do Castelo": {
-    "ayuntamiento": 11
+    "ayuntamiento": 11,
+    "otros": 1
    },
    "Vila Real": {
     "ayuntamiento": 8
@@ -6472,23 +6484,23 @@
   },
   "provinces": {},
   "nature": {
-   "services": 160,
-   "other": 591,
-   "supplies": 221,
-   "works": 64
+   "services": 287,
+   "supplies": 400,
+   "other": 223,
+   "works": 166
   },
   "funds": {
-   "unknown": 1028,
-   "eu": 5,
+   "unknown": 1066,
+   "eu": 7,
    "ngeu": 3
   },
   "value": {
-   "250k": 595,
-   "500k": 342,
-   "1M": 186
+   "250k": 619,
+   "500k": 355,
+   "1M": 192
   },
-  "ti": 75,
-  "noCpvCode": 581,
+  "ti": 93,
+  "noCpvCode": 203,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [
@@ -6521,7 +6533,7 @@
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 95,
+   "count": 96,
    "open": 93
   },
   {
