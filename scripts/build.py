@@ -273,7 +273,7 @@ footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:3
 footer.site h4{color:#fff;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
 footer.site a{color:#dfe5f5;text-decoration:none;display:block;margin-bottom:7px}footer.site a:hover{color:var(--gold)}
 footer.site .legal{border-top:1px solid #26314f;margin-top:34px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-footer.site .legal a{display:inline;margin-left:16px}
+footer.site .legal a{display:inline-block;min-height:24px;line-height:24px;margin:0 0 0 16px}
 .st{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;border-radius:4px;padding:3px 8px;text-transform:uppercase;white-space:nowrap}
 .st.funded{background:#dcfce7;color:#166534}.st.open{background:#fef3c7;color:#92400e;border:1px solid #f59e0b}.st.prop{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
 section.pj{padding:84px 0 88px;border-top:4px solid var(--gold)}
@@ -338,6 +338,7 @@ header.site .wrap{max-width:1280px;gap:12px}header.site .brand{flex:0 1 auto;min
  header .btn.hide-m{display:none}}
 @media (max-width:640px){body{font-size:16px}.pj-head h2{font-size:30px}.pj-stats li{padding:12px 14px}.pj-stats strong{font-size:26px}.pj-feat .main{padding:28px 22px}.pj-feat h3{font-size:27px}.pj-feat .side{padding:24px 22px;flex-direction:row;flex-wrap:wrap}.pj-feat .side li{flex:1 1 40%}section.pj{padding:52px 0 56px}.brand img{height:38px}.hero h1{font-size:36px}.hero.sm h1{font-size:31px}.hero .wrap{padding:56px 22px 52px}h2{font-size:28px}.g2,.g3,.g4{grid-template-columns:1fr}
  .flow{grid-template-columns:1fr}.flow div+div{margin-left:0;margin-top:30px}.flow div+div::before{content:"↓";left:50%;top:-27px;transform:translateX(-50%)}
+ .flow.f4{grid-template-columns:minmax(0,1fr);gap:0}.flow.f4 div+div::before{display:block}
  .phase{grid-template-columns:1fr;gap:6px}footer.site .cols{grid-template-columns:1fr}footer.site a{overflow-wrap:anywhere}.facts{grid-template-columns:1fr}.facts dt{border-bottom:0}.cta{padding:30px}.list li{flex-direction:column;gap:2px}.list .d{flex:none}}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero.ai{text-align:center;background:radial-gradient(720px 520px at 4% 38%,rgba(201,166,70,.16),transparent 65%),radial-gradient(900px 520px at 100% 0%,rgba(91,124,214,.28),transparent 60%),linear-gradient(170deg,#101c40 0%,var(--navy2) 52%,var(--navy) 100%)}
@@ -381,6 +382,8 @@ header.site .wrap{max-width:1280px;gap:12px}header.site .brand{flex:0 1 auto;min
 .bmp-facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .bmp-facts li{background:#fff;border:1px solid #b6ece4;border-radius:12px;padding:14px 16px;font-size:14px;color:var(--muted);line-height:1.4}.bmp-facts strong{display:block;font-size:24px;color:#0f766e;line-height:1.2}
 @media (max-width:860px){.bmp{grid-template-columns:1fr;gap:26px}}
+/* Long words and addresses (Italian and Portuguese titles, links quoted in official texts) break instead of widening the page on a phone */
+h1,h2,h3,.lead,main p,main li,main summary{overflow-wrap:anywhere}h1,h2{hyphens:auto;hyphenate-limit-chars:14 5 5}
 """
 
 CSS += "[data-only-it],[data-only-pt]{display:none!important}"  # Italian-/Portuguese-only blocks: hidden on EN/ES, the attribute is removed in /it/ or /pt/
@@ -1263,7 +1266,7 @@ Links to third-party websites are provided for convenience; we are not responsib
 
 
 def redirect_stub(target):
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><link rel="canonical" href="{escape(target if target.startswith('http') else BASE + target)}">
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moved</title><meta name="robots" content="noindex"><link rel="canonical" href="{escape(target if target.startswith('http') else BASE + target)}">
 <meta http-equiv="refresh" content="0;url={escape(target)}"><script>location.replace({json.dumps(target)}+location.search+location.hash)</script></head>
 <body><p>This page has moved to <a href="{escape(target)}">{escape(target)}</a>.</p></body></html>"""
 
@@ -1514,6 +1517,8 @@ def main():
     pages[NOT_FOUND] = page(NOT_FOUND, "Page not found | Ullswater Investments", "Page not found.", hero("404", "Page not found",
         "The page you are looking for has moved or no longer exists.", actions=f'<a class="btn" href="/">Home</a><a class="btn ghost" href="{C.CALLS}/">Open EU calls</a>'),
         themes).replace('<meta name="robots" content="index,follow,max-image-preview:large">', '<meta name="robots" content="noindex,follow">')
+    (SITE / NOT_FOUND.strip("/")).mkdir(exist_ok=True)  # the English one too: the other three link to it (language switch and hreflang)
+    (SITE / NOT_FOUND.strip("/") / "index.html").write_text(pages[NOT_FOUND], encoding="utf-8")
     es_count, missing = build_es(pages, live)
     it_count, it_missing = build_it(pages)
     pt_count, pt_missing = build_intl(pages, "pt")

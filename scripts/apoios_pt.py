@@ -228,11 +228,11 @@ CSS = """.ap-hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 
 .ap-empty{padding:28px;border:1px dashed var(--line);border-radius:12px;text-align:center;color:var(--muted)}.ap-more{display:flex;justify-content:center;margin-top:18px}
 .ap-src{font-size:13.5px;color:var(--muted);margin-top:26px;max-width:90ch}
 .ap-doc{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start}.ap-doc h2{font-size:24px;margin:26px 0 10px}
-.ap-kv{width:100%;border-collapse:collapse;font-size:15px}.ap-kv th{text-align:left;font-weight:600;color:var(--muted);padding:9px 12px 9px 0;vertical-align:top;width:36%;border-bottom:1px solid var(--line)}.ap-kv td{padding:9px 0;border-bottom:1px solid var(--line)}
+.ap-kv{width:100%;border-collapse:collapse;font-size:15px;table-layout:fixed;overflow-wrap:anywhere}.ap-kv th{text-align:left;font-weight:600;color:var(--muted);padding:9px 12px 9px 0;vertical-align:top;width:36%;border-bottom:1px solid var(--line)}.ap-kv td{padding:9px 0;border-bottom:1px solid var(--line)}
 .ap-side{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:10px;position:sticky;top:86px}
 .ap-side .big{font-size:28px;font-weight:800;color:var(--navy);line-height:1.1}.ap-closed{background:#fdecea;color:#8a1c13;border-radius:8px;padding:10px 12px;font-weight:600}
 .ap-soon{background:#eef1fa;color:var(--navy);border-radius:8px;padding:10px 12px;font-weight:600}
-.ap-docs{list-style:none;padding:0;margin:0;display:grid;gap:6px}.ap-docs a{display:flex;gap:8px;align-items:baseline;text-decoration:none;color:var(--navy);font-weight:600}.ap-docs small{color:var(--muted);font-weight:400}
+.ap-docs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:6px}.ap-docs li{min-width:0}.ap-docs a{overflow-wrap:anywhere;display:flex;gap:8px;align-items:baseline;text-decoration:none;color:var(--navy);font-weight:600}.ap-docs small{color:var(--muted);font-weight:400}
 .ap-ask{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.ap-ask button{font:inherit;font-size:14.5px;text-align:left;background:#f4f6fb;color:var(--navy);border:1px solid #d7dbe6;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
 .ap-ask button:hover{border-color:var(--navy)}
 @media(max-width:900px){.ap-doc{grid-template-columns:minmax(0,1fr)}.ap-side{position:static}.ap-hero h1{font-size:32px}}
