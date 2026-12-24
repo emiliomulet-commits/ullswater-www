@@ -5779,7 +5779,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-23T15:02:29+00:00",
+  "updated": "2026-12-23T21:54:44+00:00",
   "total": 34698,
   "eu": 242,
   "ted": 34456,
@@ -5838,83 +5838,84 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-23T15:10:02+00:00",
-  "total": 5383,
+  "updated": "2026-12-23T22:09:01+00:00",
+  "total": 6767,
   "levels": {
-   "nacional": 1195,
-   "autonomico": 1262,
-   "diputacion": 283,
-   "comarca": 64,
-   "ayuntamiento": 2167,
-   "otros": 412
+   "nacional": 1555,
+   "autonomico": 1434,
+   "diputacion": 370,
+   "comarca": 86,
+   "ayuntamiento": 2842,
+   "otros": 480
   },
-  "closingIn7Days": 1661,
-  "closingIn30Days": 4816,
+  "closingIn7Days": 1756,
+  "closingIn30Days": 6017,
   "regions": {
-   "Andalucía": 855,
-   "Aragón": 129,
-   "Asturias": 85,
-   "Canarias": 222,
-   "Cantabria": 78,
-   "Castilla y León": 239,
-   "Castilla-La Mancha": 165,
+   "Andalucía": 1093,
+   "Aragón": 190,
+   "Asturias": 132,
+   "Canarias": 292,
+   "Cantabria": 101,
+   "Castilla y León": 312,
+   "Castilla-La Mancha": 225,
    "Cataluña": 468,
-   "Ceuta": 5,
-   "Comunidad de Madrid": 370,
-   "Comunitat Valenciana": 424,
-   "Extremadura": 177,
-   "Galicia": 203,
-   "Illes Balears": 125,
-   "La Rioja": 37,
-   "Melilla": 6,
+   "Ceuta": 8,
+   "Comunidad de Madrid": 454,
+   "Comunitat Valenciana": 577,
+   "Extremadura": 234,
+   "Galicia": 263,
+   "Illes Balears": 161,
+   "La Rioja": 41,
+   "Melilla": 8,
    "Navarra": 116,
-   "País Vasco": 353,
-   "Región de Murcia": 131
+   "País Vasco": 354,
+   "Región de Murcia": 183
   },
   "regionLevels": {
    "Andalucía": {
-    "ayuntamiento": 517,
-    "comarca": 8,
-    "diputacion": 56,
-    "otros": 70,
-    "autonomico": 204
+    "ayuntamiento": 697,
+    "comarca": 10,
+    "diputacion": 81,
+    "otros": 95,
+    "autonomico": 210
    },
    "Aragón": {
-    "ayuntamiento": 75,
-    "comarca": 8,
-    "autonomico": 35,
-    "otros": 5,
-    "diputacion": 6
+    "ayuntamiento": 109,
+    "comarca": 13,
+    "autonomico": 49,
+    "otros": 10,
+    "diputacion": 9
    },
    "Asturias": {
-    "autonomico": 34,
-    "ayuntamiento": 46,
-    "otros": 5
+    "autonomico": 50,
+    "ayuntamiento": 74,
+    "otros": 6,
+    "comarca": 2
    },
    "Canarias": {
-    "autonomico": 60,
-    "ayuntamiento": 98,
-    "diputacion": 48,
-    "otros": 16
+    "autonomico": 75,
+    "ayuntamiento": 133,
+    "diputacion": 66,
+    "otros": 18
    },
    "Cantabria": {
-    "ayuntamiento": 37,
-    "autonomico": 34,
+    "ayuntamiento": 55,
+    "autonomico": 39,
     "otros": 6,
     "comarca": 1
    },
    "Castilla y León": {
-    "ayuntamiento": 127,
-    "autonomico": 54,
-    "diputacion": 35,
-    "otros": 19,
+    "ayuntamiento": 175,
+    "autonomico": 66,
+    "diputacion": 41,
+    "otros": 26,
     "comarca": 4
    },
    "Castilla-La Mancha": {
-    "ayuntamiento": 121,
-    "autonomico": 24,
-    "diputacion": 18,
-    "otros": 1,
+    "ayuntamiento": 166,
+    "autonomico": 29,
+    "diputacion": 27,
+    "otros": 2,
     "comarca": 1
    },
    "Cataluña": {
@@ -5925,48 +5926,50 @@
     "comarca": 9
    },
    "Ceuta": {
-    "autonomico": 5
+    "autonomico": 8
    },
    "Comunidad de Madrid": {
-    "ayuntamiento": 162,
-    "autonomico": 185,
-    "otros": 18,
-    "comarca": 5
+    "ayuntamiento": 223,
+    "autonomico": 204,
+    "otros": 21,
+    "comarca": 6
    },
    "Comunitat Valenciana": {
-    "autonomico": 84,
-    "ayuntamiento": 273,
-    "otros": 32,
-    "diputacion": 33,
-    "comarca": 2
+    "autonomico": 104,
+    "ayuntamiento": 375,
+    "otros": 50,
+    "diputacion": 44,
+    "comarca": 4
    },
    "Extremadura": {
-    "diputacion": 20,
-    "ayuntamiento": 81,
-    "autonomico": 72,
+    "diputacion": 27,
+    "ayuntamiento": 107,
+    "autonomico": 96,
     "comarca": 2,
     "otros": 2
    },
    "Galicia": {
     "autonomico": 39,
-    "ayuntamiento": 103,
-    "otros": 42,
-    "diputacion": 19
+    "ayuntamiento": 154,
+    "diputacion": 25,
+    "otros": 44,
+    "comarca": 1
    },
    "Illes Balears": {
-    "ayuntamiento": 66,
-    "diputacion": 17,
-    "autonomico": 33,
-    "otros": 9
+    "ayuntamiento": 85,
+    "diputacion": 19,
+    "autonomico": 43,
+    "otros": 13,
+    "comarca": 1
    },
    "La Rioja": {
-    "ayuntamiento": 24,
+    "ayuntamiento": 28,
     "autonomico": 9,
     "otros": 3,
     "comarca": 1
    },
    "Melilla": {
-    "autonomico": 6
+    "autonomico": 8
    },
    "Navarra": {
     "ayuntamiento": 45,
@@ -5977,95 +5980,95 @@
    "País Vasco": {
     "autonomico": 85,
     "diputacion": 19,
-    "ayuntamiento": 145,
+    "ayuntamiento": 146,
     "otros": 99,
     "comarca": 5
    },
    "Región de Murcia": {
-    "autonomico": 54,
-    "ayuntamiento": 62,
-    "comarca": 15
+    "autonomico": 75,
+    "ayuntamiento": 85,
+    "comarca": 23
    }
   },
   "provinces": {
-   "A Coruña": 66,
-   "Albacete": 28,
-   "Alicante": 116,
-   "Almería": 71,
-   "Asturias": 102,
-   "Badajoz": 123,
-   "Barcelona": 89,
-   "Bizkaia": 11,
-   "Burgos": 50,
-   "Cantabria": 103,
-   "Castellón": 58,
-   "Ceuta": 18,
-   "Ciudad Real": 48,
-   "Cuenca": 19,
-   "Cáceres": 54,
-   "Cádiz": 133,
-   "Córdoba": 78,
-   "Gipuzkoa": 4,
+   "A Coruña": 99,
+   "Albacete": 43,
+   "Alicante": 165,
+   "Almería": 90,
+   "Asturias": 157,
+   "Badajoz": 165,
+   "Barcelona": 122,
+   "Bizkaia": 16,
+   "Burgos": 73,
+   "Cantabria": 129,
+   "Castellón": 79,
+   "Ceuta": 22,
+   "Ciudad Real": 63,
+   "Cuenca": 32,
+   "Cáceres": 71,
+   "Cádiz": 173,
+   "Córdoba": 103,
+   "Gipuzkoa": 5,
    "Girona": 2,
-   "Granada": 67,
-   "Guadalajara": 25,
-   "Huelva": 48,
-   "Huesca": 33,
-   "Illes Balears": 153,
-   "Jaén": 62,
-   "La Rioja": 25,
-   "Las Palmas": 134,
-   "León": 36,
-   "Lugo": 20,
-   "Madrid": 1027,
-   "Melilla": 8,
-   "Murcia": 143,
-   "Málaga": 102,
+   "Granada": 83,
+   "Guadalajara": 33,
+   "Huelva": 56,
+   "Huesca": 48,
+   "Illes Balears": 195,
+   "Jaén": 89,
+   "La Rioja": 29,
+   "Las Palmas": 181,
+   "León": 47,
+   "Lugo": 26,
+   "Madrid": 1334,
+   "Melilla": 11,
+   "Murcia": 203,
+   "Málaga": 149,
    "Navarra": 2,
-   "Ourense": 14,
-   "Palencia": 10,
-   "Pontevedra": 43,
-   "Salamanca": 35,
-   "Santa Cruz de Tenerife": 115,
-   "Segovia": 9,
-   "Sevilla": 182,
-   "Soria": 20,
-   "Tarragona": 3,
-   "Teruel": 13,
-   "Toledo": 65,
-   "Valencia": 271,
-   "Valladolid": 74,
+   "Ourense": 25,
+   "Palencia": 11,
+   "Pontevedra": 63,
+   "Salamanca": 48,
+   "Santa Cruz de Tenerife": 146,
+   "Segovia": 11,
+   "Sevilla": 249,
+   "Soria": 27,
+   "Tarragona": 6,
+   "Teruel": 21,
+   "Toledo": 78,
+   "Valencia": 366,
+   "Valladolid": 94,
    "Zamora": 12,
-   "Zaragoza": 113,
-   "Ávila": 11
+   "Zaragoza": 163,
+   "Ávila": 17
   },
   "nature": {
-   "works": 1312,
-   "services": 2499,
-   "supplies": 1409,
-   "other": 163
+   "works": 1693,
+   "services": 3106,
+   "supplies": 1764,
+   "other": 204
   },
   "funds": {
-   "none": 5067,
-   "eu": 288,
-   "ngeu": 28
+   "none": 6385,
+   "eu": 348,
+   "ngeu": 34
   },
   "award": {
-   "quality": 3136,
-   "unknown": 1463,
-   "price": 784
+   "quality": 4190,
+   "unknown": 1518,
+   "price": 1059
   },
-  "splitIntoLots": 988,
-  "concessions": 97,
+  "splitIntoLots": 1162,
+  "concessions": 107,
   "duplicatesDropped": 0,
   "newestEntry": {
-   "placsp": "2026-12-21T20:08:07.940+01:00",
+   "placsp": "2026-12-23T20:12:48.464+01:00",
    "agregadas": "2026-12-23T02:00:10.966+01:00"
   },
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-23T15:38:27+00:00",
+  "updated": "2026-12-23T22:33:05+00:00",
   "total": 2497,
   "levels": {
    "nacional": 182,
@@ -6369,29 +6372,29 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-23T15:38:43+00:00",
-  "total": 1076,
+  "updated": "2026-12-23T22:33:27+00:00",
+  "total": 1114,
   "levels": {
-   "nacional": 552,
+   "nacional": 571,
    "autonomico": 51,
-   "diputacion": 39,
+   "diputacion": 41,
    "comarca": 7,
-   "ayuntamiento": 319,
-   "otros": 108
+   "ayuntamiento": 327,
+   "otros": 117
   },
-  "closingIn7Days": 381,
-  "closingIn30Days": 1012,
+  "closingIn7Days": 385,
+  "closingIn30Days": 1047,
   "regions": {
    "Aveiro": 33,
-   "Açores": 20,
+   "Açores": 23,
    "Beja": 2,
-   "Braga": 20,
-   "Bragança": 8,
+   "Braga": 21,
+   "Bragança": 9,
    "Castelo Branco": 4,
    "Coimbra": 20,
    "Faro": 16,
    "Guarda": 7,
-   "Leiria": 20,
+   "Leiria": 23,
    "Lisboa": 112,
    "Madeira": 30,
    "Portalegre": 9,
@@ -6410,18 +6413,18 @@
    "Açores": {
     "autonomico": 6,
     "otros": 2,
-    "ayuntamiento": 12
+    "ayuntamiento": 15
    },
    "Beja": {
     "ayuntamiento": 2
    },
    "Braga": {
-    "ayuntamiento": 15,
+    "ayuntamiento": 16,
     "otros": 4,
     "diputacion": 1
    },
    "Bragança": {
-    "ayuntamiento": 8
+    "ayuntamiento": 9
    },
    "Castelo Branco": {
     "ayuntamiento": 3,
@@ -6442,7 +6445,7 @@
     "ayuntamiento": 7
    },
    "Leiria": {
-    "ayuntamiento": 19,
+    "ayuntamiento": 22,
     "otros": 1
    },
    "Lisboa": {
@@ -6484,23 +6487,23 @@
   },
   "provinces": {},
   "nature": {
-   "services": 287,
-   "supplies": 400,
-   "other": 223,
-   "works": 166
+   "services": 365,
+   "supplies": 482,
+   "works": 222,
+   "other": 45
   },
   "funds": {
-   "unknown": 1066,
+   "unknown": 1104,
    "eu": 7,
    "ngeu": 3
   },
   "value": {
-   "250k": 619,
-   "500k": 355,
-   "1M": 192
+   "250k": 624,
+   "500k": 359,
+   "1M": 195
   },
-  "ti": 93,
-  "noCpvCode": 203,
+  "ti": 107,
+  "noCpvCode": 18,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [
@@ -6627,6 +6630,26 @@
  ],
  "news": [
   {
+   "title": "EIB lends Fincantieri €40m for AI-based smart-ship platform",
+   "url": "https://news.ullswaterinvestments.com/2026/12/eib-40-million-fincantieri-ai-digital-smart-ships/",
+   "summary": "The loan backs the Fincantieri Digital Ecosystem and its AI platform Navis Sapiens for civilian and military vessels, framed by the EIB as part of its security and defence push.",
+   "category": "EIC, Defence & Equity",
+   "date": "2026-12-23",
+   "title_es": "El BEI presta 40 millones a Fincantieri para buques inteligentes con IA",
+   "summary_es": "El préstamo apoya el Fincantieri Digital Ecosystem y su plataforma de IA Navis Sapiens para buques civiles y militares, que el BEI enmarca en su impulso a la seguridad y la defensa.",
+   "category_es": "EIC, defensa y capital"
+  },
+  {
+   "title": "EIB approves up to €310m for Iberdrola electrification projects",
+   "url": "https://news.ullswaterinvestments.com/2026/12/eib-310-million-iberdrola-electrification-spain-italy-portugal/",
+   "summary": "The first €100 million tranche is signed: the money backs solar self-consumption, EV charging, shore power for ports and electric industrial heat in Spain, Italy and Portugal.",
+   "category": "Climate & Energy",
+   "date": "2026-12-23",
+   "title_es": "El BEI aprueba hasta 310 millones para electrificación de Iberdrola",
+   "summary_es": "Firmado el primer tramo de 100 millones de euros: financia autoconsumo solar, recarga de vehículos eléctricos, electrificación de puertos y calor industrial eléctrico en España, Italia y Portugal.",
+   "category_es": "Clima y energía"
+  },
+  {
    "title": "Spain gets €21.3bn final recovery payment; seven milestones held back",
    "url": "https://news.ullswaterinvestments.com/2026/12/spain-21-3-billion-final-rrf-payment-seven-milestones-withheld/",
    "summary": "The Commission paid over €29 billion in final RRF instalments to eight countries. Spain reaches 97.7% of its plan, with an amount withheld for seven milestones.",
@@ -6725,26 +6748,6 @@
    "title_es": "SAFE paga más de 2.100 millones a Letonia, Lituania y Rumanía",
    "summary_es": "La Comisión hizo nuevos pagos de los préstamos de defensa SAFE el 15 de diciembre de 2026: casi 995 millones de euros a Rumanía, 876,5 millones a Lituania y 232,4 millones a Letonia.",
    "category_es": "EIC, defensa y capital"
-  },
-  {
-   "title": "Horizon Europe opens €184m for clean transport and battery research",
-   "url": "https://news.ullswaterinvestments.com/2026/12/horizon-europe-cluster-5-184-million-transport-batteries-calls/",
-   "summary": "Two Cluster 5 calls with 13 topics on aviation, shipping, road transport and next-generation batteries are open; the first deadline is 14 April 2027.",
-   "category": "Horizon Europe",
-   "date": "2026-12-15",
-   "title_es": "Horizonte Europa abre 184 millones para transporte limpio y baterías",
-   "summary_es": "Ya están abiertas dos convocatorias del Clúster 5 con 13 temas sobre aviación, transporte marítimo, carretera y baterías de nueva generación; el primer plazo termina el 14 de abril de 2027.",
-   "category_es": "Horizonte Europa"
-  },
-  {
-   "title": "RENEWFM selects eight solar projects with €38.2m in EU grants",
-   "url": "https://news.ullswaterinvestments.com/2026/12/renewfm-eight-solar-projects-38-million-finland-bulgaria/",
-   "summary": "The 2026 call of the EU Renewable Energy Financing Mechanism funds 500 MW of solar PV in Finland and Bulgaria, including its first project co-located with storage.",
-   "category": "Climate & Energy",
-   "date": "2026-12-11",
-   "title_es": "RENEWFM selecciona ocho proyectos solares con 38,2 millones de la UE",
-   "summary_es": "La convocatoria 2026 del Mecanismo de Financiación de Energías Renovables de la UE financia 500 MW fotovoltaicos en Finlandia y Bulgaria, incluido su primer proyecto con almacenamiento.",
-   "category_es": "Clima y energía"
   }
  ],
  "events": [
