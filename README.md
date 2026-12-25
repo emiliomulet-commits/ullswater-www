@@ -74,3 +74,7 @@ Local build: `pip install beautifulsoup4 && python3 scripts/build.py` → `site/
 - Main menu order matches the network menu of calls, news and events: EU opportunities · News · Events · Projects (+ Services, Courses here) · About.
 - «EU opportunities» / «Oportunidades UE» (Nov 2026) has two columns: grants (calls.ullswaterinvestments.com) and public contracts (tenders.ullswaterinvestments.com, built from the ullswater-calls repo, `tenders/`). The home shows the number of open tenders from `tenders./data/stats.json` (tile hidden while it is unreachable) and the service page `/tender-readiness/` sells bid support. Links to tenders. are mapped to its Spanish paths by `scripts/i18n.py`.
 - Calls pages exist only on calls.ullswaterinvestments.com; shared taxonomy in its `/data/taxonomy.json`.
+
+## EU Agenda calendar (Dec 2026)
+- First block of the home page (`agenda_band`, above the hero) and first item of the main menu, in the four languages. Data: `https://events.ullswaterinvestments.com/agenda.json`; the block is hidden if it cannot be read and there is no cached copy.
+- `scripts/kb_build.py` adds the calendar to the chat's knowledge base (overview, one page per month and tenders). The Worker also reads `agenda.json` directly in `search_events` (repo ullswater-calls).

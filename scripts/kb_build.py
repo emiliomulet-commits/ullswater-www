@@ -5,6 +5,7 @@ Sources (all public):
   - www:     site/llms-full.txt of this build (services, courses, about, projects, guides)
   - news:    https://news.ullswaterinvestments.com/llms-full.txt
   - events:  https://events.ullswaterinvestments.com/llms-full.txt and /webinars/ (library)
+  - calendar: https://events.ullswaterinvestments.com/agenda.json (EU Agenda calendar: overview, one page per month and tenders)
   - project landings: the public home page of each live landing in content.PROJECTS (never /confidential/)
 EU calls are not included: the Worker reads them from calls.ullswaterinvestments.com with its own tools.
 
@@ -140,6 +141,43 @@ def local_page(path, title):
     return {"t": title, "u": "https://www.ullswaterinvestments.com" + path, "s": "www", "d": "", "x": x}
 
 
+def agenda_docs():
+    """EU Agenda calendar (events./calendar/, data in /agenda.json): one page for the whole calendar, one per month and one for
+    tenders, in English with the Spanish titles, so the chat finds a date asked in either language. The Worker also reads
+    agenda.json directly in its search_events tool (questions by period, type or tenders)."""
+    try:
+        ag = json.loads(get(C.EVENTS + "/agenda.json"))
+    except ValueError:
+        return []
+    today = datetime.now(timezone.utc).date().isoformat()
+    items = [x for x in ag["items"] if x["end"] >= today]
+    if not items:
+        return []
+    cal, mon = ag["calendar"], ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    day = lambda s: f"{int(s[8:])} {mon[int(s[5:7]) - 1]} {s[:4]}"
+
+    def line(x):
+        when = day(x["start"]) + (f" to {day(x['end'])}" if x["end"] != x["start"] else "")
+        es = f" ({x['es']['title']})" if x["es"]["title"] != x["en"]["title"] else ""
+        ten = {"yes": " Public procurement.", "related": " Related to public procurement."}.get(x["tender"], "")
+        return f"- {when}: {x['en']['title']}{es}. {x['type_en']}. {x['en']['programme']}; {x['en']['topic']}. Place: {x['en']['place']}.{ten} Link: {x.get('page') or x['url']}"
+    ten = [x for x in items if x["tender"] != "no"]
+    kinds = {}
+    for x in items:
+        kinds[x["type_en"]] = kinds.get(x["type_en"], 0) + 1
+    out = [{"t": "EU Agenda calendar: funding, rules and tenders (Calendario Agenda UE)", "u": cal, "s": "events", "d": "",
+            "x": f"The EU Agenda calendar of Ullswater Investments gathers {len(items)} upcoming dates on EU funding, EU rules and public tenders, in English ({cal}) and Spanish ({ag['calendar_es']}).\n"
+                 f"It has a month view and a list, a search box, filters by type and topic, an 'Only tenders' filter ({len(ten)} dates) and links to add a date to Google Calendar. The whole calendar can be downloaded for Outlook, Google or Apple Calendar: {C.EVENTS}/agenda.ics (Spanish: {C.EVENTS}/es/agenda.ics).\n"
+                 f"Types of date: {', '.join(f'{k} ({n})' for k, n in sorted(kinds.items(), key=lambda q: -q[1]))}.\n"
+                 f"Every date links to its official source or to the organiser's page. Sources last read on {day(ag['checked'])}; dates can change, so always confirm on the linked page."}]
+    for m in sorted({x["start"][:7] for x in items}):
+        out.append({"t": f"EU Agenda: {mon[int(m[5:]) - 1]} {m[:4]}", "u": f"{cal}#{m}", "s": "events", "d": m, "x": "\n".join(line(x) for x in items if x["start"][:7] == m)})
+    if ten:
+        out.append({"t": "EU Agenda: public procurement and tenders dates (licitaciones)", "u": f"{cal}#tenders", "s": "events", "d": "", "x": "\n".join(line(x) for x in ten)})
+    print(f"kb: EU Agenda calendar, {len(items)} dates in {len(out)} pages")
+    return out
+
+
 def main():
     docs = []
     www = (SITE / "llms-full.txt").read_text(encoding="utf-8") if (SITE / "llms-full.txt").exists() else get(C.__dict__.get("BASE", "https://www.ullswaterinvestments.com") + "/llms-full.txt")
@@ -152,6 +190,7 @@ def main():
     docs += parse_llms(get(C.NEWS + "/llms-full.txt"), "news")
     docs += news_archive({d["u"] for d in docs})
     docs += parse_llms(get(C.EVENTS + "/llms-full.txt"), "events")
+    docs += agenda_docs()
     wb = get(C.EVENTS + "/webinars/")
     if wb:
         t, x = html_text(wb)

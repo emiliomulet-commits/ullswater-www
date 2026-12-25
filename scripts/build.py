@@ -166,6 +166,15 @@ def load_live():
         live["events"] = sorted([e for e in ev if (e.get("end") or e.get("start", "")) >= today], key=lambda e: e["start"])[:12]
     except Exception as e:
         print("events fetch failed:", e)
+    try:  # EU Agenda calendar (events./calendar/): first block of the home page
+        ag = json.loads(fetch(EVENTS + "/agenda.json"))
+        today = date.today().isoformat()
+        up = sorted([x for x in ag["items"] if x["end"] >= today], key=lambda x: x["start"])
+        key = [x for x in up if x["start"] >= today and (x["tender"] == "yes" or x["type"] == "conference")][:3] or up[:3]
+        live["agenda"] = {"total": len(up), "tenders": sum(x["tender"] != "no" for x in up), "checked": ag["checked"],
+                          "next": [{"start": x["start"], "url": x.get("page") or x["url"], "title": x["en"]["title"], "title_es": x["es"]["title"], "place": x["en"]["place"], "place_es": x["es"]["place"]} for x in key]}
+    except Exception as e:
+        print("agenda fetch failed:", e)
     for k, v in cache.items():
         live.setdefault(k, v)
     CACHE.write_text(json.dumps(live, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -208,6 +217,9 @@ header .btn{padding:9px 15px;font-size:15px}
 .tn-promo{background:linear-gradient(180deg,#eef2fb 0%,#fff 100%);border-top-color:var(--navy)}
 .ayp{display:grid;grid-template-columns:1.35fr 1fr;gap:44px;align-items:center}.ayp h2{margin-top:0}.ayp .sub{margin-bottom:0}.ayp .actions{margin-top:24px}
 .ayp-new{display:inline-block;background:var(--navy);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:5px;padding:3px 8px;margin-right:8px;vertical-align:1px}
+.agb{background:linear-gradient(180deg,#fbf6e6 0%,#fff 100%);border-bottom:1px solid var(--line)}.agb .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:20px 48px;align-items:center;padding-top:30px;padding-bottom:30px}.agb .kicker{color:var(--gold2);margin-bottom:8px}.agb h2{font-size:30px;line-height:1.2;margin:0 0 8px;color:var(--navy)}.agb-s{margin:0;color:var(--muted)}.agb .actions{margin-top:18px}.agb .list{margin:0}
+@media (max-width:860px){.agb .wrap{grid-template-columns:minmax(0,1fr);padding-top:22px;padding-bottom:22px}.agb h2{font-size:24px}}
+@media (max-width:640px){.agb .actions{gap:8px;margin-top:14px}.agb .btn{padding:11px 14px;font-size:15px}.agb .list li{padding:9px 0}.agb .list li:nth-child(3){display:none}.agb .list li:nth-child(2){border-bottom:0}}
 .ayp-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
 .ayp-stats li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:14px;line-height:1.35;color:var(--muted)}
 .ayp-stats strong{display:block;font-size:34px;color:var(--navy);font-weight:800;line-height:1.1}.ayp-stats li.hl{border-color:var(--gold);background:#fffaf0}.ayp-stats li.hl strong{color:var(--gold2)}
@@ -329,8 +341,8 @@ section.pj{padding:84px 0 88px;border-top:4px solid var(--gold)}
 .pj-row .v .vt{flex:1 1 260px}.pj-row .v .vt b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}
 .pj-row .v .vt p{margin:0 0 6px;font-size:15px;color:var(--muted);line-height:1.5}.pj-row .v .vt a{font-size:14px}
 @media (max-width:640px){.pj-row .v{padding:18px}.pv{flex-basis:100%}}
-header.site .wrap{max-width:1280px;gap:12px}header.site .brand{flex:0 1 auto;min-width:190px}header.site .brand img{width:100%;height:auto;max-height:46px}nav.main,header.site .btn,.lang{flex-shrink:0}nav.main>a,nav.main .dd>button{white-space:nowrap;padding:8px 8px}
-@media (max-width:1200px){.burger{display:block}nav.main{display:none;position:absolute;left:0;right:0;top:70px;background:var(--navy2);flex-direction:column;align-items:stretch;padding:10px 16px 18px;max-height:calc(100vh - 70px);overflow-y:auto}nav.main.open{display:flex}.dd .menu,.dd .menu.wide{position:static;grid-template-columns:1fr;min-width:0;box-shadow:none;border:0;background:transparent;display:block;padding:0 0 0 12px}.dd .menu a{color:#cfd8ee}.dd .menu .lbl{color:var(--gold)}.dd .menu.wide{display:none}.dd.open .menu.wide{display:grid}.dd .menu hr{border-color:#334}.dd>button{text-align:left}header.site .brand{margin-right:auto}}
+header.site .wrap{max-width:1400px;gap:12px}header.site .brand{flex:0 1 auto;min-width:190px}header.site .brand img{width:100%;height:auto;max-height:46px}nav.main,header.site .btn,.lang{flex-shrink:0}nav.main>a,nav.main .dd>button{white-space:nowrap;padding:8px 7px;font-size:14.5px}
+@media (max-width:1390px){nav.main>a,nav.main .dd>button{font-size:16px;padding:11px 8px}.burger{display:block}nav.main{display:none;position:absolute;left:0;right:0;top:70px;background:var(--navy2);flex-direction:column;align-items:stretch;padding:10px 16px 18px;max-height:calc(100vh - 70px);overflow-y:auto}nav.main.open{display:flex}.dd .menu,.dd .menu.wide{position:static;grid-template-columns:1fr;min-width:0;box-shadow:none;border:0;background:transparent;display:block;padding:0 0 0 12px}.dd .menu a{color:#cfd8ee}.dd .menu .lbl{color:var(--gold)}.dd .menu.wide{display:none}.dd.open .menu.wide{display:grid}.dd .menu hr{border-color:#334}.dd>button{text-align:left}header.site .brand{margin-right:auto}}
 .lang{display:flex;border:1px solid rgba(255,255,255,.35);border-radius:6px;overflow:hidden;font-size:13px;font-weight:700}.lang a{color:#e6ebf7;text-decoration:none;padding:6px 9px;letter-spacing:.04em}.lang a[aria-current]{background:var(--gold);color:var(--navy)}.lang a:not([aria-current]):hover{background:rgba(255,255,255,.12)}
 @media (max-width:960px){.g3,.g4{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}footer.site .cols{grid-template-columns:1fr 1fr}.flow.f4{grid-template-columns:1fr 1fr;gap:14px}.flow.f4 div{margin-left:0}.flow.f4 div::before{display:none}
  .burger{display:block}nav.main{display:none;position:absolute;left:0;right:0;top:70px;background:var(--navy2);flex-direction:column;align-items:stretch;padding:10px 16px 18px;max-height:calc(100vh - 70px);overflow-y:auto}
@@ -451,7 +463,7 @@ def header(themes, current):
     return f"""<header class="site"><div class="wrap">
 <a class="brand" href="/" aria-label="Ullswater Investments, home"><img src="/assets/logo.svg" alt="Ullswater Investments" width="200" height="26"></a>
 <nav class="main" aria-label="Main">
-<div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('calls')}>EU opportunities</button><div class="menu wide"><div>
+<a href="{C.EVENTS}/calendar/">EU Agenda</a><div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('calls')}>EU opportunities</button><div class="menu wide"><div>
 <div class="lbl">Grants · live EU calls</div><a href="{C.CALLS}/"><b>All open EU calls</b></a><a href="{C.CALLS}/closing-soon/">Closing soon</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check of your idea</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.CALLS}/spain/" data-no-it>Spain: national and regional calls</a><a href="/es/ayudas/" data-no-it><b>Grants for companies in Spain (Spanish)</b></a>{pt_menu_links()}<a href="/it/agevolazioni/" data-only-it><b>Grants for companies in Italy</b></a><a href="/guides/"><b>EU funding guides</b></a>
 </div><div><div class="lbl">Public contracts · tenders</div><a href="{C.TENDERS}/"><b>All open public tenders</b></a><a href="{C.TENDERS}/country/eu/">Tenders of the EU institutions</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it><b>Spain: tenders by level (State, regions, local)</b></a>{it_tenders_links()}{pt_tenders_links()}<a href="{C.TENDERS}/closing-soon/">Tenders closing soon</a><a href="/tender-readiness/"{cur('tenders')}><b>Tender Readiness: bid with us</b></a>
 <hr><div class="lbl">Grants by theme</div>{tl}<a href="{C.CALLS}/theme/"><b>All themes →</b></a></div></div></div>
@@ -975,6 +987,21 @@ def benchmark_chip():
             f'target="_blank" rel="noopener" data-no-it>{en}</a>')
 
 
+def agenda_band(ag):
+    """EU Agenda calendar (events.ullswaterinvestments.com/calendar/): first block of the home page, above the hero (Emilio, 25 Dec 2026)."""
+    if not ag or not ag.get("total"):
+        return ""
+    cal = C.EVENTS + "/calendar/"
+    today = date.today().isoformat()
+    li = "".join(f'<li><span class="d">{fmt(x["start"])}</span><span><a href="{escape(x["url"])}">{escape(x["title"])}</a><small>{escape(x["place"])}</small></span></li>' for x in ag["next"] if x["start"] >= today)
+    return f"""<section class="agb" id="eu-agenda" aria-labelledby="agb-t"><div class="wrap"><div>
+<p class="kicker"><span class="ayp-new">New</span>EU Agenda calendar</p>
+<h2 id="agb-t">What is coming up in Europe: funding, rules and tenders</h2>
+<p class="agb-s">{ag["total"]} upcoming dates in one calendar, {ag["tenders"]} of them related to public procurement.</p>
+<div class="actions"><a class="btn" href="{cal}">Open the calendar →</a><a class="btn line" href="{cal}#tenders">Only tenders</a></div></div>
+{f'<ul class="list">{li}</ul>' if li else ''}</div></section>"""
+
+
 def benchmark_band():
     """Announcement of the compliance benchmark (benchmark.ullswaterinvestments.com) right under the home hero."""
     en, es, qen, qes = C.BENCHMARK_CHIP
@@ -1076,7 +1103,7 @@ def home(live, themes, ay=None):
 <div class="panel"><h3><a href="{C.NEWS}/">Latest news</a></h3><ul class="list">{news}</ul><a class="more" href="{C.NEWS}/">EU Funding News →</a></div>
 <div class="panel"><h3><a href="{C.EVENTS}/">Upcoming events</a></h3><ul class="list">{evs}</ul><a class="more" href="{C.EVENTS}/">All events →</a></div></div></div></section>"""
     vc = "".join(f'<div class="card"><div class="ic" aria-hidden="true">{i}</div><h3>{escape(t)}</h3><p>{escape(d)}</p></div>' for i, t, d in C.VC_DOMAINS)
-    body = h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_grants_band(live.get("agevolazioni_it")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + portugal_tenders_band(live.get("tenders_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + projects_band() + f"""
+    body = agenda_band(live.get("agenda")) + h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_grants_band(live.get("agevolazioni_it")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + portugal_tenders_band(live.get("tenders_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + projects_band() + f"""
 <section class="band"><div class="wrap split"><div><p class="kicker" style="color:var(--gold2)">Who we are</p><h2>Senior advisors for EU grants, loans and equity</h2>
 <p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote"><p>{escape(C.PARTNER_QUOTE)}</p><cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>
 <section class="band alt"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Our services</p><h2>From the right call to a funded project</h2><p class="sub">Three complementary services that take you from strategy to signed grant agreement or investment.</p><div class="grid g3">{svc}</div></div></section>
@@ -1310,6 +1337,9 @@ def build_es(pages, live=None):
     for e in live.get("events", []):
         for k in ("title", "summary", "location"):
             t.add_exact(e.get(k), e.get(k + "_es"))
+    for x in (live.get("agenda") or {}).get("next", []):
+        for k in ("title", "place"):
+            t.add_exact(x.get(k), x.get(k + "_es"))
     es_paths = set(pages)
     out = {p: i18n.to_es(h, p, es_paths, t) for p, h in pages.items()}
     if t.missing and i18n.translate_missing(t):
