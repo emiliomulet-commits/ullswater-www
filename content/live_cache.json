@@ -5779,7 +5779,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-24T15:01:43+00:00",
+  "updated": "2026-12-24T20:56:07+00:00",
   "total": 35487,
   "eu": 240,
   "ted": 35247,
@@ -5838,77 +5838,78 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-24T15:10:02+00:00",
-  "total": 6689,
+  "updated": "2026-12-24T21:05:05+00:00",
+  "total": 6811,
   "levels": {
-   "nacional": 1501,
-   "autonomico": 1467,
-   "diputacion": 355,
-   "comarca": 89,
-   "ayuntamiento": 2787,
-   "otros": 490
+   "nacional": 1550,
+   "autonomico": 1484,
+   "diputacion": 359,
+   "comarca": 90,
+   "ayuntamiento": 2832,
+   "otros": 496
   },
-  "closingIn7Days": 1621,
-  "closingIn30Days": 5886,
+  "closingIn7Days": 1619,
+  "closingIn30Days": 5941,
   "regions": {
-   "Andalucía": 1062,
-   "Aragón": 176,
-   "Asturias": 126,
-   "Canarias": 281,
-   "Cantabria": 93,
-   "Castilla y León": 300,
+   "Andalucía": 1082,
+   "Aragón": 180,
+   "Asturias": 130,
+   "Canarias": 286,
+   "Cantabria": 95,
+   "Castilla y León": 309,
    "Castilla-La Mancha": 216,
    "Cataluña": 565,
    "Ceuta": 8,
-   "Comunidad de Madrid": 450,
-   "Comunitat Valenciana": 545,
-   "Extremadura": 218,
-   "Galicia": 256,
-   "Illes Balears": 155,
+   "Comunidad de Madrid": 461,
+   "Comunitat Valenciana": 554,
+   "Extremadura": 220,
+   "Galicia": 257,
+   "Illes Balears": 158,
    "La Rioja": 43,
    "Melilla": 8,
-   "Navarra": 121,
+   "Navarra": 122,
    "País Vasco": 387,
-   "Región de Murcia": 178
+   "Región de Murcia": 180
   },
   "regionLevels": {
    "Andalucía": {
-    "ayuntamiento": 660,
+    "ayuntamiento": 677,
     "diputacion": 77,
     "comarca": 9,
-    "autonomico": 223,
-    "otros": 93
+    "autonomico": 224,
+    "otros": 95
    },
    "Aragón": {
     "ayuntamiento": 101,
     "comarca": 12,
-    "autonomico": 46,
+    "autonomico": 50,
     "diputacion": 8,
     "otros": 9
    },
    "Asturias": {
-    "ayuntamiento": 71,
-    "autonomico": 47,
+    "ayuntamiento": 73,
+    "autonomico": 49,
     "otros": 6,
     "comarca": 2
    },
    "Canarias": {
-    "ayuntamiento": 128,
-    "autonomico": 73,
-    "diputacion": 63,
-    "otros": 17
+    "ayuntamiento": 129,
+    "autonomico": 74,
+    "diputacion": 64,
+    "otros": 18,
+    "comarca": 1
    },
    "Cantabria": {
-    "ayuntamiento": 50,
-    "autonomico": 36,
+    "ayuntamiento": 51,
+    "autonomico": 37,
     "otros": 6,
     "comarca": 1
    },
    "Castilla y León": {
-    "ayuntamiento": 170,
+    "ayuntamiento": 177,
     "autonomico": 61,
-    "diputacion": 39,
-    "otros": 26,
+    "diputacion": 40,
+    "otros": 27,
     "comarca": 4
    },
    "Castilla-La Mancha": {
@@ -5929,21 +5930,21 @@
     "autonomico": 8
    },
    "Comunidad de Madrid": {
-    "ayuntamiento": 214,
+    "ayuntamiento": 224,
     "comarca": 6,
-    "autonomico": 210,
+    "autonomico": 211,
     "otros": 20
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 352,
-    "otros": 49,
-    "autonomico": 99,
-    "diputacion": 41,
+    "ayuntamiento": 356,
+    "otros": 50,
+    "autonomico": 102,
+    "diputacion": 42,
     "comarca": 4
    },
    "Extremadura": {
-    "ayuntamiento": 96,
-    "autonomico": 94,
+    "ayuntamiento": 97,
+    "autonomico": 95,
     "diputacion": 24,
     "comarca": 2,
     "otros": 2
@@ -5951,14 +5952,14 @@
    "Galicia": {
     "diputacion": 24,
     "autonomico": 43,
-    "ayuntamiento": 149,
+    "ayuntamiento": 150,
     "otros": 39,
     "comarca": 1
    },
    "Illes Balears": {
-    "autonomico": 42,
-    "ayuntamiento": 82,
-    "diputacion": 17,
+    "autonomico": 43,
+    "ayuntamiento": 83,
+    "diputacion": 18,
     "otros": 13,
     "comarca": 1
    },
@@ -5975,7 +5976,7 @@
     "autonomico": 44,
     "ayuntamiento": 45,
     "comarca": 3,
-    "otros": 29
+    "otros": 30
    },
    "País Vasco": {
     "otros": 106,
@@ -5986,89 +5987,89 @@
    },
    "Región de Murcia": {
     "ayuntamiento": 82,
-    "autonomico": 73,
+    "autonomico": 75,
     "comarca": 23
    }
   },
   "provinces": {
-   "A Coruña": 95,
+   "A Coruña": 96,
    "Albacete": 43,
-   "Alicante": 159,
-   "Almería": 89,
-   "Asturias": 148,
-   "Badajoz": 156,
-   "Barcelona": 116,
+   "Alicante": 163,
+   "Almería": 90,
+   "Asturias": 152,
+   "Badajoz": 158,
+   "Barcelona": 118,
    "Bizkaia": 14,
-   "Burgos": 69,
-   "Cantabria": 119,
+   "Burgos": 71,
+   "Cantabria": 121,
    "Castellón": 72,
    "Ceuta": 22,
    "Ciudad Real": 56,
    "Cuenca": 32,
    "Cáceres": 64,
-   "Cádiz": 166,
-   "Córdoba": 94,
+   "Cádiz": 172,
+   "Córdoba": 96,
    "Gipuzkoa": 5,
    "Girona": 2,
-   "Granada": 78,
+   "Granada": 82,
    "Guadalajara": 33,
-   "Huelva": 54,
+   "Huelva": 55,
    "Huesca": 45,
-   "Illes Balears": 188,
+   "Illes Balears": 191,
    "Jaén": 84,
    "La Rioja": 29,
-   "Las Palmas": 171,
-   "León": 47,
+   "Las Palmas": 176,
+   "León": 48,
    "Lugo": 26,
-   "Madrid": 1294,
+   "Madrid": 1342,
    "Melilla": 11,
-   "Murcia": 198,
-   "Málaga": 140,
-   "Navarra": 2,
+   "Murcia": 202,
+   "Málaga": 143,
+   "Navarra": 3,
    "Ourense": 23,
    "Palencia": 10,
    "Pontevedra": 61,
-   "Salamanca": 43,
-   "Santa Cruz de Tenerife": 143,
+   "Salamanca": 44,
+   "Santa Cruz de Tenerife": 144,
    "Segovia": 11,
-   "Sevilla": 240,
-   "Soria": 27,
+   "Sevilla": 246,
+   "Soria": 29,
    "Tarragona": 6,
-   "Teruel": 21,
-   "Toledo": 74,
-   "Valencia": 347,
-   "Valladolid": 90,
+   "Teruel": 22,
+   "Toledo": 76,
+   "Valencia": 352,
+   "Valladolid": 93,
    "Zamora": 12,
-   "Zaragoza": 152,
+   "Zaragoza": 157,
    "Ávila": 16
   },
   "nature": {
-   "works": 1636,
-   "services": 3111,
-   "supplies": 1740,
-   "other": 202
+   "works": 1653,
+   "services": 3177,
+   "supplies": 1776,
+   "other": 205
   },
   "funds": {
-   "none": 6312,
-   "eu": 348,
-   "ngeu": 29
+   "none": 6427,
+   "eu": 353,
+   "ngeu": 31
   },
   "award": {
-   "quality": 4016,
-   "price": 1003,
-   "unknown": 1670
+   "quality": 4125,
+   "price": 1014,
+   "unknown": 1672
   },
-  "splitIntoLots": 1167,
-  "concessions": 105,
+  "splitIntoLots": 1200,
+  "concessions": 106,
   "duplicatesDropped": 0,
   "newestEntry": {
-   "placsp": "2026-12-23T20:12:48.464+01:00",
+   "placsp": "2026-12-24T19:59:25.909+01:00",
    "agregadas": "2026-12-24T02:00:32.127+01:00"
   },
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-24T15:25:46+00:00",
+  "updated": "2026-12-24T21:09:11+00:00",
   "total": 2612,
   "levels": {
    "nacional": 200,
@@ -6372,7 +6373,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-24T15:26:07+00:00",
+  "updated": "2026-12-24T21:09:31+00:00",
   "total": 1083,
   "levels": {
    "nacional": 560,
@@ -6648,6 +6649,16 @@
    "category_es": "Clima y energía"
   },
   {
+   "title": "EIB lends PGE about €150m for two large battery storage plants",
+   "url": "https://news.ullswaterinvestments.com/2026/12/eib-150-million-pge-battery-storage-poland/",
+   "summary": "The PLN 650 million agreement finances battery energy storage at Żarnowiec and Gryfino in northern Poland, expected to store about 492 GWh a year.",
+   "category": "Climate & Energy",
+   "date": "2026-12-23",
+   "title_es": "El BEI presta a PGE unos 150 millones para dos grandes plantas de baterías",
+   "summary_es": "El acuerdo de 650 millones de zlotys financia almacenamiento en baterías en Żarnowiec y Gryfino, en el norte de Polonia, con unos 492 GWh almacenados al año previstos.",
+   "category_es": "Clima y energía"
+  },
+  {
    "title": "Spain gets €21.3bn final recovery payment; seven milestones held back",
    "url": "https://news.ullswaterinvestments.com/2026/12/spain-21-3-billion-final-rrf-payment-seven-milestones-withheld/",
    "summary": "The Commission paid over €29 billion in final RRF instalments to eight countries. Spain reaches 97.7% of its plan, with an amount withheld for seven milestones.",
@@ -6676,6 +6687,16 @@
    "title_es": "Luz verde a la convocatoria AES 2027 del ISCIII: hasta 206,8 millones",
    "summary_es": "El Consejo de Ministros ha autorizado al Instituto de Salud Carlos III a lanzar la convocatoria 2027 de la Acción Estratégica en Salud, con un máximo de 206.814.440 euros.",
    "category_es": "Salud y datos sanitarios"
+  },
+  {
+   "title": "EDIP awards €61.2m to first five common defence procurement projects",
+   "url": "https://news.ullswaterinvestments.com/2026/12/edip-common-procurement-61-million-five-projects/",
+   "summary": "The first EDIP Common Procurement Action call funds five projects on counter-drone systems and munitions, while a second €150 million call stays open until 16 February 2027.",
+   "category": "EIC, Defence & Equity",
+   "date": "2026-12-21",
+   "title_es": "EDIP concede 61,2 millones a los cinco primeros proyectos de compra conjunta",
+   "summary_es": "La primera convocatoria de la Acción de Adquisición Común de EDIP financia cinco proyectos de sistemas antidrones y munición, y una segunda de 150 millones sigue abierta hasta el 16 de febrero de 2027.",
+   "category_es": "EIC, defensa y capital"
   },
   {
    "title": "LIFE programme draws a record 1,430 applications in 2026",
@@ -6725,26 +6746,6 @@
    "date": "2026-12-16",
    "title_es": "El BEI y BBVA movilizarán hasta 300 millones para pymes de defensa",
    "summary_es": "Una garantía del BEI de 150 millones de euros compartirá el riesgo de las líneas de crédito de BBVA y facilitará circulante a proveedores de seguridad y defensa de la UE.",
-   "category_es": "EIC, defensa y capital"
-  },
-  {
-   "title": "CBE JU's last call: €117.7m for bio-based solutions from April 2027",
-   "url": "https://news.ullswaterinvestments.com/2026/12/cbe-ju-2027-call-117-million-bio-based/",
-   "summary": "The Circular Bio-based Europe Joint Undertaking's 2027 work programme offers €117.7 million across nine topics, with the call opening on 15 April 2027.",
-   "category": "Horizon Europe",
-   "date": "2026-12-16",
-   "title_es": "CBE JU: 117,7 millones en su última convocatoria para la bioeconomía",
-   "summary_es": "El programa de trabajo 2027 de la Empresa Común Europa de Base Biológica Circular ofrece 117,7 millones de euros en nueve temas; la convocatoria se abre el 15 de abril de 2027.",
-   "category_es": "Horizonte Europa"
-  },
-  {
-   "title": "SAFE pays over €2.1bn to Latvia, Lithuania and Romania",
-   "url": "https://news.ullswaterinvestments.com/2026/12/safe-2-1-billion-payments-latvia-lithuania-romania/",
-   "summary": "The Commission made new SAFE defence loan payments on 15 December 2026: almost €995 million to Romania, €876.5 million to Lithuania and €232.4 million to Latvia.",
-   "category": "EIC, Defence & Equity",
-   "date": "2026-12-15",
-   "title_es": "SAFE paga más de 2.100 millones a Letonia, Lituania y Rumanía",
-   "summary_es": "La Comisión hizo nuevos pagos de los préstamos de defensa SAFE el 15 de diciembre de 2026: casi 995 millones de euros a Rumanía, 876,5 millones a Lituania y 232,4 millones a Letonia.",
    "category_es": "EIC, defensa y capital"
   }
  ],
@@ -7001,5 +7002,36 @@
    "summary_es": "Estancia de tres semanas en Bruselas para gestores con experiencia en programas europeos de I+I de entidades españolas, centrada en las convocatorias del programa de trabajo 2027 y en el debate sobre el próximo Programa Marco (FP10).",
    "location_es": "CSIC, Sala 3, Bruselas"
   }
- ]
+ ],
+ "agenda": {
+  "total": 186,
+  "tenders": 60,
+  "checked": "2026-12-25",
+  "next": [
+   {
+    "start": "2027-01-12",
+    "url": "https://events.ullswaterinvestments.com/events/data-union-conference-2027/",
+    "title": "Data Union Conference",
+    "title_es": "Conferencia sobre la Unión de Datos (Data Union Conference)",
+    "place": "Brussels",
+    "place_es": "Bruselas"
+   },
+   {
+    "start": "2027-01-13",
+    "url": "https://www.cor.europa.eu/en/plenaries-events/upcoming-events",
+    "title": "Stakeholder consultation on the Public Procurement Act",
+    "title_es": "Consulta a las partes interesadas sobre la Ley de Contratación Pública (Public Procurement Act)",
+    "place": "Brussels and online",
+    "place_es": "Bruselas e híbrido"
+   },
+   {
+    "start": "2027-01-14",
+    "url": "https://forum-vergabe.de/veranstaltung/gespraechskreis-digitale-transformation-public-procurement-act-ein-vergaberecht-fuer-die-digitale-transformation-online/",
+    "title": "Public Procurement Act: a procurement law for the digital transformation?",
+    "title_es": "Public Procurement Act: ¿una ley de contratación para la transformación digital?",
+    "place": "Online, in German",
+    "place_es": "En línea, en alemán"
+   }
+  ]
+ }
 }
