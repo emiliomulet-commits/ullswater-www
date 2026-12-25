@@ -7009,12 +7009,68 @@
   "checked": "2026-12-25",
   "next": [
    {
+    "start": "2027-01-04",
+    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18853-European-Health-Data-Space-Data-Quality-and-Utility-Label_en",
+    "title": "Consultation closes: EHDS data quality and utility label",
+    "title_es": "Cierre de la consulta: EHDS: etiqueta de calidad y utilidad de los datos",
+    "place": "Online",
+    "place_es": "En línea"
+   },
+   {
+    "start": "2027-01-06",
+    "url": "https://commission.europa.eu/about/organisation/college-commissioners/calendar-items-president-and-commissioners_en",
+    "title": "Budget Commissioner Piotr Serafin visits Vilnius for the opening of the Lithuanian presidency",
+    "title_es": "Visita del comisario de Presupuesto, Piotr Serafin, a Vilna por la inauguración de la presidencia lituana",
+    "place": "Vilnius",
+    "place_es": "Vilna"
+   },
+   {
+    "start": "2027-01-11",
+    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19792-EU-emissions-trading-system-ETS2-verification-simplification-for-regulated-entities-with-low-emissions_en",
+    "title": "Consultation closes: ETS2 simplified verification for entities with low emissions",
+    "title_es": "Cierre de la consulta: ETS2: verificación simplificada para entidades con pocas emisiones",
+    "place": "Online",
+    "place_es": "En línea"
+   },
+   {
+    "start": "2027-01-11",
+    "url": "https://www.enisa.europa.eu/events",
+    "title": "ENISA: Anonymous to whom? An engineering view",
+    "title_es": "ENISA: ¿anónimo para quién? Una visión de ingeniería",
+    "place": "Online",
+    "place_es": "En línea"
+   },
+   {
+    "start": "2027-01-11",
+    "url": "https://www.europarl.europa.eu/committees/en/budg/home/highlights",
+    "title": "European Parliament Committee on Budgets (BUDG) meeting",
+    "title_es": "Reunión de la comisión de Presupuestos (BUDG) del Parlamento",
+    "place": "Brussels",
+    "place_es": "Bruselas"
+   },
+   {
     "start": "2027-01-12",
     "url": "https://events.ullswaterinvestments.com/events/data-union-conference-2027/",
     "title": "Data Union Conference",
     "title_es": "Conferencia sobre la Unión de Datos (Data Union Conference)",
     "place": "Brussels",
     "place_es": "Bruselas"
+   },
+   {
+    "start": "2027-01-12",
+    "url": "https://apre.it/eventi/",
+    "title": "ERC Advanced Grant 2026 interview: preparation session",
+    "title_es": "Entrevista del ERC Advanced Grant 2026: sesión de preparación",
+    "place": "Online",
+    "place_es": "En línea"
+   },
+   {
+    "start": "2027-01-12",
+    "url": "https://digital-strategy.ec.europa.eu/en/events/webseries-21-training-broadband-competence-offices",
+    "title": "WEBseries 21: training for Broadband Competence Offices",
+    "title_es": "WEBseries 21: formación para centros de competencia de banda ancha",
+    "place": "Online",
+    "place_es": "En línea"
    },
    {
     "start": "2027-01-13",
@@ -7025,12 +7081,52 @@
     "place_es": "Bruselas e híbrido"
    },
    {
+    "start": "2027-01-13",
+    "url": "https://events.ullswaterinvestments.com/events/edf-info-day-austria-2027/",
+    "title": "EDF Info Day AT 2027: international European Defence Fund day",
+    "title_es": "EDF Info Day AT 2027: jornada internacional del Fondo Europeo de Defensa",
+    "place": "Vienna",
+    "place_es": "Viena"
+   },
+   {
+    "start": "2027-01-13",
+    "url": "https://events.ullswaterinvestments.com/events/horizon-europe-cluster-6-info-day/",
+    "title": "Horizon Europe info days: Cluster 6 (2027 calls)",
+    "title_es": "Info days de Horizonte Europa: clúster 6 (convocatoria 2027)",
+    "place": "Brussels and online",
+    "place_es": "Bruselas e híbrido"
+   },
+   {
     "start": "2027-01-14",
     "url": "https://forum-vergabe.de/veranstaltung/gespraechskreis-digitale-transformation-public-procurement-act-ein-vergaberecht-fuer-die-digitale-transformation-online/",
     "title": "Public Procurement Act: a procurement law for the digital transformation?",
     "title_es": "Public Procurement Act: ¿una ley de contratación para la transformación digital?",
     "place": "Online, in German",
     "place_es": "En línea, en alemán"
+   },
+   {
+    "start": "2027-01-20",
+    "url": "https://www.ariaspa.it/wps/portal/Aria/Home/chi-siamo/comunicazione/notizie-ed-eventi/DettaglioNews/news2026/nws-21-dic-consultazione-vaccinazioni/nws-21-dic-consultazione-vaccinazioni",
+    "title": "ARIA market consultation closes: vaccines and value-based procurement",
+    "title_es": "Cierre de la consulta al mercado de ARIA: vacunas y compra basada en valor",
+    "place": "Online",
+    "place_es": "En línea"
+   },
+   {
+    "start": "2027-01-20",
+    "url": "https://innovativeanskaffelser.no/kalender/digital-rundebordskonferanse-for-anskaffelse-av-velferdsteknologi/",
+    "title": "Digital round table on procuring welfare technology",
+    "title_es": "Mesa redonda digital sobre compra de tecnología asistencial",
+    "place": "Online, in Norwegian",
+    "place_es": "En línea, en noruego"
+   },
+   {
+    "start": "2027-01-26",
+    "url": "https://www.adda.se/event-webbinarier/",
+    "title": "Adda webinar: vulnerability scanning framework agreement",
+    "title_es": "Webinar de Adda: acuerdo marco de análisis de vulnerabilidades",
+    "place": "Online, in Swedish",
+    "place_es": "En línea, en sueco"
    }
   ]
  }
