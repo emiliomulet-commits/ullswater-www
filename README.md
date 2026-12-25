@@ -77,4 +77,5 @@ Local build: `pip install beautifulsoup4 && python3 scripts/build.py` → `site/
 
 ## EU Agenda calendar (Dec 2026)
 - First block of the home page (`agenda_band`, above the hero) and first item of the main menu, in the four languages. Data: `https://events.ullswaterinvestments.com/agenda.json`; the block is hidden if it cannot be read and there is no cached copy.
+- The band shows a vertical carousel with the next 15 dates (at least 5 tenders), all of them in the HTML. `AGENDA_JS` moves it one date every 5 s; it has up/down, pause/play, a draggable progress bar and a counter. It stops on hover, off screen and with reduced motion, and any manual move leaves it paused. Titles for /it/ and /pt/ need the dictionary or a valid `ANTHROPIC_API_KEY`.
 - `scripts/kb_build.py` adds the calendar to the chat's knowledge base (overview, one page per month and tenders). The Worker also reads `agenda.json` directly in `search_events` (repo ullswater-calls).

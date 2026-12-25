@@ -170,7 +170,10 @@ def load_live():
         ag = json.loads(fetch(EVENTS + "/agenda.json"))
         today = date.today().isoformat()
         up = sorted([x for x in ag["items"] if x["end"] >= today], key=lambda x: x["start"])
-        key = [x for x in up if x["start"] >= today and (x["tender"] == "yes" or x["type"] == "conference")][:3] or up[:3]
+        # carousel: the next 15 dates, at least 5 of them tenders (the next ones), in date order
+        fut = [x for x in up if x["start"] >= today]
+        ten = [x for x in fut if x["tender"] == "yes"][:5]
+        key = sorted(ten + [x for x in fut if x not in ten][:15 - len(ten)], key=lambda x: x["start"])
         live["agenda"] = {"total": len(up), "tenders": sum(x["tender"] != "no" for x in up), "checked": ag["checked"],
                           "next": [{"start": x["start"], "url": x.get("page") or x["url"], "title": x["en"]["title"], "title_es": x["es"]["title"], "place": x["en"]["place"], "place_es": x["es"]["place"]} for x in key]}
     except Exception as e:
@@ -218,8 +221,12 @@ header .btn{padding:9px 15px;font-size:15px}
 .ayp{display:grid;grid-template-columns:1.35fr 1fr;gap:44px;align-items:center}.ayp h2{margin-top:0}.ayp .sub{margin-bottom:0}.ayp .actions{margin-top:24px}
 .ayp-new{display:inline-block;background:var(--navy);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:5px;padding:3px 8px;margin-right:8px;vertical-align:1px}
 .agb{background:linear-gradient(180deg,#fbf6e6 0%,#fff 100%);border-bottom:1px solid var(--line)}.agb .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:20px 48px;align-items:center;padding-top:30px;padding-bottom:30px}.agb .kicker{color:var(--gold2);margin-bottom:8px}.agb h2{font-size:30px;line-height:1.2;margin:0 0 8px;color:var(--navy)}.agb-s{margin:0;color:var(--muted)}.agb .actions{margin-top:18px}.agb .list{margin:0}
+.agc{--rh:122px;--n:3;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:0 18px;align-items:stretch}.agc .list{position:relative;height:calc(var(--rh)*var(--n));overflow-y:auto}.agc.on .list{overflow:hidden}.agc .list li{height:var(--rh);box-sizing:border-box;overflow:hidden;padding:12px 0}.agc .list li:last-child{border-bottom:0}.agc .list a{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:17px;line-height:1.4}.agc .list a:focus-visible{outline-offset:-2px}.agc .list small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.agc .list li>span:last-child{min-width:0;max-width:100%}
+.agc-ctl{display:flex;flex-direction:column;align-items:center;gap:6px}.agc-ctl[hidden],.agc-ctl [hidden]{display:none}.agc-ctl button{width:40px;height:40px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--navy);cursor:pointer;padding:0}.agc-ctl button:hover{border-color:var(--gold);background:#fffaf0}
+.agc-bar{position:relative;flex:1;min-height:60px;width:28px;cursor:pointer;touch-action:none}.agc-bar::before,.agc-bar i{content:"";position:absolute;left:11px;width:6px;border-radius:3px}.agc-bar::before{top:0;bottom:0;background:#dfe3ec}.agc-fill{top:0;background:#dcc98f}.agc-bar .agc-thumb{left:9px;width:10px;border-radius:5px;background:var(--navy)}.agc-n{font-size:13px;font-weight:700;color:var(--navy);white-space:nowrap;font-variant-numeric:tabular-nums}
+@media (min-width:641px) and (max-width:1100px){.agc{--rh:142px}.agc .list a{font-size:16px;-webkit-line-clamp:4}.agc .list .d{flex-basis:88px}}
 @media (max-width:860px){.agb .wrap{grid-template-columns:minmax(0,1fr);padding-top:22px;padding-bottom:22px}.agb h2{font-size:24px}}
-@media (max-width:640px){.agb .actions{gap:8px;margin-top:14px}.agb .btn{padding:11px 14px;font-size:15px}.agb .list li{padding:9px 0}.agb .list li:nth-child(3){display:none}.agb .list li:nth-child(2){border-bottom:0}}
+@media (max-width:640px){.agb .actions{gap:8px;margin-top:14px}.agb .btn{padding:11px 14px;font-size:15px}.agb .list li{padding:9px 0}.agc{--rh:144px;--n:2;column-gap:12px}.agc .list a{font-size:16px;-webkit-line-clamp:3}.agc-n{font-size:12px}}
 .ayp-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
 .ayp-stats li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:14px;line-height:1.35;color:var(--muted)}
 .ayp-stats strong{display:block;font-size:34px;color:var(--navy);font-weight:800;line-height:1.1}.ayp-stats li.hl{border-color:var(--gold);background:#fffaf0}.ayp-stats li.hl strong{color:var(--gold2)}
@@ -400,6 +407,26 @@ h1,h2,h3,.lead,main p,main li,main summary{overflow-wrap:anywhere}h1,h2{hyphens:
 
 CSS += "[data-only-it],[data-only-pt]{display:none!important}"  # Italian-/Portuguese-only blocks: hidden on EN/ES, the attribute is removed in /it/ or /pt/
 
+AGENDA_JS = """(function(){var c=document.querySelector('.agc'),k=c&&c.querySelector('.agc-ctl');if(!k)return;
+var l=c.querySelector('.list'),li=l.children,N=li.length,q=function(s){return k.querySelector(s)},bar=q('.agc-bar'),th=q('.agc-thumb'),fi=q('.agc-fill'),pa=q('.agc-pause'),pl=q('.agc-play'),cnt=q('.agc-n'),
+rm=matchMedia('(prefers-reduced-motion: reduce)').matches,play=!rm,over=false,seen=true,cur=0,drag=false,tick;
+c.classList.add('on');k.hidden=false;
+function rh(){return li[0].offsetHeight||1}function vis(){return Math.max(1,Math.round(l.clientHeight/rh()))}function max(){return Math.max(0,N-vis())}
+function draw(){var v=vis(),t=l.scrollTop/rh();th.style.top=t/N*100+'%';th.style.height=v/N*100+'%';fi.style.height=(t+v)/N*100+'%';var a=Math.round(t);cnt.textContent=(a+1)+'\u2013'+Math.min(N,a+v)+' / '+N}
+function go(i,jump){cur=Math.max(0,Math.min(max(),i));l.scrollTo({top:cur*rh(),behavior:jump||rm?'auto':'smooth'})}
+function set(p){play=p;clearInterval(tick);if(p)tick=setInterval(auto,5000);pa.hidden=!p;pl.hidden=p}
+function step(d){set(false);go(d>0&&cur>=max()?0:d<0&&cur<=0?max():cur+d)}
+q('.agc-up').addEventListener('click',function(){step(-1)});q('.agc-down').addEventListener('click',function(){step(1)});
+pa.addEventListener('click',function(){set(false);pl.focus()});pl.addEventListener('click',function(){set(true);pa.focus();go(cur>=max()?0:cur+1)});
+function at(e){var r=bar.getBoundingClientRect();go(Math.round((e.clientY-r.top)/r.height*N-vis()/2),drag)}
+bar.addEventListener('pointerdown',function(e){e.preventDefault();set(false);at(e);drag=true;bar.setPointerCapture(e.pointerId)});
+bar.addEventListener('pointermove',function(e){if(drag)at(e)});['pointerup','pointercancel'].forEach(function(n){bar.addEventListener(n,function(){drag=false})});
+l.addEventListener('scroll',function(){draw()},{passive:true});l.addEventListener('focusin',function(e){var x=e.target.closest('li'),i=[].indexOf.call(li,x);if(i<cur)go(i,true);else if(i>=cur+vis())go(i-vis()+1,true)});
+l.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')over=true});l.addEventListener('pointerleave',function(){over=false});
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting}).observe(c);
+addEventListener('resize',function(){go(cur,true);draw()});
+function auto(){if(!over&&seen&&!document.hidden&&!l.contains(document.activeElement))go(cur>=max()?0:cur+1)}set(play);draw()})();
+"""
 JS = """(function(){var b=document.querySelector('.burger'),n=document.querySelector('nav.main');if(b)b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 document.querySelectorAll('.dd>button').forEach(function(x){x.addEventListener('click',function(){var d=x.parentNode,o=d.classList.toggle('open');x.setAttribute('aria-expanded',o)})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.dd.open').forEach(function(d){d.classList.remove('open')});if(document.activeElement)document.activeElement.blur()}});
@@ -993,13 +1020,21 @@ def agenda_band(ag):
         return ""
     cal = C.EVENTS + "/calendar/"
     today = date.today().isoformat()
-    li = "".join(f'<li><span class="d">{fmt(x["start"])}</span><span><a href="{escape(x["url"])}">{escape(x["title"])}</a><small>{escape(x["place"])}</small></span></li>' for x in ag["next"] if x["start"] >= today)
+    nxt = [x for x in ag["next"] if x["start"] >= today]
+    li = "".join(f'<li><span class="d">{fmt(x["start"])}</span><span><a href="{escape(x["url"])}">{escape(x["title"])}</a><small>{escape(x["place"])}</small></span></li>' for x in nxt)
+    ic = lambda d: f'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{d}"/></svg>'
+    # Vertical carousel: every date is in the HTML; without JavaScript it is a plain scrolling list and the controls stay hidden
+    ctl = f"""<div class="agc-ctl" hidden><button type="button" class="agc-up" aria-label="Previous date" title="Previous date">{ic("M6 15l6-6 6 6")}</button>
+<div class="agc-bar" aria-hidden="true"><i class="agc-fill"></i><i class="agc-thumb"></i></div>
+<button type="button" class="agc-down" aria-label="Next date" title="Next date">{ic("M6 9l6 6 6-6")}</button>
+<button type="button" class="agc-pause" aria-label="Pause" title="Pause">{ic("M9 6v12M15 6v12")}</button><button type="button" class="agc-play" aria-label="Play" title="Play" hidden>{ic("M8 5.5v13l10.5-6.5z")}</button>
+<span class="agc-n">1–3 / {len(nxt)}</span></div>""" if len(nxt) > 3 else ""
     return f"""<section class="agb" id="eu-agenda" aria-labelledby="agb-t"><div class="wrap"><div>
 <p class="kicker"><span class="ayp-new">New</span>EU Agenda calendar</p>
 <h2 id="agb-t">What is coming up in Europe: funding, rules and tenders</h2>
 <p class="agb-s">{ag["total"]} upcoming dates in one calendar, {ag["tenders"]} of them related to public procurement.</p>
 <div class="actions"><a class="btn" href="{cal}">Open the calendar →</a><a class="btn line" href="{cal}#tenders">Only tenders</a></div></div>
-{f'<ul class="list">{li}</ul>' if li else ''}</div></section>"""
+{f'<div class="agc"><ul class="list">{li}</ul>{ctl}</div>' if li else ''}</div></section>"""
 
 
 def benchmark_band():
@@ -1489,7 +1524,7 @@ def main():
         shutil.rmtree(SITE)
     (SITE / "assets").mkdir(parents=True)
     (SITE / "assets" / "site.css").write_text(CSS, encoding="utf-8")
-    (SITE / "assets" / "site.js").write_text(JS, encoding="utf-8")
+    (SITE / "assets" / "site.js").write_text(JS + "\n" + AGENDA_JS, encoding="utf-8")
     shutil.copy(ROOT / "content" / "logo.svg", SITE / "assets" / "logo.svg")
     shutil.copy(ROOT / "content" / "logo.png", SITE / "assets" / "logo.png")
     shutil.copy(ROOT / "content" / "og.png", SITE / "assets" / "og.png")
