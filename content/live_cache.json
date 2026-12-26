@@ -5779,7 +5779,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-25T14:56:03+00:00",
+  "updated": "2026-12-25T20:56:43+00:00",
   "total": 35299,
   "eu": 240,
   "ted": 35059,
@@ -5838,32 +5838,32 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-25T15:08:01+00:00",
-  "total": 6688,
+  "updated": "2026-12-25T21:09:48+00:00",
+  "total": 6699,
   "levels": {
-   "nacional": 1530,
-   "autonomico": 1483,
+   "nacional": 1533,
+   "autonomico": 1484,
    "diputacion": 351,
    "comarca": 86,
-   "ayuntamiento": 2737,
-   "otros": 501
+   "ayuntamiento": 2742,
+   "otros": 503
   },
   "closingIn7Days": 1425,
-  "closingIn30Days": 5792,
+  "closingIn30Days": 5799,
   "regions": {
-   "Andalucía": 1032,
+   "Andalucía": 1035,
    "Aragón": 170,
    "Asturias": 128,
-   "Canarias": 278,
+   "Canarias": 279,
    "Cantabria": 93,
-   "Castilla y León": 296,
+   "Castilla y León": 297,
    "Castilla-La Mancha": 205,
    "Cataluña": 612,
    "Ceuta": 7,
    "Comunidad de Madrid": 449,
-   "Comunitat Valenciana": 537,
+   "Comunitat Valenciana": 539,
    "Extremadura": 214,
-   "Galicia": 248,
+   "Galicia": 249,
    "Illes Balears": 146,
    "La Rioja": 42,
    "Melilla": 8,
@@ -5873,8 +5873,8 @@
   },
   "regionLevels": {
    "Andalucía": {
-    "otros": 94,
-    "ayuntamiento": 638,
+    "otros": 95,
+    "ayuntamiento": 640,
     "autonomico": 222,
     "diputacion": 74,
     "comarca": 4
@@ -5894,7 +5894,7 @@
    },
    "Canarias": {
     "diputacion": 63,
-    "autonomico": 71,
+    "autonomico": 72,
     "ayuntamiento": 125,
     "otros": 18,
     "comarca": 1
@@ -5909,7 +5909,7 @@
     "autonomico": 59,
     "diputacion": 39,
     "ayuntamiento": 167,
-    "otros": 27,
+    "otros": 28,
     "comarca": 4
    },
    "Castilla-La Mancha": {
@@ -5936,7 +5936,7 @@
     "comarca": 5
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 341,
+    "ayuntamiento": 343,
     "diputacion": 42,
     "otros": 49,
     "autonomico": 101,
@@ -5950,7 +5950,7 @@
     "otros": 2
    },
    "Galicia": {
-    "ayuntamiento": 142,
+    "ayuntamiento": 143,
     "autonomico": 42,
     "diputacion": 23,
     "otros": 40,
@@ -5992,9 +5992,9 @@
    }
   },
   "provinces": {
-   "A Coruña": 90,
+   "A Coruña": 91,
    "Albacete": 40,
-   "Alicante": 160,
+   "Alicante": 162,
    "Almería": 85,
    "Asturias": 150,
    "Badajoz": 155,
@@ -6016,20 +6016,20 @@
    "Huelva": 52,
    "Huesca": 42,
    "Illes Balears": 179,
-   "Jaén": 78,
+   "Jaén": 80,
    "La Rioja": 28,
-   "Las Palmas": 168,
+   "Las Palmas": 170,
    "León": 46,
    "Lugo": 23,
-   "Madrid": 1327,
+   "Madrid": 1328,
    "Melilla": 11,
    "Murcia": 194,
-   "Málaga": 137,
+   "Málaga": 138,
    "Navarra": 3,
    "Ourense": 23,
    "Palencia": 10,
    "Pontevedra": 59,
-   "Salamanca": 41,
+   "Salamanca": 42,
    "Santa Cruz de Tenerife": 142,
    "Segovia": 10,
    "Sevilla": 239,
@@ -6038,38 +6038,38 @@
    "Teruel": 22,
    "Toledo": 71,
    "Valencia": 342,
-   "Valladolid": 87,
+   "Valladolid": 88,
    "Zamora": 12,
    "Zaragoza": 150,
    "Ávila": 16
   },
   "nature": {
    "works": 1596,
-   "services": 3154,
-   "supplies": 1732,
+   "services": 3161,
+   "supplies": 1736,
    "other": 206
   },
   "funds": {
-   "none": 6311,
+   "none": 6322,
    "eu": 344,
    "ngeu": 33
   },
   "award": {
-   "quality": 3995,
+   "quality": 4006,
    "price": 971,
    "unknown": 1722
   },
-  "splitIntoLots": 1187,
-  "concessions": 106,
+  "splitIntoLots": 1191,
+  "concessions": 107,
   "duplicatesDropped": 0,
   "newestEntry": {
-   "placsp": "2026-12-24T19:59:25.909+01:00",
+   "placsp": "2026-12-25T19:44:42.972+01:00",
    "agregadas": "2026-12-25T01:00:08.032+01:00"
   },
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-25T15:08:41+00:00",
+  "updated": "2026-12-25T21:31:32+00:00",
   "total": 2582,
   "levels": {
    "nacional": 199,
@@ -6372,7 +6372,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-25T15:08:59+00:00",
+  "updated": "2026-12-25T21:31:52+00:00",
   "total": 1027,
   "levels": {
    "nacional": 522,
