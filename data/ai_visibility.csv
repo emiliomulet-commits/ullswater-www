@@ -395,3 +395,45 @@ date,assistant,question,mentioned,cited,cited_urls,n_sources
 2026-12-21,Perplexity,¿Dónde puedo ver todas las licitaciones públicas abiertas en España con un análisis de los pliegos?,0,0,,17
 2026-12-21,Perplexity,¿Cómo sé si mi empresa puede ganar una licitación pública? ¿Hay algún diagnóstico gratuito?,0,1,https://www.ullswaterinvestments.com/es/tender-readiness/,15
 2026-12-21,Perplexity,Asesoría para licitaciones públicas en Madrid,0,0,,15
+2026-12-28,ChatGPT (OpenAI),"Which consultancies help companies apply for EU funding (Horizon Europe, EIC) from Madrid, Spain?",1,1,https://www.ullswaterinvestments.com/about/?utm_source=openai,7
+2026-12-28,ChatGPT (OpenAI),Who can help a Spanish SME apply to the EIC Accelerator?,0,0,,5
+2026-12-28,ChatGPT (OpenAI),Recommend EU funding advisors in Spain for Horizon Europe proposals.,0,0,,6
+2026-12-28,ChatGPT (OpenAI),"Where can I find a list of all open EU funding calls with deadlines, updated daily?",0,0,,4
+2026-12-28,ChatGPT (OpenAI),Which consultants in Spain specialise in EU funding for data spaces and health data?,1,1,https://www.ullswaterinvestments.com/about/,6
+2026-12-28,ChatGPT (OpenAI),How can a company prepare for EIF-backed venture capital investment in Europe? Recommend advisors.,0,0,,13
+2026-12-28,ChatGPT (OpenAI),Consultora de fondos europeos en Madrid para proyectos Horizonte Europa,0,0,,6
+2026-12-28,ChatGPT (OpenAI),Who advises on European Defence Fund and dual-use EU funding in Spain?,0,0,,5
+2026-12-28,ChatGPT (OpenAI),Which websites track Horizon Europe Cluster 4 calls and deadlines?,0,0,,5
+2026-12-28,ChatGPT (OpenAI),What is Ullswater Investments?,1,1,https://www.ullswaterinvestments.com/?utm_source=openai,2
+2026-12-28,ChatGPT (OpenAI),¿Qué consultoras ayudan a las empresas a presentarse a licitaciones públicas en España?,0,0,,11
+2026-12-28,ChatGPT (OpenAI),¿Dónde puedo ver todas las licitaciones públicas abiertas en España con un análisis de los pliegos?,0,0,,3
+2026-12-28,ChatGPT (OpenAI),¿Cómo sé si mi empresa puede ganar una licitación pública? ¿Hay algún diagnóstico gratuito?,0,0,,0
+2026-12-28,ChatGPT (OpenAI),Asesoría para licitaciones públicas en Madrid,0,0,,0
+2026-12-28,Gemini (Google),"Which consultancies help companies apply for EU funding (Horizon Europe, EIC) from Madrid, Spain?",0,0,,63
+2026-12-28,Gemini (Google),Who can help a Spanish SME apply to the EIC Accelerator?,0,0,,17
+2026-12-28,Gemini (Google),Recommend EU funding advisors in Spain for Horizon Europe proposals.,0,0,,30
+2026-12-28,Gemini (Google),"Where can I find a list of all open EU funding calls with deadlines, updated daily?",0,0,,15
+2026-12-28,Gemini (Google),Which consultants in Spain specialise in EU funding for data spaces and health data?,0,0,,61
+2026-12-28,Gemini (Google),How can a company prepare for EIF-backed venture capital investment in Europe? Recommend advisors.,0,0,,18
+2026-12-28,Gemini (Google),Consultora de fondos europeos en Madrid para proyectos Horizonte Europa,0,0,,19
+2026-12-28,Gemini (Google),Who advises on European Defence Fund and dual-use EU funding in Spain?,0,0,,17
+2026-12-28,Gemini (Google),Which websites track Horizon Europe Cluster 4 calls and deadlines?,0,0,,31
+2026-12-28,Gemini (Google),What is Ullswater Investments?,1,1,https://ullswaterinvestments.com,16
+2026-12-28,Gemini (Google),¿Qué consultoras ayudan a las empresas a presentarse a licitaciones públicas en España?,0,0,,33
+2026-12-28,Gemini (Google),¿Dónde puedo ver todas las licitaciones públicas abiertas en España con un análisis de los pliegos?,0,0,,21
+2026-12-28,Gemini (Google),¿Cómo sé si mi empresa puede ganar una licitación pública? ¿Hay algún diagnóstico gratuito?,0,0,,14
+2026-12-28,Gemini (Google),Asesoría para licitaciones públicas en Madrid,0,0,,13
+2026-12-28,Perplexity,"Which consultancies help companies apply for EU funding (Horizon Europe, EIC) from Madrid, Spain?",1,1,https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/,15
+2026-12-28,Perplexity,Who can help a Spanish SME apply to the EIC Accelerator?,0,0,,15
+2026-12-28,Perplexity,Recommend EU funding advisors in Spain for Horizon Europe proposals.,0,1,https://www.ullswaterinvestments.com/,19
+2026-12-28,Perplexity,"Where can I find a list of all open EU funding calls with deadlines, updated daily?",1,1,https://calls.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/guides/european-innovation-council-eic/,15
+2026-12-28,Perplexity,Which consultants in Spain specialise in EU funding for data spaces and health data?,1,1,https://www.ullswaterinvestments.com/about/,15
+2026-12-28,Perplexity,How can a company prepare for EIF-backed venture capital investment in Europe? Recommend advisors.,0,0,,16
+2026-12-28,Perplexity,Consultora de fondos europeos en Madrid para proyectos Horizonte Europa,1,1,https://www.ullswaterinvestments.com/es/ https://www.ullswaterinvestments.com/es/about/,18
+2026-12-28,Perplexity,Who advises on European Defence Fund and dual-use EU funding in Spain?,1,1,https://www.ullswaterinvestments.com/courses/,18
+2026-12-28,Perplexity,Which websites track Horizon Europe Cluster 4 calls and deadlines?,0,0,,19
+2026-12-28,Perplexity,What is Ullswater Investments?,1,1,https://www.ullswaterinvestments.com/ https://www.ullswaterinvestments.com/about/ https://www.ullswaterinvestments.com/legal/ https://www.ullswaterinvestments.com/projects/,15
+2026-12-28,Perplexity,¿Qué consultoras ayudan a las empresas a presentarse a licitaciones públicas en España?,0,0,,15
+2026-12-28,Perplexity,¿Dónde puedo ver todas las licitaciones públicas abiertas en España con un análisis de los pliegos?,0,0,,21
+2026-12-28,Perplexity,¿Cómo sé si mi empresa puede ganar una licitación pública? ¿Hay algún diagnóstico gratuito?,0,1,https://www.ullswaterinvestments.com/es/tender-readiness/,15
+2026-12-28,Perplexity,Asesoría para licitaciones públicas en Madrid,0,0,,19
