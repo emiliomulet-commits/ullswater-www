@@ -19755,7 +19755,7 @@
 "acoes": [
 "Recuperação das florestas, dos ecossistemas e da biodiversidade"
 ],
-"alterado": "2026-11-04",
+"alterado": "2026-12-28",
 "codigo": "NORTE2030-2026-35",
 "decisao_dias": 60,
 "documentos": [
@@ -19813,6 +19813,11 @@
 "nome": "Aviso NORTE2030-2026-35.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F5c652954-3f98-4d4c-8c19-f419064e92bb%2Fe6331240-102d-471e-a6f8-ed7e4845e6db&filename=Aviso+NORTE2030-2026-35.pdf"
+},
+{
+"nome": "Aviso NORTE2030-2026-35_Republicação.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F5c652954-3f98-4d4c-8c19-f419064e92bb%2F4dc494ee-7f1a-4261-8774-e092a9796009&filename=Aviso+NORTE2030-2026-35_Republica%C3%A7%C3%A3o.pdf"
 }
 ],
 "dotacao": 10000000,

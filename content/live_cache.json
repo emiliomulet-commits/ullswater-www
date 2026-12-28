@@ -1,21 +1,14 @@
 {
  "stats": {
-  "updated": "2026-12-28T14:08:15+00:00",
-  "open": 340,
+  "updated": "2026-12-28T22:53:34+00:00",
+  "open": 339,
   "forthcoming": 230,
-  "total": 570,
-  "closingIn30Days": 75,
+  "total": 569,
+  "closingIn30Days": 74,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
  "soon": [
-  {
-   "id": "Cultural Horizons-47365875",
-   "title": "Cultural Horizons: Artistic Mobility",
-   "deadline": "2026-12-28",
-   "programme": "CREA",
-   "budget": 220000
-  },
   {
    "id": "GreenChips-EDU-45114064-17001",
    "title": "UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
@@ -64,19 +57,16 @@
    "deadline": "2027-01-03",
    "programme": "DIGITAL",
    "budget": 30500
+  },
+  {
+   "id": "SUSA-46214053-11145",
+   "title": "Gnomon Internships Offer",
+   "deadline": "2027-01-03",
+   "programme": "DIGITAL",
+   "budget": 120000
   }
  ],
  "calls": [
-  {
-   "id": "Cultural Horizons-47365875",
-   "title": "Cultural Horizons: Artistic Mobility",
-   "status": "open",
-   "deadline": "2026-12-28",
-   "programme": "CREA",
-   "kind": "cascade",
-   "budget": 220000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16842"
-  },
   {
    "id": "GreenChips-EDU-45114064-17001",
    "title": "UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
@@ -5769,7 +5759,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-28T14:51:53+00:00",
+  "updated": "2026-12-28T17:58:31+00:00",
   "total": 35924,
   "eu": 240,
   "ted": 35684,
@@ -5828,7 +5818,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-28T15:00:07+00:00",
+  "updated": "2026-12-28T18:07:10+00:00",
   "total": 6693,
   "levels": {
    "nacional": 1531,
@@ -6059,7 +6049,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-28T15:01:04+00:00",
+  "updated": "2026-12-28T18:07:19+00:00",
   "total": 2706,
   "levels": {
    "nacional": 216,
@@ -6362,18 +6352,18 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-28T15:01:29+00:00",
-  "total": 975,
+  "updated": "2026-12-28T18:07:38+00:00",
+  "total": 983,
   "levels": {
-   "nacional": 501,
+   "nacional": 507,
    "autonomico": 46,
    "diputacion": 38,
    "comarca": 5,
    "ayuntamiento": 281,
-   "otros": 104
+   "otros": 106
   },
-  "closingIn7Days": 372,
-  "closingIn30Days": 923,
+  "closingIn7Days": 371,
+  "closingIn30Days": 929,
   "regions": {
    "Aveiro": 27,
    "Açores": 21,
@@ -6475,22 +6465,22 @@
   "provinces": {},
   "nature": {
    "services": 313,
-   "works": 212,
-   "other": 45,
-   "supplies": 405
+   "works": 214,
+   "other": 48,
+   "supplies": 408
   },
   "funds": {
-   "unknown": 966,
+   "unknown": 974,
    "ngeu": 3,
    "eu": 6
   },
   "value": {
-   "250k": 586,
-   "500k": 347,
-   "1M": 189
+   "250k": 593,
+   "500k": 351,
+   "1M": 192
   },
-  "ti": 100,
-  "noCpvCode": 19,
+  "ti": 101,
+  "noCpvCode": 22,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
  "themes": [
@@ -6515,16 +6505,16 @@
    "title": "EU calls closing before the end of the year",
    "short": "Closing this year",
    "old": "/calls/calls-2026",
-   "count": 7,
-   "open": 7
+   "count": 6,
+   "open": 6
   },
   {
    "slug": "cascade-funding",
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 95,
-   "open": 92
+   "count": 94,
+   "open": 91
   },
   {
    "slug": "health",
@@ -6603,8 +6593,8 @@
    "title": "Other EU programmes: Creative Europe, CERV, Erasmus+, CEF and more",
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
-   "count": 150,
-   "open": 133
+   "count": 149,
+   "open": 132
   },
   {
    "slug": "international-cooperation",
