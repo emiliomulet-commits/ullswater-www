@@ -16102,7 +16102,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-09-30",
+"alterado": "2026-12-28",
 "codigo": "MPr-2026-8",
 "decisao_dias": 60,
 "documentos": [
@@ -16110,11 +16110,16 @@
 "nome": "Aviso MPR_2026_8  Inovação Produtiva_Rede de Fornecedores Inovadores_30_09_2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F9%2F0a7e94fe-b45d-4bac-ba3b-39e1126c5016%2Fa9122643-1a3a-4138-adc2-77ac31d57aad&filename=Aviso+MPR_2026_8++Inova%C3%A7%C3%A3o+Produtiva_Rede+de+Fornecedores+Inovadores_30_09_2026.pdf"
+},
+{
+"nome": "Aviso MPR_2026_8  Inovação Produtiva_Rede de Fornecedores Inovadores_Republicado 28_12_2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F0a7e94fe-b45d-4bac-ba3b-39e1126c5016%2F02cb52f7-dc15-40a7-830c-120b93e7dee8&filename=Aviso+MPR_2026_8++Inova%C3%A7%C3%A3o+Produtiva_Rede+de+Fornecedores+Inovadores_Republicado+28_12_2026.pdf"
 }
 ],
 "dotacao": 29250000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-01-29",
 "fundos": [
 "FEDER"
 ],
@@ -17987,7 +17992,7 @@
 "acoes": [
 "Competências e qualificações no âmbito empresarial e da administração regional e local"
 ],
-"alterado": "2026-06-20",
+"alterado": "2026-12-28",
 "codigo": "NORTE2030-2024-80",
 "decisao_dias": 60,
 "documentos": [
@@ -18070,11 +18075,16 @@
 "nome": "Aviso_Competências qualificações ad. local (IT)_Rep_junho2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F487d1942-bb15-4df9-a9c2-2f66759db2e3&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_junho2026.pdf"
+},
+{
+"nome": "Aviso_Competências qualificações ad. local (IT)_Rep_dez2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F53c9e176-f2ff-4023-b883-4c403997eb61%2F9054c4ae-8a42-4d6c-b60d-17197cf72d7d&filename=Aviso_Compet%C3%AAncias+qualifica%C3%A7%C3%B5es+ad.+local+%28IT%29_Rep_dez2026.pdf"
 }
 ],
-"dotacao": 10000000,
+"dotacao": 10034658.09,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FSE+"
 ],
