@@ -12707,6 +12707,48 @@
 "titulo": "Sistema de Incentivos de Base Territorial para o Médio Tejo (FTJ)",
 "titulo_en": "Territorial-Based Incentive System for the Médio Tejo region (FTJ)"
 },
+"COMPETE2030-2026-10": {
+"acoes": [
+"Promoção do emprego qualificado"
+],
+"alterado": "2026-12-28",
+"codigo": "COMPETE2030-2026-10",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Aviso_CAPACITAÇÃO_28122026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fe08541a3-0f8c-49fe-a385-5387dc2efd6d%2Fccb61888-f0bb-44ce-8f5b-76b72142f0a0&filename=Aviso_CAPACITA%C3%87%C3%83O_28122026.pdf"
+}
+],
+"dotacao": 10000000,
+"estado_api": 7,
+"fim": "2027-03-31",
+"fundos": [
+"FSE+"
+],
+"gid": 34375,
+"inicio": "2026-12-28",
+"marcas": [
+"COMPETE2030"
+],
+"objetivos": [
+"Adaptação dos trabalhadores e das empresas à mudança"
+],
+"prioridades": [
+"Competências para a competitividade - Compete"
+],
+"programas": [
+"Programa Temático Inovação e Transição Digital"
+],
+"publicado": "2026-12-28",
+"territorial": null,
+"tipologias": [
+"Criação do próprio emprego em áreas de base tecnológica"
+],
+"titulo": "Capacitação para a criação do próprio emprego em áreas de base tecnológica",
+"titulo_en": "Training for self-employment in technology-based areas"
+},
 "COMPETE2030-2026-11": {
 "acoes": [
 "Investimento empresarial integrado em Investigação e Inovação (RSO1.6) STEP"
@@ -13955,7 +13997,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-22",
+"alterado": "2026-12-28",
 "codigo": "M2030-2026-40",
 "decisao_dias": 60,
 "documentos": [
@@ -17416,7 +17458,7 @@
 "acoes": [
 "Igualdade de acesso a serviços de educação"
 ],
-"alterado": "2026-06-20",
+"alterado": "2026-12-28",
 "codigo": "NORTE2030-2024-5",
 "decisao_dias": 60,
 "documentos": [
@@ -17509,11 +17551,16 @@
 "nome": "PIPSE_2024_Aviso_PIPSE_repub_junho2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F03188e3d-9bc3-4794-8aa9-3502b4688877%2Fbb48eb76-7000-45c3-a8f9-8af4bb9f9109&filename=PIPSE_2024_Aviso_PIPSE_repub_junho2026.pdf"
+},
+{
+"nome": "PIPSE_2024_Aviso_PIPSE_repub_dez2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F03188e3d-9bc3-4794-8aa9-3502b4688877%2Fe44fbf24-f5bc-4c42-8b07-9ed92b2dc29c&filename=PIPSE_2024_Aviso_PIPSE_repub_dez2026.pdf"
 }
 ],
 "dotacao": 53504562,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FSE+"
 ],
@@ -17681,7 +17728,7 @@
 "acoes": [
 "Participação ativa, igualdade de oportunidades e não discriminação dos grupos vulneráveis"
 ],
-"alterado": "2026-08-13",
+"alterado": "2026-12-28",
 "codigo": "NORTE2030-2024-6",
 "decisao_dias": 60,
 "documentos": [
@@ -17774,11 +17821,16 @@
 "nome": "Norte2030_PAI.IAGV_Aviso_repub_junho2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2Fd6171f5a-10ba-4c62-b638-15f177435fce%2F6111f9c2-cb83-496a-a973-68b7e3370b1d&filename=Norte2030_PAI.IAGV_Aviso_repub_junho2026.pdf"
+},
+{
+"nome": "Norte2030_PAI.IAGV_Aviso_repub_dez2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fd6171f5a-10ba-4c62-b638-15f177435fce%2Ff1ae6493-82a3-479a-96f4-4eefcd03e83d&filename=Norte2030_PAI.IAGV_Aviso_repub_dez2026.pdf"
 }
 ],
 "dotacao": 41500000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FSE+"
 ],
@@ -17808,7 +17860,7 @@
 "acoes": [
 "Aumentar a qualidade e diversificar a provisão de serviços"
 ],
-"alterado": "2026-06-20",
+"alterado": "2026-12-28",
 "codigo": "NORTE2030-2024-7",
 "decisao_dias": 60,
 "documentos": [
@@ -17896,11 +17948,16 @@
 "nome": "Aviso_Balcão Inclusão_Unidades Móveis territórios BD (ITI)_Rep_junho2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F5f428c3d-bc11-42c9-9cee-5bf94d29a9d0%2F77e8cd0e-b98a-4183-bdaf-7c2deb111011&filename=Aviso_Balc%C3%A3o+Inclus%C3%A3o_Unidades+M%C3%B3veis+territ%C3%B3rios+BD+%28ITI%29_Rep_junho2026.pdf"
+},
+{
+"nome": "Aviso_Balcão Inclusão_Unidades Móveis territórios BD (ITI)_Rep_dez2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F5f428c3d-bc11-42c9-9cee-5bf94d29a9d0%2F32ee66d3-35e5-41cd-afd7-c77c0b7c27fd&filename=Aviso_Balc%C3%A3o+Inclus%C3%A3o_Unidades+M%C3%B3veis+territ%C3%B3rios+BD+%28ITI%29_Rep_dez2026.pdf"
 }
 ],
 "dotacao": 5100000,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FSE+"
 ],
