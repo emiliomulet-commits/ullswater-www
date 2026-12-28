@@ -21894,7 +21894,7 @@
 "acoes": [
 "Formação superior e avançada (ESO4.6)"
 ],
-"alterado": "2026-12-23",
+"alterado": "2026-12-28",
 "codigo": "PESSOAS-2026-19",
 "decisao_dias": 60,
 "documentos": [
@@ -21905,7 +21905,7 @@
 }
 ],
 "dotacao": 74133087.22,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-02-23",
 "fundos": [
 "FSE+"
@@ -21934,5 +21934,5 @@
 }
 },
 "source": "https://portugal2030.pt/avisos/",
-"updated": "2026-12-27"
+"updated": "2026-12-28"
 }

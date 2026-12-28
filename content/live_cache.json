@@ -1,10 +1,10 @@
 {
  "stats": {
-  "updated": "2026-12-24T19:08:54+00:00",
+  "updated": "2026-12-27T18:12:42+00:00",
   "open": 341,
   "forthcoming": 230,
   "total": 571,
-  "closingIn30Days": 64,
+  "closingIn30Days": 72,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
@@ -5779,7 +5779,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-27T14:42:57+00:00",
+  "updated": "2026-12-27T20:10:58+00:00",
   "total": 35251,
   "eu": 240,
   "ted": 35011,
@@ -5838,36 +5838,36 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-27T14:51:28+00:00",
-  "total": 6698,
+  "updated": "2026-12-27T20:18:44+00:00",
+  "total": 6705,
   "levels": {
    "nacional": 1533,
-   "autonomico": 1483,
+   "autonomico": 1484,
    "diputacion": 349,
    "comarca": 84,
-   "ayuntamiento": 2748,
-   "otros": 501
+   "ayuntamiento": 2753,
+   "otros": 502
   },
   "closingIn7Days": 1416,
-  "closingIn30Days": 6092,
+  "closingIn30Days": 6099,
   "regions": {
    "Andalucía": 1036,
    "Aragón": 171,
-   "Asturias": 127,
-   "Canarias": 277,
+   "Asturias": 128,
+   "Canarias": 278,
    "Cantabria": 93,
    "Castilla y León": 298,
    "Castilla-La Mancha": 206,
    "Cataluña": 613,
    "Ceuta": 7,
-   "Comunidad de Madrid": 449,
-   "Comunitat Valenciana": 536,
-   "Extremadura": 211,
+   "Comunidad de Madrid": 450,
+   "Comunitat Valenciana": 538,
+   "Extremadura": 212,
    "Galicia": 249,
    "Illes Balears": 147,
    "La Rioja": 42,
    "Melilla": 8,
-   "Navarra": 127,
+   "Navarra": 128,
    "País Vasco": 395,
    "Región de Murcia": 173
   },
@@ -5887,13 +5887,13 @@
     "otros": 9
    },
    "Asturias": {
-    "autonomico": 49,
+    "autonomico": 50,
     "ayuntamiento": 70,
     "otros": 6,
     "comarca": 2
    },
    "Canarias": {
-    "ayuntamiento": 125,
+    "ayuntamiento": 126,
     "autonomico": 71,
     "otros": 18,
     "diputacion": 62,
@@ -5932,18 +5932,18 @@
    "Comunidad de Madrid": {
     "otros": 18,
     "autonomico": 208,
-    "ayuntamiento": 218,
+    "ayuntamiento": 219,
     "comarca": 5
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 341,
+    "ayuntamiento": 343,
     "otros": 49,
     "autonomico": 101,
     "diputacion": 41,
     "comarca": 4
    },
    "Extremadura": {
-    "ayuntamiento": 91,
+    "ayuntamiento": 92,
     "autonomico": 94,
     "diputacion": 23,
     "otros": 2,
@@ -5976,7 +5976,7 @@
     "ayuntamiento": 48,
     "autonomico": 46,
     "comarca": 3,
-    "otros": 30
+    "otros": 31
    },
    "País Vasco": {
     "ayuntamiento": 164,
@@ -5996,13 +5996,13 @@
    "Albacete": 41,
    "Alicante": 161,
    "Almería": 85,
-   "Asturias": 149,
-   "Badajoz": 155,
+   "Asturias": 150,
+   "Badajoz": 156,
    "Barcelona": 111,
    "Bizkaia": 14,
    "Burgos": 70,
    "Cantabria": 119,
-   "Castellón": 69,
+   "Castellón": 70,
    "Ceuta": 20,
    "Ciudad Real": 53,
    "Cuenca": 31,
@@ -6018,14 +6018,14 @@
    "Illes Balears": 180,
    "Jaén": 79,
    "La Rioja": 28,
-   "Las Palmas": 170,
+   "Las Palmas": 171,
    "León": 47,
    "Lugo": 23,
-   "Madrid": 1329,
+   "Madrid": 1330,
    "Melilla": 11,
    "Murcia": 195,
    "Málaga": 137,
-   "Navarra": 3,
+   "Navarra": 4,
    "Ourense": 23,
    "Palencia": 10,
    "Pontevedra": 59,
@@ -6037,39 +6037,39 @@
    "Tarragona": 6,
    "Teruel": 22,
    "Toledo": 71,
-   "Valencia": 339,
+   "Valencia": 340,
    "Valladolid": 88,
    "Zamora": 12,
    "Zaragoza": 151,
    "Ávila": 16
   },
   "nature": {
-   "works": 1603,
-   "services": 3158,
-   "supplies": 1731,
+   "works": 1604,
+   "services": 3161,
+   "supplies": 1734,
    "other": 206
   },
   "funds": {
-   "none": 6318,
+   "none": 6325,
    "eu": 347,
    "ngeu": 33
   },
   "award": {
-   "quality": 4004,
+   "quality": 4009,
    "unknown": 1723,
-   "price": 971
+   "price": 973
   },
-  "splitIntoLots": 1194,
+  "splitIntoLots": 1195,
   "concessions": 106,
   "duplicatesDropped": 0,
   "newestEntry": {
-   "placsp": "2026-12-26T19:59:57.807+01:00",
+   "placsp": "2026-12-27T19:52:19.039+01:00",
    "agregadas": "2026-12-26T14:00:03.217+01:00"
   },
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-27T14:52:39+00:00",
+  "updated": "2026-12-27T20:19:29+00:00",
   "total": 2577,
   "levels": {
    "nacional": 199,
@@ -6372,7 +6372,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-27T14:52:54+00:00",
+  "updated": "2026-12-27T20:19:46+00:00",
   "total": 989,
   "levels": {
    "nacional": 505,
