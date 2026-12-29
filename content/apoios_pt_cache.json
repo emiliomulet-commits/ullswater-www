@@ -5534,6 +5534,84 @@
 "titulo": "SICE – Inovação Produtiva – Regime Contratual de Investimento",
 "titulo_en": "SICE – Productive Innovation – Investment Contractual Regime"
 },
+"ALGARVE-2026-28": {
+"acoes": [
+"Proteção civil e gestão integrada de riscos"
+],
+"alterado": "2026-12-29",
+"codigo": "ALGARVE-2026-28",
+"decisao_dias": 30,
+"documentos": [
+{
+"nome": "AAC ALGARVE-2026_28  Proteção Civil Ações Materiais .pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F95247f78-b0da-4b20-8cfc-9a12eac9068a%2Fe36c50bc-d4fa-4129-910d-4797cca61ec0&filename=AAC+ALGARVE-2026_28++Prote%C3%A7%C3%A3o+Civil+A%C3%A7%C3%B5es+Materiais+.pdf"
+},
+{
+"nome": "Grelha_Critérios de Seleção Meios materiais para a PC AMAL .xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F95247f78-b0da-4b20-8cfc-9a12eac9068a%2Fb26149e3-f492-4764-921c-01a8f0d9dda4&filename=Grelha_Crit%C3%A9rios+de+Sele%C3%A7%C3%A3o+Meios+materiais+para+a+PC+AMAL+.xlsx"
+},
+{
+"nome": "ANEXO A.3_ Declar Geral DNSH_minuta.doc",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F95247f78-b0da-4b20-8cfc-9a12eac9068a%2F2a31e12a-a335-41c4-856f-0d85922032d7&filename=ANEXO+A.3_+Declar+Geral+DNSH_minuta.doc"
+},
+{
+"nome": "ANEXO A.3 Medidas_DNSH_ Formulario.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F95247f78-b0da-4b20-8cfc-9a12eac9068a%2F51c5de30-260c-470b-b4e1-cf0645df550b&filename=ANEXO+A.3+Medidas_DNSH_+Formulario.xlsx"
+},
+{
+"nome": "ANEXO A.4 QUADROS FINANCEIROS.xls",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F95247f78-b0da-4b20-8cfc-9a12eac9068a%2Ff2b2db51-80b4-48a8-bd90-8d3ab178f33e&filename=ANEXO+A.4+QUADROS+FINANCEIROS.xls"
+},
+{
+"nome": "Anexo A.5 Ficha Técnica Resumo.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F95247f78-b0da-4b20-8cfc-9a12eac9068a%2Fbe26eeb7-3f4e-42e2-9bf2-cba828acb7b0&filename=Anexo+A.5+Ficha+T%C3%A9cnica+Resumo.xlsx"
+},
+{
+"nome": "Anexo B.1_Projetos Geradores de Receitas.xls",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F95247f78-b0da-4b20-8cfc-9a12eac9068a%2F5edec92c-2e13-4561-a4fa-8b4fb2d66ceb&filename=Anexo+B.1_Projetos+Geradores+de+Receitas.xls"
+},
+{
+"nome": "Nota_Informativa_ANEPC.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F95247f78-b0da-4b20-8cfc-9a12eac9068a%2F128800b3-8656-472c-b296-a7d8658369fc&filename=Nota_Informativa_ANEPC.pdf"
+}
+],
+"dotacao": 9000000,
+"estado_api": 6,
+"fim": "2027-06-30",
+"fundos": [
+"FEDER"
+],
+"gid": 34376,
+"inicio": "2026-12-29",
+"marcas": [
+"ALGARVE2030"
+],
+"objetivos": [
+"Adaptação às alterações climáticas"
+],
+"prioridades": [
+"Sustentabilidade e Biodiversidade - Algarve"
+],
+"programas": [
+"Programa Regional do Algarve 2021-2027"
+],
+"publicado": "2026-12-29",
+"territorial": null,
+"tipologias": [
+"Sistemas de monitorização, planeamento e alerta de proteção civil e gestão de riscos",
+"Ações materiais de proteção dos territórios"
+],
+"titulo": "Meios materiais para a proteção civil e gestão integrada de riscos– CIM – AMAL",
+"titulo_en": "Material resources for civil protection and integrated risk management – CIM – AMAL."
+},
 "ALGARVE-2026-3": {
 "acoes": [
 "Infraestruturas e equipamentos (de base não tecnológica) de apoio à Competitividade"
