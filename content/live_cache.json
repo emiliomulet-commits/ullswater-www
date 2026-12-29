@@ -1,9 +1,9 @@
 {
  "stats": {
-  "updated": "2026-12-29T13:27:58+00:00",
-  "open": 339,
+  "updated": "2026-12-29T20:20:30+00:00",
+  "open": 340,
   "forthcoming": 230,
-  "total": 569,
+  "total": 570,
   "closingIn30Days": 77,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
@@ -1466,6 +1466,16 @@
    "kind": "cascade",
    "budget": 850000,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17884"
+  },
+  {
+   "id": "GreenBeat Nexus-46255060",
+   "title": "GreenBeat Nexus - First Open Call for Projects",
+   "status": "open",
+   "deadline": "2027-02-15",
+   "programme": "CREA",
+   "kind": "cascade",
+   "budget": 1200000,
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17905"
   },
   {
    "id": "MAT4EU-47108154",
@@ -5759,7 +5769,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-29T13:58:58+00:00",
+  "updated": "2026-12-29T15:58:12+00:00",
   "total": 35587,
   "eu": 239,
   "ted": 35348,
@@ -5817,7 +5827,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-29T14:09:06+00:00",
+  "updated": "2026-12-29T16:07:00+00:00",
   "total": 6462,
   "levels": {
    "nacional": 1500,
@@ -6050,7 +6060,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-29T14:12:24+00:00",
+  "updated": "2026-12-29T16:09:05+00:00",
   "total": 2686,
   "levels": {
    "nacional": 220,
@@ -6353,7 +6363,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-29T14:12:48+00:00",
+  "updated": "2026-12-29T16:09:24+00:00",
   "total": 929,
   "levels": {
    "nacional": 470,
@@ -6515,8 +6525,8 @@
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 94,
-   "open": 91
+   "count": 95,
+   "open": 92
   },
   {
    "slug": "health",
@@ -6595,8 +6605,8 @@
    "title": "Other EU programmes: Creative Europe, CERV, Erasmus+, CEF and more",
    "short": "Other EU programmes",
    "old": "/calls/other-eu-programmes",
-   "count": 149,
-   "open": 132
+   "count": 150,
+   "open": 133
   },
   {
    "slug": "international-cooperation",

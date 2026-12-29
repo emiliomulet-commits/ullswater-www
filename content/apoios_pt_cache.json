@@ -5584,7 +5584,7 @@
 }
 ],
 "dotacao": 9000000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-06-30",
 "fundos": [
 "FEDER"
@@ -11640,7 +11640,7 @@
 }
 ],
 "dotacao": 5544610.54,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-29",
 "fundos": [
 "FEDER"
@@ -13064,6 +13064,90 @@
 ],
 "titulo": "Ações Coletivas – Descarbonização nas empresas",
 "titulo_en": "Collective Actions – Decarbonization in Companies"
+},
+"COMPETE2030-2026-16": {
+"acoes": [
+"Competências e qualificações no âmbito empresarial e da administração regional e local"
+],
+"alterado": "2026-12-29",
+"codigo": "COMPETE2030-2026-16",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Aviso_SIQRH_Conjuntos_Clusters_29122026_vf.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F716ae8dd-2595-43e1-bd66-8119a06e5536%2F6ed09918-0790-40d1-997e-5a4429b10aab&filename=Aviso_SIQRH_Conjuntos_Clusters_29122026_vf.pdf"
+}
+],
+"dotacao": 25000000,
+"estado_api": 7,
+"fim": "2027-12-30",
+"fundos": [
+"FSE+"
+],
+"gid": 34379,
+"inicio": "2026-12-29",
+"marcas": [
+"COMPETE2030"
+],
+"objetivos": [
+"Adaptação dos trabalhadores e das empresas à mudança"
+],
+"prioridades": [
+"Competências para a competitividade - Compete"
+],
+"programas": [
+"Programa Temático Inovação e Transição Digital"
+],
+"publicado": "2026-12-29",
+"territorial": null,
+"tipologias": [
+"Formação empresarial conjunta (inclui formação-ação) (SI)"
+],
+"titulo": "SIQRH - Formação empresarial conjunta clusters",
+"titulo_en": "SIQRH - Joint Business Training for Clusters"
+},
+"COMPETE2030-2026-17": {
+"acoes": [
+"Competências e qualificações no âmbito empresarial e da administração regional e local"
+],
+"alterado": "2026-12-29",
+"codigo": "COMPETE2030-2026-17",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Aviso_SIQRH_Individuais_Clusters_29122026_VF.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F4a8d2b90-5c56-4a1d-a1a2-2d04933fd9eb%2F32783ff1-fe55-4a92-a1e7-02a714b82ffb&filename=Aviso_SIQRH_Individuais_Clusters_29122026_VF.pdf"
+}
+],
+"dotacao": 25000000,
+"estado_api": 7,
+"fim": "2027-12-30",
+"fundos": [
+"FSE+"
+],
+"gid": 34377,
+"inicio": "2026-12-29",
+"marcas": [
+"COMPETE2030"
+],
+"objetivos": [
+"Adaptação dos trabalhadores e das empresas à mudança"
+],
+"prioridades": [
+"Competências para a competitividade - Compete"
+],
+"programas": [
+"Programa Temático Inovação e Transição Digital"
+],
+"publicado": "2026-12-29",
+"territorial": null,
+"tipologias": [
+"Formação empresarial individual (SI)"
+],
+"titulo": "SIQRH (Sistema de Incentivos à Qualificação e Recursos Humanos ) - Formação empresarial individual - Clusters",
+"titulo_en": "Human Resources Qualification Incentive System - Individual business training – Clusters"
 },
 "COMPETE2030-2026-19": {
 "acoes": [
@@ -15288,7 +15372,7 @@
 }
 ],
 "dotacao": 1473338.35,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-29",
 "fundos": [
 "FEAMPA"
@@ -16603,7 +16687,7 @@
 "acoes": [
 "Mobilidade Sustentável (RSO2.8)"
 ],
-"alterado": "2026-06-19",
+"alterado": "2026-12-29",
 "codigo": "NORTE2030-2024-18",
 "decisao_dias": 60,
 "documentos": [
@@ -16676,11 +16760,16 @@
 "nome": "Alteração_ Aviso_NORTE2030-2024-18_Mobilidade sustentável (IT)_17-06-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F56c5fe25-cfc7-4a46-ad66-65e21a4c8469%2F691aca15-d95d-40aa-82c3-2404eea0f803&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-18_Mobilidade+sustent%C3%A1vel+%28IT%29_17-06-2026.pdf"
+},
+{
+"nome": "Alteração_ Aviso_NORTE2030-2024-18_Mobilidade sustentável (IT)_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F56c5fe25-cfc7-4a46-ad66-65e21a4c8469%2F7e498325-41b2-47b4-a093-a3ff1bed2661&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-18_Mobilidade+sustent%C3%A1vel+%28IT%29_17-12-2026.pdf"
 }
 ],
 "dotacao": 31800000.0,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -16860,7 +16949,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-11-02",
+"alterado": "2026-12-29",
 "codigo": "NORTE2030-2024-28",
 "decisao_dias": 60,
 "documentos": [
@@ -16943,11 +17032,16 @@
 "nome": "Alteração_ Aviso_NORTE2030-2024-28_Equipamentos Desportivos(IT)_17-06-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F6c1dbba3-3383-4f3c-b186-6bfb8a122197%2Fc8c43cdc-c20e-402d-9603-64da4ef968ec&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-28_Equipamentos+Desportivos%28IT%29_17-06-2026.pdf"
+},
+{
+"nome": "Alteração_ Aviso_NORTE2030-2024-28_Equipamentos Desportivos(IT)_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F6c1dbba3-3383-4f3c-b186-6bfb8a122197%2F94ceb66f-eb21-4a1d-9b2b-53d950f4fe57&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-28_Equipamentos+Desportivos%28IT%29_17-12-2026.pdf"
 }
 ],
 "dotacao": 30921803.71,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -16977,7 +17071,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-10-30",
+"alterado": "2026-12-29",
 "codigo": "NORTE2030-2024-29",
 "decisao_dias": 60,
 "documentos": [
@@ -17055,11 +17149,16 @@
 "nome": "Alteração_ Aviso_NORTE2030-2024-29_Ensino Pré-escolar, Básico e Secundário (IT)_17-06-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F4ffb82da-b73e-4705-a21e-40538029e894%2Fd93713ef-4943-4553-a541-089a8cc271e6&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-29_Ensino+Pr%C3%A9-escolar%2C+B%C3%A1sico+e+Secund%C3%A1rio+%28IT%29_17-06-2026.pdf"
+},
+{
+"nome": "Alteração_ Aviso_NORTE2030-2024-29_Ensino Pré-escolar, Básico e Secundário (IT)_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F4ffb82da-b73e-4705-a21e-40538029e894%2F264a996a-3285-4740-8d1a-3510d6c0dbb4&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-29_Ensino+Pr%C3%A9-escolar%2C+B%C3%A1sico+e+Secund%C3%A1rio+%28IT%29_17-12-2026.pdf"
 }
 ],
 "dotacao": 118530562.46000001,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -17090,7 +17189,7 @@
 "acoes": [
 "Digitalização na Administração Pública (Regional, Local e CCDR)"
 ],
-"alterado": "2026-06-19",
+"alterado": "2026-12-29",
 "codigo": "NORTE2030-2024-32",
 "decisao_dias": 60,
 "documentos": [
@@ -17153,11 +17252,16 @@
 "nome": "Alteração_ Aviso_NORTE2030-2024-32_Digitalização da Administração Pública Local (IT)_17-06-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F5b5285a4-4176-4777-bae0-563590dc77e1%2F5345ab78-1b90-46f7-8322-e169b9f682d3&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-32_Digitaliza%C3%A7%C3%A3o+da+Administra%C3%A7%C3%A3o+P%C3%BAblica+Local+%28IT%29_17-06-2026.pdf"
+},
+{
+"nome": "Alteração_ Aviso_NORTE2030-2024-32_Digitalização da Administração Pública Local (IT)_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F5b5285a4-4176-4777-bae0-563590dc77e1%2F90416847-a70f-4df3-b039-6b706ed485b0&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-32_Digitaliza%C3%A7%C3%A3o+da+Administra%C3%A7%C3%A3o+P%C3%BAblica+Local+%28IT%29_17-12-2026.pdf"
 }
 ],
 "dotacao": 37498697,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -17331,7 +17435,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-11-02",
+"alterado": "2026-12-29",
 "codigo": "NORTE2030-2024-44",
 "decisao_dias": 60,
 "documentos": [
@@ -17399,11 +17503,16 @@
 "nome": "Alteração_ Aviso_NORTE2030-2024-44 - Saúde - cuidados saúde primários (IT)_17-06-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F7df91662-8a61-4786-804c-76a10834b79c%2F6bddcf50-e4b8-4a09-bfab-0293d0ecd48c&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-44+-+Sa%C3%BAde+-+cuidados+sa%C3%BAde+prim%C3%A1rios+%28IT%29_17-06-2026.pdf"
+},
+{
+"nome": "Alteração_ Aviso_NORTE2030-2024-44 - Saúde - cuidados saúde primários (IT)_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7df91662-8a61-4786-804c-76a10834b79c%2F2ac2f2b4-8ad6-48af-9379-b31811e1f5bc&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-44+-+Sa%C3%BAde+-+cuidados+sa%C3%BAde+prim%C3%A1rios+%28IT%29_17-12-2026.pdf"
 }
 ],
 "dotacao": 5314489.62,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -17435,7 +17544,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-11-02",
+"alterado": "2026-12-29",
 "codigo": "NORTE2030-2024-45",
 "decisao_dias": 60,
 "documentos": [
@@ -17503,11 +17612,16 @@
 "nome": "Alteração_ Aviso_NORTE2030-2024-45_Infraestruturas e Equipamentos Sociais (IT)_17-06-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2F96fa1ced-deea-4d04-b088-0acfcf6cb5a5%2F5925a542-ad55-4bd1-bbd8-50ab3726ee31&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-45_Infraestruturas+e+Equipamentos+Sociais+%28IT%29_17-06-2026.pdf"
+},
+{
+"nome": "Alteração_ Aviso_NORTE2030-2024-45_Infraestruturas e Equipamentos Sociais (IT)_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F96fa1ced-deea-4d04-b088-0acfcf6cb5a5%2Fae7c8bce-12ec-44d4-96c4-6abf91371a38&filename=Altera%C3%A7%C3%A3o_+Aviso_NORTE2030-2024-45_Infraestruturas+e+Equipamentos+Sociais+%28IT%29_17-12-2026.pdf"
 }
 ],
 "dotacao": 29483657.56,
 "estado_api": 7,
-"fim": "2026-12-30",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -20256,11 +20370,68 @@
 "titulo": "Assistência Técnica NORTE2030 – 2027 – Autoridade de Gestão",
 "titulo_en": "NORTE 2030–2027 Technical Assistance – Managing Authority"
 },
+"NORTE2030-2026-43": {
+"acoes": [
+"Alojamento para estudantes do ensino superior (RSO4.7)"
+],
+"alterado": "2026-12-29",
+"codigo": "NORTE2030-2026-43",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Aviso_Residências de Estudantes_18-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F37af7570-2f3d-41b0-8399-08c7e8ad14b6%2Fe714605e-cb80-48cb-b241-f54992e28214&filename=Aviso_Resid%C3%AAncias+de+Estudantes_18-12-2026.pdf"
+},
+{
+"nome": "Anexo 5_a_NORTE2030 Nota técnica sobre aplicação princípios clima e ambiente.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F37af7570-2f3d-41b0-8399-08c7e8ad14b6%2F81493988-0c0f-4417-9d91-366b9d2b4838&filename=Anexo+5_a_NORTE2030+Nota+t%C3%A9cnica+sobre+aplica%C3%A7%C3%A3o+princ%C3%ADpios+clima+e+ambiente.pdf"
+},
+{
+"nome": "Anexo 5_b_NORTE2030 Ficha Demonstração DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F37af7570-2f3d-41b0-8399-08c7e8ad14b6%2F21fd82f9-48b9-469d-8d83-422fd8d7efa8&filename=Anexo+5_b_NORTE2030+Ficha+Demonstra%C3%A7%C3%A3o+DNSH.docx"
+},
+{
+"nome": "Anexo A.6 - TIPAU2014.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F37af7570-2f3d-41b0-8399-08c7e8ad14b6%2F53b5d045-aabb-4b0b-9267-aa0e901a934c&filename=Anexo+A.6+-+TIPAU2014.pdf"
+}
+],
+"dotacao": 25000000,
+"estado_api": 7,
+"fim": "2027-04-30",
+"fundos": [
+"FEDER"
+],
+"gid": 34378,
+"inicio": "2026-12-29",
+"marcas": [
+"NORTE2030"
+],
+"objetivos": [
+"Habitação a preços acessíveis"
+],
+"prioridades": [
+"Norte mais Coeso:  Habitação acessível - Prioridades Regionais"
+],
+"programas": [
+"Programa Regional do Norte 2021-2027"
+],
+"publicado": "2026-12-29",
+"territorial": null,
+"tipologias": [
+"Construção / reabilitação de alojamento para estudantes do ensino superior"
+],
+"titulo": "Residências para estudantes do ensino superior na Região Norte",
+"titulo_en": "Higher education student residences in the Northern Region"
+},
 "NORTE2030-2026-6": {
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-06-26",
+"alterado": "2026-12-29",
 "codigo": "NORTE2030-2026-6",
 "decisao_dias": 60,
 "documentos": [
@@ -20278,11 +20449,16 @@
 "nome": "Alteração_NORTE2030-2026-6 - _Património cultural e natural (IT)_225-06-2026.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F6%2Fda2a8666-03e6-4ee4-b4cf-ed4591fbcc63%2F6b19cf04-f125-4556-8a96-be81e53d0992&filename=Altera%C3%A7%C3%A3o_NORTE2030-2026-6+-+_Patrim%C3%B3nio+cultural+e+natural+%28IT%29_225-06-2026.pdf"
+},
+{
+"nome": "Alteração_NORTE2030-2026-6 - _Património cultural e natural (IT)_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fda2a8666-03e6-4ee4-b4cf-ed4591fbcc63%2F2fc1877e-b72c-4d6e-87ad-d259a0a9ba3f&filename=Altera%C3%A7%C3%A3o_NORTE2030-2026-6+-+_Patrim%C3%B3nio+cultural+e+natural+%28IT%29_17-12-2026.pdf"
 }
 ],
 "dotacao": 5000000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -20313,7 +20489,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-10-30",
+"alterado": "2026-12-29",
 "codigo": "NORTE2030-2026-7",
 "decisao_dias": 60,
 "documentos": [
@@ -20341,11 +20517,16 @@
 "nome": "RegenUrb_Refunc_Elegibilidade_Intervenções_EspaçoPúblico_Metodologia_Clarificacao_AprovCD15072026.pdf",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F7%2F0ca5ccc4-7cf5-41d7-a076-a3885cd1189f%2Fe271a77b-e536-4f27-b8f5-e9f8d51623f0&filename=RegenUrb_Refunc_Elegibilidade_Interven%C3%A7%C3%B5es_Espa%C3%A7oP%C3%BAblico_Metodologia_Clarificacao_AprovCD15072026.pdf"
+},
+{
+"nome": "Alteração_NORTE2030-2026-7 - _Reabilitação e regeneração urbanas (IT)_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F0ca5ccc4-7cf5-41d7-a076-a3885cd1189f%2Fc30fdeed-fba3-4064-9457-61b262916366&filename=Altera%C3%A7%C3%A3o_NORTE2030-2026-7+-+_Reabilita%C3%A7%C3%A3o+e+regenera%C3%A7%C3%A3o+urbanas+%28IT%29_17-12-2026.pdf"
 }
 ],
 "dotacao": 5000000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
@@ -20375,7 +20556,7 @@
 "acoes": [
 "Intervenções urbanas"
 ],
-"alterado": "2026-07-16",
+"alterado": "2026-12-29",
 "codigo": "NORTE2030-2026-8",
 "decisao_dias": 60,
 "documentos": [
@@ -20403,11 +20584,16 @@
 "nome": "RegenUrb_Refunc_Elegibilidade_Intervenções_EspaçoPúblico_Metodologia_Clarificacao_AprovCD15072026.pdf",
 "tipo": "Anexo",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F7%2F50a69dba-394d-45c1-8009-a8a9a218aa41%2F70f934bb-b19b-47ac-a7e3-63c8e1e9c882&filename=RegenUrb_Refunc_Elegibilidade_Interven%C3%A7%C3%B5es_Espa%C3%A7oP%C3%BAblico_Metodologia_Clarificacao_AprovCD15072026.pdf"
+},
+{
+"nome": "Alteração_NORTE2030-2026-8 - Refu. equipam.coletivos e qualif. Espaço Público_17-12-2026.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F50a69dba-394d-45c1-8009-a8a9a218aa41%2Ffd0e30a4-6049-4aab-8959-e50a5d8249be&filename=Altera%C3%A7%C3%A3o_NORTE2030-2026-8+-+Refu.+equipam.coletivos+e+qualif.+Espa%C3%A7o+P%C3%BAblico_17-12-2026.pdf"
 }
 ],
 "dotacao": 5000000,
 "estado_api": 7,
-"fim": "2026-12-31",
+"fim": "2027-04-30",
 "fundos": [
 "FEDER"
 ],
