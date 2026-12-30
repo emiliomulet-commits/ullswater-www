@@ -1,10 +1,10 @@
 {
  "stats": {
-  "updated": "2026-12-29T20:20:30+00:00",
-  "open": 340,
+  "updated": "2026-12-30T12:45:51+00:00",
+  "open": 339,
   "forthcoming": 230,
-  "total": 570,
-  "closingIn30Days": 77,
+  "total": 569,
+  "closingIn30Days": 76,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
@@ -67,16 +67,6 @@
   }
  ],
  "calls": [
-  {
-   "id": "GreenChips-EDU-45114064-17001",
-   "title": "UPC-GREENCHIPS-EDU: University-Industry Training programme (2027)",
-   "status": "open",
-   "deadline": "2026-12-29",
-   "programme": "DIGITAL",
-   "kind": "cascade",
-   "budget": 20000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/17001"
-  },
   {
    "id": "EUROfusion-43549596",
    "title": "FuseNet Support of Master Students in attending Educational Events",
@@ -6517,16 +6507,16 @@
    "title": "EU calls closing before the end of the year",
    "short": "Closing this year",
    "old": "/calls/calls-2026",
-   "count": 6,
-   "open": 6
+   "count": 5,
+   "open": 5
   },
   {
    "slug": "cascade-funding",
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 95,
-   "open": 92
+   "count": 94,
+   "open": 91
   },
   {
    "slug": "health",
@@ -6597,8 +6587,8 @@
    "title": "Digital Europe and European Defence Fund calls",
    "short": "Digital Europe & Defence",
    "old": "/calls/digital-europe-defence",
-   "count": 52,
-   "open": 50
+   "count": 51,
+   "open": 49
   },
   {
    "slug": "other-eu-programmes",

@@ -4880,7 +4880,7 @@
 "CUA: Reutilização, resiliência, modernização e descarbonização",
 "CUA - Ciclo Urbano da Água em baixa"
 ],
-"alterado": "2026-10-26",
+"alterado": "2026-12-30",
 "codigo": "ALGARVE-2026-12",
 "decisao_dias": 60,
 "documentos": [
@@ -4928,9 +4928,14 @@
 "nome": "1ª Republicação _ AAC_ALGARVE_2026-12_CUA EM BAIXA 2.5F.pdf",
 "tipo": "Aviso",
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2Fa82103ac-cdd3-4764-8a80-83b7254d0437%2Fa1a3133e-917d-4adc-aac4-f119e301931b&filename=1%C2%AA+Republica%C3%A7%C3%A3o+_+AAC_ALGARVE_2026-12_CUA+EM+BAIXA+2.5F.pdf"
+},
+{
+"nome": "2ª Republicação _ AAC_ALGARVE_2026-12_CUA EM BAIXA 2.5F.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fa82103ac-cdd3-4764-8a80-83b7254d0437%2Fed781b85-4868-426d-a280-9202890e1c2f&filename=2%C2%AA+Republica%C3%A7%C3%A3o+_+AAC_ALGARVE_2026-12_CUA+EM+BAIXA+2.5F.pdf"
 }
 ],
-"dotacao": 20000000,
+"dotacao": 40000000,
 "estado_api": 7,
 "fim": "2027-02-03",
 "fundos": [
@@ -5923,6 +5928,100 @@
 ],
 "titulo": "Áreas de Acolhimento Empresarial de base não tecnológica",
 "titulo_en": "Business Reception Areas of Non-Technological Basis"
+},
+"ALGARVE-2027-1": {
+"acoes": [
+"Promoção do emprego qualificado"
+],
+"alterado": "2026-12-30",
+"codigo": "ALGARVE-2027-1",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "RHAQ_PME_ALGARVE-2026-29.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F63448804-5ce9-4098-9376-d2e0ec9ca2b6%2F6d09dc55-9757-46ea-bf04-8cb04f21787a&filename=RHAQ_PME_ALGARVE-2026-29.pdf"
+},
+{
+"nome": "Declaração de Compromisso_v28042026.docx",
+"tipo": "Doc. Complementar ao Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F63448804-5ce9-4098-9376-d2e0ec9ca2b6%2Ffe6fc04b-67d5-4c70-84ac-078249680047&filename=Declara%C3%A7%C3%A3o+de+Compromisso_v28042026.docx"
+}
+],
+"dotacao": 1500000,
+"estado_api": 6,
+"fim": "2027-06-30",
+"fundos": [
+"FSE+"
+],
+"gid": 34384,
+"inicio": "2027-01-04",
+"marcas": [
+"ALGARVE2030"
+],
+"objetivos": [
+"Adaptação dos trabalhadores e das empresas à mudança"
+],
+"prioridades": [
+"Qualificações, Emprego e Inclusão - Algarve"
+],
+"programas": [
+"Programa Regional do Algarve 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Contratação de Recursos Humanos Altamente Qualificados por empresas (micro, pequenas e médias) (SI)"
+],
+"titulo": "Contratação de Recursos Humanos Altamente Qualificados por empresas (micro, pequenas e médias)",
+"titulo_en": "Hiring of Highly Qualified Human Resources by Companies (Micro, Small, and Medium-Sized Enterprises)"
+},
+"ALGARVE-2027-2": {
+"acoes": [
+"Aumentar a qualidade e diversificar a provisão de serviços"
+],
+"alterado": "2026-12-30",
+"codigo": "ALGARVE-2027-2",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "CNAIM_ALGARVE-2027-2.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Feb7a1d64-4b03-47e9-b9ae-46c50e2c922c%2Fb15ca7ba-94c3-47a9-8efd-2d19d87e6f20&filename=CNAIM_ALGARVE-2027-2.pdf"
+},
+{
+"nome": "Declaração de Compromisso_v28042026.docx",
+"tipo": "Doc. Complementar ao Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Feb7a1d64-4b03-47e9-b9ae-46c50e2c922c%2Fe32c6eff-bf33-41f6-afa7-925d5342fae5&filename=Declara%C3%A7%C3%A3o+de+Compromisso_v28042026.docx"
+}
+],
+"dotacao": 270000,
+"estado_api": 6,
+"fim": "2027-02-26",
+"fundos": [
+"FSE+"
+],
+"gid": 34385,
+"inicio": "2027-01-04",
+"marcas": [
+"ALGARVE2030"
+],
+"objetivos": [
+"Acesso a serviços de qualidade"
+],
+"prioridades": [
+"Qualificações, Emprego e Inclusão - Algarve"
+],
+"programas": [
+"Programa Regional do Algarve 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Centros Nacionais de Apoio à Integração de Migrantes (CNAIM)"
+],
+"titulo": "Centros Nacionais de Apoio à Integração de Migrantes (CNAIM)",
+"titulo_en": "National Support Centres for the Integration of Migrants (CNAIM)"
 },
 "ALT2030-2024-27": {
 "acoes": [
@@ -9582,6 +9681,83 @@
 ],
 "titulo": "Cursos Técnicos Superiores Profissionais (TeSP) -Ciclo formativo 2026-2028 – Instituições Públicas - Investimento em competências para a descarbonização",
 "titulo_en": "Higher Professional Technical Courses (TeSP) - Training Cycle 2026-2028 – Public Institutions - Investment in skills for decarbonization"
+},
+"ALT2030-2026-74": {
+"acoes": [
+"Mobilidade Sustentável (JSO8.1)"
+],
+"alterado": "2026-12-30",
+"codigo": "ALT2030-2026-74",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "ALT2030-2026-74.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2fbb4092-a5cb-44f0-935e-07337d0a5aca%2Fd6338238-d840-4827-979c-46fa78668b55&filename=ALT2030-2026-74.pdf"
+},
+{
+"nome": "checklist Contratação Publica (1).xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2fbb4092-a5cb-44f0-935e-07337d0a5aca%2F40bb5025-62db-429d-aa7b-7d87c2430438&filename=checklist+Contrata%C3%A7%C3%A3o+Publica+%281%29.xlsx"
+},
+{
+"nome": "Declaração Compromisso Beneficiário.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2fbb4092-a5cb-44f0-935e-07337d0a5aca%2Fe8787f0d-b2c5-4aa9-af69-943d1e5d7b00&filename=Declara%C3%A7%C3%A3o+Compromisso+Benefici%C3%A1rio.docx"
+},
+{
+"nome": "Declaração Enquadramento em IVA_TOC_ROC_ResponsavelFinanceiro.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2fbb4092-a5cb-44f0-935e-07337d0a5aca%2Fb1abde64-d476-415f-aace-53d8b112b571&filename=Declara%C3%A7%C3%A3o+Enquadramento+em+IVA_TOC_ROC_ResponsavelFinanceiro.docx"
+},
+{
+"nome": "Orçamento_Global.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2fbb4092-a5cb-44f0-935e-07337d0a5aca%2F61d8786f-f86a-4bf7-bc4b-2330c97a66a2&filename=Or%C3%A7amento_Global.xlsx"
+},
+{
+"nome": "PR Alentejo 2030_Instruções para submissão de ficheiros.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2fbb4092-a5cb-44f0-935e-07337d0a5aca%2F8fe27a40-5582-44be-af82-ed46bf1a45b4&filename=PR+Alentejo+2030_Instru%C3%A7%C3%B5es+para+submiss%C3%A3o+de+ficheiros.pdf"
+},
+{
+"nome": "Ficha de Verificação do Cumprimento da Legislação Ambiental.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2fbb4092-a5cb-44f0-935e-07337d0a5aca%2F8c70a409-e55b-4e34-9c06-b4962b15c8d7&filename=Ficha+de+Verifica%C3%A7%C3%A3o+do+Cumprimento+da+Legisla%C3%A7%C3%A3o+Ambiental.docx"
+},
+{
+"nome": "Orientação Técnica n.º1_2026_ADC.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F2fbb4092-a5cb-44f0-935e-07337d0a5aca%2Fc3e8e0e5-d892-4a7a-9296-21f4ec3eee62&filename=Orienta%C3%A7%C3%A3o+T%C3%A9cnica+n.%C2%BA1_2026_ADC.pdf"
+}
+],
+"dotacao": 11500000,
+"estado_api": 6,
+"fim": "2027-05-31",
+"fundos": [
+"FTJ"
+],
+"gid": 34383,
+"inicio": "2026-12-30",
+"marcas": [
+"ALENTEJO2030"
+],
+"objetivos": [
+"Fundo para uma Transição Justa"
+],
+"prioridades": [
+"Fundo Para Uma Transição Justa - Alentejo"
+],
+"programas": [
+"Programa Regional do Alentejo 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Mobilidade Sustentável (FTJ)"
+],
+"titulo": "Mobilidade Local Sustentável no Alentejo Litoral (FTJ)",
+"titulo_en": "Sustainable Local Mobility in the Alentejo Coast (FTJ)"
 },
 "CENTRO2030-2024-11": {
 "acoes": [
@@ -17655,7 +17831,7 @@
 "acoes": [
 "Igualdade de acesso a serviços de educação"
 ],
-"alterado": "2026-12-28",
+"alterado": "2026-12-30",
 "codigo": "NORTE2030-2024-5",
 "decisao_dias": 60,
 "documentos": [
@@ -17752,7 +17928,7 @@
 {
 "nome": "PIPSE_2024_Aviso_PIPSE_repub_dez2026.pdf",
 "tipo": "Aviso",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F03188e3d-9bc3-4794-8aa9-3502b4688877%2Fe44fbf24-f5bc-4c42-8b07-9ed92b2dc29c&filename=PIPSE_2024_Aviso_PIPSE_repub_dez2026.pdf"
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F03188e3d-9bc3-4794-8aa9-3502b4688877%2F96c2a50c-c6fc-4ea0-b04c-09db42d2c143&filename=PIPSE_2024_Aviso_PIPSE_repub_dez2026.pdf"
 }
 ],
 "dotacao": 53504562,
@@ -19823,7 +19999,7 @@
 "acoes": [
 "Apoios ao emprego (ESO4.1)"
 ],
-"alterado": "2026-11-26",
+"alterado": "2026-12-30",
 "codigo": "NORTE2030-2026-33",
 "decisao_dias": 60,
 "documentos": [
@@ -19853,9 +20029,9 @@
 "url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F288f7916-91f1-49a2-bfd6-b53550273ac4%2Ffa043b95-2f05-4e8d-9770-7eca1870ff12&filename=Aviso_Emprego+e+Empreendedorismo_Cooperativas_nov2026.pdf"
 },
 {
-"nome": "Anexo D.3 - Modelo Declaração complementar_Aviso 33_rev1.pdf",
+"nome": "Anexo D.3 - Modelo Declaração complementar_Aviso 33_rev1.docx",
 "tipo": "Anexo",
-"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F288f7916-91f1-49a2-bfd6-b53550273ac4%2F4d651f62-ae60-484d-a006-bb4a812d2bf0&filename=Anexo+D.3+-+Modelo+Declara%C3%A7%C3%A3o+complementar_Aviso+33_rev1.pdf"
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F288f7916-91f1-49a2-bfd6-b53550273ac4%2Fdb64809c-78ca-4ba4-b272-05413f803a37&filename=Anexo+D.3+-+Modelo+Declara%C3%A7%C3%A3o+complementar_Aviso+33_rev1.docx"
 }
 ],
 "dotacao": 3529411.77,
