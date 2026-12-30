@@ -2790,7 +2790,7 @@
 }
 ],
 "dotacao": 4000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEDER"
@@ -4297,7 +4297,7 @@
 }
 ],
 "dotacao": 340000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FSE+"
@@ -4437,7 +4437,7 @@
 }
 ],
 "dotacao": 204000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FSE+"
@@ -4596,7 +4596,7 @@
 }
 ],
 "dotacao": 500000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FSE+"
@@ -6022,6 +6022,53 @@
 ],
 "titulo": "Centros Nacionais de Apoio à Integração de Migrantes (CNAIM)",
 "titulo_en": "National Support Centres for the Integration of Migrants (CNAIM)"
+},
+"ALGARVE-2027-3": {
+"acoes": [
+"Aumentar a qualidade e diversificar a provisão de serviços"
+],
+"alterado": "2026-12-30",
+"codigo": "ALGARVE-2027-3",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "MAVI_ALGARVE-2027-3.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F06912598-96d2-4e28-82c2-cd385cc11e4b%2F5d9f955d-070c-4318-b480-61d92330737a&filename=MAVI_ALGARVE-2027-3.pdf"
+},
+{
+"nome": "Declaração de Compromisso_v28042026.docx",
+"tipo": "Doc. Complementar ao Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F06912598-96d2-4e28-82c2-cd385cc11e4b%2F305e5fd1-ae66-455f-b68c-16ec3eb6b188&filename=Declara%C3%A7%C3%A3o+de+Compromisso_v28042026.docx"
+}
+],
+"dotacao": 2400000,
+"estado_api": 6,
+"fim": "2027-02-26",
+"fundos": [
+"FSE+"
+],
+"gid": 34386,
+"inicio": "2027-01-04",
+"marcas": [
+"ALGARVE2030"
+],
+"objetivos": [
+"Acesso a serviços de qualidade"
+],
+"prioridades": [
+"Qualificações, Emprego e Inclusão - Algarve"
+],
+"programas": [
+"Programa Regional do Algarve 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Modelo de Apoio à Vida Independente (MAVI)"
+],
+"titulo": "Modelo de Apoio à Vida Independente (MAVI)",
+"titulo_en": "Independent Living Support Model (MAVI)"
 },
 "ALT2030-2024-27": {
 "acoes": [
@@ -12961,6 +13008,661 @@
 "titulo": "Sistema de Incentivos de Base Territorial para o Médio Tejo (FTJ)",
 "titulo_en": "Territorial-Based Incentive System for the Médio Tejo region (FTJ)"
 },
+"CENTRO2030-2026-30": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2026-30",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Correspondência CustosElegíveisAviso vs CategoriaCustosFormulário.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F60c711ea-8c68-421f-90f1-a3c6c71e906b%2Fa0c86555-dfcb-4430-ac48-8f59ea719cb9&filename=Correspond%C3%AAncia+CustosEleg%C3%ADveisAviso+vs+CategoriaCustosFormul%C3%A1rio.pdf"
+},
+{
+"nome": "DOC2_Modelo_Declaracao_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F60c711ea-8c68-421f-90f1-a3c6c71e906b%2F33709d52-8c94-47b6-a237-8563f31698e1&filename=DOC2_Modelo_Declaracao_Compromisso.docx"
+},
+{
+"nome": "DOC3_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F60c711ea-8c68-421f-90f1-a3c6c71e906b%2F071021bc-ddb0-46cf-9233-4982de452c1e&filename=DOC3_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC4a_Postos_Trabalho_Existentes.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F60c711ea-8c68-421f-90f1-a3c6c71e906b%2F76571965-5d94-4dee-aa50-11c8ffcf856c&filename=DOC4a_Postos_Trabalho_Existentes.xlsx"
+},
+{
+"nome": "DOC8_Modelo_Declaração_Princípio_DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F60c711ea-8c68-421f-90f1-a3c6c71e906b%2F3cbb50d0-97d0-4d16-8852-a221cfea06a1&filename=DOC8_Modelo_Declara%C3%A7%C3%A3o_Princ%C3%ADpio_DNSH.docx"
+},
+{
+"nome": "Centro2030-2026-30_SIBT_PROVERE_Inature.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F60c711ea-8c68-421f-90f1-a3c6c71e906b%2F162aeb97-0a43-4430-9384-ff0f8699bb80&filename=Centro2030-2026-30_SIBT_PROVERE_Inature.pdf"
+}
+],
+"dotacao": 1250000,
+"estado_api": 6,
+"fim": "2027-03-31",
+"fundos": [
+"FEDER"
+],
+"gid": 34387,
+"inicio": "2026-12-31",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Inovação e Competitividade"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Sistema de Incentivos de Base Territorial – EEC PROVERE Explore: iNature & Center Geoparks",
+"titulo_en": "Territory-Based Incentive System – EEC PROVERE Explore: iNature & Center Geoparks"
+},
+"CENTRO2030-2026-31": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2026-31",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Correspondência CustosElegíveisAviso vs CategoriaCustosFormulário.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F91d9926a-651a-4652-bf0c-a86881481ef9%2F6b0865a0-d14f-4d44-930b-06c4f77c0ed2&filename=Correspond%C3%AAncia+CustosEleg%C3%ADveisAviso+vs+CategoriaCustosFormul%C3%A1rio.pdf"
+},
+{
+"nome": "DOC2_Modelo_Declaracao_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F91d9926a-651a-4652-bf0c-a86881481ef9%2F23672b73-2c26-4277-a478-1a0d4a8cb1b9&filename=DOC2_Modelo_Declaracao_Compromisso.docx"
+},
+{
+"nome": "DOC3_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F91d9926a-651a-4652-bf0c-a86881481ef9%2F9dc70989-9200-4743-a48c-755682a85004&filename=DOC3_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC4a_Postos_Trabalho_Existentes.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F91d9926a-651a-4652-bf0c-a86881481ef9%2F2063e09a-f352-408d-906d-d010c12f42ec&filename=DOC4a_Postos_Trabalho_Existentes.xlsx"
+},
+{
+"nome": "DOC8_Modelo_Declaração_Princípio_DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F91d9926a-651a-4652-bf0c-a86881481ef9%2F6da1937f-6dc9-42c0-b101-2cb71b37d92b&filename=DOC8_Modelo_Declara%C3%A7%C3%A3o_Princ%C3%ADpio_DNSH.docx"
+},
+{
+"nome": "Centro2030-2026-31_SIBT_PROVERE_Montanha.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F91d9926a-651a-4652-bf0c-a86881481ef9%2F19c8e62f-550b-4352-9703-5b90e90cd9dc&filename=Centro2030-2026-31_SIBT_PROVERE_Montanha.pdf"
+}
+],
+"dotacao": 1250000,
+"estado_api": 6,
+"fim": "2027-03-31",
+"fundos": [
+"FEDER"
+],
+"gid": 34388,
+"inicio": "2026-12-31",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Inovação e Competitividade"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Sistema de Incentivos de Base Territorial – EEC PROVERE Aldeias de Montanha",
+"titulo_en": "Territory-Based Incentive System – EEC PROVERE Mountain Villages"
+},
+"CENTRO2030-2026-32": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2026-32",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Correspondência CustosElegíveisAviso vs CategoriaCustosFormulário.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F1be54312-9cca-48d2-84b8-11963c7d6178%2F8bdd9b19-b885-4f7d-a3a9-ede1d12a17e7&filename=Correspond%C3%AAncia+CustosEleg%C3%ADveisAviso+vs+CategoriaCustosFormul%C3%A1rio.pdf"
+},
+{
+"nome": "DOC2_Modelo_Declaracao_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F1be54312-9cca-48d2-84b8-11963c7d6178%2F557eb81f-8c07-42e0-8c6f-4f44efff4592&filename=DOC2_Modelo_Declaracao_Compromisso.docx"
+},
+{
+"nome": "DOC3_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F1be54312-9cca-48d2-84b8-11963c7d6178%2F1aebf3d4-514d-443b-bae6-070c542f1e77&filename=DOC3_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC4a_Postos_Trabalho_Existentes.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F1be54312-9cca-48d2-84b8-11963c7d6178%2F4e879fec-5bc2-4c23-88b1-c4241278152e&filename=DOC4a_Postos_Trabalho_Existentes.xlsx"
+},
+{
+"nome": "DOC8_Modelo_Declaração_Princípio_DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F1be54312-9cca-48d2-84b8-11963c7d6178%2F52ca7077-48a7-4458-8d27-cc97fd629b1e&filename=DOC8_Modelo_Declara%C3%A7%C3%A3o_Princ%C3%ADpio_DNSH.docx"
+},
+{
+"nome": "Centro2030-2026-32_SIBT_PROVERE_Náutica.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F1be54312-9cca-48d2-84b8-11963c7d6178%2F7340af60-07dc-4447-a13b-a358ac9db637&filename=Centro2030-2026-32_SIBT_PROVERE_N%C3%A1utica.pdf"
+}
+],
+"dotacao": 1000000,
+"estado_api": 6,
+"fim": "2027-03-31",
+"fundos": [
+"FEDER"
+],
+"gid": 34389,
+"inicio": "2026-12-31",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Inovação e Competitividade"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Sistema de Incentivos de Base Territorial – EEC PROVERE Náutica de Interior do Centro de Portugal",
+"titulo_en": "Territorial-Based Incentive System – EEC PROVERE Inland Nautical Center of Portugal"
+},
+"CENTRO2030-2026-33": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2026-33",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Correspondência CustosElegíveisAviso vs CategoriaCustosFormulário.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F7bf0cc59-f9a5-4053-89e9-40c1b1b15e4e%2F077b7a45-573c-45c9-9b02-cbac6a4ebabe&filename=Correspond%C3%AAncia+CustosEleg%C3%ADveisAviso+vs+CategoriaCustosFormul%C3%A1rio.pdf"
+},
+{
+"nome": "DOC2_Modelo_Declaracao_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F7bf0cc59-f9a5-4053-89e9-40c1b1b15e4e%2F9a684c42-c129-429a-8a90-a26866b05cc3&filename=DOC2_Modelo_Declaracao_Compromisso.docx"
+},
+{
+"nome": "DOC3_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F7bf0cc59-f9a5-4053-89e9-40c1b1b15e4e%2Fe9060075-67e3-427e-aeaa-70a68ba25d75&filename=DOC3_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC4a_Postos_Trabalho_Existentes.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F7bf0cc59-f9a5-4053-89e9-40c1b1b15e4e%2F780855fd-411e-4e98-b626-3e04bb40ff6e&filename=DOC4a_Postos_Trabalho_Existentes.xlsx"
+},
+{
+"nome": "DOC8_Modelo_Declaração_Princípio_DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F7bf0cc59-f9a5-4053-89e9-40c1b1b15e4e%2F18df2718-cf57-479d-a10d-adafdffef43a&filename=DOC8_Modelo_Declara%C3%A7%C3%A3o_Princ%C3%ADpio_DNSH.docx"
+},
+{
+"nome": "Centro2030-2026-33_SIBT_PROVERE_QUEIJOS.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F7bf0cc59-f9a5-4053-89e9-40c1b1b15e4e%2F47b047f6-ee80-4333-81d9-6edb72b00bb9&filename=Centro2030-2026-33_SIBT_PROVERE_QUEIJOS.pdf"
+}
+],
+"dotacao": 1250000,
+"estado_api": 6,
+"fim": "2027-03-31",
+"fundos": [
+"FEDER"
+],
+"gid": 34390,
+"inicio": "2026-12-31",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Inovação e Competitividade"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Sistema de Incentivos de Base Territorial – EEC PROVERE Queijos do Centro de Portugal",
+"titulo_en": "Sistema de Incentivos de Base Territorial – EEC PROVERE Queijos"
+},
+"CENTRO2030-2026-34": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2026-34",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Correspondência CustosElegíveisAviso vs CategoriaCustosFormulário.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc7101dff-e4c6-43d1-90d6-c5828c6eb33d%2Fe48e5fb3-df6c-4c2d-a45c-293fd1925444&filename=Correspond%C3%AAncia+CustosEleg%C3%ADveisAviso+vs+CategoriaCustosFormul%C3%A1rio.pdf"
+},
+{
+"nome": "DOC2_Modelo_Declaracao_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc7101dff-e4c6-43d1-90d6-c5828c6eb33d%2F254ed8c5-ed0c-4a38-9cef-58574fa701f8&filename=DOC2_Modelo_Declaracao_Compromisso.docx"
+},
+{
+"nome": "DOC3_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc7101dff-e4c6-43d1-90d6-c5828c6eb33d%2F8366978f-7215-4b7f-9d33-bbe65ec5c7d4&filename=DOC3_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC4a_Postos_Trabalho_Existentes.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc7101dff-e4c6-43d1-90d6-c5828c6eb33d%2F32d74e99-55d7-4b09-a2a1-bd9c4a9e9a33&filename=DOC4a_Postos_Trabalho_Existentes.xlsx"
+},
+{
+"nome": "DOC8_Modelo_Declaração_Princípio_DNSH.docx",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2Fc7101dff-e4c6-43d1-90d6-c5828c6eb33d%2F8a189876-1f96-4cb4-a777-baed96876412&filename=DOC8_Modelo_Declara%C3%A7%C3%A3o_Princ%C3%ADpio_DNSH.docx"
+},
+{
+"nome": "Centro2030-2026-34_SIBT_PROVERE_ROMANO.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2Fc7101dff-e4c6-43d1-90d6-c5828c6eb33d%2F8e86a283-982a-4475-88ad-69836c587286&filename=Centro2030-2026-34_SIBT_PROVERE_ROMANO.pdf"
+}
+],
+"dotacao": 1000000,
+"estado_api": 6,
+"fim": "2027-03-31",
+"fundos": [
+"FEDER"
+],
+"gid": 34391,
+"inicio": "2026-12-31",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Inovação e Competitividade"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Sistema de Incentivos de Base Territorial – EEC PROVERE Portugal Romano",
+"titulo_en": "Sistema de Incentivos de Base Territorial – EEC PROVERE Portugal Romano"
+},
+"CENTRO2030-2026-35": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2026-35",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Correspondência CustosElegíveisAviso vs CategoriaCustosFormulário.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F11686ac4-c37f-4603-aea5-cf072a1b9304%2F550a1eff-577a-4fd0-9313-20a8bf7db89c&filename=Correspond%C3%AAncia+CustosEleg%C3%ADveisAviso+vs+CategoriaCustosFormul%C3%A1rio.pdf"
+},
+{
+"nome": "DOC2_Modelo_Declaracao_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F11686ac4-c37f-4603-aea5-cf072a1b9304%2Fa00cbd30-febd-4357-84c9-cd1d81b61ba1&filename=DOC2_Modelo_Declaracao_Compromisso.docx"
+},
+{
+"nome": "DOC3_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F11686ac4-c37f-4603-aea5-cf072a1b9304%2F1e823262-6f92-43bb-8c98-e150ce13d7cd&filename=DOC3_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC4a_Postos_Trabalho_Existentes.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F11686ac4-c37f-4603-aea5-cf072a1b9304%2F5b283368-3c58-4535-aa0c-a24103b54671&filename=DOC4a_Postos_Trabalho_Existentes.xlsx"
+},
+{
+"nome": "DOC8_Modelo_Declaração_Princípio_DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F11686ac4-c37f-4603-aea5-cf072a1b9304%2F8d49ce3e-7905-4d31-9862-48d308a11687&filename=DOC8_Modelo_Declara%C3%A7%C3%A3o_Princ%C3%ADpio_DNSH.docx"
+},
+{
+"nome": "Centro2030-2026-35_SIBT_PROVERE_Termas.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F11686ac4-c37f-4603-aea5-cf072a1b9304%2Faa6afe25-488a-4254-b684-627108868879&filename=Centro2030-2026-35_SIBT_PROVERE_Termas.pdf"
+}
+],
+"dotacao": 1000000,
+"estado_api": 6,
+"fim": "2027-03-31",
+"fundos": [
+"FEDER"
+],
+"gid": 34392,
+"inicio": "2026-12-31",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Inovação e Competitividade"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Sistema de Incentivos de Base Territorial – EEC PROVERE Agenda para a Valorização dos Territórios Termais do Centro",
+"titulo_en": "Territory-Based Incentive System – EEC PROVERE Agenda for the Valorization of Thermal Territories in the Central Region"
+},
+"CENTRO2030-2026-36": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2026-36",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Correspondência CustosElegíveisAviso vs CategoriaCustosFormulário.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F09818a8e-50f3-4f10-ac69-b0734de46c20%2F6180b76c-2af0-4c8b-b207-8454fd774b10&filename=Correspond%C3%AAncia+CustosEleg%C3%ADveisAviso+vs+CategoriaCustosFormul%C3%A1rio.pdf"
+},
+{
+"nome": "DOC2_Modelo_Declaracao_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F09818a8e-50f3-4f10-ac69-b0734de46c20%2F6473b30b-e37d-42a9-85c5-1e242b1a9f18&filename=DOC2_Modelo_Declaracao_Compromisso.docx"
+},
+{
+"nome": "DOC3_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F09818a8e-50f3-4f10-ac69-b0734de46c20%2Fa361aa64-5ef0-4dd9-90f1-9453970132cf&filename=DOC3_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC4a_Postos_Trabalho_Existentes.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F09818a8e-50f3-4f10-ac69-b0734de46c20%2F83f7551f-0961-4662-87a0-26ece2630182&filename=DOC4a_Postos_Trabalho_Existentes.xlsx"
+},
+{
+"nome": "DOC8_Modelo_Declaração_Princípio_DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F09818a8e-50f3-4f10-ac69-b0734de46c20%2F10160c6b-bd18-44d3-a931-1bb2f6a24971&filename=DOC8_Modelo_Declara%C3%A7%C3%A3o_Princ%C3%ADpio_DNSH.docx"
+},
+{
+"nome": "Centro2030-2026-36_SIBT_PROVERE_Vinhos.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F09818a8e-50f3-4f10-ac69-b0734de46c20%2Fcc9835c1-c964-45e8-95b9-e7c8b6b1ae07&filename=Centro2030-2026-36_SIBT_PROVERE_Vinhos.pdf"
+}
+],
+"dotacao": 1250000,
+"estado_api": 6,
+"fim": "2027-03-31",
+"fundos": [
+"FEDER"
+],
+"gid": 34393,
+"inicio": "2026-12-31",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Inovação e Competitividade"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Sistema de Incentivos de Base Territorial – EEC PROVERE Fileira dos Vinhos das Regiões Vitivinícolas da Região Centro",
+"titulo_en": "Territory-Based Incentive System – EEC PROVERE: Wine Sector in the Wine-Producing Regions of the Central Region"
+},
+"CENTRO2030-2026-37": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2026-37",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Correspondência CustosElegíveisAviso vs CategoriaCustosFormulário.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F48b1a2bf-fb4e-4cb3-a467-8780fae568f6%2F7e1e3de4-d446-4f5d-a3c2-2d0fb879af17&filename=Correspond%C3%AAncia+CustosEleg%C3%ADveisAviso+vs+CategoriaCustosFormul%C3%A1rio.pdf"
+},
+{
+"nome": "DOC2_Modelo_Declaracao_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F48b1a2bf-fb4e-4cb3-a467-8780fae568f6%2F02476992-7471-42fe-ad46-5fcd26710d6d&filename=DOC2_Modelo_Declaracao_Compromisso.docx"
+},
+{
+"nome": "DOC3_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F48b1a2bf-fb4e-4cb3-a467-8780fae568f6%2Fbaec2e21-b1db-4415-a943-7c0af8c9bd8d&filename=DOC3_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC4a_Postos_Trabalho_Existentes.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F48b1a2bf-fb4e-4cb3-a467-8780fae568f6%2Faf126824-6267-4eb9-8b6f-b00cba90ec20&filename=DOC4a_Postos_Trabalho_Existentes.xlsx"
+},
+{
+"nome": "DOC8_Modelo_Declaração_Princípio_DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F48b1a2bf-fb4e-4cb3-a467-8780fae568f6%2Fa1a68ab0-4ba7-463d-a5e3-43a62d3c780e&filename=DOC8_Modelo_Declara%C3%A7%C3%A3o_Princ%C3%ADpio_DNSH.docx"
+},
+{
+"nome": "Centro2030-2026-37_SIBT_PROVERE_XISTO.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F48b1a2bf-fb4e-4cb3-a467-8780fae568f6%2Fd6651131-97c3-4945-bc6f-84ae3e2b1304&filename=Centro2030-2026-37_SIBT_PROVERE_XISTO.pdf"
+}
+],
+"dotacao": 500000,
+"estado_api": 6,
+"fim": "2027-03-31",
+"fundos": [
+"FEDER"
+],
+"gid": 34394,
+"inicio": "2026-12-31",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Inovação e Competitividade"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Sistema de Incentivos de Base Territorial – EEC PROVERE Aldeias do Xisto",
+"titulo_en": "Territory-Based Incentive System – EEC PROVERE Schist Villages (Aldeias do Xisto)"
+},
+"CENTRO2030-2026-38": {
+"acoes": [
+"Investimento empresarial produtivo (RSO1.3)"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2026-38",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "Correspondência CustosElegíveisAviso vs CategoriaCustosFormulário.pdf",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F78b0b3a5-fdbb-4c10-8fda-f3cf31e7e0c4%2F1db710b1-1979-43da-8d6b-c905deba0660&filename=Correspond%C3%AAncia+CustosEleg%C3%ADveisAviso+vs+CategoriaCustosFormul%C3%A1rio.pdf"
+},
+{
+"nome": "DOC2_Modelo_Declaracao_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F78b0b3a5-fdbb-4c10-8fda-f3cf31e7e0c4%2Fdda035a5-c668-4ea7-b863-307932ad0372&filename=DOC2_Modelo_Declaracao_Compromisso.docx"
+},
+{
+"nome": "DOC3_Mapa_Investimentos.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F78b0b3a5-fdbb-4c10-8fda-f3cf31e7e0c4%2Ff5185406-53bb-4a3b-b445-7c49a6ac71bb&filename=DOC3_Mapa_Investimentos.xlsx"
+},
+{
+"nome": "DOC4a_Postos_Trabalho_Existentes.xlsx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F78b0b3a5-fdbb-4c10-8fda-f3cf31e7e0c4%2Fff4c221f-4faf-4514-9e1b-e9a5bd24475a&filename=DOC4a_Postos_Trabalho_Existentes.xlsx"
+},
+{
+"nome": "DOC8_Modelo_Declaração_Princípio_DNSH.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F11%2F78b0b3a5-fdbb-4c10-8fda-f3cf31e7e0c4%2F80a448eb-325b-4509-92e9-cf52d0afbd85&filename=DOC8_Modelo_Declara%C3%A7%C3%A3o_Princ%C3%ADpio_DNSH.docx"
+},
+{
+"nome": "Centro2030-2026-38_SIBT_PROVERE_HISTÓRICAS.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F78b0b3a5-fdbb-4c10-8fda-f3cf31e7e0c4%2F7a28aaef-fcfe-4449-b46f-8bc5bfc4f6d4&filename=Centro2030-2026-38_SIBT_PROVERE_HIST%C3%93RICAS.pdf"
+}
+],
+"dotacao": 1500000,
+"estado_api": 6,
+"fim": "2027-03-31",
+"fundos": [
+"FEDER"
+],
+"gid": 34395,
+"inicio": "2026-12-31",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Crescimento e competitividade das PMEs"
+],
+"prioridades": [
+"Inovação e Competitividade"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Criação, expansão ou modernização de micro e pequenas empresas (SI)"
+],
+"titulo": "Sistema de Incentivos de Base Territorial – EEC PROVERE Rede Aldeias Históricas de Portugal",
+"titulo_en": "Territory-Based Incentive System – EEC PROVERE: Historic Villages of Portugal Network"
+},
+"CENTRO2030-2027-1": {
+"acoes": [
+"Instalação de redes de banda larga"
+],
+"alterado": "2026-12-30",
+"codigo": "CENTRO2030-2027-1",
+"decisao_dias": 60,
+"documentos": [
+{
+"nome": "DOC2_Modelo_Declaração_Compromisso.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F18b60b45-49bf-480d-aa6e-64df687dea8a%2Fcd7230b9-0b7f-4c20-9a4a-1a2a0db94b7d&filename=DOC2_Modelo_Declara%C3%A7%C3%A3o_Compromisso.docx"
+},
+{
+"nome": "DOC3_Modelo_Declaração_DSNH_MetasClimáticas.docx",
+"tipo": "Anexo",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F18b60b45-49bf-480d-aa6e-64df687dea8a%2Fba125bcb-0ff3-433a-95e1-f366a11d7c7c&filename=DOC3_Modelo_Declara%C3%A7%C3%A3o_DSNH_MetasClim%C3%A1ticas.docx"
+},
+{
+"nome": "AAC_Centro2030_2027-1.pdf",
+"tipo": "Aviso",
+"url": "https://portugal2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F12%2F18b60b45-49bf-480d-aa6e-64df687dea8a%2Fd15592ad-ec24-4812-8fdd-5544eef3c6f4&filename=AAC_Centro2030_2027-1.pdf"
+}
+],
+"dotacao": 8061976.56,
+"estado_api": 6,
+"fim": "2027-03-05",
+"fundos": [
+"FEDER"
+],
+"gid": 34396,
+"inicio": "2027-01-07",
+"marcas": [
+"CENTRO2030"
+],
+"objetivos": [
+"Conectividade digital"
+],
+"prioridades": [
+"Conetividade Digital - Centro"
+],
+"programas": [
+"Programa Regional do Centro 2021-2027"
+],
+"publicado": "2026-12-30",
+"territorial": null,
+"tipologias": [
+"Instalação de redes de banda larga"
+],
+"titulo": "Instalação de redes de banda larga",
+"titulo_en": "Broadband network installation"
+},
 "COMPETE2030-2026-10": {
 "acoes": [
 "Promoção do emprego qualificado"
@@ -15256,7 +15958,7 @@
 }
 ],
 "dotacao": 664257.14,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEAMPA"
@@ -15435,7 +16137,7 @@
 }
 ],
 "dotacao": 913760.87,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEAMPA"
@@ -15489,7 +16191,7 @@
 }
 ],
 "dotacao": 1075166.5,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEAMPA"
@@ -15713,7 +16415,7 @@
 }
 ],
 "dotacao": 309535.1,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEAMPA"
@@ -15762,7 +16464,7 @@
 }
 ],
 "dotacao": 3000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEAMPA"
@@ -15804,7 +16506,7 @@
 }
 ],
 "dotacao": 218214.29,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEAMPA"
@@ -15963,7 +16665,7 @@
 }
 ],
 "dotacao": 2142857.14,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEAMPA"
@@ -16111,7 +16813,7 @@
 }
 ],
 "dotacao": 165000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEDER"
@@ -19206,7 +19908,7 @@
 }
 ],
 "dotacao": 2000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FSE+"
@@ -19968,7 +20670,7 @@
 }
 ],
 "dotacao": 1000000,
-"estado_api": 7,
+"estado_api": 8,
 "fim": "2026-12-30",
 "fundos": [
 "FEDER"
