@@ -1,10 +1,10 @@
 {
  "stats": {
-  "updated": "2026-12-31T13:00:29+00:00",
-  "open": 339,
+  "updated": "2026-12-31T20:06:35+00:00",
+  "open": 338,
   "forthcoming": 230,
-  "total": 569,
-  "closingIn30Days": 77,
+  "total": 568,
+  "closingIn30Days": 76,
   "programmes": 24,
   "source": "European Commission – Funding & Tenders Portal (SEDIA search API)"
  },
@@ -38,13 +38,6 @@
    "budget": 980774
   },
   {
-   "id": "BIOECONOMY GIANTS-46908840",
-   "title": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
-   "deadline": "2026-12-31",
-   "programme": "HORIZON",
-   "budget": 280000
-  },
-  {
    "id": "SUSA-46214053",
    "title": "METU Internships Offer",
    "deadline": "2027-01-03",
@@ -64,6 +57,13 @@
    "deadline": "2027-01-03",
    "programme": "HORIZON",
    "budget": 7000000
+  },
+  {
+   "id": "HORIZON-EIE-2027-02-CONNECT-01",
+   "title": "European Startup and Scaleup Hubs pilot",
+   "deadline": "2027-01-05",
+   "programme": "HORIZON",
+   "budget": 40000000
   }
  ],
  "calls": [
@@ -106,16 +106,6 @@
    "kind": "cascade",
    "budget": 980774,
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/13381"
-  },
-  {
-   "id": "BIOECONOMY GIANTS-46908840",
-   "title": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
-   "status": "open",
-   "deadline": "2026-12-31",
-   "programme": "HORIZON",
-   "kind": "cascade",
-   "budget": 280000,
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/16861"
   },
   {
    "id": "SUSA-46214053",
@@ -5759,7 +5749,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-31T13:29:39+00:00",
+  "updated": "2026-12-31T15:30:55+00:00",
   "total": 36321,
   "eu": 239,
   "ted": 36082,
@@ -5818,7 +5808,7 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-31T13:38:02+00:00",
+  "updated": "2026-12-31T15:39:09+00:00",
   "total": 6960,
   "levels": {
    "nacional": 1601,
@@ -6049,7 +6039,7 @@
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-31T13:39:10+00:00",
+  "updated": "2026-12-31T15:39:40+00:00",
   "total": 2879,
   "levels": {
    "nacional": 227,
@@ -6352,7 +6342,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-31T13:39:34+00:00",
+  "updated": "2026-12-31T15:39:57+00:00",
   "total": 956,
   "levels": {
    "nacional": 467,
@@ -6505,16 +6495,16 @@
    "title": "EU calls closing before the end of the year",
    "short": "Closing this year",
    "old": "/calls/calls-2026",
-   "count": 5,
-   "open": 5
+   "count": 4,
+   "open": 4
   },
   {
    "slug": "cascade-funding",
    "title": "Cascade funding (FSTP) open calls",
    "short": "Cascade funding",
    "old": "/calls/cascade-funding",
-   "count": 94,
-   "open": 91
+   "count": 93,
+   "open": 90
   },
   {
    "slug": "health",
