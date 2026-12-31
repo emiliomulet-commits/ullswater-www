@@ -5759,7 +5759,7 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-30T15:24:37+00:00",
+  "updated": "2026-12-30T21:42:46+00:00",
   "total": 35921,
   "eu": 238,
   "ted": 35683,
@@ -5818,84 +5818,84 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-30T15:33:31+00:00",
-  "total": 6720,
+  "updated": "2026-12-30T21:50:58+00:00",
+  "total": 7115,
   "levels": {
-   "nacional": 1568,
-   "autonomico": 1541,
-   "diputacion": 338,
-   "comarca": 91,
-   "ayuntamiento": 2677,
-   "otros": 505
+   "nacional": 1644,
+   "autonomico": 1599,
+   "diputacion": 385,
+   "comarca": 94,
+   "ayuntamiento": 2881,
+   "otros": 512
   },
-  "closingIn7Days": 1270,
-  "closingIn30Days": 6178,
+  "closingIn7Days": 1263,
+  "closingIn30Days": 6506,
   "regions": {
-   "Andalucía": 988,
-   "Aragón": 169,
-   "Asturias": 129,
-   "Canarias": 269,
-   "Cantabria": 94,
-   "Castilla y León": 286,
-   "Castilla-La Mancha": 176,
+   "Andalucía": 1062,
+   "Aragón": 185,
+   "Asturias": 146,
+   "Canarias": 295,
+   "Cantabria": 102,
+   "Castilla y León": 312,
+   "Castilla-La Mancha": 192,
    "Cataluña": 700,
-   "Ceuta": 8,
-   "Comunidad de Madrid": 465,
-   "Comunitat Valenciana": 504,
-   "Extremadura": 207,
-   "Galicia": 260,
-   "Illes Balears": 133,
-   "La Rioja": 48,
-   "Melilla": 11,
+   "Ceuta": 9,
+   "Comunidad de Madrid": 481,
+   "Comunitat Valenciana": 550,
+   "Extremadura": 230,
+   "Galicia": 284,
+   "Illes Balears": 145,
+   "La Rioja": 53,
+   "Melilla": 12,
    "Navarra": 125,
    "País Vasco": 403,
-   "Región de Murcia": 177
+   "Región de Murcia": 185
   },
   "regionLevels": {
    "Andalucía": {
-    "autonomico": 233,
-    "ayuntamiento": 589,
-    "diputacion": 76,
-    "otros": 85,
-    "comarca": 5
+    "autonomico": 234,
+    "ayuntamiento": 640,
+    "diputacion": 94,
+    "otros": 87,
+    "comarca": 7
    },
    "Aragón": {
     "diputacion": 8,
-    "ayuntamiento": 89,
-    "autonomico": 52,
+    "ayuntamiento": 96,
+    "autonomico": 59,
     "comarca": 10,
-    "otros": 10
+    "otros": 12
    },
    "Asturias": {
-    "ayuntamiento": 75,
-    "autonomico": 48,
-    "comarca": 2,
-    "otros": 4
+    "ayuntamiento": 85,
+    "autonomico": 53,
+    "comarca": 3,
+    "otros": 5
    },
    "Canarias": {
-    "ayuntamiento": 124,
-    "autonomico": 71,
-    "diputacion": 58,
-    "otros": 15,
+    "ayuntamiento": 138,
+    "autonomico": 76,
+    "diputacion": 64,
+    "otros": 16,
     "comarca": 1
    },
    "Cantabria": {
-    "ayuntamiento": 56,
-    "autonomico": 31,
+    "ayuntamiento": 62,
+    "autonomico": 33,
     "otros": 6,
     "comarca": 1
    },
    "Castilla y León": {
-    "ayuntamiento": 163,
+    "ayuntamiento": 179,
     "otros": 28,
-    "autonomico": 57,
-    "diputacion": 34,
+    "autonomico": 63,
+    "diputacion": 38,
     "comarca": 4
    },
    "Castilla-La Mancha": {
-    "ayuntamiento": 124,
-    "autonomico": 19,
-    "diputacion": 29,
+    "ayuntamiento": 135,
+    "autonomico": 20,
+    "diputacion": 33,
     "otros": 3,
     "comarca": 1
    },
@@ -5907,50 +5907,50 @@
     "diputacion": 15
    },
    "Ceuta": {
-    "autonomico": 8
+    "autonomico": 9
    },
    "Comunidad de Madrid": {
-    "ayuntamiento": 214,
-    "autonomico": 228,
+    "ayuntamiento": 227,
+    "autonomico": 231,
     "otros": 14,
     "comarca": 9
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 315,
-    "autonomico": 93,
+    "ayuntamiento": 350,
+    "autonomico": 97,
     "comarca": 4,
-    "otros": 50,
-    "diputacion": 42
+    "otros": 51,
+    "diputacion": 48
    },
    "Extremadura": {
     "diputacion": 20,
-    "ayuntamiento": 85,
-    "autonomico": 100,
+    "ayuntamiento": 94,
+    "autonomico": 114,
     "comarca": 1,
     "otros": 1
    },
    "Galicia": {
-    "ayuntamiento": 146,
+    "ayuntamiento": 163,
     "comarca": 1,
     "autonomico": 50,
-    "diputacion": 21,
+    "diputacion": 28,
     "otros": 42
    },
    "Illes Balears": {
-    "ayuntamiento": 67,
-    "diputacion": 15,
-    "autonomico": 38,
+    "ayuntamiento": 71,
+    "diputacion": 17,
+    "autonomico": 44,
     "otros": 12,
     "comarca": 1
    },
    "La Rioja": {
-    "ayuntamiento": 26,
+    "ayuntamiento": 31,
     "autonomico": 14,
     "otros": 7,
     "comarca": 1
    },
    "Melilla": {
-    "autonomico": 10,
+    "autonomico": 11,
     "otros": 1
    },
    "Navarra": {
@@ -5966,91 +5966,91 @@
     "comarca": 6
    },
    "Región de Murcia": {
-    "autonomico": 83,
-    "ayuntamiento": 70,
+    "autonomico": 85,
+    "ayuntamiento": 76,
     "comarca": 24
    }
   },
   "provinces": {
-   "A Coruña": 94,
-   "Albacete": 34,
-   "Alicante": 153,
-   "Almería": 68,
-   "Asturias": 152,
-   "Badajoz": 148,
-   "Barcelona": 108,
+   "A Coruña": 105,
+   "Albacete": 35,
+   "Alicante": 167,
+   "Almería": 76,
+   "Asturias": 169,
+   "Badajoz": 167,
+   "Barcelona": 110,
    "Bizkaia": 13,
-   "Burgos": 73,
-   "Cantabria": 116,
-   "Castellón": 71,
-   "Ceuta": 19,
-   "Ciudad Real": 46,
-   "Cuenca": 33,
-   "Cáceres": 61,
-   "Cádiz": 157,
-   "Córdoba": 92,
+   "Burgos": 80,
+   "Cantabria": 125,
+   "Castellón": 84,
+   "Ceuta": 22,
+   "Ciudad Real": 47,
+   "Cuenca": 38,
+   "Cáceres": 65,
+   "Cádiz": 164,
+   "Córdoba": 98,
    "Gipuzkoa": 4,
    "Girona": 1,
-   "Granada": 74,
-   "Guadalajara": 29,
-   "Huelva": 50,
-   "Huesca": 36,
-   "Illes Balears": 162,
-   "Jaén": 69,
-   "La Rioja": 27,
-   "Las Palmas": 166,
-   "León": 50,
+   "Granada": 78,
+   "Guadalajara": 33,
+   "Huelva": 53,
+   "Huesca": 39,
+   "Illes Balears": 174,
+   "Jaén": 74,
+   "La Rioja": 32,
+   "Las Palmas": 179,
+   "León": 53,
    "Lleida": 2,
-   "Lugo": 20,
-   "Madrid": 1362,
-   "Melilla": 14,
-   "Murcia": 197,
-   "Málaga": 129,
+   "Lugo": 27,
+   "Madrid": 1432,
+   "Melilla": 15,
+   "Murcia": 205,
+   "Málaga": 145,
    "Navarra": 5,
-   "Ourense": 16,
-   "Palencia": 11,
-   "Pontevedra": 59,
-   "Salamanca": 42,
-   "Santa Cruz de Tenerife": 133,
-   "Segovia": 12,
-   "Sevilla": 232,
-   "Soria": 20,
+   "Ourense": 18,
+   "Palencia": 13,
+   "Pontevedra": 63,
+   "Salamanca": 45,
+   "Santa Cruz de Tenerife": 148,
+   "Segovia": 13,
+   "Sevilla": 263,
+   "Soria": 22,
    "Tarragona": 7,
-   "Teruel": 22,
-   "Toledo": 60,
-   "Valencia": 312,
-   "Valladolid": 91,
-   "Zamora": 10,
-   "Zaragoza": 157,
-   "Ávila": 14
+   "Teruel": 23,
+   "Toledo": 68,
+   "Valencia": 333,
+   "Valladolid": 103,
+   "Zamora": 9,
+   "Zaragoza": 169,
+   "Ávila": 15
   },
   "nature": {
-   "works": 1643,
-   "services": 3167,
-   "supplies": 1721,
-   "other": 189
+   "works": 1771,
+   "services": 3342,
+   "supplies": 1801,
+   "other": 201
   },
   "funds": {
-   "none": 6327,
-   "eu": 364,
-   "ngeu": 29
+   "none": 6698,
+   "eu": 387,
+   "ngeu": 30
   },
   "award": {
-   "price": 938,
-   "quality": 3922,
-   "unknown": 1860
+   "price": 1004,
+   "quality": 4244,
+   "unknown": 1867
   },
-  "splitIntoLots": 1212,
-  "concessions": 101,
+  "splitIntoLots": 1271,
+  "concessions": 104,
   "duplicatesDropped": 0,
   "newestEntry": {
-   "placsp": "2026-12-29T20:06:01.636+01:00",
+   "placsp": "2026-12-30T19:55:20.215+01:00",
    "agregadas": "2026-12-30T02:00:10.317+01:00"
   },
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-30T15:36:47+00:00",
+  "updated": "2026-12-30T21:52:02+00:00",
   "total": 2769,
   "levels": {
    "nacional": 223,
@@ -6353,7 +6353,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-30T15:37:04+00:00",
+  "updated": "2026-12-30T21:52:18+00:00",
   "total": 969,
   "levels": {
    "nacional": 484,
@@ -6608,6 +6608,36 @@
  ],
  "news": [
   {
+   "title": "CDTI closes NEOTEC, Cervera and Misiones 2026 with €259m in grants",
+   "url": "https://news.ullswaterinvestments.com/2026/12/cdti-2026-neotec-cervera-misiones-259-million-dual-use/",
+   "summary": "CDTI's final resolutions fund 191 R&D projects across three instruments, with 57% of the grants going to dual-use and security and defence projects.",
+   "category": "Spain",
+   "date": "2026-12-30",
+   "title_es": "El CDTI cierra NEOTEC, Cervera y Misiones 2026 con 259 millones",
+   "summary_es": "Las resoluciones definitivas del CDTI financian 191 proyectos de I+D en tres instrumentos, con el 57 % de las ayudas para proyectos duales y de seguridad y defensa.",
+   "category_es": "España"
+  },
+  {
+   "title": "Basque Hazitek 2027 opens €137m for industrial R&D from 4 January",
+   "url": "https://news.ullswaterinvestments.com/2026/12/basque-hazitek-2027-137-million-industrial-rd/",
+   "summary": "SPRI's Hazitek 2027 offers Basque SMEs, large firms and business associations €137m in grants of up to 50%, with applications from 4 January to 25 February 2027.",
+   "category": "Spain",
+   "date": "2026-12-30",
+   "title_es": "Hazitek 2027 abre 137 millones para I+D industrial vasca el 4 de enero",
+   "summary_es": "Hazitek 2027 de SPRI ofrece a pymes, grandes empresas y asociaciones empresariales vascas 137 millones en ayudas de hasta el 50 %, con solicitudes del 4 de enero al 25 de febrero de 2027.",
+   "category_es": "España"
+  },
+  {
+   "title": "Ports 4.0 opens €11.25m call for pre-commercial port innovation",
+   "url": "https://news.ullswaterinvestments.com/2026/12/ports-4-0-2026-pre-commercial-call-11-25-million/",
+   "summary": "Puertos del Estado's new Ports 4.0 call funds up to 60% of innovation costs, capped at €1m per project, for TRL 3–6 port and logistics solutions until 29 March 2027.",
+   "category": "Spain",
+   "date": "2026-12-29",
+   "title_es": "Ports 4.0 abre 11,25 millones para innovación portuaria precomercial",
+   "summary_es": "La nueva convocatoria Ports 4.0 de Puertos del Estado financia hasta el 60 % de los costes de innovación, con un máximo de 1 millón por proyecto, para soluciones portuarias y logísticas de TRL 3–6 hasta el 29 de marzo de 2027.",
+   "category_es": "España"
+  },
+  {
    "title": "Galicia opens €5m Igape aid for AI-based industrial innovation",
    "url": "https://news.ullswaterinvestments.com/2026/12/galicia-igape-5-million-ai-industrial-innovation-2027-2028/",
    "summary": "Igape's Innovación Galicia call (IG407A) backs AI product, process and service innovation by industrial SMEs and large firms, with applications from 21 January 2027.",
@@ -6696,36 +6726,6 @@
    "title_es": "Luz verde a la convocatoria AES 2027 del ISCIII: hasta 206,8 millones",
    "summary_es": "El Consejo de Ministros ha autorizado al Instituto de Salud Carlos III a lanzar la convocatoria 2027 de la Acción Estratégica en Salud, con un máximo de 206.814.440 euros.",
    "category_es": "Salud y datos sanitarios"
-  },
-  {
-   "title": "EDIP awards €61.2m to first five common defence procurement projects",
-   "url": "https://news.ullswaterinvestments.com/2026/12/edip-common-procurement-61-million-five-projects/",
-   "summary": "The first EDIP Common Procurement Action call funds five projects on counter-drone systems and munitions, while a second €150 million call stays open until 16 February 2027.",
-   "category": "EIC, Defence & Equity",
-   "date": "2026-12-21",
-   "title_es": "EDIP concede 61,2 millones a los cinco primeros proyectos de compra conjunta",
-   "summary_es": "La primera convocatoria de la Acción de Adquisición Común de EDIP financia cinco proyectos de sistemas antidrones y munición, y una segunda de 150 millones sigue abierta hasta el 16 de febrero de 2027.",
-   "category_es": "EIC, defensa y capital"
-  },
-  {
-   "title": "LIFE programme draws a record 1,430 applications in 2026",
-   "url": "https://news.ullswaterinvestments.com/2026/12/life-2026-record-1430-applications/",
-   "summary": "CINEA's review of the year shows LIFE applications up 30% on 2025, after more than €390 million went to 135 new projects from the 2025 calls.",
-   "category": "Climate & Energy",
-   "date": "2026-12-18",
-   "title_es": "El programa LIFE recibe un récord de 1.430 solicitudes en 2026",
-   "summary_es": "El balance anual de CINEA muestra un aumento del 30 % de las solicitudes a LIFE frente a 2025, tras adjudicarse más de 390 millones de euros a 135 nuevos proyectos.",
-   "category_es": "Clima y energía"
-  },
-  {
-   "title": "SAFE second round: €12.7bn tentatively allocated to ten countries",
-   "url": "https://news.ullswaterinvestments.com/2026/12/safe-second-call-12-7-billion-ten-member-states/",
-   "summary": "The Commission has set out how almost €12.7 billion in SAFE defence loans could be shared among ten Member States, with national plans due by 15 February 2027.",
-   "category": "EIC, Defence & Equity",
-   "date": "2026-12-17",
-   "title_es": "Segunda ronda de SAFE: 12.700 millones asignados a diez países",
-   "summary_es": "La Comisión ha presentado cómo se repartirían casi 12.700 millones de euros en préstamos de defensa SAFE entre diez Estados miembros, con planes nacionales antes del 15 de febrero de 2027.",
-   "category_es": "EIC, defensa y capital"
   }
  ],
  "events": [

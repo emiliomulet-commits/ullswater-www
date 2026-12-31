@@ -13012,7 +13012,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-30",
+"alterado": "2026-12-31",
 "codigo": "CENTRO2030-2026-30",
 "decisao_dias": 60,
 "documentos": [
@@ -13048,7 +13048,7 @@
 }
 ],
 "dotacao": 1250000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -13079,7 +13079,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-30",
+"alterado": "2026-12-31",
 "codigo": "CENTRO2030-2026-31",
 "decisao_dias": 60,
 "documentos": [
@@ -13115,7 +13115,7 @@
 }
 ],
 "dotacao": 1250000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -13146,7 +13146,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-30",
+"alterado": "2026-12-31",
 "codigo": "CENTRO2030-2026-32",
 "decisao_dias": 60,
 "documentos": [
@@ -13182,7 +13182,7 @@
 }
 ],
 "dotacao": 1000000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -13213,7 +13213,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-30",
+"alterado": "2026-12-31",
 "codigo": "CENTRO2030-2026-33",
 "decisao_dias": 60,
 "documentos": [
@@ -13249,7 +13249,7 @@
 }
 ],
 "dotacao": 1250000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -13280,7 +13280,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-30",
+"alterado": "2026-12-31",
 "codigo": "CENTRO2030-2026-34",
 "decisao_dias": 60,
 "documentos": [
@@ -13316,7 +13316,7 @@
 }
 ],
 "dotacao": 1000000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -13347,7 +13347,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-30",
+"alterado": "2026-12-31",
 "codigo": "CENTRO2030-2026-35",
 "decisao_dias": 60,
 "documentos": [
@@ -13383,7 +13383,7 @@
 }
 ],
 "dotacao": 1000000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -13414,7 +13414,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-30",
+"alterado": "2026-12-31",
 "codigo": "CENTRO2030-2026-36",
 "decisao_dias": 60,
 "documentos": [
@@ -13450,7 +13450,7 @@
 }
 ],
 "dotacao": 1250000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -13481,7 +13481,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-30",
+"alterado": "2026-12-31",
 "codigo": "CENTRO2030-2026-37",
 "decisao_dias": 60,
 "documentos": [
@@ -13517,7 +13517,7 @@
 }
 ],
 "dotacao": 500000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -13548,7 +13548,7 @@
 "acoes": [
 "Investimento empresarial produtivo (RSO1.3)"
 ],
-"alterado": "2026-12-30",
+"alterado": "2026-12-31",
 "codigo": "CENTRO2030-2026-38",
 "decisao_dias": 60,
 "documentos": [
@@ -13584,7 +13584,7 @@
 }
 ],
 "dotacao": 1500000,
-"estado_api": 6,
+"estado_api": 7,
 "fim": "2027-03-31",
 "fundos": [
 "FEDER"
@@ -23344,5 +23344,5 @@
 }
 },
 "source": "https://portugal2030.pt/avisos/",
-"updated": "2026-12-30"
+"updated": "2026-12-31"
 }
