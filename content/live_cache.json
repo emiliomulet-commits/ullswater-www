@@ -5719,11 +5719,11 @@
   }
  ],
  "tenders": {
-  "updated": "2027-01-01T15:55:47+00:00",
-  "total": 35635,
-  "eu": 236,
+  "updated": "2027-01-01T21:54:06+00:00",
+  "total": 35637,
+  "eu": 238,
   "ted": 35399,
-  "closingIn30Days": 26836,
+  "closingIn30Days": 26837,
   "closingIn7Days": 5732,
   "countries": {
    "DEU": 8065,
@@ -5778,31 +5778,31 @@
   }
  },
  "tenders_es": {
-  "updated": "2027-01-01T16:04:36+00:00",
-  "total": 6991,
+  "updated": "2027-01-01T22:01:45+00:00",
+  "total": 7002,
   "levels": {
-   "nacional": 1628,
-   "autonomico": 1602,
-   "diputacion": 368,
+   "nacional": 1629,
+   "autonomico": 1606,
+   "diputacion": 369,
    "comarca": 97,
-   "ayuntamiento": 2765,
-   "otros": 531
+   "ayuntamiento": 2769,
+   "otros": 532
   },
   "closingIn7Days": 1665,
-  "closingIn30Days": 6281,
+  "closingIn30Days": 6289,
   "regions": {
    "Andalucía": 1020,
    "Aragón": 178,
    "Asturias": 135,
-   "Canarias": 286,
+   "Canarias": 290,
    "Cantabria": 99,
-   "Castilla y León": 296,
+   "Castilla y León": 297,
    "Castilla-La Mancha": 177,
    "Cataluña": 769,
    "Ceuta": 9,
-   "Comunidad de Madrid": 468,
-   "Comunitat Valenciana": 498,
-   "Extremadura": 207,
+   "Comunidad de Madrid": 471,
+   "Comunitat Valenciana": 499,
+   "Extremadura": 208,
    "Galicia": 286,
    "Illes Balears": 133,
    "La Rioja": 50,
@@ -5833,9 +5833,9 @@
     "otros": 5
    },
    "Canarias": {
-    "ayuntamiento": 136,
+    "ayuntamiento": 137,
     "diputacion": 62,
-    "autonomico": 72,
+    "autonomico": 75,
     "otros": 15,
     "comarca": 1
    },
@@ -5848,7 +5848,7 @@
    "Castilla y León": {
     "ayuntamiento": 166,
     "autonomico": 62,
-    "diputacion": 37,
+    "diputacion": 38,
     "comarca": 4,
     "otros": 27
    },
@@ -5870,13 +5870,13 @@
     "autonomico": 9
    },
    "Comunidad de Madrid": {
-    "ayuntamiento": 209,
+    "ayuntamiento": 211,
     "autonomico": 236,
-    "otros": 14,
+    "otros": 15,
     "comarca": 9
    },
    "Comunitat Valenciana": {
-    "ayuntamiento": 305,
+    "ayuntamiento": 306,
     "diputacion": 48,
     "otros": 49,
     "autonomico": 93,
@@ -5885,7 +5885,7 @@
    "Extremadura": {
     "ayuntamiento": 84,
     "diputacion": 13,
-    "autonomico": 108,
+    "autonomico": 109,
     "comarca": 1,
     "otros": 1
    },
@@ -5935,12 +5935,12 @@
    "Alicante": 152,
    "Almería": 71,
    "Asturias": 157,
-   "Badajoz": 150,
+   "Badajoz": 151,
    "Barcelona": 110,
    "Bizkaia": 12,
    "Burgos": 74,
    "Cantabria": 124,
-   "Castellón": 76,
+   "Castellón": 77,
    "Ceuta": 22,
    "Ciudad Real": 39,
    "Cuenca": 37,
@@ -5955,11 +5955,11 @@
    "Illes Balears": 162,
    "Jaén": 70,
    "La Rioja": 30,
-   "Las Palmas": 173,
+   "Las Palmas": 176,
    "León": 50,
    "Lleida": 2,
    "Lugo": 28,
-   "Madrid": 1410,
+   "Madrid": 1414,
    "Melilla": 12,
    "Murcia": 190,
    "Málaga": 131,
@@ -5968,7 +5968,7 @@
    "Palencia": 12,
    "Pontevedra": 55,
    "Salamanca": 45,
-   "Santa Cruz de Tenerife": 147,
+   "Santa Cruz de Tenerife": 148,
    "Segovia": 11,
    "Sevilla": 254,
    "Soria": 21,
@@ -5977,37 +5977,37 @@
    "Toledo": 64,
    "Valencia": 302,
    "Valladolid": 102,
-   "Zamora": 7,
+   "Zamora": 8,
    "Zaragoza": 163,
    "Ávila": 15
   },
   "nature": {
-   "services": 3310,
+   "services": 3316,
    "other": 191,
-   "supplies": 1763,
-   "works": 1727
+   "supplies": 1767,
+   "works": 1728
   },
   "funds": {
-   "none": 6571,
-   "eu": 389,
+   "none": 6581,
+   "eu": 390,
    "ngeu": 31
   },
   "award": {
    "price": 916,
    "unknown": 2001,
-   "quality": 4074
+   "quality": 4085
   },
-  "splitIntoLots": 1265,
+  "splitIntoLots": 1268,
   "concessions": 100,
   "duplicatesDropped": 0,
   "newestEntry": {
-   "placsp": "2026-12-31T19:53:49.819+01:00",
+   "placsp": "2027-01-01T19:28:23.397+01:00",
    "agregadas": "2027-01-01T01:00:14.264+01:00"
   },
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2027-01-01T16:05:17+00:00",
+  "updated": "2027-01-01T22:01:55+00:00",
   "total": 2825,
   "levels": {
    "nacional": 227,
@@ -6310,7 +6310,7 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2027-01-01T16:05:38+00:00",
+  "updated": "2027-01-01T22:08:59+00:00",
   "total": 944,
   "levels": {
    "nacional": 458,
@@ -6566,6 +6566,16 @@
  ],
  "news": [
   {
+   "title": "Ullswater study: 100 Spanish organisations that fit the €225m 6G call",
+   "url": "https://news.ullswaterinvestments.com/2027/01/ullswater-study-sns-ju-2027-6g-call-225-million/",
+   "summary": "Our 48-page study of the SNS JU 2027 call names 100 Spanish companies, hospitals, ports and centres that could join a 6G consortium, and explains why. Free PDF.",
+   "category": "Digital & AI",
+   "date": "2027-01-01",
+   "title_es": "Estudio de Ullswater: 100 organizaciones españolas que encajan en la convocatoria 6G de 225 M€",
+   "summary_es": "Nuestro estudio de 48 páginas sobre la convocatoria SNS JU 2027 nombra 100 empresas, hospitales, puertos y centros españoles que podrían entrar en un consorcio 6G, y explica por qué. PDF gratuito.",
+   "category_es": "Digital e IA"
+  },
+  {
    "title": "New EU state aid rules in force: innovation aid up to 75% for SMEs",
    "url": "https://news.ullswaterinvestments.com/2026/12/new-gber-state-aid-rules-innovation-aid-75-percent-smes/",
    "summary": "The new General Block Exemption Regulation, published on 31 December and in force from 1 January 2027, raises R&D and innovation aid limits and opens them to small mid-caps.",
@@ -6674,16 +6684,6 @@
    "title_es": "España cobra 21.300 millones del MRR y la UE retiene siete hitos",
    "summary_es": "La Comisión abonó más de 29.000 millones en pagos finales del MRR a ocho países. España llega al 97,7 % de su plan, con un importe retenido por siete hitos.",
    "category_es": "España"
-  },
-  {
-   "title": "EIB lends €70m to Italy's ELT Group for defence technology R&D",
-   "url": "https://news.ullswaterinvestments.com/2026/12/eib-70-million-elt-group-defence-technologies/",
-   "summary": "Backed by InvestEU, the EIB loan supports an investment programme of approximately €190 million in new defence technologies and digitalised production in Italy.",
-   "category": "EIC, Defence & Equity",
-   "date": "2026-12-22",
-   "title_es": "El BEI presta 70 millones a la italiana ELT Group para I+D en defensa",
-   "summary_es": "Con el respaldo de InvestEU, el préstamo del BEI apoya un programa de inversión de aproximadamente 190 millones de euros en nuevas tecnologías de defensa y producción digitalizada en Italia.",
-   "category_es": "EIC, defensa y capital"
   }
  ],
  "events": [
