@@ -1,6 +1,6 @@
 {
  "stats": {
-  "updated": "2027-01-01T13:34:55+00:00",
+  "updated": "2027-01-01T14:20:44+00:00",
   "open": 335,
   "forthcoming": 230,
   "total": 565,
@@ -5719,42 +5719,42 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-31T21:38:57+00:00",
-  "total": 36319,
-  "eu": 237,
-  "ted": 36082,
-  "closingIn30Days": 27443,
-  "closingIn7Days": 4998,
+  "updated": "2027-01-01T14:16:57+00:00",
+  "total": 35635,
+  "eu": 236,
+  "ted": 35399,
+  "closingIn30Days": 26836,
+  "closingIn7Days": 5732,
   "countries": {
-   "DEU": 8466,
-   "FRA": 4525,
-   "POL": 3799,
-   "ESP": 2579,
-   "ITA": 1905,
-   "CZE": 1390,
-   "NLD": 1363,
-   "SWE": 1137,
-   "ROU": 1077,
-   "BEL": 999,
-   "BGR": 818,
-   "CHE": 726,
-   "GRC": 720,
-   "HRV": 679,
-   "LTU": 651,
-   "NOR": 644,
-   "FIN": 637,
-   "PRT": 582,
+   "DEU": 8065,
+   "FRA": 4495,
+   "POL": 3741,
+   "ESP": 2540,
+   "ITA": 1890,
+   "CZE": 1357,
+   "NLD": 1352,
+   "SWE": 1134,
+   "ROU": 1069,
+   "BEL": 995,
+   "BGR": 808,
+   "CHE": 724,
+   "GRC": 706,
+   "HRV": 672,
+   "LTU": 644,
+   "NOR": 643,
+   "FIN": 629,
+   "PRT": 571,
    "LVA": 484,
-   "HUN": 410,
-   "SVN": 387,
-   "IRL": 383,
+   "HUN": 405,
+   "SVN": 382,
+   "IRL": 381,
    "AUT": 378,
    "DNK": 292,
-   "SVK": 236,
-   "EST": 199,
-   "LUX": 182,
+   "SVK": 233,
+   "EST": 196,
+   "LUX": 180,
    "MLT": 138,
-   "MKD": 98,
+   "MKD": 97,
    "CYP": 61,
    "ISL": 58,
    "MDA": 27,
@@ -5778,129 +5778,127 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-31T21:48:07+00:00",
-  "total": 7097,
+  "updated": "2027-01-01T14:24:55+00:00",
+  "total": 6991,
   "levels": {
-   "nacional": 1640,
-   "autonomico": 1628,
-   "diputacion": 381,
+   "nacional": 1628,
+   "autonomico": 1602,
+   "diputacion": 368,
    "comarca": 97,
-   "ayuntamiento": 2822,
-   "otros": 529
+   "ayuntamiento": 2765,
+   "otros": 531
   },
-  "closingIn7Days": 1389,
-  "closingIn30Days": 6394,
+  "closingIn7Days": 1665,
+  "closingIn30Days": 6281,
   "regions": {
-   "Andalucía": 1051,
-   "Aragón": 182,
-   "Asturias": 142,
-   "Canarias": 299,
-   "Cantabria": 103,
-   "Castilla y León": 306,
-   "Castilla-La Mancha": 181,
-   "Cataluña": 748,
+   "Andalucía": 1020,
+   "Aragón": 178,
+   "Asturias": 135,
+   "Canarias": 286,
+   "Cantabria": 99,
+   "Castilla y León": 296,
+   "Castilla-La Mancha": 177,
+   "Cataluña": 769,
    "Ceuta": 9,
-   "Comunidad de Madrid": 473,
-   "Comunitat Valenciana": 520,
-   "Extremadura": 219,
-   "Galicia": 292,
-   "Illes Balears": 136,
+   "Comunidad de Madrid": 468,
+   "Comunitat Valenciana": 498,
+   "Extremadura": 207,
+   "Galicia": 286,
+   "Illes Balears": 133,
    "La Rioja": 50,
-   "Melilla": 11,
-   "Navarra": 135,
-   "País Vasco": 421,
-   "Región de Murcia": 179
+   "Melilla": 9,
+   "Navarra": 143,
+   "País Vasco": 428,
+   "Región de Murcia": 172
   },
   "regionLevels": {
    "Andalucía": {
-    "autonomico": 245,
-    "ayuntamiento": 620,
-    "diputacion": 91,
-    "otros": 87,
-    "comarca": 8
+    "ayuntamiento": 596,
+    "otros": 86,
+    "autonomico": 241,
+    "diputacion": 90,
+    "comarca": 7
    },
    "Aragón": {
-    "ayuntamiento": 92,
-    "comarca": 10,
-    "autonomico": 61,
+    "comarca": 9,
+    "ayuntamiento": 90,
     "otros": 12,
+    "autonomico": 60,
     "diputacion": 7
    },
    "Asturias": {
-    "autonomico": 53,
-    "ayuntamiento": 81,
+    "ayuntamiento": 78,
+    "autonomico": 49,
     "comarca": 3,
     "otros": 5
    },
    "Canarias": {
-    "ayuntamiento": 142,
-    "autonomico": 75,
-    "diputacion": 65,
-    "otros": 16,
+    "ayuntamiento": 136,
+    "diputacion": 62,
+    "autonomico": 72,
+    "otros": 15,
     "comarca": 1
    },
    "Cantabria": {
-    "ayuntamiento": 62,
-    "autonomico": 34,
+    "ayuntamiento": 60,
+    "autonomico": 32,
     "otros": 6,
     "comarca": 1
    },
    "Castilla y León": {
-    "ayuntamiento": 174,
-    "diputacion": 38,
-    "autonomico": 63,
+    "ayuntamiento": 166,
+    "autonomico": 62,
+    "diputacion": 37,
     "comarca": 4,
     "otros": 27
    },
    "Castilla-La Mancha": {
-    "ayuntamiento": 125,
+    "ayuntamiento": 121,
     "autonomico": 19,
     "diputacion": 33,
     "otros": 3,
     "comarca": 1
    },
    "Cataluña": {
-    "ayuntamiento": 347,
-    "autonomico": 267,
-    "otros": 95,
+    "autonomico": 261,
+    "ayuntamiento": 366,
+    "otros": 100,
     "diputacion": 16,
-    "comarca": 23
+    "comarca": 26
    },
    "Ceuta": {
     "autonomico": 9
    },
    "Comunidad de Madrid": {
+    "ayuntamiento": 209,
     "autonomico": 236,
-    "ayuntamiento": 214,
     "otros": 14,
     "comarca": 9
    },
    "Comunitat Valenciana": {
-    "autonomico": 96,
-    "ayuntamiento": 322,
-    "diputacion": 49,
-    "otros": 50,
+    "ayuntamiento": 305,
+    "diputacion": 48,
+    "otros": 49,
+    "autonomico": 93,
     "comarca": 3
    },
    "Extremadura": {
-    "diputacion": 19,
-    "autonomico": 112,
-    "ayuntamiento": 86,
+    "ayuntamiento": 84,
+    "diputacion": 13,
+    "autonomico": 108,
     "comarca": 1,
     "otros": 1
    },
    "Galicia": {
-    "ayuntamiento": 152,
-    "comarca": 1,
     "autonomico": 57,
+    "ayuntamiento": 147,
     "diputacion": 30,
     "otros": 52
    },
    "Illes Balears": {
-    "comarca": 1,
-    "autonomico": 44,
     "ayuntamiento": 66,
     "diputacion": 14,
+    "autonomico": 42,
     "otros": 11
    },
    "La Rioja": {
@@ -5910,145 +5908,145 @@
     "comarca": 1
    },
    "Melilla": {
-    "autonomico": 10,
+    "autonomico": 8,
     "otros": 1
    },
    "Navarra": {
-    "otros": 35,
-    "ayuntamiento": 52,
-    "autonomico": 48
+    "ayuntamiento": 56,
+    "autonomico": 53,
+    "otros": 34
    },
    "País Vasco": {
-    "diputacion": 19,
-    "ayuntamiento": 181,
-    "otros": 107,
-    "autonomico": 108,
-    "comarca": 6
+    "ayuntamiento": 185,
+    "otros": 108,
+    "diputacion": 18,
+    "autonomico": 110,
+    "comarca": 7
    },
    "Región de Murcia": {
-    "ayuntamiento": 77,
-    "autonomico": 78,
+    "autonomico": 77,
+    "ayuntamiento": 71,
     "comarca": 24
    }
   },
   "provinces": {
-   "A Coruña": 100,
-   "Albacete": 33,
-   "Alicante": 156,
-   "Almería": 73,
-   "Asturias": 164,
-   "Badajoz": 161,
-   "Barcelona": 112,
-   "Bizkaia": 13,
+   "A Coruña": 95,
+   "Albacete": 32,
+   "Alicante": 152,
+   "Almería": 71,
+   "Asturias": 157,
+   "Badajoz": 150,
+   "Barcelona": 110,
+   "Bizkaia": 12,
    "Burgos": 74,
-   "Cantabria": 129,
-   "Castellón": 80,
+   "Cantabria": 124,
+   "Castellón": 76,
    "Ceuta": 22,
-   "Ciudad Real": 42,
+   "Ciudad Real": 39,
    "Cuenca": 37,
-   "Cáceres": 60,
-   "Cádiz": 160,
-   "Córdoba": 90,
+   "Cáceres": 59,
+   "Cádiz": 156,
+   "Córdoba": 86,
    "Gipuzkoa": 3,
-   "Granada": 80,
+   "Granada": 78,
    "Guadalajara": 32,
    "Huelva": 50,
    "Huesca": 41,
-   "Illes Balears": 165,
-   "Jaén": 71,
+   "Illes Balears": 162,
+   "Jaén": 70,
    "La Rioja": 30,
-   "Las Palmas": 183,
-   "León": 52,
+   "Las Palmas": 173,
+   "León": 50,
    "Lleida": 2,
    "Lugo": 28,
-   "Madrid": 1418,
-   "Melilla": 14,
-   "Murcia": 198,
-   "Málaga": 139,
+   "Madrid": 1410,
+   "Melilla": 12,
+   "Murcia": 190,
+   "Málaga": 131,
    "Navarra": 5,
    "Ourense": 18,
    "Palencia": 12,
-   "Pontevedra": 57,
-   "Salamanca": 46,
-   "Santa Cruz de Tenerife": 151,
-   "Segovia": 13,
-   "Sevilla": 263,
-   "Soria": 22,
+   "Pontevedra": 55,
+   "Salamanca": 45,
+   "Santa Cruz de Tenerife": 147,
+   "Segovia": 11,
+   "Sevilla": 254,
+   "Soria": 21,
    "Tarragona": 7,
-   "Teruel": 21,
+   "Teruel": 20,
    "Toledo": 64,
-   "Valencia": 317,
-   "Valladolid": 105,
-   "Zamora": 8,
-   "Zaragoza": 166,
+   "Valencia": 302,
+   "Valladolid": 102,
+   "Zamora": 7,
+   "Zaragoza": 163,
    "Ávila": 15
   },
   "nature": {
-   "supplies": 1792,
-   "services": 3349,
-   "works": 1760,
-   "other": 196
+   "services": 3310,
+   "other": 191,
+   "supplies": 1763,
+   "works": 1727
   },
   "funds": {
-   "none": 6675,
-   "eu": 392,
-   "ngeu": 30
+   "none": 6571,
+   "eu": 389,
+   "ngeu": 31
   },
   "award": {
-   "price": 950,
-   "unknown": 1968,
-   "quality": 4179
+   "price": 916,
+   "unknown": 2001,
+   "quality": 4074
   },
-  "splitIntoLots": 1276,
-  "concessions": 101,
+  "splitIntoLots": 1265,
+  "concessions": 100,
   "duplicatesDropped": 0,
   "newestEntry": {
    "placsp": "2026-12-31T19:53:49.819+01:00",
-   "agregadas": "2026-12-31T02:11:44.012+01:00"
+   "agregadas": "2027-01-01T01:00:14.264+01:00"
   },
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-31T21:48:31+00:00",
-  "total": 2879,
+  "updated": "2027-01-01T14:25:29+00:00",
+  "total": 2825,
   "levels": {
    "nacional": 227,
-   "autonomico": 492,
+   "autonomico": 485,
    "diputacion": 160,
-   "comarca": 141,
-   "ayuntamiento": 940,
-   "otros": 919
+   "comarca": 138,
+   "ayuntamiento": 919,
+   "otros": 896
   },
-  "closingIn7Days": 249,
-  "closingIn30Days": 2029,
+  "closingIn7Days": 269,
+  "closingIn30Days": 2000,
   "regions": {
-   "Abruzzo": 74,
+   "Abruzzo": 73,
    "Basilicata": 18,
-   "Calabria": 67,
-   "Campania": 200,
+   "Calabria": 66,
+   "Campania": 197,
    "Emilia-Romagna": 125,
-   "Friuli-Venezia Giulia": 68,
-   "Lazio": 298,
-   "Liguria": 58,
-   "Lombardia": 260,
-   "Marche": 65,
-   "Molise": 20,
-   "Piemonte": 146,
-   "Puglia": 180,
-   "Sardegna": 80,
-   "Sicilia": 126,
-   "Toscana": 158,
+   "Friuli-Venezia Giulia": 63,
+   "Lazio": 287,
+   "Liguria": 57,
+   "Lombardia": 257,
+   "Marche": 63,
+   "Molise": 19,
+   "Piemonte": 145,
+   "Puglia": 174,
+   "Sardegna": 78,
+   "Sicilia": 125,
+   "Toscana": 156,
    "Trentino-Alto Adige": 67,
    "Umbria": 39,
    "Valle d'Aosta": 17,
-   "Veneto": 152
+   "Veneto": 151
   },
   "regionLevels": {
    "Abruzzo": {
-    "autonomico": 17,
     "otros": 23,
     "ayuntamiento": 26,
     "comarca": 5,
+    "autonomico": 16,
     "diputacion": 3
    },
    "Basilicata": {
@@ -6057,17 +6055,17 @@
     "autonomico": 1
    },
    "Calabria": {
-    "ayuntamiento": 26,
     "otros": 17,
+    "ayuntamiento": 25,
     "autonomico": 13,
     "comarca": 8,
     "diputacion": 3
    },
    "Campania": {
-    "ayuntamiento": 93,
-    "autonomico": 44,
+    "ayuntamiento": 91,
     "comarca": 11,
     "otros": 47,
+    "autonomico": 43,
     "diputacion": 5
    },
    "Emilia-Romagna": {
@@ -6078,76 +6076,76 @@
     "diputacion": 6
    },
    "Friuli-Venezia Giulia": {
-    "autonomico": 27,
-    "otros": 23,
     "ayuntamiento": 17,
+    "autonomico": 23,
+    "otros": 22,
     "comarca": 1
    },
    "Lazio": {
-    "otros": 179,
+    "otros": 168,
     "autonomico": 39,
     "ayuntamiento": 66,
     "diputacion": 7,
     "comarca": 7
    },
    "Liguria": {
-    "otros": 21,
+    "otros": 20,
     "autonomico": 4,
     "ayuntamiento": 25,
     "diputacion": 6,
     "comarca": 2
    },
    "Lombardia": {
-    "otros": 111,
-    "ayuntamiento": 101,
+    "otros": 109,
     "autonomico": 26,
+    "ayuntamiento": 100,
     "diputacion": 16,
     "comarca": 6
    },
    "Marche": {
-    "ayuntamiento": 36,
-    "otros": 16,
+    "ayuntamiento": 35,
+    "otros": 15,
     "autonomico": 11,
     "comarca": 1,
     "diputacion": 1
    },
    "Molise": {
-    "ayuntamiento": 8,
+    "ayuntamiento": 7,
     "comarca": 3,
     "autonomico": 4,
     "diputacion": 1,
     "otros": 4
    },
    "Piemonte": {
-    "otros": 50,
     "autonomico": 33,
     "ayuntamiento": 41,
+    "otros": 49,
     "diputacion": 15,
     "comarca": 7
    },
    "Puglia": {
-    "otros": 38,
-    "ayuntamiento": 82,
-    "comarca": 24,
+    "ayuntamiento": 79,
+    "comarca": 22,
+    "otros": 37,
     "autonomico": 29,
     "diputacion": 7
    },
    "Sardegna": {
-    "ayuntamiento": 39,
+    "ayuntamiento": 37,
     "autonomico": 23,
     "otros": 12,
     "comarca": 5,
     "diputacion": 1
    },
    "Sicilia": {
-    "ayuntamiento": 44,
     "autonomico": 28,
+    "ayuntamiento": 43,
     "otros": 36,
     "diputacion": 16,
     "comarca": 2
    },
    "Toscana": {
-    "ayuntamiento": 78,
+    "ayuntamiento": 76,
     "otros": 31,
     "diputacion": 18,
     "autonomico": 29,
@@ -6169,7 +6167,7 @@
     "otros": 15
    },
    "Veneto": {
-    "ayuntamiento": 42,
+    "ayuntamiento": 41,
     "comarca": 6,
     "otros": 76,
     "autonomico": 18,
@@ -6183,23 +6181,23 @@
    "Arezzo": 5,
    "Ascoli Piceno": 5,
    "Asti": 3,
-   "Avellino": 9,
-   "Bari": 58,
-   "Barletta-Andria-Trani": 19,
+   "Avellino": 7,
+   "Bari": 57,
+   "Barletta-Andria-Trani": 18,
    "Belluno": 3,
-   "Benevento": 17,
+   "Benevento": 16,
    "Bergamo": 14,
-   "Biella": 3,
+   "Biella": 2,
    "Bologna": 36,
    "Bolzano/Bozen": 49,
-   "Brescia": 19,
+   "Brescia": 18,
    "Brindisi": 6,
-   "Cagliari": 50,
+   "Cagliari": 49,
    "Caltanissetta": 3,
-   "Campobasso": 15,
+   "Campobasso": 14,
    "Caserta": 19,
    "Catania": 29,
-   "Catanzaro": 13,
+   "Catanzaro": 12,
    "Chieti": 24,
    "Como": 21,
    "Cosenza": 30,
@@ -6210,45 +6208,45 @@
    "Fermo": 5,
    "Ferrara": 8,
    "Firenze": 55,
-   "Foggia": 33,
+   "Foggia": 32,
    "Forlì-Cesena": 12,
    "Frosinone": 10,
-   "Genova": 33,
+   "Genova": 32,
    "Gorizia": 3,
    "Grosseto": 12,
    "Imperia": 7,
    "Isernia": 6,
-   "L'Aquila": 22,
+   "L'Aquila": 21,
    "La Spezia": 9,
-   "Latina": 20,
-   "Lecce": 28,
+   "Latina": 19,
+   "Lecce": 26,
    "Lecco": 12,
    "Livorno": 16,
    "Lodi": 7,
-   "Lucca": 18,
-   "Macerata": 18,
-   "Mantova": 13,
-   "Massa-Carrara": 7,
+   "Lucca": 17,
+   "Macerata": 17,
+   "Mantova": 12,
+   "Massa-Carrara": 6,
    "Matera": 6,
-   "Messina": 19,
-   "Milano": 104,
+   "Messina": 18,
+   "Milano": 103,
    "Modena": 13,
    "Monza e della Brianza": 24,
    "Napoli": 127,
    "Novara": 10,
    "Nuoro": 8,
    "Oristano": 3,
-   "Padova": 28,
+   "Padova": 27,
    "Palermo": 38,
    "Parma": 16,
    "Pavia": 24,
    "Perugia": 32,
-   "Pesaro e Urbino": 16,
+   "Pesaro e Urbino": 15,
    "Pescara": 20,
    "Piacenza": 9,
    "Pisa": 16,
    "Pistoia": 8,
-   "Pordenone": 10,
+   "Pordenone": 9,
    "Potenza": 12,
    "Prato": 13,
    "Ragusa": 18,
@@ -6257,16 +6255,16 @@
    "Reggio nell'Emilia": 9,
    "Rieti": 10,
    "Rimini": 14,
-   "Roma": 327,
+   "Roma": 326,
    "Rovigo": 3,
    "Salerno": 27,
-   "Sassari": 18,
+   "Sassari": 17,
    "Savona": 9,
    "Siena": 12,
    "Siracusa": 7,
    "Sondrio": 6,
    "Sud Sardegna": 9,
-   "Taranto": 38,
+   "Taranto": 37,
    "Teramo": 11,
    "Terni": 8,
    "Torino": 94,
@@ -6286,64 +6284,64 @@
    "Viterbo": 8
   },
   "nature": {
-   "works": 670,
-   "services": 1576,
-   "supplies": 633
+   "services": 1542,
+   "works": 659,
+   "supplies": 624
   },
   "funds": {
-   "unknown": 2818,
-   "ngeu": 10,
-   "eu": 51
+   "unknown": 2767,
+   "eu": 49,
+   "ngeu": 9
   },
   "award": {
-   "unknown": 870,
-   "quality": 1418,
-   "price": 591
+   "quality": 1404,
+   "unknown": 837,
+   "price": 584
   },
   "value": {
-   "250k": 2408,
-   "500k": 1984,
-   "1M": 1440
+   "250k": 2372,
+   "500k": 1959,
+   "1M": 1424
   },
-  "ti": 183,
-  "onTED": 1716,
-  "marketConsultations": 331,
+  "ti": 176,
+  "onTED": 1703,
+  "marketConsultations": 306,
   "noCpvCode": 55,
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-31T21:48:49+00:00",
-  "total": 978,
+  "updated": "2027-01-01T14:25:49+00:00",
+  "total": 944,
   "levels": {
-   "nacional": 478,
+   "nacional": 458,
    "autonomico": 42,
-   "diputacion": 41,
+   "diputacion": 40,
    "comarca": 4,
-   "ayuntamiento": 290,
-   "otros": 123
+   "ayuntamiento": 281,
+   "otros": 119
   },
-  "closingIn7Days": 298,
-  "closingIn30Days": 909,
+  "closingIn7Days": 325,
+  "closingIn30Days": 879,
   "regions": {
    "Aveiro": 37,
-   "Açores": 21,
+   "Açores": 19,
    "Beja": 4,
    "Braga": 19,
    "Bragança": 6,
    "Castelo Branco": 7,
    "Coimbra": 19,
    "Faro": 14,
-   "Guarda": 5,
-   "Leiria": 26,
-   "Lisboa": 92,
+   "Guarda": 3,
+   "Leiria": 25,
+   "Lisboa": 91,
    "Madeira": 25,
    "Portalegre": 8,
-   "Porto": 52,
+   "Porto": 51,
    "Santarém": 15,
-   "Setúbal": 24,
-   "Viana do Castelo": 8,
+   "Setúbal": 22,
+   "Viana do Castelo": 7,
    "Vila Real": 3,
-   "Viseu": 12
+   "Viseu": 11
   },
   "regionLevels": {
    "Aveiro": {
@@ -6352,7 +6350,7 @@
     "otros": 8
    },
    "Açores": {
-    "ayuntamiento": 15,
+    "ayuntamiento": 13,
     "otros": 1,
     "autonomico": 5
    },
@@ -6382,15 +6380,15 @@
     "diputacion": 2
    },
    "Guarda": {
-    "ayuntamiento": 5
+    "ayuntamiento": 3
    },
    "Leiria": {
-    "ayuntamiento": 26
+    "ayuntamiento": 25
    },
    "Lisboa": {
-    "otros": 15,
     "diputacion": 15,
     "ayuntamiento": 59,
+    "otros": 14,
     "comarca": 3
    },
    "Madeira": {
@@ -6401,46 +6399,46 @@
     "ayuntamiento": 8
    },
    "Porto": {
-    "diputacion": 3,
     "ayuntamiento": 41,
+    "diputacion": 2,
     "otros": 8
    },
    "Santarém": {
     "ayuntamiento": 15
    },
    "Setúbal": {
-    "ayuntamiento": 21,
+    "ayuntamiento": 19,
     "otros": 3
    },
    "Viana do Castelo": {
-    "ayuntamiento": 8
+    "ayuntamiento": 7
    },
    "Vila Real": {
     "ayuntamiento": 3
    },
    "Viseu": {
-    "ayuntamiento": 11,
+    "ayuntamiento": 10,
     "diputacion": 1
    }
   },
   "provinces": {},
   "nature": {
-   "services": 307,
-   "supplies": 387,
-   "works": 235,
-   "other": 49
+   "supplies": 377,
+   "other": 49,
+   "services": 293,
+   "works": 225
   },
   "funds": {
-   "unknown": 969,
+   "unknown": 935,
    "eu": 6,
    "ngeu": 3
   },
   "value": {
-   "250k": 591,
-   "500k": 375,
-   "1M": 205
+   "250k": 580,
+   "500k": 367,
+   "1M": 202
   },
-  "ti": 101,
+  "ti": 99,
   "noCpvCode": 19,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
