@@ -10,34 +10,6 @@
  },
  "soon": [
   {
-   "id": "EUROfusion-43549596",
-   "title": "FuseNet Support of Master Students in attending Educational Events",
-   "deadline": "2026-12-31",
-   "programme": "EURATOM",
-   "budget": 25000
-  },
-  {
-   "id": "EUROfusion-43549596-13327",
-   "title": "FuseNet Support of Master Students going on an internship abroad",
-   "deadline": "2026-12-31",
-   "programme": "EURATOM",
-   "budget": 100000
-  },
-  {
-   "id": "EUROfusion-43549596-13328",
-   "title": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
-   "deadline": "2026-12-31",
-   "programme": "EURATOM",
-   "budget": 10000
-  },
-  {
-   "id": "AI4GOV-X-46214053",
-   "title": "AI4Gov-X Cascade Funding Call - first edition [AI4Gov-X-FSTP-CALL-01-2026]",
-   "deadline": "2026-12-31",
-   "programme": "DIGITAL",
-   "budget": 980774
-  },
-  {
    "id": "SUSA-46214053",
    "title": "METU Internships Offer",
    "deadline": "2027-01-03",
@@ -64,6 +36,34 @@
    "deadline": "2027-01-05",
    "programme": "HORIZON",
    "budget": 40000000
+  },
+  {
+   "id": "UCPM-2027-RESPONSE-IBA",
+   "title": "UCPM response emergency actions",
+   "deadline": "2027-01-05",
+   "programme": "UCPM",
+   "budget": 29680000
+  },
+  {
+   "id": "VIC-46813062",
+   "title": "VIC FSTP – ISTEC Lisboa Master's Degree Scholarships 2026 – 2027",
+   "deadline": "2027-01-05",
+   "programme": "DIGITAL",
+   "budget": null
+  },
+  {
+   "id": "EITFood BP26-28-48939719",
+   "title": "Open Call for Implementing Participants of the Empowering Women in Agrifood (EWA) Programme 2027-2028",
+   "deadline": "2027-01-05",
+   "programme": "HORIZON",
+   "budget": 1556000
+  },
+  {
+   "id": "CIPHER-47039365",
+   "title": "CIPHER Open Call 1",
+   "deadline": "2027-01-06",
+   "programme": "DIGITAL",
+   "budget": 4320000
   }
  ],
  "calls": [
@@ -5749,9 +5749,9 @@
   }
  ],
  "tenders": {
-  "updated": "2026-12-31T15:30:55+00:00",
-  "total": 36321,
-  "eu": 239,
+  "updated": "2026-12-31T21:38:57+00:00",
+  "total": 36319,
+  "eu": 237,
   "ted": 36082,
   "closingIn30Days": 27443,
   "closingIn7Days": 4998,
@@ -5808,84 +5808,84 @@
   }
  },
  "tenders_es": {
-  "updated": "2026-12-31T15:39:09+00:00",
-  "total": 6960,
+  "updated": "2026-12-31T21:48:07+00:00",
+  "total": 7097,
   "levels": {
-   "nacional": 1601,
-   "autonomico": 1605,
-   "diputacion": 368,
-   "comarca": 96,
-   "ayuntamiento": 2767,
-   "otros": 523
+   "nacional": 1640,
+   "autonomico": 1628,
+   "diputacion": 381,
+   "comarca": 97,
+   "ayuntamiento": 2822,
+   "otros": 529
   },
-  "closingIn7Days": 1390,
-  "closingIn30Days": 6321,
+  "closingIn7Days": 1389,
+  "closingIn30Days": 6394,
   "regions": {
-   "Andalucía": 1025,
-   "Aragón": 177,
-   "Asturias": 139,
-   "Canarias": 283,
-   "Cantabria": 100,
-   "Castilla y León": 298,
-   "Castilla-La Mancha": 177,
+   "Andalucía": 1051,
+   "Aragón": 182,
+   "Asturias": 142,
+   "Canarias": 299,
+   "Cantabria": 103,
+   "Castilla y León": 306,
+   "Castilla-La Mancha": 181,
    "Cataluña": 748,
    "Ceuta": 9,
-   "Comunidad de Madrid": 468,
-   "Comunitat Valenciana": 507,
-   "Extremadura": 213,
-   "Galicia": 287,
+   "Comunidad de Madrid": 473,
+   "Comunitat Valenciana": 520,
+   "Extremadura": 219,
+   "Galicia": 292,
    "Illes Balears": 136,
-   "La Rioja": 49,
+   "La Rioja": 50,
    "Melilla": 11,
    "Navarra": 135,
    "País Vasco": 421,
-   "Región de Murcia": 176
+   "Región de Murcia": 179
   },
   "regionLevels": {
    "Andalucía": {
     "autonomico": 245,
-    "ayuntamiento": 601,
-    "diputacion": 87,
-    "otros": 85,
-    "comarca": 7
+    "ayuntamiento": 620,
+    "diputacion": 91,
+    "otros": 87,
+    "comarca": 8
    },
    "Aragón": {
-    "ayuntamiento": 90,
+    "ayuntamiento": 92,
     "comarca": 10,
-    "autonomico": 58,
+    "autonomico": 61,
     "otros": 12,
     "diputacion": 7
    },
    "Asturias": {
-    "autonomico": 51,
-    "ayuntamiento": 80,
+    "autonomico": 53,
+    "ayuntamiento": 81,
     "comarca": 3,
     "otros": 5
    },
    "Canarias": {
-    "ayuntamiento": 132,
-    "autonomico": 73,
-    "diputacion": 62,
-    "otros": 15,
+    "ayuntamiento": 142,
+    "autonomico": 75,
+    "diputacion": 65,
+    "otros": 16,
     "comarca": 1
    },
    "Cantabria": {
-    "ayuntamiento": 60,
-    "autonomico": 33,
+    "ayuntamiento": 62,
+    "autonomico": 34,
     "otros": 6,
     "comarca": 1
    },
    "Castilla y León": {
-    "ayuntamiento": 169,
-    "diputacion": 37,
-    "autonomico": 61,
+    "ayuntamiento": 174,
+    "diputacion": 38,
+    "autonomico": 63,
     "comarca": 4,
     "otros": 27
    },
    "Castilla-La Mancha": {
-    "ayuntamiento": 123,
-    "autonomico": 18,
-    "diputacion": 32,
+    "ayuntamiento": 125,
+    "autonomico": 19,
+    "diputacion": 33,
     "otros": 3,
     "comarca": 1
    },
@@ -5900,41 +5900,41 @@
     "autonomico": 9
    },
    "Comunidad de Madrid": {
-    "autonomico": 235,
-    "ayuntamiento": 211,
-    "otros": 13,
+    "autonomico": 236,
+    "ayuntamiento": 214,
+    "otros": 14,
     "comarca": 9
    },
    "Comunitat Valenciana": {
-    "autonomico": 93,
-    "ayuntamiento": 315,
-    "diputacion": 48,
-    "otros": 48,
+    "autonomico": 96,
+    "ayuntamiento": 322,
+    "diputacion": 49,
+    "otros": 50,
     "comarca": 3
    },
    "Extremadura": {
-    "diputacion": 18,
-    "autonomico": 107,
+    "diputacion": 19,
+    "autonomico": 112,
     "ayuntamiento": 86,
     "comarca": 1,
     "otros": 1
    },
    "Galicia": {
-    "ayuntamiento": 149,
+    "ayuntamiento": 152,
     "comarca": 1,
     "autonomico": 57,
-    "diputacion": 28,
+    "diputacion": 30,
     "otros": 52
    },
    "Illes Balears": {
     "comarca": 1,
-    "autonomico": 43,
-    "ayuntamiento": 67,
+    "autonomico": 44,
+    "ayuntamiento": 66,
     "diputacion": 14,
     "otros": 11
    },
    "La Rioja": {
-    "ayuntamiento": 28,
+    "ayuntamiento": 29,
     "autonomico": 13,
     "otros": 7,
     "comarca": 1
@@ -5956,90 +5956,90 @@
     "comarca": 6
    },
    "Región de Murcia": {
-    "ayuntamiento": 76,
-    "autonomico": 76,
+    "ayuntamiento": 77,
+    "autonomico": 78,
     "comarca": 24
    }
   },
   "provinces": {
-   "A Coruña": 99,
-   "Albacete": 32,
-   "Alicante": 153,
-   "Almería": 66,
-   "Asturias": 161,
-   "Badajoz": 157,
-   "Barcelona": 110,
+   "A Coruña": 100,
+   "Albacete": 33,
+   "Alicante": 156,
+   "Almería": 73,
+   "Asturias": 164,
+   "Badajoz": 161,
+   "Barcelona": 112,
    "Bizkaia": 13,
-   "Burgos": 73,
-   "Cantabria": 123,
-   "Castellón": 78,
+   "Burgos": 74,
+   "Cantabria": 129,
+   "Castellón": 80,
    "Ceuta": 22,
    "Ciudad Real": 42,
-   "Cuenca": 36,
-   "Cáceres": 58,
-   "Cádiz": 159,
+   "Cuenca": 37,
+   "Cáceres": 60,
+   "Cádiz": 160,
    "Córdoba": 90,
    "Gipuzkoa": 3,
-   "Granada": 77,
-   "Guadalajara": 31,
-   "Huelva": 49,
-   "Huesca": 39,
+   "Granada": 80,
+   "Guadalajara": 32,
+   "Huelva": 50,
+   "Huesca": 41,
    "Illes Balears": 165,
-   "Jaén": 70,
-   "La Rioja": 29,
-   "Las Palmas": 174,
-   "León": 50,
+   "Jaén": 71,
+   "La Rioja": 30,
+   "Las Palmas": 183,
+   "León": 52,
    "Lleida": 2,
-   "Lugo": 27,
-   "Madrid": 1387,
+   "Lugo": 28,
+   "Madrid": 1418,
    "Melilla": 14,
-   "Murcia": 195,
-   "Málaga": 136,
+   "Murcia": 198,
+   "Málaga": 139,
    "Navarra": 5,
-   "Ourense": 17,
+   "Ourense": 18,
    "Palencia": 12,
-   "Pontevedra": 55,
-   "Salamanca": 45,
-   "Santa Cruz de Tenerife": 140,
+   "Pontevedra": 57,
+   "Salamanca": 46,
+   "Santa Cruz de Tenerife": 151,
    "Segovia": 13,
-   "Sevilla": 253,
+   "Sevilla": 263,
    "Soria": 22,
    "Tarragona": 7,
    "Teruel": 21,
-   "Toledo": 61,
-   "Valencia": 308,
-   "Valladolid": 100,
+   "Toledo": 64,
+   "Valencia": 317,
+   "Valladolid": 105,
    "Zamora": 8,
-   "Zaragoza": 163,
+   "Zaragoza": 166,
    "Ávila": 15
   },
   "nature": {
-   "supplies": 1764,
-   "services": 3276,
-   "works": 1728,
-   "other": 192
+   "supplies": 1792,
+   "services": 3349,
+   "works": 1760,
+   "other": 196
   },
   "funds": {
-   "none": 6550,
-   "eu": 382,
-   "ngeu": 28
+   "none": 6675,
+   "eu": 392,
+   "ngeu": 30
   },
   "award": {
-   "price": 936,
-   "unknown": 1964,
-   "quality": 4060
+   "price": 950,
+   "unknown": 1968,
+   "quality": 4179
   },
-  "splitIntoLots": 1245,
+  "splitIntoLots": 1276,
   "concessions": 101,
   "duplicatesDropped": 0,
   "newestEntry": {
-   "placsp": "2026-12-30T19:55:20.215+01:00",
+   "placsp": "2026-12-31T19:53:49.819+01:00",
    "agregadas": "2026-12-31T02:11:44.012+01:00"
   },
   "source": "Plataforma de Contratación del Sector Público (Ministerio de Hacienda), incl. plataformas autonómicas agregadas"
  },
  "tenders_it": {
-  "updated": "2026-12-31T15:39:40+00:00",
+  "updated": "2026-12-31T21:48:31+00:00",
   "total": 2879,
   "levels": {
    "nacional": 227,
@@ -6342,33 +6342,33 @@
   "source": "ANAC – Piattaforma di Pubblicità a Valore Legale (Banca Dati Nazionale dei Contratti Pubblici)"
  },
  "tenders_pt": {
-  "updated": "2026-12-31T15:39:57+00:00",
-  "total": 956,
+  "updated": "2026-12-31T21:48:49+00:00",
+  "total": 978,
   "levels": {
-   "nacional": 467,
-   "autonomico": 41,
-   "diputacion": 38,
-   "comarca": 3,
-   "ayuntamiento": 287,
-   "otros": 120
+   "nacional": 478,
+   "autonomico": 42,
+   "diputacion": 41,
+   "comarca": 4,
+   "ayuntamiento": 290,
+   "otros": 123
   },
   "closingIn7Days": 298,
-  "closingIn30Days": 894,
+  "closingIn30Days": 909,
   "regions": {
-   "Aveiro": 36,
+   "Aveiro": 37,
    "Açores": 21,
-   "Beja": 3,
-   "Braga": 16,
+   "Beja": 4,
+   "Braga": 19,
    "Bragança": 6,
    "Castelo Branco": 7,
    "Coimbra": 19,
    "Faro": 14,
    "Guarda": 5,
    "Leiria": 26,
-   "Lisboa": 89,
+   "Lisboa": 92,
    "Madeira": 25,
    "Portalegre": 8,
-   "Porto": 51,
+   "Porto": 52,
    "Santarém": 15,
    "Setúbal": 24,
    "Viana do Castelo": 8,
@@ -6378,6 +6378,7 @@
   "regionLevels": {
    "Aveiro": {
     "ayuntamiento": 28,
+    "comarca": 1,
     "otros": 8
    },
    "Açores": {
@@ -6386,12 +6387,12 @@
     "autonomico": 5
    },
    "Beja": {
-    "ayuntamiento": 3
+    "ayuntamiento": 4
    },
    "Braga": {
-    "ayuntamiento": 9,
-    "otros": 6,
-    "diputacion": 1
+    "ayuntamiento": 10,
+    "otros": 7,
+    "diputacion": 2
    },
    "Bragança": {
     "ayuntamiento": 5,
@@ -6417,9 +6418,9 @@
     "ayuntamiento": 26
    },
    "Lisboa": {
-    "otros": 14,
-    "diputacion": 14,
-    "ayuntamiento": 58,
+    "otros": 15,
+    "diputacion": 15,
+    "ayuntamiento": 59,
     "comarca": 3
    },
    "Madeira": {
@@ -6430,7 +6431,7 @@
     "ayuntamiento": 8
    },
    "Porto": {
-    "diputacion": 2,
+    "diputacion": 3,
     "ayuntamiento": 41,
     "otros": 8
    },
@@ -6454,22 +6455,22 @@
   },
   "provinces": {},
   "nature": {
-   "services": 291,
-   "supplies": 382,
+   "services": 307,
+   "supplies": 387,
    "works": 235,
-   "other": 48
+   "other": 49
   },
   "funds": {
-   "unknown": 947,
+   "unknown": 969,
    "eu": 6,
    "ngeu": 3
   },
   "value": {
-   "250k": 574,
-   "500k": 364,
-   "1M": 202
+   "250k": 591,
+   "500k": 375,
+   "1M": 205
   },
-  "ti": 97,
+  "ti": 101,
   "noCpvCode": 19,
   "source": "Portal BASE (IMPIC) – anúncios de procedimento publicados no Diário da República"
  },
@@ -6597,6 +6598,16 @@
  ],
  "news": [
   {
+   "title": "New EU state aid rules in force: innovation aid up to 75% for SMEs",
+   "url": "https://news.ullswaterinvestments.com/2026/12/new-gber-state-aid-rules-innovation-aid-75-percent-smes/",
+   "summary": "The new General Block Exemption Regulation, published on 31 December and in force from 1 January 2027, raises R&D and innovation aid limits and opens them to small mid-caps.",
+   "category": "Research Policy",
+   "date": "2026-12-31",
+   "title_es": "Nuevas normas de ayudas de Estado: innovación hasta el 75 % para pymes",
+   "summary_es": "El nuevo Reglamento General de Exención por Categorías, publicado el 31 de diciembre y en vigor desde el 1 de enero de 2027, eleva los límites de ayuda a la I+D+i y los abre a las pequeñas empresas de mediana capitalización.",
+   "category_es": "Política de investigación"
+  },
+  {
    "title": "CDTI closes NEOTEC, Cervera and Misiones 2026 with €259m in grants",
    "url": "https://news.ullswaterinvestments.com/2026/12/cdti-2026-neotec-cervera-misiones-259-million-dual-use/",
    "summary": "CDTI's final resolutions fund 191 R&D projects across three instruments, with 57% of the grants going to dual-use and security and defence projects.",
@@ -6705,16 +6716,6 @@
    "title_es": "El BEI presta 70 millones a la italiana ELT Group para I+D en defensa",
    "summary_es": "Con el respaldo de InvestEU, el préstamo del BEI apoya un programa de inversión de aproximadamente 190 millones de euros en nuevas tecnologías de defensa y producción digitalizada en Italia.",
    "category_es": "EIC, defensa y capital"
-  },
-  {
-   "title": "Spain clears ISCIII's 2027 health research call: up to €206.8m",
-   "url": "https://news.ullswaterinvestments.com/2026/12/isciii-health-research-call-2027-206-million/",
-   "summary": "The Spanish Council of Ministers has authorised the Instituto de Salud Carlos III to launch the 2027 Strategic Action in Health call, with a ceiling of €206,814,440.",
-   "category": "Health & Health Data",
-   "date": "2026-12-21",
-   "title_es": "Luz verde a la convocatoria AES 2027 del ISCIII: hasta 206,8 millones",
-   "summary_es": "El Consejo de Ministros ha autorizado al Instituto de Salud Carlos III a lanzar la convocatoria 2027 de la Acción Estratégica en Salud, con un máximo de 206.814.440 euros.",
-   "category_es": "Salud y datos sanitarios"
   }
  ],
  "events": [
