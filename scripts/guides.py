@@ -1,6 +1,6 @@
 """Data-driven guides (/guides/<slug>/): rebuilt every day from the live calls feed.
 Every figure is computed from the European Commission data; the editorial text is fixed and factual,
-so the pages can be published automatically without review."""
+so the pages can be published automatically without review. EXTRA adds evergreen editorial sections to some guides."""
 from datetime import date
 from html import escape
 import re
@@ -53,6 +53,105 @@ GUIDES = [
 ]
 
 
+# Short names for the <title> tag: the full guide name plus the years is longer than 65 characters for most guides,
+# and build.trim_meta() would then cut it with an ellipsis in the middle of a phrase (Search Console audit, Dec 2026).
+SHORT = {
+    "horizon-europe-cluster-1-health": "Horizon Europe Cluster 1 Health",
+    "horizon-europe-cluster-2-culture-society": "Horizon Europe Cluster 2 Culture and Society",
+    "horizon-europe-cluster-3-civil-security": "Horizon Europe Cluster 3 Civil Security",
+    "horizon-europe-cluster-4-digital-industry-space": "Horizon Europe Cluster 4 Digital, Industry, Space",
+    "horizon-europe-cluster-5-climate-energy-mobility": "Horizon Europe Cluster 5 Climate, Energy, Mobility",
+    "horizon-europe-cluster-6-food-environment": "Horizon Europe Cluster 6 Food and Environment",
+    "eu-missions": "EU Missions and New European Bauhaus",
+    "european-innovation-council-eic": "EIC Accelerator, Pathfinder and Transition",
+    "msca-erc-research-infrastructures": "MSCA, ERC, Infrastructures and Widening",
+    "digital-europe-programme": "Digital Europe Programme",
+    "european-defence-fund": "European Defence Fund (EDF)",
+    "cascade-funding-open-calls": "Cascade funding for SMEs and start-ups",
+}
+
+
+def seo_title(slug, title, years):
+    """Longest variant that fits in 65 characters, so the title is never cut."""
+    short = SHORT.get(slug, title)
+    for t in (f"{short} {years}: calls and deadlines | Ullswater Investments", f"{short} {years}: calls and deadlines",
+              f"{short} {years}: calls", f"{short} calls {years}", f"{short} {years}"):
+        if len(t) <= 65:
+            return t
+    return f"{short} {years}"
+
+
+# Evergreen editorial sections for the guides with the most search impressions. No dates or budgets here:
+# those come from the live table above, so the text never goes out of date. Added Dec 2026 (SEO plan, step 2).
+EXTRA = {
+    "horizon-europe-cluster-1-health": {
+        "sections": [
+            ("What Cluster 1 Health funds",
+             "<p>Cluster 1 is the health part of Horizon Europe, the EU research and innovation programme for 2021–2027. "
+             "It funds collaborative projects that improve health and health care in Europe, from research to solutions that reach patients. "
+             "The 2026–2027 work programme is organised in six destinations:</p>"
+             '<div style="overflow-x:auto"><table class="gt"><thead><tr><th>Destination</th><th>What it covers</th></tr></thead><tbody>'
+             "<tr><td>1. Staying healthy in a rapidly changing society</td><td>Prevention, healthy ageing, mental health and health promotion</td></tr>"
+             "<tr><td>2. Living and working in a health-promoting environment</td><td>Environmental and occupational health, pollution, climate and health</td></tr>"
+             "<tr><td>3. Tackling diseases and reducing disease burden</td><td>Infectious and non-communicable diseases, rare diseases and cancer. Usually the largest destination by budget</td></tr>"
+             "<tr><td>4. Equal access to innovative, sustainable and high-quality health care</td><td>Health systems, care models, the health workforce and health economics</td></tr>"
+             "<tr><td>5. New tools, technologies and digital solutions for a healthy society</td><td>Medical devices, artificial intelligence, health data, diagnostics and regulatory science</td></tr>"
+             "<tr><td>6. An innovative, sustainable and competitive EU health industry</td><td>Industrial competitiveness, manufacturing and supply chains</td></tr>"
+             "</tbody></table></div>"
+             "<p>This guide also lists the calls of the Innovative Health Initiative (IHI), a public-private partnership with industry, "
+             "and of the EU4Health programme (topics coded EU4H), which have their own rules.</p>"),
+            ("Who can apply",
+             "<ul><li><b>A consortium is required.</b> Most topics need at least three independent organisations, each in a different country: "
+             "one in an EU Member State and two more in other Member States or Associated Countries. Some topics add conditions, so read the topic text.</li>"
+             "<li><b>Who takes part:</b> universities, research centres, hospitals, companies of any size, patient organisations and public authorities. "
+             "SMEs often bring the technology and the plan to use the results, which strengthens the proposal.</li>"
+             "<li><b>Funding rate:</b> up to 100% of eligible costs in Research and Innovation Actions (RIA) and Coordination and Support Actions (CSA). "
+             "In Innovation Actions (IA), companies receive up to 70% and non-profit organisations up to 100%.</li>"
+             "<li><b>Lump sums:</b> some topics pay a fixed amount per completed work package instead of reimbursing actual costs. "
+             "The budget must still be realistic, but reporting is simpler.</li></ul>"),
+            ("How two-stage calls work",
+             "<p>Topics marked <i>two-stage</i> are evaluated in two rounds:</p><ol>"
+             "<li><b>Stage 1:</b> a short proposal of about 10 pages, evaluated only on Excellence and Impact, without naming the partners.</li>"
+             "<li><b>Result:</b> only the best proposals are invited to stage 2, usually two to three times as many as can be funded.</li>"
+             "<li><b>Stage 2:</b> the full proposal, with work plan, budget and consortium, evaluated on Excellence, Impact and Implementation. "
+             "It must stay consistent with stage 1: you can refine it, but not change the objectives.</li></ol>"),
+            ("How proposals are evaluated",
+             "<p>Independent experts score each proposal from 0 to 5 on three criteria:</p><ul>"
+             "<li><b>Excellence:</b> clear objectives, a sound methodology and ambition beyond the state of the art.</li>"
+             "<li><b>Impact:</b> a credible path to the expected outcomes written in the topic, and measures to use and communicate the results.</li>"
+             "<li><b>Quality and efficiency of the implementation:</b> the work plan, the resources and the right partner for each task.</li></ul>"
+             "<p>The minimum is usually 3 per criterion and 10 out of 15 overall, but only proposals well above it are funded.</p>"),
+            ("Common mistakes that cost points",
+             "<ul><li>Answering a general health problem instead of the expected outcomes of the topic.</li>"
+             "<li>A consortium built from contacts, not from the roles the work plan needs, such as clinical sites, SMEs and patient groups.</li>"
+             "<li>A weak impact pathway: no clear users, no regulatory route and no plan for after the project.</li>"
+             "<li>Leaving out the sex and gender dimension, ethics or data management, which every health proposal must address.</li>"
+             "<li>Starting too late. A competitive Cluster 1 proposal needs three to four months of work.</li></ul>"),
+            ("How to prepare a Cluster 1 proposal",
+             "<ol><li><b>Choose the topic</b> and check your idea against its expected outcomes and scope.</li>"
+             "<li><b>Build the consortium</b> and agree on the coordinator.</li>"
+             "<li><b>Write the proposal</b> (for two-stage topics, the short stage-1 version first).</li>"
+             "<li><b>Get an independent review</b> against the evaluation criteria.</li>"
+             "<li><b>Submit at least 48 hours before the deadline</b> on the EU Funding &amp; Tenders Portal.</li></ol>"),
+            ("Support in Spain",
+             "<p>Applicants from Spain can get free advice from the National Contact Points for Health at CDTI and the Instituto de Salud Carlos III (ISCIII). "
+             "Ullswater Investments, EU funding advisors in Madrid and Brussels, helps companies and research groups choose the topic, "
+             'build the consortium and write and review the proposal. <a href="/eu-fund-matching/">See how we help</a>.</p>'),
+        ],
+        "faq": [
+            ("What is Horizon Europe Cluster 1?",
+             "It is the health part of Horizon Europe, the EU research and innovation programme for 2021–2027. It funds collaborative projects in prevention, diseases, health care, digital health and the health industry."),
+            ("Can a single company apply to Cluster 1?",
+             "Usually not. Most Cluster 1 topics require a consortium of at least three independent organisations from three different countries, one of them in an EU Member State."),
+            ("Can SMEs take part in Cluster 1?",
+             "Yes. SMEs often bring the technology and the plan to use the results, which strengthens the Impact score of the proposal."),
+            ("What is a two-stage call?",
+             "You first submit a short proposal of about 10 pages. Only the proposals that pass are invited to submit a full proposal in the second stage."),
+        ],
+    },
+}
+
+
 def _fmt(iso):
     d = date.fromisoformat(iso[:10])
     return f"{d.day} {MONTHS[d.month - 1]} {d.year}"
@@ -97,6 +196,9 @@ def build(calls, calls_base, today=None):
             ("Can Ullswater Investments help me apply?",
              "Yes. Ullswater Investments, EU funding advisors based in Madrid, matches projects with the right call, builds consortia and writes and reviews proposals."),
         ]
+        extra = EXTRA.get(slug, {})
+        faq = faq[:-1] + extra.get("faq", []) + faq[-1:]
+        sections = "".join(f'<h2 style="margin-top:48px">{escape(h)}</h2>{html}' for h, html in extra.get("sections", []))
         faq_html = "".join(f"<details class=\"mod\"><summary>{escape(q)}</summary><p style=\"padding:0 22px 16px;margin:0;color:var(--muted)\">{escape(a)}</p></details>" for q, a in faq)
         stats = (f'<ul class="stats"><li><strong>{len(op)}</strong>open now</li><li><strong>{len(fc)}</strong>forthcoming</li>'
                  f'<li><strong>{_fmt(nxt["deadline"]) if nxt else "—"}</strong>next deadline</li><li><strong>{_money(budget)}</strong>indicative budget</li></ul>')
@@ -106,6 +208,7 @@ def build(calls, calls_base, today=None):
 <p class="kicker">Guide · updated {_fmt(today.isoformat())}</p><h1>{escape(h1)}</h1><p class="lead">{escape(intro)}</p>{stats}
 <div class="actions"><a class="btn" href="{calls_base}/">Search all EU calls</a><a class="btn ghost" href="/eu-fund-matching/">Get help to apply</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Upcoming deadlines</h2><p class="sub">Open and forthcoming topics, sorted by next deadline. Source: European Commission, EU Funding &amp; Tenders Portal. Data refreshed daily.</p>{table}
+{sections}
 <h2 style="margin-top:48px">Frequently asked questions</h2>{faq_html}</div></section>"""
         jsonld = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                       {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
@@ -113,7 +216,7 @@ def build(calls, calls_base, today=None):
                    "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["title"], "url": c["url"]} for i, c in enumerate(upcoming[:20])]}]
         desc = (f"{len(op)} open and {len(fc)} forthcoming {title}, next deadline "
                 f"{_fmt(nxt['deadline']) if nxt else 'to be announced'}. Deadlines and budgets from the EU Funding & Tenders Portal, updated daily.")
-        out[f"/guides/{slug}/"] = (f"{h1} | Ullswater Investments", desc, body, jsonld)
+        out[f"/guides/{slug}/"] = (seo_title(slug, title, f"{today.year}–{today.year + 1}"), desc, body, jsonld)
         tiles.append((slug, title, len(op), len(fc), nxt))
     cards = "".join(f'<a class="card" href="/guides/{s}/"><h3>{escape(t)}</h3><p>{o} open · {f} forthcoming'
                     f'{" · next deadline " + _fmt(n["deadline"]) if n else ""}</p><span class="go">Read the guide →</span></a>' for s, t, o, f, n in tiles)
