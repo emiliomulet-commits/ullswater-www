@@ -166,7 +166,7 @@ def load_live():
         live["events"] = sorted([e for e in ev if (e.get("end") or e.get("start", "")) >= today], key=lambda e: e["start"])[:12]
     except Exception as e:
         print("events fetch failed:", e)
-    try:  # EU Agenda calendar (events./calendar/): first block of the home page
+    try:  # EU Agenda calendar (events./calendar/): first block of the home page, above the hero
         ag = json.loads(fetch(EVENTS + "/agenda.json"))
         today = date.today().isoformat()
         up = sorted([x for x in ag["items"] if x["end"] >= today], key=lambda x: x["start"])
@@ -227,7 +227,7 @@ header .btn{padding:9px 15px;font-size:15px}
 @media (min-width:641px) and (max-width:1100px){.agc{--rh:142px}.agc .list a{font-size:16px;-webkit-line-clamp:4}.agc .list .d{flex-basis:88px}}
 @media (min-width:701px) and (max-width:860px){.agb .wrap{gap:20px 28px}.agb h2{font-size:24px}.agc{--rh:142px;column-gap:12px}.agc .list a{-webkit-line-clamp:3}.agc .list li{flex-direction:column;gap:2px}.agc .list .d{flex:none}}
 @media (max-width:700px){.agb .wrap{grid-template-columns:minmax(0,1fr);padding-top:22px;padding-bottom:22px}.agb h2{font-size:24px}}
-@media (max-width:640px){.agb .actions{gap:8px;margin-top:14px}.agb .btn{padding:11px 14px;font-size:15px}.agb .list li{padding:9px 0}.agc{--rh:144px;--n:2;column-gap:12px}.agc .list a{font-size:16px;-webkit-line-clamp:3}.agc-n{font-size:12px}}
+@media (max-width:640px){.agb .actions{gap:8px;margin-top:14px}.agb .btn{padding:11px 14px;font-size:15px}.agb .list li{padding:9px 0}.agc{--rh:144px;--n:1;column-gap:12px}.agc-bar{min-height:0}.agc-ctl .agc-bar{display:none}.agc .list a{font-size:16px;-webkit-line-clamp:3}.agc-n{font-size:12px}}
 .ayp-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
 .ayp-stats li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:14px;line-height:1.35;color:var(--muted)}
 .ayp-stats strong{display:block;font-size:34px;color:var(--navy);font-weight:800;line-height:1.1}.ayp-stats li.hl{border-color:var(--gold);background:#fffaf0}.ayp-stats li.hl strong{color:var(--gold2)}
@@ -290,7 +290,7 @@ details.mod ol{margin:0;padding:0 22px 18px 60px}details.mod li{margin-bottom:10
 .cta h2{color:#fff;margin:0 0 6px}.cta p{margin:0;color:#cbd3ea;font-size:18px}
 footer.site{background:#111a33;color:#aab4cf;font-size:15px;padding:52px 0 30px}
 footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:30px}
-footer.site h4{color:#fff;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
+footer.site h2{color:#fff;font-size:14px;font-weight:700;line-height:1.65;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
 footer.site a{color:#dfe5f5;text-decoration:none;display:block;margin-bottom:7px}footer.site a:hover{color:var(--gold)}
 footer.site .legal{border-top:1px solid #26314f;margin-top:34px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 footer.site .legal a{display:inline-block;min-height:24px;line-height:24px;margin:0 0 0 16px}
@@ -362,7 +362,7 @@ header.site .wrap{max-width:1400px;gap:12px}header.site .brand{flex:0 1 auto;min
  .phase{grid-template-columns:1fr;gap:6px}footer.site .cols{grid-template-columns:1fr}footer.site a{overflow-wrap:anywhere}.facts{grid-template-columns:1fr}.facts dt{border-bottom:0}.cta{padding:30px}.list li{flex-direction:column;gap:2px}.list .d{flex:none}}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero.ai{text-align:center;background:radial-gradient(720px 520px at 4% 38%,rgba(201,166,70,.16),transparent 65%),radial-gradient(900px 520px at 100% 0%,rgba(91,124,214,.28),transparent 60%),linear-gradient(170deg,#101c40 0%,var(--navy2) 52%,var(--navy) 100%)}
-.hero.ai::after{display:none}.hero.ai .wrap{padding:76px 22px 64px}
+.hero.ai .hero-cta{justify-content:center;margin-top:24px}.hero.ai::after{display:none}.hero.ai .wrap{padding:76px 22px 64px}
 .hero.ai .pre{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 20px;line-height:1.6}.hero.ai .pre span{color:#fff;opacity:.85}
 .hero.ai h1{font-size:clamp(36px,5vw,64px);line-height:1.08;letter-spacing:-.02em;font-weight:700;margin:0 auto;max-width:1000px}.hero.ai h1.long{font-size:clamp(32px,4.3vw,56px);max-width:1080px}
 .hero.ai .lead{max-width:780px;margin:22px auto 0;color:#d5dcef;font-size:20px;line-height:1.5}
@@ -391,7 +391,7 @@ header.site .wrap{max-width:1400px;gap:12px}header.site .brand{flex:0 1 auto;min
 @media (max-width:960px){.tgrid{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.hero.ai .wrap{padding:52px 18px 44px}.hero.ai .lead{font-size:17px}.ask{height:64px;padding:0 8px 0 18px;margin-top:30px}.ask input{font-size:16px}.ask button{width:46px;height:46px}
  .tchips{gap:8px}.tchip{font-size:14px;min-height:40px;padding:8px 14px}.tgrid{grid-template-columns:1fr}.tall{padding:20px 16px}}
-@media (max-width:640px){html.uaa-hero #uaa-b{display:none!important}}
+@media (max-width:640px){html.uaa-hero #uaa-b{display:none!important}#uaa-b{transition:transform .2s,opacity .2s}html.uaa-away #uaa-b:not(:focus-visible){transform:translateY(120px)!important;opacity:0!important;pointer-events:none}}
 .tchip.bm{border-color:#2dd4bf;background:rgba(20,184,166,.22);color:#fff;font-weight:700;gap:8px}
 .tchip.bm::before{content:"";width:8px;height:8px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 0 4px rgba(45,212,191,.25)}
 .tchip.bm:hover,.tchip.bm:focus-visible{background:rgba(20,184,166,.4);border-color:#5eead4}
@@ -413,7 +413,7 @@ var l=c.querySelector('.list'),li=l.children,N=li.length,q=function(s){return k.
 rm=matchMedia('(prefers-reduced-motion: reduce)').matches,play=!rm,over=false,seen=true,cur=0,drag=false,tick;
 c.classList.add('on');k.hidden=false;
 function rh(){return li[0].offsetHeight||1}function vis(){return Math.max(1,Math.round(l.clientHeight/rh()))}function max(){return Math.max(0,N-vis())}
-function draw(){var v=vis(),t=l.scrollTop/rh();th.style.top=t/N*100+'%';th.style.height=v/N*100+'%';fi.style.height=(t+v)/N*100+'%';var a=Math.round(t);cnt.textContent=(a+1)+'\u2013'+Math.min(N,a+v)+' / '+N}
+function draw(){var v=vis(),t=l.scrollTop/rh();th.style.top=t/N*100+'%';th.style.height=v/N*100+'%';fi.style.height=(t+v)/N*100+'%';var a=Math.round(t);cnt.textContent=(a+1)+(v>1?'\u2013'+Math.min(N,a+v):'')+' / '+N}
 function go(i,jump){cur=Math.max(0,Math.min(max(),i));l.scrollTo({top:cur*rh(),behavior:jump||rm?'auto':'smooth'})}
 function set(p){play=p;clearInterval(tick);if(p)tick=setInterval(auto,5000);pa.hidden=!p;pl.hidden=p}
 function step(d){set(false);go(d>0&&cur>=max()?0:d<0&&cur<=0?max():cur+d)}
@@ -438,7 +438,9 @@ document.addEventListener('click',function(e){document.querySelectorAll('.dd.ope
 var f=document.getElementById('ai-ask');if(f)f.addEventListener('submit',function(e){var i=document.getElementById('ai-q'),q=(i.value||'').trim();e.preventDefault();if(!q){i.focus();return}if(go(q,{wide:1}))i.value='';else f.submit()});
 document.querySelectorAll('a[data-q]').forEach(function(a){a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;if(go(a.getAttribute('data-q'),{topic:1,wide:1}))e.preventDefault()})});
 var m=document.querySelector('.tchip.more'),t=document.getElementById('tall');if(m&&t){var lbl=m.textContent;m.addEventListener('click',function(){var o=t.hidden;t.hidden=!o;m.setAttribute('aria-expanded',o);m.textContent=o?(es?'Ocultar temas':'Hide topics'):lbl})}
-var h=document.querySelector('.hero.ai');if(h&&window.IntersectionObserver)new IntersectionObserver(function(x){document.documentElement.classList.toggle('uaa-hero',x[0].isIntersecting)}).observe(h)})();"""
+var h=document.querySelector('.hero.ai');if(h&&window.IntersectionObserver)new IntersectionObserver(function(x){document.documentElement.classList.toggle('uaa-hero',x[0].isIntersecting)}).observe(h);
+/* Phones: the chat button hides while scrolling down and comes back when scrolling up (D-06) */
+var y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(Math.abs(n-y)<8)return;document.documentElement.classList.toggle('uaa-away',n>y&&n>80);y=n},{passive:true})})();"""
 
 LINKEDIN = "https://www.linkedin.com/company/ullswater-investments"
 YOUTUBE = "https://www.youtube.com/@ullswaterinvestments"
@@ -607,7 +609,7 @@ def video_button(p, cls="pv"):
     es_dur = f' data-es-text="{es_len}"' if es else ""
     return (f'<button type="button" class="{cls}" {src}{es_attr} aria-label="Play the {escape(p["acronym"])} project video">'
             f'<img src="{thumb}"{es_img} alt="{escape(p["acronym"])} project video" width="960" height="540" loading="lazy">'
-            f'<span class="play">{PLAY_SVG}</span><span class="dur"{es_dur}>{v["len"]}</span></button>')
+            f'<span class="play">{PLAY_SVG}</span><span class="dur" aria-hidden="true"{es_dur}>{v["len"]}</span></button>')
 
 
 def project_video(p):
@@ -676,10 +678,10 @@ def projects_page(themes):
 FOOTER = f"""<footer class="site"><div class="wrap"><div class="cols">
 <div><img class="flogo" src="/assets/logo.svg" alt="Ullswater Investments" width="200" height="26" loading="lazy"><p style="margin:0 0 10px">European funding advisors in Madrid and Brussels. Grants, loans and equity for innovation.</p>
 <p style="margin:0 0 8px"><b style="color:#fff">Madrid</b> · Calle Ramírez de Arellano 17, 28043 Madrid, Spain</p><p style="margin:0 0 8px"><b style="color:#fff">Brussels</b> · Square de Meeûs 37, 1000 Brussels, Belgium</p><p style="margin:0"><a href="mailto:{C.EMAIL}" style="display:inline">{C.EMAIL}</a></p></div>
-<div><h4>Services</h4><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/">Executive courses</a></div>
-<div><h4>Projects</h4>{"".join(f'<a href="{project_url(p)}"' + (' target="_blank" rel="noopener"' if p.get("url") else "") + f'>{escape(p["acronym"])}</a>' for p in C.PROJECTS if p.get("in_footer", True))}<a href="/projects/"><b>All projects →</b></a></div>
-<div><h4>Free tools</h4><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it>Public tenders in Spain</a><a href="/es/ayudas/" data-no-it>Grants in Spain (ES)</a><!--IT-FOOT--></div>
-<div><h4>Insights</h4><a href="{C.NEWS}/">EU Funding News</a><a href="{C.EVENTS}/">EU Funding Events</a><a href="/guides/">EU funding guides</a><a href="/about/">About us</a><a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn ↗</a><a href="{YOUTUBE}" target="_blank" rel="noopener me">YouTube ↗</a></div>
+<div><h2>Services</h2><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/">Executive courses</a></div>
+<div><h2>Projects</h2>{"".join(f'<a href="{project_url(p)}"' + (' target="_blank" rel="noopener"' if p.get("url") else "") + f'>{escape(p["acronym"])}</a>' for p in C.PROJECTS if p.get("in_footer", True))}<a href="/projects/"><b>All projects →</b></a></div>
+<div><h2>Free tools</h2><a href="{C.CALLS}/">Open EU calls</a><a href="{C.CALLS}/finder/">Fund Finder</a><a href="{C.CALLS}/review/">AI pre-check</a><a href="{C.CALLS}/partners/">Partner board</a><a href="{C.CALLS}/alerts/">Email alerts</a><a href="{C.TENDERS}/">EU public tenders</a><a href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/" data-no-it>Public tenders in Spain</a><a href="/es/ayudas/" data-no-it>Grants in Spain (ES)</a><!--IT-FOOT--></div>
+<div><h2>Insights</h2><a href="{C.NEWS}/">EU Funding News</a><a href="{C.EVENTS}/">EU Funding Events</a><a href="/guides/">EU funding guides</a><a href="/about/">About us</a><a href="{LINKEDIN}" target="_blank" rel="noopener me">LinkedIn ↗</a><a href="{YOUTUBE}" target="_blank" rel="noopener me">YouTube ↗</a></div>
 </div><div class="legal"><span>© {date.today().year} Ullswater Investments S.L. · CIF B10740942</span><span><a href="/privacy/">Privacy</a><a href="/legal/">Legal notice</a><a href="/accessibility/">Accessibility</a><a href="/sitemap.xml">Sitemap</a></span></div></div></footer>"""
 
 
@@ -791,6 +793,50 @@ def trim_meta(site):
         if c and len(_html.unescape(c.group(1))) > 160:
             s = s.replace(m.group(0), '<meta name="description" content="' + escape(_cut(_html.unescape(c.group(1)), 160)) + '">', 1)
         if s != o:
+            f.write_text(s, encoding="utf-8")
+            n += 1
+    return n
+
+
+def _page_code(rel):
+    """Short, stable code for a page taken from its address: the BDNS code, the Incentivi id or the Portugal 2030 notice."""
+    m = re.search(r"/convocatoria/(\d+)/", rel)
+    if m:
+        return "BDNS " + m.group(1)
+    m = re.search(r"/incentivo/(\d+)-", rel)
+    if m:
+        return "n. " + m.group(1)
+    m = re.search(r"/aviso/([a-z0-9-]+)/", rel)
+    if m:
+        return m.group(1).upper()
+    return ""
+
+
+def unique_titles(site):
+    """Audit items 55 and 97 on www: no two indexable pages of the same language share a <title>. Calls with the same
+    official name (lots, provinces, yearly editions) get their own code at the end, still within 65 characters."""
+    seen = {}
+    for f in site.rglob("*.html"):
+        s = f.read_text(encoding="utf-8")
+        head = s[:6000]
+        if 'http-equiv="refresh"' in head or re.search(r'<meta name="robots" content="[^"]*noindex', head):
+            continue
+        m = re.search(r"<title>(.*?)</title>", s, re.S)
+        lang = re.search(r'<html[^>]*\blang="([a-z]{2})', s)
+        if m:
+            seen.setdefault((lang.group(1) if lang else "", m.group(1)), []).append(f)
+    n = 0
+    for (lang, title), files in seen.items():
+        if len(files) < 2:
+            continue
+        base = re.sub(r"\s*\|\s*Ullswater Investments$", "", _html.unescape(title)).rstrip("… ")
+        for f in files:
+            code = _page_code("/" + f.relative_to(site).as_posix())
+            if not code:
+                continue
+            new = _cut(base, 65 - len(code) - 3) + " · " + code
+            s = f.read_text(encoding="utf-8")
+            s = s.replace(f"<title>{title}</title>", "<title>" + escape(new) + "</title>", 1)
             f.write_text(s, encoding="utf-8")
             n += 1
     return n
@@ -939,13 +985,13 @@ def ayudas_band(ay):
     """Promotion of /es/ayudas/ (grants for companies in Spain) right under the home hero."""
     if not ay or not ay.get("open"):
         return ""
-    pills = "".join(f'<a href="/es/ayudas/{ayudas.slug(r)}/">{escape(r)}<span>{n}</span></a>' for r, n in ay["regions"])
+    pills = "".join(f'<a href="/es/ayudas/{ayudas.slug(r)}/">{escape(r)}<span>{n:,}</span></a>' for r, n in ay["regions"])
     return f"""<section class="band ay-promo" id="grants-spain" data-no-it><div class="wrap"><div class="ayp"><div>
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Grants for companies in Spain</p>
 <h2>Every open State and regional grant for companies in Spain, in one place</h2>
 <p class="sub">Every morning we check the Base de Datos Nacional de Subvenciones (BDNS) and publish the grants open to SMEs and large companies, with deadline, budget, beneficiaries and a direct link to apply. Free and in Spanish.</p>
-<div class="actions"><a class="btn" href="/es/ayudas/">See the {ay["open"]} open grants →</a><a class="btn line" href="/es/ayudas/estatales/">State grants</a></div></div>
-<ul class="ayp-stats"><li><strong>{ay["open"]}</strong>grants open today</li><li><strong>{ay["state"]}</strong>State calls</li><li><strong>{ay["regional"]}</strong>regional calls</li><li class="hl"><strong>{ay["closing7"]}</strong>closing in the next 7 days</li></ul></div>
+<div class="actions"><a class="btn" href="/es/ayudas/">See the {ay["open"]:,} open grants →</a><a class="btn line" href="/es/ayudas/estatales/">State grants</a></div></div>
+<ul class="ayp-stats"><li><strong>{ay["open"]:,}</strong>grants open today</li><li><strong>{ay["state"]:,}</strong>State calls</li><li><strong>{ay["regional"]:,}</strong>regional calls</li><li class="hl"><strong>{ay["closing7"]}</strong>closing in the next 7 days</li></ul></div>
 <nav class="ayp-regions" aria-label="Grants by region">{pills}</nav>
 <p class="ayp-src">Source: BDNS (IGAE, Ministry of Finance) · updated {date.fromisoformat(ay["updated"][:10]):%d/%m/%Y}</p></div></section>"""
 
@@ -958,20 +1004,20 @@ def tenders_band(tn):
     names = {"ESP": ("Spain", "es"), "FRA": ("France", "fr"), "DEU": ("Germany", "de"), "ITA": ("Italy", "it"), "POL": ("Poland", "pl"), "PRT": ("Portugal", "pt"),
              "BEL": ("Belgium", "be"), "NLD": ("Netherlands", "nl"), "AUT": ("Austria", "at"), "SWE": ("Sweden", "se"), "CZE": ("Czechia", "cz"), "ROU": ("Romania", "ro"),
              "DNK": ("Denmark", "dk"), "FIN": ("Finland", "fi"), "IRL": ("Ireland", "ie"), "GRC": ("Greece", "gr"), "HUN": ("Hungary", "hu"), "NOR": ("Norway", "no")}
-    pills = f'<a href="{C.TENDERS}/country/eu/" data-es-href="{C.TENDERS}/es/pais/eu/">EU institutions<span>{tn.get("eu", 0)}</span></a>' + "".join(
-        f'<a href="{C.TENDERS}/country/{names[k][1]}/" data-es-href="{C.TENDERS}/es/pais/{names[k][1]}/">{names[k][0]}<span>{n}</span></a>'
+    pills = f'<a href="{C.TENDERS}/country/eu/" data-es-href="{C.TENDERS}/es/pais/eu/">EU institutions<span>{tn.get("eu", 0):,}</span></a>' + "".join(
+        f'<a href="{C.TENDERS}/country/{names[k][1]}/" data-es-href="{C.TENDERS}/es/pais/{names[k][1]}/">{names[k][0]}<span>{n:,}</span></a>'
         for k, n in sorted(cc.items(), key=lambda kv: -kv[1]) if k in names)
     soon = tn.get("closingIn7Days")
-    soon_li = (f'<li class="hl"><strong>{soon}</strong>closing in the next 7 days</li>' if soon is not None
-               else f'<li class="hl"><strong>{tn.get("closingIn30Days", 0)}</strong>closing in the next 30 days</li>')
+    soon_li = (f'<li class="hl"><strong>{soon:,}</strong>closing in the next 7 days</li>' if soon is not None
+               else f'<li class="hl"><strong>{tn.get("closingIn30Days", 0):,}</strong>closing in the next 30 days</li>')
     upd = str(tn.get("updated") or "")[:10]
     upd_s = f" · updated {date.fromisoformat(upd):%d/%m/%Y}" if upd else ""
     return f"""<section class="band ay-promo tn-promo" id="public-tenders"><div class="wrap"><div class="ayp"><div>
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Europe</p>
 <h2>Every open public tender in Europe, in one place</h2>
 <p class="sub">Every day we collect the calls for tenders of the EU institutions and agencies and the national, regional and local tenders of every European country published in TED, with deadline, buyer, sector (CPV), estimated value and the official notice. Ask our AI assistant or search by country and sector.</p>
-<div class="actions"><a class="btn" href="{C.TENDERS}/" data-es-href="{C.TENDERS}/es/">See the {tn["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/country/es/" data-es-href="{C.TENDERS}/es/pais/es/" data-it-href="{C.TENDERS}/country/it/" data-it-text="Gare d'appalto in Italia" data-pt-href="{pt_tenders()}" data-pt-text="Concursos públicos em Portugal">Tenders in Spain</a></div></div>
-<ul class="ayp-stats"><li><strong>{tn["total"]}</strong>tenders open today</li><li><strong>{tn.get("eu", 0)}</strong>of the EU institutions</li><li data-no-it><strong>{cc.get("ESP", 0)}</strong>in Spain</li>{soon_li}</ul></div>
+<div class="actions"><a class="btn" href="{C.TENDERS}/" data-es-href="{C.TENDERS}/es/">See the {tn["total"]:,} open tenders →</a><a class="btn line" href="{C.TENDERS}/country/es/" data-es-href="{C.TENDERS}/es/pais/es/" data-it-href="{C.TENDERS}/country/it/" data-it-text="Gare d'appalto in Italia" data-pt-href="{pt_tenders()}" data-pt-text="Concursos públicos em Portugal">Tenders in Spain</a></div></div>
+<ul class="ayp-stats"><li><strong>{tn["total"]:,}</strong>tenders open today</li><li><strong>{tn.get("eu", 0):,}</strong>of the EU institutions</li><li data-no-it><strong>{cc.get("ESP", 0):,}</strong>in Spain</li>{soon_li}</ul></div>
 <nav class="ayp-regions" aria-label="Tenders by country">{pills}</nav>
 <p class="ayp-src">Source: EU Funding &amp; Tenders Portal and TED (Publications Office of the EU){upd_s}</p></div></section>"""
 
@@ -989,8 +1035,8 @@ def italy_grants_band(ag):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Grants for companies in Italy</p>
 <h2>Every open incentive for companies in Italy, in one place</h2>
 <p class="sub">We read the national catalogue of incentives «Incentivi Italia» (Ministry of Enterprises and Made in Italy), with the measures of the State, the regions, the autonomous provinces and the chambers of commerce, and publish the open ones with deadline, budget, form of support and the official factsheet, region by region.</p>
-<div class="actions"><a class="btn" href="/it/agevolazioni/">See the {ag["open"]} open incentives →</a><a class="btn line" href="/it/agevolazioni/lombardia/">Incentives in Lombardy</a></div></div>
-<ul class="ayp-stats"><li><strong>{ag["open"]}</strong>incentives open today</li><li><strong>{ag["companies"]}</strong>for companies</li><li><strong>{ag["grants"]}</strong>non-repayable grants</li><li class="hl"><strong>{ag["closing30"]}</strong>closing in the next 30 days</li></ul></div>
+<div class="actions"><a class="btn" href="/it/agevolazioni/">See the {ag["open"]:,} open incentives →</a><a class="btn line" href="/it/agevolazioni/lombardia/">Incentives in Lombardy</a></div></div>
+<ul class="ayp-stats"><li><strong>{ag["open"]:,}</strong>incentives open today</li><li><strong>{ag["companies"]:,}</strong>for companies</li><li><strong>{ag["grants"]:,}</strong>non-repayable grants</li><li class="hl"><strong>{ag["closing30"]}</strong>closing in the next 30 days</li></ul></div>
 <p class="ayp-src">Source: Incentivi Italia, Ministry of Enterprises and Made in Italy (incentivi.gov.it) · updated {date.fromisoformat(ag["updated"][:10]):%d/%m/%Y}</p></div></section>"""
 
 
@@ -1006,8 +1052,8 @@ def italy_tenders_band(ti):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Italy</p>
 <h2>Every open public tender in Italy, from the State to your municipality</h2>
 <p class="sub">Every day we read the national database of public contracts of ANAC (Pubblicità Legale) and publish every tender open for bids by level of government: State, regions and regional health authorities, provinces, unions of municipalities and municipalities, with a dedicated page for IT, software and digital tenders.</p>
-<div class="actions"><a class="btn" href="{C.TENDERS}/it/italia/">See the {ti["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/it/italia/informatica/">IT and digital tenders</a></div></div>
-<ul class="ayp-stats"><li><strong>{ti["total"]}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0)}</strong>of the State</li><li><strong>{lv.get("autonomico", 0)}</strong>of the regions</li><li><strong>{local}</strong>of local authorities</li><li class="hl"><strong>{ti.get("ti", 0)}</strong>IT, software and digital</li></ul></div>
+<div class="actions"><a class="btn" href="{C.TENDERS}/it/italia/">See the {ti["total"]:,} open tenders →</a><a class="btn line" href="{C.TENDERS}/it/italia/informatica/">IT and digital tenders</a></div></div>
+<ul class="ayp-stats"><li><strong>{ti["total"]:,}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0):,}</strong>of the State</li><li><strong>{lv.get("autonomico", 0):,}</strong>of the regions</li><li><strong>{local:,}</strong>of local authorities</li><li class="hl"><strong>{ti.get("ti", 0):,}</strong>IT, software and digital</li></ul></div>
 <p class="ayp-src">Source: ANAC, Banca dati nazionale dei contratti pubblici (Pubblicità Legale){upd_s}</p></div></section>"""
 
 
@@ -1019,8 +1065,8 @@ def pt_grants_band(ap):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Grants in Portugal</p>
 <h2>Every open Portugal 2030 notice, in one place</h2>
 <p class="sub">Every day we read the notices of Portugal 2030 (COMPETE, Sustainable, People, the regional programmes and Mar 2030) and publish the open ones with deadline, budget, funds and the official documents, marking those aimed at companies.</p>
-<div class="actions"><a class="btn" href="/pt/apoios/">See the {ap["open"]} open notices →</a><a class="btn line" href="#interreg-es-pt">Interreg Spain-Portugal</a></div></div>
-<ul class="ayp-stats"><li><strong>{ap["open"]}</strong>notices open today</li><li><strong>{ap["companies"]}</strong>for companies</li><li><strong>{ap["soon"]}</strong>opening soon</li><li class="hl"><strong>{ap["closing7"]}</strong>closing in the next 7 days</li></ul></div>
+<div class="actions"><a class="btn" href="/pt/apoios/">See the {ap["open"]:,} open notices →</a><a class="btn line" href="#interreg-es-pt">Interreg Spain-Portugal</a></div></div>
+<ul class="ayp-stats"><li><strong>{ap["open"]:,}</strong>notices open today</li><li><strong>{ap["companies"]:,}</strong>for companies</li><li><strong>{ap["soon"]}</strong>opening soon</li><li class="hl"><strong>{ap["closing7"]}</strong>closing in the next 7 days</li></ul></div>
 <p class="ayp-src">Source: Portugal 2030 (portugal2030.pt) · updated {date.fromisoformat(ap["updated"][:10]):%d/%m/%Y}</p></div></section>"""
 
 
@@ -1034,7 +1080,7 @@ def portugal_tenders_band(tp):
     lv = tp.get("levels") or {}
     local = sum(lv.get(k, 0) for k in ("diputacion", "comarca", "ayuntamiento"))
     pills = "".join(
-        f'<a href="{pt_tenders(ayudas.slug(r) + "/")}">{escape(r)}<span>{n}</span></a>'
+        f'<a href="{pt_tenders(ayudas.slug(r) + "/")}">{escape(r)}<span>{n:,}</span></a>'
         for r, n in sorted((tp.get("regions") or {}).items(), key=lambda kv: ayudas.slug(kv[0])))
     upd = str(tp.get("updated") or "")[:10]
     upd_s = f" · updated {date.fromisoformat(upd):%d/%m/%Y}" if upd else ""
@@ -1042,8 +1088,8 @@ def portugal_tenders_band(tp):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Portugal</p>
 <h2>Every open public tender in Portugal, from the State to your parish</h2>
 <p class="sub">Every day we read Portal BASE, where every Portuguese contracting authority publishes its procedure notices, and list every tender open for bids by level of government and district: State and national health service, Azores and Madeira, intermunicipal bodies, municipalities and parishes, with a dedicated page for IT, software and digital tenders.</p>
-<div class="actions"><a class="btn" href="{pt_tenders()}">See the {tp["total"]} open tenders →</a><a class="btn line" href="{pt_tenders("informatica/")}">IT and digital tenders</a></div></div>
-<ul class="ayp-stats"><li><strong>{tp["total"]}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0)}</strong>of the State</li><li><strong>{local}</strong>of local authorities</li><li><strong>{tp.get("closingIn7Days", 0)}</strong>closing in the next 7 days</li><li class="hl"><strong>{tp.get("ti", 0)}</strong>IT, software and digital</li></ul></div>
+<div class="actions"><a class="btn" href="{pt_tenders()}">See the {tp["total"]:,} open tenders →</a><a class="btn line" href="{pt_tenders("informatica/")}">IT and digital tenders</a></div></div>
+<ul class="ayp-stats"><li><strong>{tp["total"]:,}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0):,}</strong>of the State</li><li><strong>{local:,}</strong>of local authorities</li><li><strong>{tp.get("closingIn7Days", 0):,}</strong>closing in the next 7 days</li><li class="hl"><strong>{tp.get("ti", 0):,}</strong>IT, software and digital</li></ul></div>
 <nav class="ayp-regions" aria-label="Tenders by district">{pills}</nav>
 <p class="ayp-src">Source: Portal BASE (IMPIC), procedure notices published in the Diário da República{upd_s}</p></div></section>"""
 
@@ -1052,7 +1098,7 @@ def interreg_pt_band(tn=None):
     """Portuguese site only (data-only-pt): Interreg Spain-Portugal (POCTEP), the most useful EU programme for Spanish-Portuguese
     projects (Emilio, 29 Nov 2026), plus the open tenders in Portugal from tenders. (TED)."""
     pt = ((tn or {}).get("countries") or {}).get("PRT", 0)
-    pt_li = f'<li><strong>{pt}</strong>open tenders in Portugal (EU threshold)</li>' if pt else ""
+    pt_li = f'<li><strong>{pt:,}</strong>open tenders in Portugal (EU threshold)</li>' if pt else ""
     return f"""<section class="band ay-promo" id="interreg-es-pt" data-only-pt><div class="wrap"><div class="ayp"><div>
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">Highlighted</span>Interreg Spain-Portugal (POCTEP) 2021-2027</p>
 <h2>Cross-border projects between Portugal and Spain, funded by the EU</h2>
@@ -1069,7 +1115,7 @@ def spain_tenders_band(ts):
     lv = ts.get("levels") or {}
     local = sum(lv.get(k, 0) for k in ("diputacion", "comarca", "ayuntamiento"))
     pills = "".join(
-        f'<a href="{C.TENDERS}/spain/{ayudas.slug(TN_REGION_EN.get(r, r))}/" data-es-href="{C.TENDERS}/es/espana/{ayudas.slug(r)}/">{escape(TN_REGION_EN.get(r, r))}<span>{n}</span></a>'
+        f'<a href="{C.TENDERS}/spain/{ayudas.slug(TN_REGION_EN.get(r, r))}/" data-es-href="{C.TENDERS}/es/espana/{ayudas.slug(r)}/">{escape(TN_REGION_EN.get(r, r))}<span>{n:,}</span></a>'
         for r, n in sorted((ts.get("regions") or {}).items(), key=lambda kv: TN_REGION_EN.get(kv[0], kv[0])))
     upd = str(ts.get("updated") or "")[:10]
     upd_s = f" · updated {date.fromisoformat(upd):%d/%m/%Y}" if upd else ""
@@ -1077,9 +1123,9 @@ def spain_tenders_band(ts):
 <p class="kicker" style="color:var(--gold2)"><span class="ayp-new">New</span>Public tenders in Spain</p>
 <h2>Every open public tender in Spain, from the State to your town council</h2>
 <p class="sub">Every day we read the Public Sector Procurement Platform, with the regional platforms of Catalonia, the Basque Country, Madrid, Galicia, Andalusia and Navarre, and publish every tender open for bids by level of government: State, regional governments, provincial councils, county councils and town councils.</p>
-<div class="actions"><a class="btn" href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/">See the {ts["total"]} open tenders →</a><a class="btn line" href="{C.TENDERS}/spain/municipal/" data-es-href="{C.TENDERS}/es/espana/ayuntamientos/">Town council tenders</a></div>
+<div class="actions"><a class="btn" href="{C.TENDERS}/spain/" data-es-href="{C.TENDERS}/es/espana/">See the {ts["total"]:,} open tenders →</a><a class="btn line" href="{C.TENDERS}/spain/municipal/" data-es-href="{C.TENDERS}/es/espana/ayuntamientos/">Town council tenders</a></div>
 <p style="margin:16px 0 0;font-size:16px"><a href="{C.TENDERS}/es/espana/fichas/" style="color:var(--navy);font-weight:600;text-decoration:underline">Tenders read in full by Ullswater: factsheet, PDF and free «can you win it?» diagnosis →</a></p></div>
-<ul class="ayp-stats"><li><strong>{ts["total"]}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0)}</strong>of the State</li><li><strong>{lv.get("autonomico", 0) + local}</strong>regional and local</li><li class="hl"><strong>{ts.get("closingIn7Days", 0)}</strong>closing in the next 7 days</li></ul></div>
+<ul class="ayp-stats"><li><strong>{ts["total"]:,}</strong>tenders open today</li><li><strong>{lv.get("nacional", 0):,}</strong>of the State</li><li><strong>{lv.get("autonomico", 0) + local:,}</strong>regional and local</li><li class="hl"><strong>{ts.get("closingIn7Days", 0):,}</strong>closing in the next 7 days</li></ul></div>
 <nav class="ayp-regions" aria-label="Tenders by region">{pills}</nav>
 <p class="ayp-src">Source: Plataforma de Contratación del Sector Público (Ministry of Finance){upd_s}</p></div></section>"""
 
@@ -1104,7 +1150,7 @@ def benchmark_chip():
 
 
 def agenda_band(ag):
-    """EU Agenda calendar (events.ullswaterinvestments.com/calendar/): first block of the home page, above the hero (Emilio, 25 Dec 2026)."""
+    """EU Agenda calendar (events.ullswaterinvestments.com/calendar/): first block of the home page, above the hero (Emilio, 25 Dec 2026, confirmed 2 Jan 2027)."""
     if not ag or not ag.get("total"):
         return ""
     cal = C.EVENTS + "/calendar/"
@@ -1164,14 +1210,15 @@ def ai_hero(st, ay=None, soon30=None, tn=None):
         if ay and ay.get("open"):
             tiles.append((ay["open"], "grants open in Spain (State and regional)", "/es/ayudas/", "See the grants (in Spanish) →"))
         if tn and tn.get("total"):
-            tiles.append((tn["total"], f"public tenders open in Europe ({tn['eu']} of the EU institutions)", f"{C.TENDERS}/", "See the tenders →"))
+            tiles.append((tn["total"], f"public tenders open in Europe ({tn['eu']:,} of the EU institutions)", f"{C.TENDERS}/", "See the tenders →"))
         kpis = '<ul class="kpis">' + "".join(
-            f'<li{" data-no-it" if u.startswith("/es/ayudas/") else ""}><a href="{u}" data-kpi="{i}"><strong>{n}</strong><span>{t}</span><span class="go">{g}</span></a></li>'
+            f'<li{" data-no-it" if u.startswith("/es/ayudas/") else ""}><a href="{u}" data-kpi="{i}"><strong>{n:,}</strong><span>{t}</span><span class="go">{g}</span></a></li>'
             for i, (n, t, u, g) in enumerate(tiles)) + "</ul>"
     return f"""<section class="hero ai" id="top" aria-labelledby="hero-title"><div class="wrap">
 <p class="pre">European funding advisors · Madrid · Brussels · <span>Funding Assistant · AI</span></p>
 <h1 id="hero-title" class="long">Unlock EU funding for your company and bid for public tenders across Europe.</h1>
 <p class="lead" data-it-text="Chiedi al nostro assistente IA per i finanziamenti informazioni su bandi UE, gare d'appalto in tutta Europa, i nostri progetti europei o i nostri servizi, oppure parti da uno dei temi principali." data-pt-text="Pergunte ao nosso assistente de IA para financiamento sobre concursos da UE, concursos públicos em toda a Europa, o Interreg Espanha-Portugal, os nossos projetos europeus ou os nossos serviços, ou comece por um dos temas principais.">Ask our AI Funding Assistant about EU calls, public tenders across Europe, grants in Spain, our European projects or our services, or start from one of the {len(C.TOPICS)} key topics.</p>
+<div class="actions hero-cta"><a class="btn" href="{C.BOOK}" target="_blank" rel="noopener">Book a meeting</a><a class="btn ghost" href="#services">See our services</a></div>
 {proof("d")}
 <form class="ask" id="ai-ask" role="search" action="{C.CALLS}/" method="get">
 <span class="ic" aria-hidden="true">{SPARK_SVG}</span>
@@ -1188,7 +1235,7 @@ def home(live, themes, ay=None):
     st = live.get("stats", {})
     stats = ""
     if st:
-        stats = (f'<ul class="stats"><li><strong>{st["open"]}</strong>EU calls open now</li><li><strong>{st["forthcoming"]}</strong>forthcoming calls</li>'
+        stats = (f'<ul class="stats"><li><strong>{st["open"]:,}</strong>EU calls open now</li><li><strong>{st["forthcoming"]:,}</strong>forthcoming calls</li>'
                  f'<li><strong>{st["closingIn30Days"]}</strong>closing in 30 days</li><li><strong>{st["programmes"]}</strong>EU programmes tracked</li></ul>')
     today = date.today()
     soon30 = None
@@ -1227,10 +1274,12 @@ def home(live, themes, ay=None):
 <div class="panel"><h3><a href="{C.NEWS}/">Latest news</a></h3><ul class="list">{news}</ul><a class="more" href="{C.NEWS}/">EU Funding News →</a></div>
 <div class="panel"><h3><a href="{C.EVENTS}/">Upcoming events</a></h3><ul class="list">{evs}</ul><a class="more" href="{C.EVENTS}/">All events →</a></div></div></div></section>"""
     vc = "".join(f'<div class="card"><div class="ic" aria-hidden="true">{i}</div><h3>{escape(t)}</h3><p>{escape(d)}</p></div>' for i, t, d in C.VC_DOMAINS)
-    body = agenda_band(live.get("agenda")) + h + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_grants_band(live.get("agevolazioni_it")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + portugal_tenders_band(live.get("tenders_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + projects_band() + f"""
+    services = f"""<section class="band alt" id="services"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Our services</p><h2>From the right call to a funded project</h2><p class="sub">Four complementary services that take you from strategy to signed grant agreement, public contract or investment.</p><div class="grid g2">{svc}</div></div></section>"""
+    who = f"""
 <section class="band"><div class="wrap split"><div><p class="kicker" style="color:var(--gold2)">Who we are</p><h2>Senior advisors for EU grants, loans and equity</h2>
-<p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote"><p>{escape(C.PARTNER_QUOTE)}</p><cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>
-<section class="band alt"><div class="wrap"><p class="kicker" style="color:var(--gold2)">Our services</p><h2>From the right call to a funded project</h2><p class="sub">Three complementary services that take you from strategy to signed grant agreement or investment.</p><div class="grid g3">{svc}</div></div></section>
+<p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote"><p>{escape(C.PARTNER_QUOTE)}</p><cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>"""
+    # Order (D-02; the calendar stays first, Emilio, 2 Jan 2027): calendar, what we do, services, proof (team and projects), tools by country, news, contact
+    body = agenda_band(live.get("agenda")) + h + services + who + projects_band() + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_grants_band(live.get("agevolazioni_it")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + portugal_tenders_band(live.get("tenders_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + f"""
 <section class="band"><div class="wrap"><p class="kicker" style="color:var(--gold2)">An insider's guide</p><h2>How European funding works</h2><p class="sub">{escape(C.HOW_FUNDING)}</p><div class="grid g3">{explore}</div></div></section>
 {live_band}
 <section class="band"><div class="wrap"><p class="kicker" style="color:var(--gold2)">The gateway to European venture capital</p><h2>How EIF capital reaches your company</h2>
@@ -1239,7 +1288,7 @@ def home(live, themes, ay=None):
 <h3 style="margin-top:40px">Are you investment ready?</h3><p class="sub" style="margin-bottom:20px">Professional VC investors run rigorous due diligence. Investment readiness means preparing your company to meet their standards in four domains.</p>
 <div class="grid g4">{vc}</div><div class="actions"><a class="btn" href="/investment-readiness/">Become fundable →</a></div></div></section>
 {offices_band(alt=False)}{tools_band()}{cta()}"""
-    return page("/", "Ullswater Investments · EU Funding Advisors | Horizon Europe, EIC, EIF and InvestEU",
+    return page("/", "EU Funding Advisors in Madrid & Brussels | Ullswater",
                 "European funding advisors in Madrid and Brussels: we match projects with EU grants, EIB loans and EIF-backed capital, build consortia and write winning Horizon Europe, EIC and Digital Europe proposals.",
                 body, themes, "home")
 
@@ -1667,7 +1716,7 @@ def _dedupe_titles(paths):
         print(f"duplicate titles: {n} fichas set to noindex,follow")
 
 
-def write_sitemaps(pages, ayudas_paths, apoios_paths, agev_paths, redirects):
+def write_sitemaps(pages, ayudas_paths, apoios_paths, agev_paths):
     """SEO audit Dec 2026: one sitemap per page type (S-03), real lastmod per URL (S-02), only indexable URLs and no
     closed calls (S-06), one index with every sitemap of the network (S-04). sitemap.xml stays as a copy of
     sitemap-core.xml for a few weeks, because Search Console and IndexNow still read it."""
@@ -1681,16 +1730,7 @@ def write_sitemaps(pages, ayudas_paths, apoios_paths, agev_paths, redirects):
     groups = {"ayudas-es": [u for u in ayudas_paths if _indexable(u)], "apoios-pt": [u for u in apoios_paths if _indexable(u)],
               "agevolazioni-it": [u for u in agev_paths if _indexable(u)]}
     store = ROOT / "content" / "lastmod.json"
-    # S-06: calls that left the data source are redirected to their region/section page instead of answering 404
-    built = set(ayudas_paths) | set(apoios_paths) | set(agev_paths)
-    for old, parent in lastmod.gone(store, ("/es/ayudas/convocatoria/", "/pt/apoios/aviso/", "/it/agevolazioni/"), today).items():
-        if old in built or old in redirects or not (SITE / parent.strip("/") / "index.html").exists():
-            continue
-        d = SITE / old.strip("/")
-        if not (d / "index.html").exists():
-            d.mkdir(parents=True, exist_ok=True)
-            (d / "index.html").write_text(redirect_stub(parent), encoding="utf-8")
-            redirects[old] = parent
+    # S-06: fichas that left the data source get their «ya no está publicada» page from retiradas.py, after this build
     lm = lastmod.update(SITE, store, core_all + [u for g in groups.values() for u in g], today)
 
     def alts(u):
@@ -1893,10 +1933,11 @@ def main():
     print(f"Italian site: {it_count} pages, {it_missing} texts still in English, live={IT_LIVE}")
     print(f"Portuguese site: {pt_count} pages, {pt_missing} texts still in English, live={PT_LIVE}")
     print("titles and descriptions shortened:", trim_meta(SITE))
+    print("repeated titles made unique:", unique_titles(SITE))
     print("booking links marked (opens in a new tab):", mark_booking_links(SITE))
     print("pages with real-user measurement (rum.js):", add_rum(SITE))
     # Sitemaps after the last HTML rewrite, so the lastmod fingerprints see the final pages (S-02, S-03, S-06)
-    write_sitemaps(pages, ayudas_paths, apoios_paths if PT_LIVE else [], agev_paths if IT_LIVE else [], redirects)
+    write_sitemaps(pages, ayudas_paths, apoios_paths if PT_LIVE else [], agev_paths if IT_LIVE else [])
     # S-08: every redirect stub in the site (also those written outside `redirects`, e.g. /data-spaces/ or the news
     # archives) goes into redirects.csv, the single list loaded into Cloudflare Bulk Redirects
     for f in SITE.rglob("index.html"):

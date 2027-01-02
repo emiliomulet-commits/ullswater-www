@@ -314,7 +314,8 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
                "document.querySelectorAll('[data-uaa-q]').forEach(function(b){b.addEventListener('click',function(){go(b.getAttribute('data-uaa-q'))})})})()</script>")
 
     # S-05: a notice is indexable only if it is open or scheduled and has enough text of its own (Portugal 2030 publishes
-    # no description, only typologies, objectives and priorities: most notices stay noindex,follow until they get one)
+    # no description, only typologies, objectives and priorities, so the 120 words of the other countries would leave 236 of
+    # 239 notices out of Google, although Portugal brings clicks today: here only the nearly empty ones are left out)
     import hubs
 
     def own_words(v):
@@ -322,7 +323,7 @@ def build(site_dir, base, chrome, today=None, cache=None, staging=False, book=""
         return len(" ".join(sum((x.get(k) or [] for k in ("tipologias", "objetivos", "prioridades", "acoes")), [])).split())
 
     def indexable(v):
-        return v["estado"] != "fechado" and own_words(v) >= hubs.MIN_WORDS
+        return v["estado"] != "fechado" and own_words(v) >= hubs.MIN_WORDS_PT
     idx = sorted((v for v in allv if indexable(v)), key=lambda v: (v["fim"] or "9999", v["titulo"]))
 
     def li(v):

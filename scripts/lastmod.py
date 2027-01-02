@@ -5,9 +5,6 @@ its meaningful content (title + visible text and links of <main>), with what cha
 change removed: «updated on <date>» notes in any language, countdowns («quedan 12 días», «mancano 3 giorni»…), inline scripts.
 The date in content/lastmod.json only moves when the fingerprint moves. The workflow commits that file with the
 other caches, so the dates survive between builds.
-
-Each record also keeps the page's parent (the last breadcrumb link before the page itself), so a programmatic page
-that disappears can be redirected to its region or section page (S-06).
 """
 import hashlib
 import json
@@ -40,16 +37,6 @@ def normalize(body):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def parent_of(html, url):
-    """Last breadcrumb item before the page itself (JSON-LD BreadcrumbList), as a site path."""
-    for blk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
-        items = re.findall(r'"@type": ?"ListItem", ?"position": ?\d+, ?"name": ?"(?:[^"\\]|\\.)*", ?"item": ?"https?://[^/"]+(/[^"]*)"', blk)
-        items = [i for i in items if i != url]
-        if items:
-            return items[-1]
-    return None
-
-
 def update(site: Path, store: Path, urls, today=None):
     """Fingerprint every URL in `urls` (site paths like /es/ayudas/), refresh the store and return {url: date}."""
     today = today or date.today().isoformat()
@@ -63,25 +50,8 @@ def update(site: Path, store: Path, urls, today=None):
         rec = db.get(u) or {}
         if rec.get("h") != h:
             rec = {"h": h, "d": today}
-        par = parent_of(html, u)
-        if par:
-            rec["p"] = par
         rec["seen"] = today
         db[u] = rec
     store.write_text(json.dumps(db, ensure_ascii=False, sort_keys=True, separators=(",", ":")).replace('},"', '},\n"'), encoding="utf-8")
     return {u: v["d"] for u, v in db.items()}
 
-
-def gone(store: Path, prefixes, today=None, keep_days=365):
-    """Programmatic pages (under `prefixes`) that were built before but not in this build: {url: parent}.
-    Kept for `keep_days` after they were last seen, so the redirect stubs do not pile up forever."""
-    today = date.fromisoformat(today or date.today().isoformat())
-    db = json.loads(store.read_text(encoding="utf-8")) if store.exists() else {}
-    out = {}
-    for u, rec in db.items():
-        seen = rec.get("seen")
-        if not seen or not u.startswith(tuple(prefixes)) or seen == today.isoformat() or not rec.get("p"):
-            continue
-        if (today - date.fromisoformat(seen)).days <= keep_days:
-            out[u] = rec["p"]
-    return out

@@ -50,9 +50,14 @@ def mask(s):
     return NUM.sub(rep, s), nums
 
 
+def local_number(n):
+    """English thousands separator to the Spanish, Italian and Portuguese one: 35,924 -> 35.924. Anything else stays."""
+    return n.replace(",", ".") if re.fullmatch(r"[1-9]\d{0,2}(?:,\d{3})+", n) else n
+
+
 def unmask(s, nums):
     for i, n in enumerate(nums):
-        s = s.replace("{%d}" % i, n)
+        s = s.replace("{%d}" % i, local_number(n))
     return s
 
 
@@ -78,7 +83,7 @@ class Translator:
         if hit is not None:
             return s[:len(s) - len(s.lstrip())] + hit + s[len(s.rstrip()):]
         if not core or not needs(re.sub(r"<[^>]+>", "", core)):
-            return s
+            return s.replace(core, local_number(core)) if core else s
         key, nums = mask(" ".join(core.split()))
         hit = self.d.get(key)
         if hit is None:
