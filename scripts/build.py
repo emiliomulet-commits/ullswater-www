@@ -96,7 +96,7 @@ AI_BOTS = [  # search/answer engines and AI assistants we explicitly welcome
 ROBOTS = ("# www.ullswaterinvestments.com: public content, open to search engines and AI assistants.\n"
           + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS)
           + "User-agent: *\nAllow: /\n\n"
-          + f"Sitemap: {BASE}/sitemap-index.xml\nSitemap: {BASE}/sitemap.xml\nSitemap: {C.CALLS}/sitemap.xml\nSitemap: {C.NEWS}/sitemap.xml\nSitemap: {C.EVENTS}/sitemap.xml\n")
+          + f"Sitemap: {BASE}/sitemap-index.xml\n")  # S-04: the index lists every sitemap of the network
 
 
 def fetch(url, binary=False):
@@ -461,6 +461,7 @@ ORG = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": 
                       "Public procurement", "Public tenders in Spain and the EU", "Contratación pública", "Licitaciones públicas", "Ley 9/2017 de Contratos del Sector Público (LCSP)",
                       "Plataforma de Contratación del Sector Público", "TED (Tenders Electronic Daily)", "European Single Procurement Document (ESPD / DEUC)", "Bid / no-bid analysis", "Tender writing"],
        "sameAs": ["https://www.wikidata.org/wiki/Q142106306", LINKEDIN, YOUTUBE, C.CALLS + "/", C.TENDERS + "/", C.NEWS + "/", C.EVENTS + "/"]}
+ORG_REF = {"@context": "https://schema.org", "@type": "ProfessionalService", "@id": BASE + "/#org", "name": "Ullswater Investments", "url": BASE + "/"}
 WEBSITE = {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Ullswater Investments · EU Funding Advisors",
            "inLanguage": ["en", "es"], "publisher": {"@id": BASE + "/#org"}}
 
@@ -696,12 +697,81 @@ ULANG = _ulang()
 CHAT_WIDGET = '<script src="https://api.ullswaterinvestments.com/widget.js" defer data-site="www"></script>'
 
 
-def _cut(text, limit):
-    """Cut at the last word that fits and add an ellipsis (what Google would show anyway)."""
+# SEO audit Dec 2026, S-01: titles and descriptions that fit by design, never cut with «…» in the middle of a phrase
+_STOP = set("""a al and as at by con da das de del della delle dei degli di do dos e el em en for from in la las le lo los na nas no nos o of on or
+os para per pela pelo por sul sulla the to un una uno y""".split())
+
+
+def _tidy(t):
+    """Drop dangling words and punctuation at the end of a shortened phrase («… ayudas para la» → «… ayudas»)."""
+    words = t.rstrip(" ,;:·|–-—(/").split(" ")
+    while len(words) > 1 and (words[-1].lower().strip(",.;:") in _STOP or words[-1] in ("–", "-", "·", "|", "(", "—")):
+        words.pop()
+    t = " ".join(words).rstrip(" ,;:·|–-—(/")
+    return t + ")" if t.count("(") > t.count(")") else t
+
+
+def fit_title(text, limit=65):
+    """Longest version of the title that fits, built from its own parts: first the brand and other trailing « | » parts go,
+    then parenthetical asides, then the trailing parts after « · », « – », «: » or «, »; only as a last resort the phrase is
+    shortened at a word boundary. No ellipsis."""
+    text = re.sub(r"\s+", " ", text).strip()
     if len(text) <= limit:
         return text
-    cut = text[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:·|–-")
-    return cut + "…"
+    parts = text.split(" | ")
+    while len(parts) > 1 and len(" | ".join(parts)) > limit:
+        parts.pop()
+    t = " | ".join(parts)
+    if len(t) <= limit:
+        return t
+    t2 = re.sub(r"\s*\([^()0-9]*\)", "", t).strip()  # asides go; codes and years in brackets stay
+    if t2 and len(t2) <= limit:
+        return t2
+    t = t2 or t
+    word_cut = _tidy(t[:limit + 1].rsplit(" ", 1)[0])
+    for sep in (" · ", " – ", " — ", " - ", ": ", ", "):
+        segs = t.split(sep)
+        while len(segs) > 1 and len(sep.join(segs)) > limit:
+            segs.pop()
+        # whole parts read better, but not at the price of most of the title (similar calls would end up with the same one)
+        if len(sep.join(segs)) <= limit and len(sep.join(segs)) >= len(word_cut) * 0.8:
+            return _tidy(sep.join(segs))
+    return word_cut
+
+
+def fit_desc(text, limit=160):
+    """Whole sentences that fit; otherwise the clauses up to the last comma or semicolon that fits, closed with a full stop;
+    only as a last resort a cut at a word boundary. No ellipsis. Abbreviations («L.r. 25», «n. 4», «Int. 3.4.1») are not
+    taken as the end of a sentence."""
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    sents = re.split(r"(?<=[a-zà-ÿ)»\"]{3}[.!?])\s+(?=[A-ZÁÉÍÓÚÀÈÌÒÙÂÊÔÃÕÇÑ¿¡«\"])", text)
+    out = ""
+    for x in sents:
+        if len(out + (" " if out else "") + x) > limit:
+            break
+        out += (" " if out else "") + x
+    first = text[:limit - 1]
+
+    def clause(minimum):
+        for sep in ("; ", ", ", " – ", ": "):
+            i = first.rfind(sep)
+            if i >= minimum:
+                return _tidy(first[:i]) + "."
+        return ""
+    for minimum in (100, 60):
+        if len(out) >= minimum:
+            return out
+        c = clause(minimum)
+        if c:
+            return c
+    return _tidy(first.rsplit(" ", 1)[0]) + "."
+
+
+def _cut(text, limit):
+    """Fit a title (limit up to 100) or a description to `limit` characters without cutting a phrase with «…»."""
+    return fit_desc(text, limit) if limit > 100 else fit_title(text, limit)
 
 
 def trim_meta(site):
@@ -768,7 +838,8 @@ def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=Tru
     it_link = "".join(f'<a href="/{l}{path}" hreflang="{l}" lang="{l}" data-lang="{l}">{l.upper()}</a>' for l, on in INTL_LIVE.items() if on)
     switch = (f'<nav class="lang" aria-label="Language"><a href="{path}" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a>'
               f'<a href="/es{path}" hreflang="es" lang="es" data-lang="es">ES</a>{it_link}</nav>' if bilingual else "")
-    lds = [ORG] + ([WEBSITE] if path == "/" else []) + (jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else [])
+    # S-12: the full organisation entity only on the home and about pages; elsewhere a reference to it by @id
+    lds = [ORG if path in ("/", "/about/") else ORG_REF] + ([WEBSITE] if path == "/" else []) + (jsonld if isinstance(jsonld, list) else [jsonld] if jsonld else [])
     bc = breadcrumb_ld(path, title)
     if bc and not any(isinstance(x, dict) and x.get("@type") == "BreadcrumbList" for x in lds):
         lds.append(bc)
@@ -779,7 +850,7 @@ def page(path, title, desc, body, themes, current="", jsonld=None, bilingual=Tru
 <meta property="og:type" content="website"><meta property="og:site_name" content="Ullswater Investments · EU Funding Advisors"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{canon}"><meta property="og:locale" content="en_GB"><meta property="og:image" content="{BASE}/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Ullswater Investments · EU Funding Advisors"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{BASE}/assets/og.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="EU Funding News" href="{C.NEWS}/feed.xml">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v={VER}"><script type="application/ld+json">{json.dumps(lds if len(lds) > 1 else ORG, ensure_ascii=False)}</script></head><body>
+<link rel="stylesheet" href="/assets/site.css?v={VER}"><script type="application/ld+json">{json.dumps(lds if len(lds) > 1 else lds[0], ensure_ascii=False)}</script></head><body>
 <a class="skip" href="#main">Skip to content</a>{banner}{header(themes, current).replace('<button class="burger"', switch + '<button class="burger"')}<main id="main">{body}</main>{FOOTER.replace("<!--IT-FOOT-->", (f'<a href="{C.TENDERS}/it/italia/" data-only-it>Public tenders in Italy</a>' if IT_TENDERS else "") + f'<a href="{pt_tenders()}" data-only-pt>Public tenders in Portugal</a><a href="/#interreg-es-pt" data-only-pt>Interreg Spain-Portugal</a>')}<script src="/assets/site.js?v={VER}" defer></script>{CHAT_WIDGET}</body></html>"""
 
 
@@ -1363,6 +1434,29 @@ def es_breadcrumbs(h, lang="es"):
     return h[:m.start(1)] + json.dumps(lds, ensure_ascii=False) + h[m.end(1):]
 
 
+def _hold_untranslated(out, src, translate, t, lang):
+    """SEO audit Dec 2026, S-15: a translated page that still has English text (no API key, or the API failed) is published
+    with noindex,follow, so it stays out of the index and the sitemap until the next build translates it."""
+    if not t.missing:
+        return out
+    left, held = dict(t.missing), []
+    for p, h in src.items():
+        t.missing = {}
+        translate(h, p)
+        if t.missing:
+            held.append(p)
+    t.missing = left
+    if len(held) > 0.2 * len(src):
+        # Untranslated text on most pages means a shared block (menu, footer) is new and the API did not run: taking the
+        # whole language out of the index for a day would hurt more than a few English words. Publish and say so.
+        print(f"{lang}: WARNING {len(held)} of {len(src)} pages have untranslated text (shared block?); not held out of the index")
+        return out
+    for p in held:
+        out[p] = _set_noindex(out[p])
+    print(f"{lang}: {len(held)} pages with untranslated text held out of the index:", ", ".join(held[:8]) + (" …" if len(held) > 8 else ""))
+    return out
+
+
 def build_es(pages, live=None):
     """Write the Spanish twin of every page under /es/. New texts are translated with the API when a key is available."""
     t = i18n.Translator()
@@ -1381,6 +1475,7 @@ def build_es(pages, live=None):
     if t.missing and i18n.translate_missing(t):
         t.missing = {}
         out = {p: i18n.to_es(h, p, es_paths, t) for p, h in pages.items()}
+    out = _hold_untranslated(out, pages, lambda h, p: i18n.to_es(h, p, es_paths, t), t, "es")
     out = {p: es_breadcrumbs(h) for p, h in out.items()}
     for p, h in out.items():
         d = SITE / "es" / p.strip("/")
@@ -1420,6 +1515,7 @@ def build_intl(pages, lang="it"):
     if t.missing and i18n.translate_missing(t):
         t.missing = {}
         out = {p: i18n.to_lang(h, p, paths, t, lang) for p, h in src.items()}
+    out = _hold_untranslated(out, src, lambda h, p: i18n.to_lang(h, p, paths, t, lang), t, lang)
     out = {p: es_breadcrumbs(h, lang) for p, h in out.items()}
     for p, h in out.items():
         d = SITE / lang / p.strip("/")
@@ -1479,6 +1575,106 @@ def build_apoios_pt(cache):
     tail = tail.replace("</body></html>", "").replace("</body>", "").replace("</html>", "")
     return apoios_pt.build(SITE, BASE, {"head": head, "header": header_html, "footer": footer_html, "tail": tail},
                            cache=cache, staging=STAGING or not PT_LIVE, book=C.BOOK, email=C.EMAIL)
+
+
+def _indexable(u):
+    """True unless the built page says noindex (closed calls, 404 pages, staging) or is missing."""
+    f = SITE / u.strip("/") / "index.html"
+    if not f.exists():
+        return False
+    return "noindex" not in _robots(f.read_text(encoding="utf-8"))
+
+
+def _robots(html):
+    """Content of the robots meta tag, whatever the attribute order (the translated pages write content= first)."""
+    m = re.search(r'<meta\b[^>]*\bname="robots"[^>]*>', html[:8000])
+    c = re.search(r'\bcontent="([^"]*)"', m.group(0)) if m else None
+    return c.group(1) if c else ""
+
+
+def _set_noindex(html):
+    """Replace the robots meta tag (any attribute order) with noindex,follow."""
+    return re.sub(r'<meta\b[^>]*\bname="robots"[^>]*>', '<meta name="robots" content="noindex,follow">', html, count=1)
+
+
+def _dedupe_titles(paths):
+    """S-05: two indexable fichas with the same <title> compete with each other. Keep the one with the most text in the
+    index and mark the others noindex,follow (they stay online and linked)."""
+    by_title = {}
+    for u in paths:
+        if not _indexable(u):
+            continue
+        h = (SITE / u.strip("/") / "index.html").read_text(encoding="utf-8")
+        t = re.search(r"<title>(.*?)</title>", h, re.S)
+        by_title.setdefault(t.group(1) if t else u, []).append((len(re.sub(r"<[^>]+>", " ", h).split()), u))
+    n = 0
+    for dups in by_title.values():
+        for _, u in sorted(dups, reverse=True)[1:]:
+            f = SITE / u.strip("/") / "index.html"
+            f.write_text(_set_noindex(f.read_text(encoding="utf-8")), encoding="utf-8")
+            n += 1
+    if n:
+        print(f"duplicate titles: {n} fichas set to noindex,follow")
+
+
+def write_sitemaps(pages, ayudas_paths, apoios_paths, agev_paths, redirects):
+    """SEO audit Dec 2026: one sitemap per page type (S-03), real lastmod per URL (S-02), only indexable URLs and no
+    closed calls (S-06), one index with every sitemap of the network (S-04). sitemap.xml stays as a copy of
+    sitemap-core.xml for a few weeks, because Search Console and IndexNow still read it."""
+    import lastmod
+    today = date.today().isoformat()
+    langs = ("", "/es") + tuple(f"/{l}" for l, on in INTL_LIVE.items() if on)
+    core = [u for u in pages if u != NOT_FOUND and _indexable(u)]
+    core_all = [p + u for u in core for p in langs if _indexable(p + u)]
+    for paths in (ayudas_paths, apoios_paths, agev_paths):
+        _dedupe_titles(paths)
+    groups = {"ayudas-es": [u for u in ayudas_paths if _indexable(u)], "apoios-pt": [u for u in apoios_paths if _indexable(u)],
+              "agevolazioni-it": [u for u in agev_paths if _indexable(u)]}
+    store = ROOT / "content" / "lastmod.json"
+    # S-06: calls that left the data source are redirected to their region/section page instead of answering 404
+    built = set(ayudas_paths) | set(apoios_paths) | set(agev_paths)
+    for old, parent in lastmod.gone(store, ("/es/ayudas/convocatoria/", "/pt/apoios/aviso/", "/it/agevolazioni/"), today).items():
+        if old in built or old in redirects or not (SITE / parent.strip("/") / "index.html").exists():
+            continue
+        d = SITE / old.strip("/")
+        if not (d / "index.html").exists():
+            d.mkdir(parents=True, exist_ok=True)
+            (d / "index.html").write_text(redirect_stub(parent), encoding="utf-8")
+            redirects[old] = parent
+    lm = lastmod.update(SITE, store, core_all + [u for g in groups.values() for u in g], today)
+
+    def alts(u):
+        return (f'<xhtml:link rel="alternate" hreflang="en" href="{BASE}{u}"/><xhtml:link rel="alternate" hreflang="es" href="{BASE}/es{u}"/>'
+                + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}/{l}{u}"/>' for l, on in INTL_LIVE.items() if on)
+                + f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{u}"/>')
+
+    def urlset(entries, xhtml=False):
+        return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+                + (' xmlns:xhtml="http://www.w3.org/1999/xhtml"' if xhtml else "") + ">"
+                + "".join(f"<url><loc>{BASE}{u}</loc>" + (f"<lastmod>{lm[u]}</lastmod>" if u in lm else "") + extra + "</url>" for u, extra in entries)
+                + "</urlset>\n")
+
+    written, core_set = {}, set(core_all)
+    core_xml = urlset([(p + u, alts(u)) for u in core for p in langs if (p + u) in core_set], xhtml=True)
+    (SITE / "sitemap-core.xml").write_text(core_xml, encoding="utf-8")
+    (SITE / "sitemap.xml").write_text(core_xml, encoding="utf-8")
+    written["sitemap-core.xml"] = core_all
+    for name, urls in groups.items():
+        if urls:
+            (SITE / f"sitemap-{name}.xml").write_text(urlset([(u, "") for u in urls]), encoding="utf-8")
+            written[f"sitemap-{name}.xml"] = urls
+    # Project landings live in other repositories: no lastmod we could vouch for
+    (SITE / "sitemap-projects.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + "".join(f"<url><loc>{project_url(p)}</loc></url>" for p in C.PROJECTS if p.get("live") and not p.get("url")) + "</urlset>\n", encoding="utf-8")
+    # Cross-subdomain entries are valid because the domain property ullswaterinvestments.com is verified in Search Console.
+    idx = [(f"{BASE}/{n}", max(lm.get(u, "") for u in urls) or None) for n, urls in written.items()]
+    idx += [(f"{BASE}/sitemap-projects.xml", None)] + [(u, None) for u in (f"{C.CALLS}/sitemap.xml", f"{C.NEWS}/sitemap.xml", f"{C.NEWS}/news-sitemap.xml",
+                                                                          f"{C.EVENTS}/sitemap.xml", f"{C.TENDERS}/sitemap.xml",
+                                                                          f"{C.TENDERS}/sitemap-fichas.xml")]
+    (SITE / "sitemap-index.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + "".join(f"<sitemap><loc>{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</sitemap>" for u, d in idx) + "</sitemapindex>\n", encoding="utf-8")
+    print("sitemaps:", ", ".join(f"{n} {len(u)}" for n, u in written.items()),
+          f"· changed today: {sum(1 for w in written.values() for u in w if lm.get(u) == today)}")
 
 
 def write_llms_full(pages):
@@ -1595,20 +1791,6 @@ def main():
     apoios_paths = build_apoios_pt(ap_cache) if ap_cache.get("items") else []
     agev_paths = build_agevolazioni_it(ag_cache) if ag_cache.get("items") else []
 
-    def alts(u):
-        return (f'<xhtml:link rel="alternate" hreflang="en" href="{BASE}{u}"/><xhtml:link rel="alternate" hreflang="es" href="{BASE}/es{u}"/>'
-                + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE}/{l}{u}"/>' for l, on in INTL_LIVE.items() if on)
-                + f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{u}"/>')
-    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
-        + "".join(f"<url><loc>{BASE}{p}{u}</loc><lastmod>{today}</lastmod>{alts(u)}</url>" for u in pages if u != NOT_FOUND for p in ("", "/es") + tuple(f"/{l}" for l, on in INTL_LIVE.items() if on))
-        + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod></url>" for u in ayudas_paths + (apoios_paths if PT_LIVE else []) + (agev_paths if IT_LIVE else [])) + "</urlset>\n", encoding="utf-8")
-    # Sitemap index for the whole Ullswater network (www, project landings, calls, news, events).
-    # Cross-subdomain entries are valid because the domain property ullswaterinvestments.com is verified in Search Console.
-    (SITE / "sitemap-projects.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        + "".join(f"<url><loc>{project_url(p)}</loc><lastmod>{today}</lastmod></url>" for p in C.PROJECTS if p.get("live") and not p.get("url")) + "</urlset>\n", encoding="utf-8")
-    smaps = [f"{BASE}/sitemap.xml", f"{BASE}/sitemap-projects.xml", f"{C.CALLS}/sitemap.xml", f"{C.NEWS}/sitemap.xml", f"{C.NEWS}/news-sitemap.xml", f"{C.EVENTS}/sitemap.xml"]
-    (SITE / "sitemap-index.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        + "".join(f"<sitemap><loc>{u}</loc><lastmod>{today}</lastmod></sitemap>" for u in smaps) + "</sitemapindex>\n", encoding="utf-8")
     (SITE / "data").mkdir(exist_ok=True)
     (SITE / "data" / "projects.json").write_text(json.dumps({"updated": today, "projects": [
         {**{k: p[k] for k in ("slug", "acronym", "title", "programme", "challenge", "status", "group", "role", "pitch", "contribution")},
@@ -1658,14 +1840,24 @@ def main():
     (SITE / ".nojekyll").write_text("", encoding="utf-8")
     key = (ROOT / "content" / "indexnow_key.txt").read_text().strip()
     (SITE / f"{key}.txt").write_text(key, encoding="utf-8")
-    with open(ROOT / "redirects.csv", "w", encoding="utf-8") as f:
-        f.write("source,target,status\n")
-        for old, new in sorted(redirects.items()):
-            f.write(f"www.ullswaterinvestments.com{old},{new if new.startswith('http') else BASE + new},301\n")
     print(f"Italian site: {it_count} pages, {it_missing} texts still in English, live={IT_LIVE}")
     print(f"Portuguese site: {pt_count} pages, {pt_missing} texts still in English, live={PT_LIVE}")
     print("titles and descriptions shortened:", trim_meta(SITE))
     print("booking links marked (opens in a new tab):", mark_booking_links(SITE))
+    # Sitemaps after the last HTML rewrite, so the lastmod fingerprints see the final pages (S-02, S-03, S-06)
+    write_sitemaps(pages, ayudas_paths, apoios_paths if PT_LIVE else [], agev_paths if IT_LIVE else [], redirects)
+    # S-08: every redirect stub in the site (also those written outside `redirects`, e.g. /data-spaces/ or the news
+    # archives) goes into redirects.csv, the single list loaded into Cloudflare Bulk Redirects
+    for f in SITE.rglob("index.html"):
+        h = f.read_text(encoding="utf-8")[:1500]
+        m = re.search(r'<meta http-equiv="refresh" content="0;url=([^"]+)">', h)
+        if m:
+            old_path = "/" + f.parent.relative_to(SITE).as_posix().strip("/")
+            redirects.setdefault(old_path, _html.unescape(m.group(1)))
+    with open(ROOT / "redirects.csv", "w", encoding="utf-8") as f:
+        f.write("source,target,status\n")
+        for old, new in sorted(redirects.items()):
+            f.write(f"www.ullswaterinvestments.com{old},{new if new.startswith('http') else BASE + new},301\n")
     # Private, unlisted pages (noindex, not in the sitemap, not translated, not in llms.txt), copied as they are to /privado/.
     # Their source is NOT in this public repo (weekly audit A10-6, Dec 2026): it lives in the private repo
     # ullswater-privado, which the build workflow checks out into content/privado (git-ignored) with the PRIVADO_TOKEN secret.
