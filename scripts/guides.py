@@ -5,11 +5,13 @@ from datetime import date
 from html import escape
 import re
 
+from content import BOOK
+
 SITE = "https://www.ullswaterinvestments.com"
 # SEO audit Dec 2026, S-13: the date of the last editorial review of each guide's own text, edited by hand when the text
 # changes (the call tables are refreshed every day and say so without a date). Default: when the guides were written.
 REVIEWED_DEFAULT = "2026-11-07"
-REVIEWED = {}
+REVIEWED = {"horizon-europe-cluster-1-health": "2026-12-08"}
 AUTHOR = {"@type": "Person", "@id": SITE + "/about/#emilio-mulet", "name": "Emilio Mulet", "jobTitle": "Managing Partner",
           "url": SITE + "/about/", "worksFor": {"@id": SITE + "/#org"}}
 
@@ -165,9 +167,15 @@ def _fmt(iso):
     return f"{d.day} {MONTHS[d.month - 1]} {d.year}"
 
 
+# Service page of each guide (D-05). The programme pages (Horizon Europe, EIC Accelerator) go here once they are published.
+SERVICE = {}
+
+
 def _money(v):
     if not v:
         return "—"
+    if v >= 1e9:  # €1,007 million reads better than €1006.9 million and translates literally
+        return f"€{v / 1e6:,.0f} million"
     return f"€{v / 1e6:.1f} million".replace(".0 million", " million") if v >= 1e6 else f"€{round(v / 1000):,}k"
 
 
@@ -212,10 +220,17 @@ def build(calls, calls_base, today=None):
                  f'<li><strong>{_fmt(nxt["deadline"]) if nxt else "—"}</strong>next deadline</li><li><strong>{_money(budget)}</strong>indicative budget</li></ul>')
         table = (f'<div style="overflow-x:auto"><table class="gt"><thead><tr><th>Call topic</th><th>Status</th><th>Deadline</th><th>Budget</th></tr></thead><tbody>{rows}</tbody></table></div>'
                  if rows else '<div class="panel"><p style="margin:0">No open or forthcoming calls in this group today. The list updates automatically every day.</p></div>')
+        # D-05: every guide leads to a service (hero button and a block after the deadlines table)
+        service = SERVICE.get(slug, "/eu-fund-matching/")
+        help_band = (f'<div class="panel" style="margin-top:32px"><h3 style="margin-top:0">Preparing a proposal for one of these calls?</h3>'
+                     f'<p>We check whether your project fits the topic, help you find consortium partners and write or review the proposal with you.</p>'
+                     f'<div class="actions" style="margin-top:16px"><a class="btn" href="{BOOK}" target="_blank" rel="noopener">Book a meeting</a>'
+                     f'<a class="btn line" href="{service}">See how we work</a></div></div>')
         body = f"""<section class="hero sm"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a> › {escape(title)}</div>
 <p class="kicker">Data refreshed daily · Editorial review: {_fmt(REVIEWED.get(slug, REVIEWED_DEFAULT))}</p><h1>{escape(h1)}</h1><p class="lead">{escape(intro)}</p>{stats}
-<div class="actions"><a class="btn" href="{calls_base}/">Search all EU calls</a><a class="btn ghost" href="/eu-fund-matching/">Get help to apply</a></div></div></section>
+<div class="actions"><a class="btn" href="{service}">Prepare my proposal</a><a class="btn ghost" href="{calls_base}/">Search all EU calls</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Upcoming deadlines</h2><p class="sub">Open and forthcoming topics, sorted by next deadline. Source: European Commission, EU Funding &amp; Tenders Portal. Data refreshed daily.</p>{table}
+{help_band}
 {sections}
 <h2 style="margin-top:48px">Frequently asked questions</h2>{faq_html}</div></section>"""
         jsonld = [{"@context": "https://schema.org", "@type": "Article", "@id": f"{SITE}/guides/{slug}/#article", "headline": h1[:110],

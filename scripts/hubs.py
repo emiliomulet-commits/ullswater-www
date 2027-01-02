@@ -10,6 +10,7 @@ from html import escape
 
 PER_PAGE = 50
 MIN_WORDS = 120  # S-05: own text (AI ficha or official description) a ficha needs to be indexable
+MIN_WORDS_PT = 15  # Portugal 2030 publishes no description, see apoios_pt.py
 
 L = {
     "es": {"all": "Todas las ayudas indexadas", "page": "Página", "of": "de", "pages": "Páginas", "prev": "Anterior", "next": "Siguiente",

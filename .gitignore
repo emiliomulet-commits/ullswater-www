@@ -8,3 +8,4 @@ mobile-check/
 
 # Private pages: source in the private repo ullswater-privado (checked out here by build.yml), never commit them here
 content/privado/
+content/i18n_pt_missing.json
