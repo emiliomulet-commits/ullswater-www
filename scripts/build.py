@@ -166,7 +166,7 @@ def load_live():
         live["events"] = sorted([e for e in ev if (e.get("end") or e.get("start", "")) >= today], key=lambda e: e["start"])[:12]
     except Exception as e:
         print("events fetch failed:", e)
-    try:  # EU Agenda calendar (events./calendar/): second block of the home page, under the hero
+    try:  # EU Agenda calendar (events./calendar/): first block of the home page, above the hero
         ag = json.loads(fetch(EVENTS + "/agenda.json"))
         today = date.today().isoformat()
         up = sorted([x for x in ag["items"] if x["end"] >= today], key=lambda x: x["start"])
@@ -500,7 +500,7 @@ def header(themes, current):
 <hr><div class="lbl">Grants by theme</div>{tl}<a href="{C.CALLS}/theme/"><b>All themes →</b></a></div></div></div>
 <a href="{C.NEWS}/">News</a><a href="{C.EVENTS}/">Events</a><a class="nav-hl" href="/es/ayudas/" data-no-it>Grants in Spain</a><a class="nav-hl" href="/it/agevolazioni/" data-only-it>Grants in Italy</a><a href="/projects/"{cur('projects')}>Projects</a>
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false"{cur('services')}>Services</button><div class="menu">
-<a href="{DATASPACES}"><b>Data Spaces: EU data rules &amp; AI agents</b></a><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/"{cur('courses')}>Executive courses</a></div></div><a href="/about/"{cur('about')}>About</a>
+<a href="{DATASPACES}"><b>Data Spaces: EU data rules &amp; AI agents</b></a><a href="/investment-readiness/">Investment Readiness</a><a href="/eu-fund-matching/">EU Fund Matching</a><a href="/horizon-europe-consultant/">Horizon Europe consultant</a><a href="/eic-accelerator-consultant/">EIC Accelerator consultant</a><a href="/strategic-positioning/">Strategic Positioning</a><a href="/tender-readiness/">Tender Readiness</a><a href="/courses/"{cur('courses')}>Executive courses</a></div></div><a href="/about/"{cur('about')}>About</a>
 </nav><a class="btn hide-m" href="{C.BOOK}" target="_blank" rel="noopener">Book a meeting</a>
 <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button></div></header>"""
 
@@ -846,6 +846,23 @@ BOOK_NOTE = {"es": "Se abre la agenda de Outlook en otra pestaña", "it": "Si ap
              "pt": "Abre a agenda do Outlook noutro separador", "en": "Opens our Outlook booking page in a new tab"}
 
 
+def add_rum(site):
+    """Audit S-14: real-user Core Web Vitals on every page (/assets/rum.js = web-vitals + scripts/rum.js, sent to the
+    ullswater-ai Worker). Redirect stubs and pages without a body are left alone."""
+    js = (ROOT / "content" / "vendor" / "web-vitals.iife.js").read_text(encoding="utf-8") + "\n" + \
+        (ROOT / "scripts" / "rum.js").read_text(encoding="utf-8")
+    (site / "assets" / "rum.js").write_text(js, encoding="utf-8")
+    tag = f'<script src="/assets/rum.js?v={VER}" defer></script>'
+    n = 0
+    for f in site.rglob("*.html"):
+        s = f.read_text(encoding="utf-8")
+        if "/assets/rum.js" in s or "</body>" not in s or 'http-equiv="refresh"' in s:
+            continue
+        f.write_text(s.replace("</body>", tag + "</body>", 1), encoding="utf-8")
+        n += 1
+    return n
+
+
 def mark_booking_links(site):
     """Audit item 19: every link to the Outlook booking page says, before the click, that it opens in another tab
     (↗ after the text and a title the screen readers and the mouse show)."""
@@ -1133,7 +1150,7 @@ def benchmark_chip():
 
 
 def agenda_band(ag):
-    """EU Agenda calendar (events.ullswaterinvestments.com/calendar/): right under the home hero (D-01: the H1 and the meeting button come first)."""
+    """EU Agenda calendar (events.ullswaterinvestments.com/calendar/): first block of the home page, above the hero (Emilio, 25 Dec 2026, confirmed 2 Jan 2027)."""
     if not ag or not ag.get("total"):
         return ""
     cal = C.EVENTS + "/calendar/"
@@ -1261,8 +1278,8 @@ def home(live, themes, ay=None):
     who = f"""
 <section class="band"><div class="wrap split"><div><p class="kicker" style="color:var(--gold2)">Who we are</p><h2>Senior advisors for EU grants, loans and equity</h2>
 <p class="sub" style="margin-bottom:0">{escape(C.TEAM)}</p></div><blockquote class="quote"><p>{escape(C.PARTNER_QUOTE)}</p><cite>Emilio Mulet, Managing Partner</cite></blockquote></div></section>"""
-    # Order (D-01, D-02): what we do, calendar, services, proof (team and projects), tools by country, news, contact
-    body = h + agenda_band(live.get("agenda")) + services + who + projects_band() + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_grants_band(live.get("agevolazioni_it")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + portugal_tenders_band(live.get("tenders_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + f"""
+    # Order (D-02; the calendar stays first, Emilio, 2 Jan 2027): calendar, what we do, services, proof (team and projects), tools by country, news, contact
+    body = agenda_band(live.get("agenda")) + h + services + who + projects_band() + benchmark_band() + ayudas_band(ay) + spain_tenders_band(live.get("tenders_es")) + italy_grants_band(live.get("agevolazioni_it")) + italy_tenders_band(live.get("tenders_it")) + pt_grants_band(live.get("apoios_pt")) + portugal_tenders_band(live.get("tenders_pt")) + interreg_pt_band(live.get("tenders")) + tenders_band(live.get("tenders")) + f"""
 <section class="band"><div class="wrap"><p class="kicker" style="color:var(--gold2)">An insider's guide</p><h2>How European funding works</h2><p class="sub">{escape(C.HOW_FUNDING)}</p><div class="grid g3">{explore}</div></div></section>
 {live_band}
 <section class="band"><div class="wrap"><p class="kicker" style="color:var(--gold2)">The gateway to European venture capital</p><h2>How EIF capital reaches your company</h2>
@@ -1315,6 +1332,39 @@ def fund_matching(themes):
     return page("/eu-fund-matching/", "EU Fund Matching: the right EU grant, loan or equity for your project | Ullswater Investments",
                 "We match your project with the right EU programme and call: Horizon Europe, Digital Europe, LIFE, EIB loans, InvestEU and EIF-backed venture capital.", body, themes, "services",
                 {"@context": "https://schema.org", "@type": "Service", "name": "EU Fund Matching", "provider": {"@id": BASE + "/#org"}, "areaServed": "Europe"})
+
+
+def programme_page(slug, themes):
+    """Service page for one programme (SEO audit Dec 2026, S-09): intent in the h1, scope, who it is for, process, the
+    European projects Ullswater takes part in, buyer questions, links to the related guides (S-10) and a Service schema."""
+    d = C.PROGRAMME_PAGES[slug]
+    path = f"/{slug}/"
+
+    def cards(items):
+        return "".join(f'<div class="card"><h3>{escape(t)}</h3><p>{escape(x)}</p></div>' for t, x in items)
+    steps = "".join(f'<div><b aria-hidden="true">{i}</b><strong>{escape(t)}</strong><span>{escape(x)}</span></div>' for i, (t, x) in enumerate(d["steps"], 1))
+    projects = "".join(f'<a class="card" href="{project_url(p)}"><span class="tag">{escape(p["programme"])}</span><h3>{escape(p["acronym"])}</h3>'
+                       f'<p>{escape(p["role"])}</p></a>' for p in C.PROJECTS if p.get("live"))
+    guide_names = {s_: t for s_, t, *_ in guides.GUIDES}
+    glinks = "".join(f'<li><a href="/guides/{g}/">{escape(guide_names.get(g, g))}: open calls and deadlines</a></li>' for g in d["guides"] if g in guide_names)
+    faq = "".join(f'<details class="mod"><summary>{escape(q)}</summary><p style="padding:0 22px 16px;margin:0;color:var(--muted)">{escape(a)}</p></details>' for q, a in d["faq"])
+    body = hero("Service", escape(d["title"]), escape(d["lead"]), crumbs(d["name"]),
+                actions=f'<a class="btn" href="{C.BOOK}" target="_blank" rel="noopener">Book a first call</a><a class="btn ghost" href="mailto:{C.EMAIL}">Email us</a>') + f"""
+<section class="band"><div class="wrap"><h2>What we do</h2><div class="grid g3">{cards(d["does"])}</div>
+<h3 style="margin-top:32px">What we do not do</h3><ul>{"".join(f"<li>{escape(x)}</li>" for x in d["doesnt"])}</ul></div></section>
+<section class="band alt"><div class="wrap"><h2>Who it is for</h2><div class="grid g3">{cards(d["who"])}</div></div></section>
+<section class="band"><div class="wrap"><h2>How we work</h2><div class="flow f4">{steps}</div></div></section>
+<section class="band alt"><div class="wrap"><h2>Who you work with</h2><p class="sub">{escape(C.TEAM)}</p>
+<p>The work is led by <a href="/about/#emilio-mulet">Emilio Mulet, Managing Partner</a>, from our offices in Madrid and Brussels.</p>
+<p><b>Our team:</b> {escape(", ".join(C.TEAM_MEMBERS))}.</p>
+<h3 style="margin-top:28px">European projects we take part in</h3><div class="grid g3">{projects}</div><p><a href="/projects/">All our European projects →</a></p></div></section>
+<section class="band"><div class="wrap"><h2>Open calls and deadlines</h2><p class="sub">Our data-driven guides list every open and forthcoming topic, updated daily from the European Commission.</p><ul>{glinks}</ul></div></section>
+<section class="band alt"><div class="wrap"><h2>Questions before you start</h2>{faq}</div></section>
+{cta("Tell us about your project", "A first call is free: we will tell you honestly whether the programme fits and what it would take.", "Book a first call")}"""
+    ld = [{"@context": "https://schema.org", "@type": "Service", "@id": BASE + path + "#service", "name": d["name"], "serviceType": d["name"],
+           "description": d["desc"], "provider": {"@id": BASE + "/#org"}, "areaServed": "Europe", "url": BASE + path},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]}]
+    return page(path, d["seo_title"], d["desc"], body, themes, "services", ld)
 
 
 def tender_readiness(themes, live=None):
@@ -1798,7 +1848,7 @@ def main():
         ag_cache = agevolazioni_it.load_cache()
     live["agevolazioni_it"] = agevolazioni_it.summary(ag_cache) if ag_cache.get("items") else None
     pages = {"/": home(live, themes, ayudas.summary(ay_cache)), "/investment-readiness/": investment_readiness(themes), "/eu-fund-matching/": fund_matching(themes),
-             "/strategic-positioning/": strategic_positioning(themes), "/tender-readiness/": tender_readiness(themes, live), "/about/": about(themes), "/courses/": courses(themes),
+             "/strategic-positioning/": strategic_positioning(themes), "/tender-readiness/": tender_readiness(themes, live), **{f"/{k}/": programme_page(k, themes) for k in C.PROGRAMME_PAGES}, "/about/": about(themes), "/courses/": courses(themes),
              "/privacy/": privacy(themes), "/legal/": legal(themes), "/accessibility/": accessibility(themes), "/projects/": projects_page(themes)}
     pages.update(archive_pages(themes))
     if live.get("calls"):
@@ -1885,6 +1935,7 @@ def main():
     print("titles and descriptions shortened:", trim_meta(SITE))
     print("repeated titles made unique:", unique_titles(SITE))
     print("booking links marked (opens in a new tab):", mark_booking_links(SITE))
+    print("pages with real-user measurement (rum.js):", add_rum(SITE))
     # Sitemaps after the last HTML rewrite, so the lastmod fingerprints see the final pages (S-02, S-03, S-06)
     write_sitemaps(pages, ayudas_paths, apoios_paths if PT_LIVE else [], agev_paths if IT_LIVE else [])
     # S-08: every redirect stub in the site (also those written outside `redirects`, e.g. /data-spaces/ or the news
