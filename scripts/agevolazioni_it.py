@@ -4,7 +4,8 @@ Source: the daily open-data file of the national catalogue of incentives, incent
 (OpenData_Incentivi.json, about 6,000 measures from the State, the regions, the autonomous provinces, chambers of commerce and other
 bodies). Every build:
 1. Tries to download the file. The Italian public sites block data-centre traffic, so in GitHub Actions this usually fails and the
-   committed snapshot content/agevolazioni_it_cache.json is used. The snapshot is refreshed from a computer in Italy or Spain with:
+   committed snapshot content/agevolazioni_it_cache.json is used. The snapshot is refreshed every day from a computer in Spain by
+   scripts/refrescar_italia.py, or by hand from a downloaded file with:
        python scripts/agevolazioni_it.py path/to/OpenData_Incentivi.json
 2. Keeps the open and scheduled incentives, and closed ones for 90 days after their deadline so their pages do not vanish.
 3. Writes /it/agevolazioni/ (search page), one page per region (/it/agevolazioni/<regione>/), one page per incentive
@@ -30,6 +31,7 @@ URLS = ["https://www.incentivitalia.gov.it/open-data/incentivi/OpenData_Incentiv
 CATALOGO = "https://www.incentivi.gov.it/"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; UllswaterInvestments-AgevolazioniItalia/1.0; +https://www.ullswaterinvestments.com/it/agevolazioni/)"}
 KEEP_CLOSED_DAYS = 90
+MIN_RECORDS = 3000  # the official file has more than 5,000: fewer means a broken or partial download
 ALL = "Tutta Italia"
 REGIONS = ["Abruzzo", "Basilicata", "Calabria", "Campania", "Emilia-Romagna", "Friuli-Venezia Giulia", "Lazio", "Liguria", "Lombardia", "Marche",
            "Molise", "Piemonte", "Puglia", "Sardegna", "Sicilia", "Toscana", "Trentino-Alto Adige", "Umbria", "Valle d'Aosta", "Veneto"]
@@ -90,6 +92,8 @@ def load_cache():
 
 def from_records(records, today=None, updated=None):
     """Merge the official records into the cache (open, scheduled and recently closed incentives) and save it."""
+    if not isinstance(records, list) or len(records) < MIN_RECORDS:
+        raise ValueError(f"the official file looks incomplete ({len(records) if isinstance(records, list) else type(records).__name__} records)")
     today = (today or date.today()).isoformat()
     lim = (date.fromisoformat(today) - timedelta(days=KEEP_CLOSED_DAYS)).isoformat()
     cache = load_cache()
@@ -115,7 +119,7 @@ def refresh(today=None):
     last = None
     for u in URLS:
         try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120) as r:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=45) as r:
                 return from_records(json.loads(r.read().decode("utf-8-sig")), today)
         except Exception as e:  # noqa: BLE001
             last = e
