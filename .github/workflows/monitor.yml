@@ -43,3 +43,45 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           for n in $(gh issue list --state open --label site-health --json number -q '.[].number'); do gh issue close "$n" --comment "All checks passed ✅"; done
+  # Separate job and issue: a stale catalogue must not hide that the assistant or the www key has failed
+  claude:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check that Claude answers (assistant and www key)
+        id: check
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+        run: |
+          set +e
+          python scripts/monitor_ia.py
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+      - name: Open or update the alert issue (assigned to the owner, so GitHub notifies them)
+        if: steps.check.outputs.status == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          gh label create clave-ia --color B42318 --force >/dev/null 2>&1 || true
+          n=$(gh issue list --state open --label clave-ia --json number -q '.[0].number')
+          if [ -z "$n" ]; then
+            gh issue create --title "⚠️ Claude no responde en el asistente o en la web" --label clave-ia --assignee "$OWNER" --body-file reports/monitor_ia.md
+          elif [ "$(gh issue view "$n" --json updatedAt -q '.updatedAt[:10]')" != "$(date -u +%F)" ]; then
+            gh issue comment "$n" --body-file reports/monitor_ia.md  # one reminder a day at most
+          fi
+      - name: Close the alert issue when both work again
+        if: steps.check.outputs.status == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for n in $(gh issue list --state open --label clave-ia --json number -q '.[].number'); do gh issue close "$n" --comment "Claude vuelve a responder en los dos sitios ✅"; done
+      # status is empty or something else only if the script itself broke: show it in red instead of staying silent
+      - name: Fail if the check itself broke
+        if: steps.check.outputs.status != '0' && steps.check.outputs.status != '1' && steps.check.outputs.status != '2'
+        run: exit 1
