@@ -5,6 +5,14 @@ from datetime import date
 from html import escape
 import re
 
+SITE = "https://www.ullswaterinvestments.com"
+# SEO audit Dec 2026, S-13: the date of the last editorial review of each guide's own text, edited by hand when the text
+# changes (the call tables are refreshed every day and say so without a date). Default: when the guides were written.
+REVIEWED_DEFAULT = "2026-11-07"
+REVIEWED = {}
+AUTHOR = {"@type": "Person", "@id": SITE + "/about/#emilio-mulet", "name": "Emilio Mulet", "jobTitle": "Managing Partner",
+          "url": SITE + "/about/", "worksFor": {"@id": SITE + "/#org"}}
+
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
@@ -103,11 +111,14 @@ def build(calls, calls_base, today=None):
         table = (f'<div style="overflow-x:auto"><table class="gt"><thead><tr><th>Call topic</th><th>Status</th><th>Deadline</th><th>Budget</th></tr></thead><tbody>{rows}</tbody></table></div>'
                  if rows else '<div class="panel"><p style="margin:0">No open or forthcoming calls in this group today. The list updates automatically every day.</p></div>')
         body = f"""<section class="hero sm"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="/guides/">Guides</a> › {escape(title)}</div>
-<p class="kicker">Guide · updated {_fmt(today.isoformat())}</p><h1>{escape(h1)}</h1><p class="lead">{escape(intro)}</p>{stats}
+<p class="kicker">Data refreshed daily · Editorial review: {_fmt(REVIEWED.get(slug, REVIEWED_DEFAULT))}</p><h1>{escape(h1)}</h1><p class="lead">{escape(intro)}</p>{stats}
 <div class="actions"><a class="btn" href="{calls_base}/">Search all EU calls</a><a class="btn ghost" href="/eu-fund-matching/">Get help to apply</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Upcoming deadlines</h2><p class="sub">Open and forthcoming topics, sorted by next deadline. Source: European Commission, EU Funding &amp; Tenders Portal. Data refreshed daily.</p>{table}
 <h2 style="margin-top:48px">Frequently asked questions</h2>{faq_html}</div></section>"""
-        jsonld = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        jsonld = [{"@context": "https://schema.org", "@type": "Article", "@id": f"{SITE}/guides/{slug}/#article", "headline": h1[:110],
+                   "author": AUTHOR, "publisher": {"@id": SITE + "/#org"}, "datePublished": REVIEWED_DEFAULT,
+                   "dateModified": REVIEWED.get(slug, REVIEWED_DEFAULT), "mainEntityOfPage": f"{SITE}/guides/{slug}/"},
+                  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                       {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
                   {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "numberOfItems": len(upcoming),
                    "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c["title"], "url": c["url"]} for i, c in enumerate(upcoming[:20])]}]
@@ -117,7 +128,7 @@ def build(calls, calls_base, today=None):
         tiles.append((slug, title, len(op), len(fc), nxt))
     cards = "".join(f'<a class="card" href="/guides/{s}/"><h3>{escape(t)}</h3><p>{o} open · {f} forthcoming'
                     f'{" · next deadline " + _fmt(n["deadline"]) if n else ""}</p><span class="go">Read the guide →</span></a>' for s, t, o, f, n in tiles)
-    body = f"""<section class="hero sm"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Guides</div><p class="kicker">Guides · updated {_fmt(today.isoformat())}</p>
+    body = f"""<section class="hero sm"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Guides</div><p class="kicker">Guides · data refreshed daily</p>
 <h1>EU funding guides {today.year}–{today.year + 1}</h1><p class="lead">Practical, data-driven guides to the main EU funding programmes: what each one funds, how many calls are open, the next deadlines and budgets. Updated every day from the European Commission.</p></div></section>
 <section class="band"><div class="wrap"><div class="grid g3">{cards}</div></div></section>"""
     out["/guides/"] = (f"EU funding guides {today.year}–{today.year + 1}: Horizon Europe, EIC, Digital Europe, EDF | Ullswater Investments",
